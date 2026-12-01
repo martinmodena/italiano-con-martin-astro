@@ -222,6 +222,8 @@
           const status = box.querySelector('.translation-status'); if (status) status.textContent = '';
         });
         clearProgress(db); updateAll(db);
+        const first = exercises[0] || translations[0];
+        if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
       });
       updateAll(db);
     });

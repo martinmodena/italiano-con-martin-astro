@@ -167,6 +167,7 @@
     best = {};
     quizzes.forEach(reset);
     saveProgress();
+    quizzes[0]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 
   // --- Registratore -------------------------------------------------------------
