@@ -1337,3 +1337,9 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Immagini**: tre testate `gemini-3-pro-image` (0,42 $ in tutto, nessuna rifatta; prompt in `docs/prompt-immagini-favole-straniere-2026-10-30.md`, n. 26–28). Lanciate in parallelo, OpenRouter risponde 402 «in_flight_budget_exhausted»: vanno lanciate una alla volta. `optimize-images.py` ha alleggerito anche 13 testate di grammatica rimaste fuori nel giro delle lezioni rifatte.
 - **Raccolte PDF** A1, A2, B1 rifatte; B2 e C1 lasciate com’erano (contenuto uguale).
 - **Lo stesso giorno**, Martin: «le favole devono sempre avere la traduzione… e il resto… vedi come sono state fatte le altre». Fatti glossario (tre esempi per parola, traduzione in 9 lingue) e traduzione per paragrafo in 9 lingue per le tre favole: «Il vento e il sole» 60 parole, «La volpe e la cicogna» 54, «Il contadino e i suoi figli» 56. Controllato nel browser (polacco, giapponese, portoghese) che ogni voce sia trovata nel testo e che ci siano 14 pulsanti «Mostra traduzione» per pagina. Regola in AGENTS.md: una favola o una lettura nuova si pubblica già con glossario e traduzione.
+
+## 2026-12-02 — Voce dei glossari: per ora resta quella del browser
+
+- Martin preferisce la voce della lezione di pronuncia A1 (mp3 di Isabella, edge-tts `it-IT-IsabellaNeural`) a quella del browser che oggi legge parole ed esempi dei glossari (`public/assets/glossario.js`, speechSynthesis).
+- Gli mp3 per tutti i glossari sarebbero circa 12.000 clip, circa 270 MB: con il sito a 856 MB su 1.000 non entrano in GitHub Pages. **Per ora resta così.**
+- **Se un giorno si passa a Cloudflare** (nessun limite di peso), ricordarlo a Martin e rifare la pronuncia dei glossari con gli mp3 di Isabella: parola ed esempi, come `scripts/generate-pronuncia-audio.py`.
