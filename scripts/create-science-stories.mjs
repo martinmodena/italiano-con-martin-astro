@@ -58,6 +58,17 @@ const gram = (g) =>
 const home = (lang) => (lang === 'it' ? '/' : `/${lang}/`);
 
 export const STORIES = [...SCIENZA, ...STORIE];
+// Le chiavi devono essere uniche fra letture e favole: con due «rana» (2026-12-02) le
+// traduzioni della favola sovrascrivevano quelle della lettura e nascevano pagine doppie.
+{
+  const viste = new Set();
+  for (const r of STORIES) {
+    if (viste.has(r.key)) throw new Error(`Chiave «${r.key}» usata due volte (scienza-it.mjs / storie-it.mjs): sceglierne un'altra.`);
+    viste.add(r.key);
+  }
+  const doppie = Object.keys(SCIENZA_I18N).filter((k) => k in STORIE_I18N);
+  if (doppie.length) throw new Error(`Chiavi doppie in scienza-i18n.mjs e storie-i18n.mjs: ${doppie.join(', ')}`);
+}
 const I18N = { ...SCIENZA_I18N, ...STORIE_I18N };
 export const isFable = (r) => r.section === 'favole';
 export const scienceUrl = (r, lang) =>

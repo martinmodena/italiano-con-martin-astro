@@ -1,0 +1,680 @@
+{
+  "id": "la-rana-e-il-bue",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "vicino a",
+      "forme": ["vicino"],
+      "esempi": ["Abito vicino a una scuola.", "La farmacia è vicino alla stazione.", "Siediti vicino a me!"],
+      "traduzioni": { "en": "near, next to", "es": "cerca de", "pt": "perto de", "fr": "près de", "cs": "blízko, u", "pl": "blisko, obok", "tr": "yakınında", "de": "in der Nähe von, neben", "ja": "〜の近くに" }
+    },
+    {
+      "parola": "lo stagno",
+      "forme": ["stagno"],
+      "formeEsempi": ["stagni"],
+      "esempi": ["Nello stagno ci sono i pesci.", "I bambini giocano vicino allo stagno.", "D’estate lo stagno è quasi asciutto."],
+      "traduzioni": { "en": "pond", "es": "el estanque, la charca", "pt": "o lago, a lagoa", "fr": "la mare, l’étang", "cs": "rybník, tůň", "pl": "staw", "tr": "gölet", "de": "der Teich", "ja": "池" }
+    },
+    {
+      "parola": "il prato",
+      "forme": ["prato"],
+      "formeEsempi": ["prati"],
+      "esempi": ["I bambini corrono sul prato.", "Facciamo un picnic sul prato?", "In primavera i prati sono pieni di fiori."],
+      "traduzioni": { "en": "meadow, lawn", "es": "el prado", "pt": "o prado, o gramado", "fr": "le pré", "cs": "louka", "pl": "łąka", "tr": "çayır", "de": "die Wiese", "ja": "草原、野原" }
+    },
+    {
+      "parola": "abitare",
+      "forme": ["abitano"],
+      "formeEsempi": ["abito", "abita", "abiti"],
+      "esempi": ["Dove abiti?", "Abito a Milano da tre anni.", "I miei nonni abitano in campagna."],
+      "traduzioni": { "en": "to live (in a place)", "es": "vivir", "pt": "morar", "fr": "habiter", "cs": "bydlet", "pl": "mieszkać", "tr": "oturmak, yaşamak", "de": "wohnen", "ja": "住む" }
+    },
+    {
+      "parola": "la rana",
+      "forme": ["rana", "rane"],
+      "esempi": ["La rana salta nello stagno.", "Di sera si sentono le rane.", "Questa rana è verde e gialla."],
+      "traduzioni": { "en": "frog", "es": "la rana", "pt": "a rã", "fr": "la grenouille", "cs": "žába", "pl": "żaba", "tr": "kurbağa", "de": "der Frosch", "ja": "カエル" }
+    },
+    {
+      "parola": "piccolo",
+      "forme": ["piccole", "piccola"],
+      "formeEsempi": ["piccolo", "piccoli"],
+      "esempi": ["Ho un cane piccolo.", "La mia casa è piccola ma bella.", "I bambini piccoli dormono molto."],
+      "traduzioni": { "en": "small, little", "es": "pequeño", "pt": "pequeno", "fr": "petit", "cs": "malý", "pl": "mały", "tr": "küçük", "de": "klein", "ja": "小さい" }
+    },
+    {
+      "parola": "il bue",
+      "forme": ["bue"],
+      "formeEsempi": ["buoi"],
+      "esempi": ["Il bue tira il carro.", "Nella stalla ci sono due buoi.", "È forte come un bue!"],
+      "traduzioni": { "en": "ox (plural: i buoi)", "es": "el buey", "pt": "o boi", "fr": "le bœuf", "cs": "vůl", "pl": "wół", "tr": "öküz", "de": "der Ochse", "ja": "牛（雄牛）" }
+    },
+    {
+      "parola": "grande",
+      "forme": ["grande", "grandissimo"],
+      "formeEsempi": ["grandi"],
+      "esempi": ["Roma è una città grande.", "Ho una grande famiglia.", "Il mare è grandissimo!"],
+      "traduzioni": { "en": "big, large", "es": "grande", "pt": "grande", "fr": "grand", "cs": "velký", "pl": "duży, wielki", "tr": "büyük", "de": "groß", "ja": "大きい" }
+    },
+    {
+      "parola": "l’erba",
+      "forme": ["erba"],
+      "esempi": ["Le mucche mangiano l’erba.", "Non camminare sull’erba!", "Dopo la pioggia l’erba è bagnata."],
+      "traduzioni": { "en": "grass", "es": "la hierba", "pt": "a grama", "fr": "l’herbe", "cs": "tráva", "pl": "trawa", "tr": "ot, çimen", "de": "das Gras", "ja": "草" }
+    },
+    {
+      "parola": "tranquillo",
+      "forme": ["tranquillo"],
+      "formeEsempi": ["tranquilla", "tranquilli"],
+      "esempi": ["Stai tranquillo, va tutto bene.", "È un paese tranquillo.", "Il gatto dorme tranquillo sul divano."],
+      "traduzioni": { "en": "calm, quiet", "es": "tranquilo", "pt": "tranquilo", "fr": "tranquille", "cs": "klidný", "pl": "spokojny", "tr": "sakin", "de": "ruhig", "ja": "落ち着いた、のんびりした" }
+    },
+    {
+      "parola": "la ranocchia",
+      "forme": ["ranocchia"],
+      "formeEsempi": ["ranocchie"],
+      "esempi": ["Una ranocchia salta sulla foglia.", "Le ranocchie cantano di notte.", "Il bambino ha preso una ranocchia."],
+      "traduzioni": { "en": "little frog", "es": "la ranita", "pt": "a rãzinha", "fr": "la petite grenouille", "cs": "žabka", "pl": "żabka", "tr": "küçük kurbağa", "de": "das Fröschlein", "ja": "小さなカエル" }
+    },
+    {
+      "parola": "il mostro",
+      "forme": ["mostro"],
+      "formeEsempi": ["mostri"],
+      "esempi": ["Il bambino ha paura dei mostri.", "Nel film c’è un mostro verde.", "Non è un mostro, è solo un cane grande!"],
+      "traduzioni": { "en": "monster", "es": "el monstruo", "pt": "o monstro", "fr": "le monstre", "cs": "příšera", "pl": "potwór", "tr": "canavar", "de": "das Monster", "ja": "怪物" }
+    },
+    {
+      "parola": "enorme",
+      "forme": ["enorme"],
+      "formeEsempi": ["enormi"],
+      "esempi": ["La balena è un animale enorme.", "Abbiamo mangiato una pizza enorme.", "Hanno una casa enorme."],
+      "traduzioni": { "en": "huge", "es": "enorme", "pt": "enorme", "fr": "énorme", "cs": "obrovský", "pl": "ogromny", "tr": "kocaman, devasa", "de": "riesig", "ja": "巨大な" }
+    },
+    {
+      "parola": "contento",
+      "forme": ["contenta"],
+      "formeEsempi": ["contento", "contenti"],
+      "esempi": ["Sono contenta del mio lavoro.", "Il bambino è contento: è il suo compleanno.", "Siete contenti della vacanza?"],
+      "traduzioni": { "en": "happy, pleased", "es": "contento", "pt": "contente", "fr": "content", "cs": "spokojený", "pl": "zadowolony", "tr": "memnun", "de": "zufrieden", "ja": "うれしい、満足した" }
+    },
+    {
+      "parola": "prendere aria",
+      "forme": ["aria"],
+      "esempi": ["Prendi aria e poi canta!", "Apri la finestra: entra un po’ d’aria.", "In montagna l’aria è pulita."],
+      "traduzioni": { "en": "to take a breath (aria = air)", "es": "tomar aire", "pt": "puxar o ar", "fr": "prendre de l’air, inspirer", "cs": "nabrat vzduch", "pl": "nabrać powietrza", "tr": "hava almak", "de": "Luft holen", "ja": "空気を吸う" }
+    },
+    {
+      "parola": "gonfiarsi",
+      "forme": ["gonfia", "gonfiarsi", "gonfiava", "gonfissima"],
+      "formeEsempi": ["gonfio", "gonfiato"],
+      "esempi": ["Il palloncino si gonfia piano piano.", "Dopo la puntura ho il braccio gonfio.", "Ho gonfiato le ruote della bici."],
+      "traduzioni": { "en": "to puff up, to swell (gonfio = swollen, puffed up)", "es": "inflarse, hincharse", "pt": "inflar-se, estufar", "fr": "s’enfler, se gonfler", "cs": "nafukovat se", "pl": "nadymać się", "tr": "şişmek, şişinmek", "de": "sich aufblasen", "ja": "ふくらむ" }
+    },
+    {
+      "parola": "adesso",
+      "forme": ["adesso"],
+      "esempi": ["Adesso mangio, poi studio.", "Dove sei adesso?", "Adesso basta, andiamo a dormire!"],
+      "traduzioni": { "en": "now", "es": "ahora", "pt": "agora", "fr": "maintenant", "cs": "teď", "pl": "teraz", "tr": "şimdi", "de": "jetzt", "ja": "今" }
+    },
+    {
+      "parola": "ancora",
+      "forme": ["ancora"],
+      "esempi": ["Vuoi ancora un po’ di tè?", "Leggi ancora una volta, per favore.", "Prova ancora, ce la fai!"],
+      "traduzioni": { "en": "again, more (also: still)", "es": "otra vez, más (también: todavía)", "pt": "de novo, mais (também: ainda)", "fr": "encore", "cs": "znovu, ještě", "pl": "jeszcze, znowu", "tr": "yine, daha", "de": "noch, wieder", "ja": "もっと、また" }
+    },
+    {
+      "parola": "la pancia",
+      "forme": ["pancia"],
+      "formeEsempi": ["pance"],
+      "esempi": ["Ho mangiato troppo: mi fa male la pancia.", "Il gatto dorme sulla pancia.", "Ho la pancia vuota."],
+      "traduzioni": { "en": "belly, tummy", "es": "la barriga, la tripa", "pt": "a barriga", "fr": "le ventre", "cs": "břicho", "pl": "brzuch", "tr": "karın", "de": "der Bauch", "ja": "おなか" }
+    },
+    {
+      "parola": "rotondo",
+      "forme": ["rotonda"],
+      "formeEsempi": ["rotondo", "rotondi"],
+      "esempi": ["Il tavolo della cucina è rotondo.", "La luna è rotonda stasera.", "Ho comprato dei piatti rotondi."],
+      "traduzioni": { "en": "round", "es": "redondo", "pt": "redondo", "fr": "rond", "cs": "kulatý", "pl": "okrągły", "tr": "yuvarlak", "de": "rund", "ja": "丸い" }
+    },
+    {
+      "parola": "la palla",
+      "forme": ["palla"],
+      "formeEsempi": ["palle"],
+      "esempi": ["I bambini giocano con la palla.", "Passami la palla!", "Il cane corre dietro alla palla."],
+      "traduzioni": { "en": "ball", "es": "la pelota", "pt": "a bola", "fr": "la balle, le ballon", "cs": "míč", "pl": "piłka", "tr": "top", "de": "der Ball", "ja": "ボール" }
+    },
+    {
+      "parola": "uguale",
+      "forme": ["uguali"],
+      "formeEsempi": ["uguale"],
+      "esempi": ["Le due sorelle sono uguali.", "Il mio zaino è uguale al tuo.", "Per me è uguale: decidi tu!"],
+      "traduzioni": { "en": "the same, equal", "es": "igual", "pt": "igual", "fr": "pareil, égal", "cs": "stejný", "pl": "taki sam", "tr": "aynı, eşit", "de": "gleich", "ja": "同じ" }
+    },
+    {
+      "parola": "basta!",
+      "forme": ["basta"],
+      "esempi": ["Basta, ho capito!", "Basta con questa musica!", "Basta un minuto."],
+      "traduzioni": { "en": "that’s enough!, stop!", "es": "¡basta!", "pt": "chega!", "fr": "ça suffit !", "cs": "dost!", "pl": "dość!, wystarczy!", "tr": "yeter!", "de": "genug!", "ja": "もういい！、やめて！" }
+    },
+    {
+      "parola": "testardo",
+      "forme": ["testarda"],
+      "formeEsempi": ["testardo", "testardi"],
+      "esempi": ["Mio fratello è testardo come un mulo.", "Non essere testarda!", "I bambini a volte sono testardi."],
+      "traduzioni": { "en": "stubborn", "es": "testarudo, terco", "pt": "teimoso", "fr": "têtu", "cs": "tvrdohlavý", "pl": "uparty", "tr": "inatçı", "de": "stur, dickköpfig", "ja": "頑固な" }
+    },
+    {
+      "parola": "a un certo punto",
+      "forme": ["punto"],
+      "esempi": ["Stavo dormendo e a un certo punto è suonato il telefono.", "A un certo punto ha cominciato a piovere.", "A un certo punto ho capito tutto."],
+      "traduzioni": { "en": "at a certain point, suddenly", "es": "en un momento dado", "pt": "de repente, em certo momento", "fr": "à un moment donné", "cs": "v jednu chvíli", "pl": "w pewnej chwili", "tr": "bir noktada, bir anda", "de": "irgendwann, plötzlich", "ja": "ある時、突然" }
+    },
+    {
+      "parola": "volare",
+      "forme": ["vola"],
+      "formeEsempi": ["volano", "volare"],
+      "esempi": ["L’uccello vola sopra il mare.", "Gli aerei volano alti.", "Vorrei volare come una farfalla."],
+      "traduzioni": { "en": "to fly", "es": "volar", "pt": "voar", "fr": "voler", "cs": "letět", "pl": "latać, polecieć", "tr": "uçmak", "de": "fliegen", "ja": "飛ぶ" }
+    },
+    {
+      "parola": "il palloncino",
+      "forme": ["palloncino"],
+      "formeEsempi": ["palloncini"],
+      "esempi": ["Alla festa ci sono tanti palloncini.", "Il bambino ha un palloncino rosso.", "Il palloncino è volato via!"],
+      "traduzioni": { "en": "balloon (not a small ball!)", "es": "el globo", "pt": "o balão (de festa), a bexiga", "fr": "le ballon de baudruche", "cs": "balónek", "pl": "balonik", "tr": "balon", "de": "der Luftballon", "ja": "風船" }
+    },
+    {
+      "parola": "cadere",
+      "forme": ["cade"],
+      "formeEsempi": ["cado", "caduto", "cadi"],
+      "esempi": ["Attento, cadi!", "La mela cade dall’albero.", "Sono caduto dalla bici."],
+      "traduzioni": { "en": "to fall", "es": "caer", "pt": "cair", "fr": "tomber", "cs": "spadnout", "pl": "spaść", "tr": "düşmek", "de": "fallen", "ja": "落ちる" }
+    },
+    {
+      "parola": "di nuovo",
+      "forme": ["nuovo"],
+      "esempi": ["Ciao, ci vediamo di nuovo domani!", "Piove di nuovo.", "Puoi dirlo di nuovo?"],
+      "traduzioni": { "en": "again", "es": "de nuevo", "pt": "de novo", "fr": "de nouveau", "cs": "znovu", "pl": "znowu", "tr": "yeniden", "de": "wieder", "ja": "また、再び" }
+    },
+    {
+      "parola": "bagnato",
+      "forme": ["bagnata"],
+      "formeEsempi": ["bagnato", "bagnati", "bagnate"],
+      "esempi": ["Ho le scarpe bagnate per la pioggia.", "Il cane è tutto bagnato.", "Non sederti, la sedia è bagnata!"],
+      "traduzioni": { "en": "wet", "es": "mojado", "pt": "molhado", "fr": "mouillé", "cs": "mokrý", "pl": "mokry", "tr": "ıslak", "de": "nass", "ja": "ぬれた" }
+    },
+    {
+      "parola": "diverso",
+      "forme": ["diversi"],
+      "formeEsempi": ["diverso", "diversa"],
+      "esempi": ["Io e mio fratello siamo molto diversi.", "Oggi il cielo ha un colore diverso.", "Ho tre libri diversi."],
+      "traduzioni": { "en": "different", "es": "diferente, distinto", "pt": "diferente", "fr": "différent", "cs": "odlišný, jiný", "pl": "różny, inny", "tr": "farklı", "de": "verschieden", "ja": "ちがう" }
+    },
+    {
+      "parola": "inutile",
+      "forme": ["inutile"],
+      "formeEsempi": ["inutili"],
+      "esempi": ["È inutile correre: il treno è partito.", "Questa borsa è inutile.", "Non comprare cose inutili!"],
+      "traduzioni": { "en": "useless, pointless", "es": "inútil", "pt": "inútil", "fr": "inutile", "cs": "zbytečný", "pl": "bezużyteczny, niepotrzebny", "tr": "boşuna, gereksiz", "de": "nutzlos, sinnlos", "ja": "むだな" }
+    },
+    {
+      "parola": "ognuno",
+      "forme": ["ognuno"],
+      "esempi": ["Ognuno ha i suoi gusti.", "Ognuno porta qualcosa da mangiare.", "Ognuno di noi è diverso."],
+      "traduzioni": { "en": "everyone, each one", "es": "cada uno", "pt": "cada um", "fr": "chacun", "cs": "každý", "pl": "każdy", "tr": "herkes", "de": "jeder", "ja": "それぞれ、だれもが" }
+    },
+    {
+      "parola": "lo stagnetto",
+      "forme": ["stagnetto"],
+      "esempi": ["Nel giardino c’è uno stagnetto con i pesci rossi.", "Il cane beve dallo stagnetto.", "Vicino allo stagnetto crescono i fiori."],
+      "traduzioni": { "en": "little pond", "es": "la charquita, el estanquito", "pt": "o laguinho", "fr": "la petite mare", "cs": "rybníček", "pl": "stawek", "tr": "küçük gölet", "de": "der kleine Teich", "ja": "小さな池" }
+    },
+    {
+      "parola": "ai margini di",
+      "forme": ["margini"],
+      "formeEsempi": ["margine"],
+      "esempi": ["La casa è ai margini del bosco.", "Vivono ai margini della città.", "Scrivi gli appunti sul margine della pagina."],
+      "traduzioni": { "en": "at the edge of", "es": "al borde de, en las afueras de", "pt": "à beira de", "fr": "en bordure de", "cs": "na okraji", "pl": "na skraju", "tr": "kenarında", "de": "am Rand von", "ja": "〜のはずれに" }
+    },
+    {
+      "parola": "grassottello",
+      "forme": ["grassottella"],
+      "formeEsempi": ["grassottello"],
+      "esempi": ["Il mio gatto è un po’ grassottello.", "Da bambina ero grassottella.", "Che bel bambino grassottello!"],
+      "traduzioni": { "en": "chubby, plump", "es": "regordete", "pt": "gordinho", "fr": "grassouillet", "cs": "baculatý", "pl": "pulchny", "tr": "tombul", "de": "pummelig, rundlich", "ja": "ぽっちゃりした" }
+    },
+    {
+      "parola": "vanitoso",
+      "forme": ["vanitosa"],
+      "formeEsempi": ["vanitoso", "vanitosi"],
+      "esempi": ["È così vanitosa: si guarda sempre allo specchio!", "Non essere vanitoso.", "I pavoni sono animali vanitosi."],
+      "traduzioni": { "en": "vain", "es": "vanidoso", "pt": "vaidoso", "fr": "vaniteux", "cs": "ješitný, marnivý", "pl": "próżny", "tr": "kibirli", "de": "eitel", "ja": "うぬぼれた" }
+    },
+    {
+      "parola": "il ranocchietto",
+      "forme": ["ranocchietti"],
+      "formeEsempi": ["ranocchietto"],
+      "esempi": ["Un ranocchietto salta sulla foglia.", "Nello stagno ci sono tanti ranocchietti.", "Il ranocchietto è piccolo e verde."],
+      "traduzioni": { "en": "froglet, little frog", "es": "la ranita", "pt": "a rãzinha", "fr": "la grenouillette", "cs": "žabička", "pl": "żabka", "tr": "kurbağacık", "de": "das Fröschlein", "ja": "子ガエル" }
+    },
+    {
+      "parola": "vivace",
+      "forme": ["vivaci"],
+      "formeEsempi": ["vivace"],
+      "esempi": ["È un bambino molto vivace.", "Mi piacciono i colori vivaci.", "I miei studenti sono vivaci e curiosi."],
+      "traduzioni": { "en": "lively", "es": "vivaz, inquieto", "pt": "esperto, agitado, vivo", "fr": "vif", "cs": "živý, čilý", "pl": "żywy, ruchliwy", "tr": "hareketli, canlı", "de": "lebhaft", "ja": "元気な、活発な" }
+    },
+    {
+      "parola": "la ninfea",
+      "forme": ["ninfea"],
+      "formeEsempi": ["ninfee"],
+      "esempi": ["Nel lago ci sono le ninfee bianche.", "La rana è seduta su una foglia di ninfea.", "Monet ha dipinto tante ninfee."],
+      "traduzioni": { "en": "water lily", "es": "el nenúfar", "pt": "o nenúfar", "fr": "le nénuphar", "cs": "leknín", "pl": "lilia wodna", "tr": "nilüfer", "de": "die Seerose", "ja": "スイレン" }
+    },
+    {
+      "parola": "la vocina",
+      "forme": ["vocine"],
+      "formeEsempi": ["vocina"],
+      "esempi": ["La bambina ha una vocina dolce.", "Ho sentito una vocina dal giardino.", "Parla con una vocina sottile."],
+      "traduzioni": { "en": "little voice", "es": "la vocecita", "pt": "a vozinha", "fr": "la petite voix", "cs": "hlásek", "pl": "głosik", "tr": "ince ses", "de": "das Stimmchen", "ja": "小さな声" }
+    },
+    {
+      "parola": "la riva",
+      "forme": ["riva"],
+      "formeEsempi": ["rive"],
+      "esempi": ["Ci sediamo sulla riva del fiume.", "La barca arriva a riva.", "Sulla riva del lago ci sono gli alberi."],
+      "traduzioni": { "en": "bank, shore", "es": "la orilla", "pt": "a margem, a beira", "fr": "la rive, le bord", "cs": "břeh", "pl": "brzeg", "tr": "kıyı", "de": "das Ufer", "ja": "岸、ほとり" }
+    },
+    {
+      "parola": "il bestione",
+      "forme": ["bestione"],
+      "formeEsempi": ["bestioni"],
+      "esempi": ["Il cane del vicino è un bestione, ma è buonissimo.", "Che bestione, quel cavallo!", "Ho paura di quel bestione."],
+      "traduzioni": { "en": "huge beast, big brute", "es": "la bestia enorme, el bicharraco", "pt": "o bichão", "fr": "la grosse bête", "cs": "obrovské zvíře, zvířisko", "pl": "bydlę, wielkie zwierzę", "tr": "koca hayvan", "de": "das Riesenvieh", "ja": "大きな獣、でかぶつ" }
+    },
+    {
+      "parola": "il testone",
+      "forme": ["testone"],
+      "formeEsempi": ["testoni"],
+      "esempi": ["Il mio cane ha un testone enorme.", "Sei proprio un testone: non ascolti mai!", "Il bue abbassa il testone."],
+      "traduzioni": { "en": "big head (also: stubborn person)", "es": "el cabezón", "pt": "o cabeção", "fr": "la grosse tête", "cs": "hlavisko (i: tvrdohlavec)", "pl": "łepetyna (też: uparciuch)", "tr": "koca kafa (inatçı kişi)", "de": "der Dickkopf", "ja": "大きな頭（頑固者の意味も）" }
+    },
+    {
+      "parola": "il pancione",
+      "forme": ["pancione"],
+      "formeEsempi": ["pancioni"],
+      "esempi": ["Mio zio ha un bel pancione.", "Dopo le feste ho il pancione!", "La gatta ha il pancione: aspetta i gattini."],
+      "traduzioni": { "en": "big belly", "es": "el barrigón, la panza", "pt": "o barrigão", "fr": "le gros ventre, la bedaine", "cs": "panděro, pupek", "pl": "brzuszysko", "tr": "koca göbek", "de": "der Riesenbauch", "ja": "太鼓腹" }
+    },
+    {
+      "parola": "spaventato",
+      "forme": ["spaventatissimi"],
+      "formeEsempi": ["spaventato", "spaventata", "spaventatissima"],
+      "esempi": ["Il gatto è scappato, spaventato dal cane.", "Ero spaventatissima prima dell’esame.", "Perché sei così spaventato?"],
+      "traduzioni": { "en": "frightened (spaventatissimo = terrified)", "es": "asustado", "pt": "assustado", "fr": "effrayé", "cs": "vyděšený", "pl": "przestraszony", "tr": "korkmuş", "de": "erschrocken", "ja": "おびえた" }
+    },
+    {
+      "parola": "di corsa",
+      "forme": ["corsa"],
+      "esempi": ["Sono arrivato di corsa alla stazione.", "Vado di corsa, sono in ritardo!", "È uscito di corsa senza salutare."],
+      "traduzioni": { "en": "running, in a hurry", "es": "corriendo, a toda prisa", "pt": "correndo, às pressas", "fr": "en courant", "cs": "rychle, běžky", "pl": "biegiem, w pośpiechu", "tr": "koşarak", "de": "eilig, im Laufschritt", "ja": "走って、急いで" }
+    },
+    {
+      "parola": "la casetta",
+      "forme": ["casetta"],
+      "formeEsempi": ["casette"],
+      "esempi": ["I nonni hanno una casetta in montagna.", "Che bella casetta con il giardino!", "Il cane dorme nella sua casetta."],
+      "traduzioni": { "en": "little house, cottage", "es": "la casita", "pt": "a casinha", "fr": "la maisonnette", "cs": "domeček", "pl": "domek", "tr": "küçük ev", "de": "das Häuschen", "ja": "小さな家" }
+    },
+    {
+      "parola": "la zampa",
+      "forme": ["zampe"],
+      "formeEsempi": ["zampa"],
+      "esempi": ["Il cane mi dà la zampa.", "Il gatto ha le zampe bianche.", "Il ragno ha otto zampe."],
+      "traduzioni": { "en": "paw, leg (of an animal)", "es": "la pata", "pt": "a pata", "fr": "la patte", "cs": "tlapa, noha", "pl": "łapa", "tr": "pati, bacak", "de": "die Pfote, das Bein", "ja": "足（動物の）" }
+    },
+    {
+      "parola": "l’alberello",
+      "forme": ["alberelli"],
+      "formeEsempi": ["alberello"],
+      "esempi": ["Sul balcone ho un alberello di limoni.", "Abbiamo piantato due alberelli.", "L’alberello cresce piano piano."],
+      "traduzioni": { "en": "little tree", "es": "el arbolito", "pt": "a arvorezinha", "fr": "l’arbrisseau, le petit arbre", "cs": "stromeček", "pl": "drzewko", "tr": "ağaççık, fidan", "de": "das Bäumchen", "ja": "小さな木" }
+    },
+    {
+      "parola": "scomporsi",
+      "forme": ["scomposta"],
+      "formeEsempi": ["scomposto", "scompone", "scomporsi"],
+      "esempi": ["Anche con i problemi, non si scompone mai.", "Ha sentito la notizia senza scomporsi.", "È rimasto calmo, non si è scomposto."],
+      "traduzioni": { "en": "to get flustered, to lose one’s composure", "es": "inmutarse, alterarse", "pt": "abalar-se, perder a compostura", "fr": "se troubler, se démonter", "cs": "znejistět, vyvést se z míry", "pl": "stracić spokój", "tr": "istifini bozmak", "de": "aus der Fassung geraten", "ja": "動じる、あわてる" }
+    },
+    {
+      "parola": "offeso",
+      "forme": ["offesa"],
+      "formeEsempi": ["offeso", "offesi"],
+      "esempi": ["Non volevo offenderti: sei offesa?", "Si è sentito offeso dalle sue parole.", "Sono offesi perché non li abbiamo invitati."],
+      "traduzioni": { "en": "offended", "es": "ofendido", "pt": "ofendido", "fr": "vexé, offensé", "cs": "uražený", "pl": "urażony", "tr": "alınmış, gücenmiş", "de": "beleidigt", "ja": "気を悪くした" }
+    },
+    {
+      "parola": "l’orgoglio",
+      "forme": ["orgoglio"],
+      "esempi": ["Ha troppo orgoglio per chiedere aiuto.", "Guarda i figli con orgoglio.", "Il suo orgoglio è ferito."],
+      "traduzioni": { "en": "pride", "es": "el orgullo", "pt": "o orgulho", "fr": "l’orgueil, la fierté", "cs": "hrdost, pýcha", "pl": "duma", "tr": "gurur", "de": "der Stolz", "ja": "プライド、誇り" }
+    },
+    {
+      "parola": "il respiro",
+      "forme": ["respiro"],
+      "formeEsempi": ["respiri"],
+      "esempi": ["Prendi un bel respiro e rilassati.", "Ho trattenuto il respiro.", "Sento il respiro del bambino che dorme."],
+      "traduzioni": { "en": "breath", "es": "la respiración, el aliento", "pt": "a respiração, o fôlego", "fr": "la respiration, le souffle", "cs": "dech, nádech", "pl": "oddech", "tr": "nefes", "de": "der Atem, der Atemzug", "ja": "息、呼吸" }
+    },
+    {
+      "parola": "la pancina",
+      "forme": ["pancina"],
+      "esempi": ["Il gattino ha la pancina rosa.", "Il bambino si tocca la pancina.", "Ti fa male la pancina?"],
+      "traduzioni": { "en": "tummy, little belly", "es": "la barriguita, la pancita", "pt": "a barriguinha", "fr": "le petit ventre", "cs": "bříško", "pl": "brzuszek", "tr": "göbekçik", "de": "das Bäuchlein", "ja": "ぽんぽん、小さなおなか" }
+    },
+    {
+      "parola": "macché!",
+      "forme": ["macché"],
+      "esempi": ["– Sei stanco? – Macché, sto benissimo!", "– Hai vinto? – Macché!", "Macché pioggia, c’è il sole!"],
+      "traduzioni": { "en": "not at all!, no way!", "es": "¡qué va!", "pt": "que nada!", "fr": "mais non !, pas du tout !", "cs": "ale kdepak!", "pl": "skądże!, gdzie tam!", "tr": "ne gezer!, ne münasebet!", "de": "ach was!, von wegen!", "ja": "とんでもない！" }
+    },
+    {
+      "parola": "grosso",
+      "forme": ["grosso"],
+      "formeEsempi": ["grossa", "grossi"],
+      "esempi": ["Ho visto un cane molto grosso.", "Che grossa valigia!", "Questi limoni sono grossi."],
+      "traduzioni": { "en": "big, bulky", "es": "grueso, grande", "pt": "grosso, grande", "fr": "gros", "cs": "velký, tlustý", "pl": "gruby, wielki", "tr": "iri, kocaman", "de": "dick, groß", "ja": "でっかい、太い" }
+    },
+    {
+      "parola": "arrendersi",
+      "forme": ["arrendersi"],
+      "formeEsempi": ["arrendo", "arreso", "arresi", "arrenderti"],
+      "esempi": ["Non mi arrendo mai!", "Dopo tre ore ci siamo arresi.", "Non arrenderti, ce la puoi fare!"],
+      "traduzioni": { "en": "to give up, to surrender", "es": "rendirse", "pt": "desistir, render-se", "fr": "abandonner, se rendre", "cs": "vzdát se", "pl": "poddać się", "tr": "pes etmek", "de": "aufgeben", "ja": "あきらめる" }
+    },
+    {
+      "parola": "gli occhietti",
+      "forme": ["occhietti"],
+      "formeEsempi": ["occhietto"],
+      "esempi": ["Il topolino ha due occhietti neri.", "Il bambino apre gli occhietti.", "Mi guarda con gli occhietti furbi."],
+      "traduzioni": { "en": "little eyes", "es": "los ojitos", "pt": "os olhinhos", "fr": "les petits yeux", "cs": "očička", "pl": "oczka", "tr": "gözcükler", "de": "die Äuglein", "ja": "小さな目" }
+    },
+    {
+      "parola": "sottile",
+      "forme": ["sottile"],
+      "formeEsempi": ["sottili"],
+      "esempi": ["Questo libro ha le pagine sottili.", "Taglia il pane a fette sottili.", "Ha le dita lunghe e sottili."],
+      "traduzioni": { "en": "thin", "es": "fino, delgado", "pt": "fino", "fr": "fin, mince", "cs": "tenký", "pl": "cienki", "tr": "ince", "de": "dünn", "ja": "薄い、細い" }
+    },
+    {
+      "parola": "pregare",
+      "forme": ["pregavano"],
+      "formeEsempi": ["prego", "pregato"],
+      "esempi": ["Ti prego, aiutami!", "L’ho pregato di restare.", "I bambini pregavano la mamma di comprare il gelato."],
+      "traduzioni": { "en": "to beg", "es": "rogar, suplicar", "pt": "implorar, pedir", "fr": "supplier", "cs": "prosit", "pl": "błagać, prosić", "tr": "yalvarmak", "de": "anflehen, bitten", "ja": "頼む、懇願する" }
+    },
+    {
+      "parola": "smettere",
+      "forme": ["smettila"],
+      "formeEsempi": ["smetto", "smettere", "smesso", "smetti"],
+      "esempi": ["Smettila di gridare!", "Ho smesso di fumare.", "Quando smetti di lavorare?"],
+      "traduzioni": { "en": "to stop («smettila!» = stop it!)", "es": "dejar («smettila!» = ¡déjalo ya!)", "pt": "parar («smettila!» = para com isso!)", "fr": "arrêter («smettila!» = arrête !)", "cs": "přestat („smettila!“ = přestaň!)", "pl": "przestać („smettila!” = przestań!)", "tr": "bırakmak («smettila!» = kes şunu!)", "de": "aufhören („smettila!“ = hör auf!)", "ja": "やめる（«smettila!» = やめて！）" }
+    },
+    {
+      "parola": "finché",
+      "forme": ["finché"],
+      "esempi": ["Aspetto qui finché non torni.", "Ha studiato finché non ha capito.", "Finché c’è vita c’è speranza."],
+      "traduzioni": { "en": "until", "es": "hasta que", "pt": "até que", "fr": "jusqu’à ce que", "cs": "dokud, až", "pl": "dopóki, aż", "tr": "-e kadar", "de": "bis", "ja": "〜まで" }
+    },
+    {
+      "parola": "schizzare",
+      "forme": ["schizzata"],
+      "formeEsempi": ["schizza", "schizzato"],
+      "esempi": ["Il gatto è schizzato fuori dalla stanza.", "L’acqua schizza dappertutto.", "La palla è schizzata via."],
+      "traduzioni": { "en": "to shoot off, to dart", "es": "salir disparado", "pt": "sair disparado", "fr": "filer, jaillir", "cs": "vystřelit, vyletět", "pl": "wystrzelić, śmignąć", "tr": "fırlamak", "de": "davonschießen", "ja": "飛び出す、はじけ飛ぶ" }
+    },
+    {
+      "parola": "bucato",
+      "forme": ["bucato"],
+      "formeEsempi": ["bucata", "bucati"],
+      "esempi": ["Ho una gomma bucata.", "Questi calzini sono bucati.", "Il pallone è bucato."],
+      "traduzioni": { "en": "punctured, with a hole", "es": "pinchado, agujereado", "pt": "furado", "fr": "crevé, troué", "cs": "propíchnutý, děravý", "pl": "dziurawy, przebity", "tr": "delik, patlak", "de": "durchlöchert, platt", "ja": "穴のあいた" }
+    },
+    {
+      "parola": "la giravolta",
+      "forme": ["giravolte"],
+      "formeEsempi": ["giravolta"],
+      "esempi": ["La ballerina fa una giravolta.", "Il cane fa tre giravolte prima di sdraiarsi.", "Che giravolta!"],
+      "traduzioni": { "en": "twirl, spin", "es": "la vuelta, la pirueta", "pt": "a pirueta, o rodopio", "fr": "la pirouette", "cs": "otočka, piruet", "pl": "obrót, piruet", "tr": "dönüş, takla", "de": "die Drehung", "ja": "くるりと回ること" }
+    },
+    {
+      "parola": "lo spruzzo",
+      "forme": ["spruzzo"],
+      "formeEsempi": ["spruzzi"],
+      "esempi": ["Il bambino salta nell’acqua e fa uno spruzzo.", "Gli spruzzi del mare mi bagnano.", "Con uno spruzzo il pesce è sparito."],
+      "traduzioni": { "en": "splash, spray", "es": "la salpicadura", "pt": "o respingo", "fr": "l’éclaboussure", "cs": "šplouchnutí, cákanec", "pl": "plusk, rozbryzg", "tr": "su sıçraması", "de": "das Spritzen", "ja": "しぶき" }
+    },
+    {
+      "parola": "tornare a galla",
+      "forme": ["galla"],
+      "esempi": ["La palla torna a galla.", "Il pezzo di legno resta a galla.", "Dopo il tuffo è tornato a galla."],
+      "traduzioni": { "en": "to come back to the surface", "es": "volver a flote", "pt": "voltar à tona", "fr": "remonter à la surface", "cs": "vyplavat na hladinu", "pl": "wypłynąć na powierzchnię", "tr": "suyun yüzüne çıkmak", "de": "wieder auftauchen", "ja": "水面に浮かび上がる" }
+    },
+    {
+      "parola": "saggio",
+      "forme": ["saggia"],
+      "formeEsempi": ["saggio", "saggi"],
+      "esempi": ["Mia nonna è una donna saggia.", "È una decisione saggia.", "Ascolta i consigli dei saggi."],
+      "traduzioni": { "en": "wise", "es": "sabio", "pt": "sábio", "fr": "sage", "cs": "moudrý", "pl": "mądry", "tr": "bilge, akıllı", "de": "weise", "ja": "賢い" }
+    },
+    {
+      "parola": "borbottare",
+      "forme": ["borbottato"],
+      "formeEsempi": ["borbotta", "borbottare"],
+      "esempi": ["Il nonno borbotta quando legge il giornale.", "Ha borbottato qualcosa e se n’è andato.", "Smetti di borbottare e parla chiaro!"],
+      "traduzioni": { "en": "to mutter, to grumble", "es": "refunfuñar, murmurar", "pt": "resmungar", "fr": "marmonner, ronchonner", "cs": "zabručet", "pl": "mruczeć, burczeć", "tr": "söylenmek, homurdanmak", "de": "murmeln, brummen", "ja": "ぶつぶつ言う" }
+    },
+    {
+      "parola": "scoppiare",
+      "forme": ["scoppia"],
+      "formeEsempi": ["scoppiato", "scoppiare", "scoppio"],
+      "esempi": ["Il palloncino è scoppiato!", "Ho mangiato troppo: scoppio!", "Se lo gonfi ancora, scoppia."],
+      "traduzioni": { "en": "to burst", "es": "reventar, estallar", "pt": "estourar", "fr": "éclater", "cs": "prasknout", "pl": "pęknąć", "tr": "patlamak", "de": "platzen", "ja": "破裂する、はじける" }
+    },
+    {
+      "parola": "fare una brutta figura",
+      "forme": ["figura"],
+      "esempi": ["Ho dimenticato il suo nome: che brutta figura!", "Non voglio fare una brutta figura con i suoceri.", "Con quel vestito hai fatto una bella figura."],
+      "traduzioni": { "en": "to make a bad impression, to embarrass oneself", "es": "quedar mal, hacer el ridículo", "pt": "fazer feio, passar vergonha", "fr": "faire mauvaise impression", "cs": "udělat ostudu", "pl": "zrobić złe wrażenie, zbłaźnić się", "tr": "rezil olmak", "de": "sich blamieren", "ja": "恥をかく" }
+    },
+    {
+      "parola": "darsi delle arie",
+      "forme": ["arie"],
+      "esempi": ["Da quando ha la macchina nuova si dà delle arie.", "Non darti tante arie!", "Mi piace perché non si dà arie."],
+      "traduzioni": { "en": "to give oneself airs, to show off", "es": "darse aires", "pt": "ser metido, se achar", "fr": "se donner des airs", "cs": "vytahovat se", "pl": "zadzierać nosa", "tr": "hava atmak", "de": "sich wichtig machen", "ja": "いばる、気取る" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "Near a pond there is a green meadow. Lots of frogs live in the pond. They are small, green and nice.",
+        "One day an ox arrives in the meadow. It is big, very big, and it is white. It eats the grass, calmly.\nThe little frogs look at it.\n– Mum, who is it? – asks a little frog. – Is it a monster?\n– No, it’s an ox – says Mother Frog. – What is it like? Is it very big?",
+        "– Yes, mum! You’re small, it’s huge!\nMother Frog is not happy. “I’m big too,” she thinks. She takes a breath and puffs herself up.\n– And now? Am I as big as the ox?\n– No, mum, you’re still small.",
+        "The frog takes another breath. Her belly is as round as a ball.\n– And now? Are we the same?\n– No, mum! That’s enough, please!",
+        "But the frog doesn’t listen. She’s stubborn. She takes a breath, again and again. She’s puffed up, very puffed up… And suddenly: PFFF! All the air comes out. The frog flies across the meadow like a balloon and falls into the pond: SPLASH!",
+        "Now the frog is small again, and she’s all wet. The little frogs laugh, and Mother Frog laughs with them.\n– All right – she says. – I’m a frog and the ox is an ox. We’re different, and that’s fine.",
+        "This is the moral of the fable: it’s pointless to want to be like others. Everyone is beautiful just as they are."
+      ],
+      "b1": [
+        "In a little pond at the edge of a meadow lived a family of frogs: the mother, chubby and a bit vain, and a dozen lively froglets, who spent their days jumping among the water-lily leaves and singing with their little high-pitched voices.",
+        "One morning, while they were playing on the grass near the bank, the froglets saw a huge beast coming: a white ox, with a big wide head and a big belly that swayed at every step. Terrified, they ran back to the pond.",
+        "– Mum, mum! We’ve seen a monster! – they shouted. – It has a head as big as a little house and legs like little trees!\nMother Frog didn’t turn a hair.\n– It must be some little country animal. Was it bigger than me?\n– Much, much bigger!",
+        "Her pride hurt, the frog took a deep breath and began to puff herself up. Her little tummy became round, then very round, then a real big belly.\n– Was it this big?\n– Not at all, mum! It was a hundred times bigger!",
+        "The frog didn’t want to give up. She puffed up and puffed up, more and more: her little eyes were popping out of her head, her green skin was becoming as thin as a balloon’s. The froglets begged her: “Stop, mummy, that’s enough!” But she, stubborn, kept going:\n– And now? And now?",
+        "Until, with a very loud PFFF!, all the air came out in one go. The poor frog shot across the meadow like a punctured balloon, did three spins and fell back into the pond with a splash. When she came back to the surface she was as small as before, a bit battered and much wiser.\n– All right – she muttered. – The ox does the ox, and I’ll do the frog.",
+        "This fable by Aesop has come down to us mainly thanks to Phaedrus, a Latin poet. In his version the frog comes to a worse end: she really bursts. The moral, though, is the same: whoever wants to look bigger than they are ends up making a fool of themselves. In Italian, we say a person like that “si dà delle arie” (gives themselves airs)."
+      ]
+    },
+    "es": {
+      "a1": [
+        "Cerca de un estanque hay un prado verde. En el estanque viven muchas ranas. Son pequeñas, verdes y simpáticas.",
+        "Un día llega al prado un buey. Es grande, grandísimo, y es blanco. Come hierba, tranquilo.\nLas ranitas lo miran.\n– Mamá, ¿quién es? – pregunta una ranita. – ¿Es un monstruo?\n– No, es un buey – dice mamá rana. – ¿Cómo es? ¿Es muy grande?",
+        "– ¡Sí, mamá! ¡Tú eres pequeña, él es enorme!\nMamá rana no está contenta. «Yo también soy grande», piensa. Toma aire y se infla.\n– ¿Y ahora? ¿Soy tan grande como el buey?\n– No, mamá, todavía eres pequeña.",
+        "La rana toma aire otra vez. Su barriga está redonda como una pelota.\n– ¿Y ahora? ¿Somos iguales?\n– ¡No, mamá! ¡Basta, por favor!",
+        "Pero la rana no escucha. Es testaruda. Toma aire, una y otra vez. Está inflada, infladísima… Y en un momento dado: ¡PFFF! Sale todo el aire. La rana vuela por el prado como un globo y cae en el estanque: ¡PLAF!",
+        "Ahora la rana es pequeña otra vez, y está toda mojada. Las ranitas se ríen, y mamá rana se ríe con ellas.\n– Vale – dice. – Yo soy una rana y el buey es un buey. Somos diferentes, y así está bien.",
+        "Es la moraleja de la fábula: es inútil querer ser como los demás. Cada uno es bonito tal como es."
+      ],
+      "b1": [
+        "En una charquita al borde de un prado vivía una familia de ranas: la madre, regordeta y un poco vanidosa, y una decena de ranitas inquietas, que pasaban los días saltando entre las hojas de nenúfar y cantando con sus vocecitas agudas.",
+        "Una mañana, mientras jugaban en la hierba cerca de la orilla, las ranitas vieron llegar una bestia enorme: un buey blanco, con una cabezota ancha y un barrigón que se balanceaba a cada paso. Asustadísimas, volvieron corriendo a la charca.",
+        "– ¡Mamá, mamá! ¡Hemos visto un monstruo! – gritaban. – ¡Tiene una cabeza grande como una casita y unas patas como arbolitos!\nMamá rana no se inmutó.\n– Será algún animalito del campo. ¿Era más grande que yo?\n– ¡Mucho, mucho más!",
+        "Herida en su orgullo, la rana tomó aire y empezó a inflarse. Su barriguita se volvió redonda, luego redondísima, luego un auténtico barrigón.\n– ¿Era así de grande?\n– ¡Qué va, mamá! ¡Era cien veces más grande!",
+        "La rana no quería rendirse. Se inflaba y se inflaba, cada vez más: los ojitos se le salían de la cabeza, la piel verde se volvía fina como la de un globo. Las ranitas le suplicaban: «¡Basta, mamita, para ya!». Pero ella, testaruda, seguía:\n– ¿Y ahora? ¿Y ahora?",
+        "Hasta que, con un ¡PFFF! fortísimo, todo el aire salió de golpe. La pobre rana salió disparada por el prado como un globo pinchado, dio tres vueltas y volvió a caer en la charca con una salpicadura. Cuando salió a flote era pequeña como antes, un poco magullada y mucho más sabia.\n– Está bien – refunfuñó. – El buey hace de buey, y yo hago de rana.",
+        "Esta fábula de Esopo nos ha llegado sobre todo gracias a Fedro, un poeta latino. En su versión la rana acaba peor: revienta de verdad. La moraleja, sin embargo, es la misma: quien quiere parecer más grande de lo que es acaba haciendo el ridículo. En italiano, de una persona así se dice que «si dà delle arie» (se da aires)."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "Perto de um lago há um prado verde. No lago moram muitas rãs. São pequenas, verdes e simpáticas.",
+        "Um dia chega ao prado um boi. É grande, grandíssimo, e é branco. Come capim, tranquilo.\nAs rãzinhas olham para ele.\n– Mamãe, quem é? – pergunta uma rãzinha. – É um monstro?\n– Não, é um boi – diz a mamãe rã. – Como ele é? É muito grande?",
+        "– Sim, mamãe! Você é pequena, ele é enorme!\nA mamãe rã não fica contente. «Eu também sou grande», pensa. Puxa o ar e se infla.\n– E agora? Sou do tamanho do boi?\n– Não, mamãe, você ainda é pequena.",
+        "A rã puxa o ar de novo. A barriga dela está redonda como uma bola.\n– E agora? Somos iguais?\n– Não, mamãe! Chega, por favor!",
+        "Mas a rã não escuta. É teimosa. Puxa o ar, de novo e de novo. Está inflada, infladíssima… E de repente: PFFF! Todo o ar sai. A rã voa pelo prado como um balão e cai no lago: TCHIBUM!",
+        "Agora a rã está pequena de novo, e toda molhada. As rãzinhas riem, e a mamãe rã ri com elas.\n– Está bem – diz. – Eu sou uma rã e o boi é um boi. Somos diferentes, e está tudo bem assim.",
+        "É a moral da fábula: é inútil querer ser como os outros. Cada um é bonito do jeito que é."
+      ],
+      "b1": [
+        "Num laguinho à beira de um prado vivia uma família de rãs: a mãe, gordinha e um pouco vaidosa, e uma dezena de rãzinhas agitadas, que passavam os dias pulando entre as folhas de nenúfar e cantando com as suas vozinhas agudas.",
+        "Uma manhã, enquanto brincavam no capim perto da margem, as rãzinhas viram chegar um bichão enorme: um boi branco, com um cabeção largo e um barrigão que balançava a cada passo. Assustadíssimas, voltaram correndo para o lago.",
+        "– Mamãe, mamãe! Vimos um monstro! – gritavam. – Ele tem uma cabeça grande como uma casinha e umas patas como arvorezinhas!\nA mamãe rã nem se abalou.\n– Deve ser um bichinho do campo. Era maior do que eu?\n– Muito, muito maior!",
+        "Ferida no orgulho, a rã puxou bem o ar e começou a se inflar. A barriguinha ficou redonda, depois redondíssima, depois um verdadeiro barrigão.\n– Era grande assim?\n– Que nada, mamãe! Era cem vezes maior!",
+        "A rã não queria desistir. Inflava e inflava, cada vez mais: os olhinhos saltavam da cabeça, a pele verde ficava fina como a de um balão. As rãzinhas imploravam: «Chega, mãezinha, para com isso!». Mas ela, teimosa, continuava:\n– E agora? E agora?",
+        "Até que, com um PFFF! fortíssimo, todo o ar saiu de uma vez. A pobre rã saiu disparada pelo prado como um balão furado, deu três rodopios e caiu de novo no lago com um respingo. Quando voltou à tona, estava pequena como antes, um pouco amassada e muito mais sábia.\n– Está bem – resmungou. – O boi faz o papel de boi, e eu faço o de rã.",
+        "Esta fábula de Esopo chegou até nós sobretudo graças a Fedro, um poeta latino. Na versão dele a rã tem um fim pior: estoura de verdade. A moral, porém, é a mesma: quem quer parecer maior do que é acaba passando vergonha. Em italiano, de uma pessoa assim se diz que «si dà delle arie» (se acha)."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Près d’une mare, il y a un pré vert. Dans la mare vivent beaucoup de grenouilles. Elles sont petites, vertes et sympathiques.",
+        "Un jour, un bœuf arrive dans le pré. Il est grand, très grand, et il est blanc. Il mange l’herbe, tranquille.\nLes petites grenouilles le regardent.\n– Maman, qui est-ce ? – demande une petite grenouille. – C’est un monstre ?\n– Non, c’est un bœuf – dit maman grenouille. – Comment il est ? Il est très grand ?",
+        "– Oui, maman ! Toi, tu es petite, lui, il est énorme !\nMaman grenouille n’est pas contente. « Moi aussi, je suis grande », pense-t-elle. Elle prend de l’air et s’enfle.\n– Et maintenant ? Je suis aussi grande que le bœuf ?\n– Non, maman, tu es encore petite.",
+        "La grenouille prend encore de l’air. Son ventre est rond comme un ballon.\n– Et maintenant ? On est pareils ?\n– Non, maman ! Ça suffit, s’il te plaît !",
+        "Mais la grenouille n’écoute pas. Elle est têtue. Elle prend de l’air, encore et encore. Elle est gonflée, très gonflée… Et tout à coup : PFFF ! Tout l’air sort. La grenouille vole à travers le pré comme un ballon de baudruche et tombe dans la mare : PLOUF !",
+        "Maintenant la grenouille est de nouveau petite, et elle est toute mouillée. Les petites grenouilles rient, et maman grenouille rit avec elles.\n– D’accord – dit-elle. – Je suis une grenouille et le bœuf est un bœuf. Nous sommes différents, et c’est très bien comme ça.",
+        "C’est la morale de la fable : il est inutile de vouloir être comme les autres. Chacun est beau comme il est."
+      ],
+      "b1": [
+        "Dans une petite mare au bord d’un pré vivait une famille de grenouilles : la mère, grassouillette et un peu vaniteuse, et une dizaine de petites grenouilles pleines de vie, qui passaient leurs journées à sauter entre les feuilles de nénuphar et à chanter de leurs petites voix aiguës.",
+        "Un matin, pendant qu’elles jouaient dans l’herbe près de la rive, les petites grenouilles ont vu arriver une énorme bête : un bœuf blanc, avec une grosse tête large et un gros ventre qui se balançait à chaque pas. Terrifiées, elles sont retournées en courant à la mare.",
+        "– Maman, maman ! On a vu un monstre ! – criaient-elles. – Il a une tête grande comme une maisonnette et des pattes comme des arbrisseaux !\nMaman grenouille ne s’est pas troublée.\n– Ce sera une petite bête des champs. Il était plus grand que moi ?\n– Beaucoup, beaucoup plus !",
+        "Blessée dans son orgueil, la grenouille a pris une grande inspiration et a commencé à s’enfler. Son petit ventre est devenu rond, puis tout rond, puis un vrai gros ventre.\n– Il était grand comme ça ?\n– Mais non, maman ! Il était cent fois plus gros !",
+        "La grenouille ne voulait pas abandonner. Elle s’enflait, s’enflait, de plus en plus : ses petits yeux lui sortaient de la tête, sa peau verte devenait fine comme celle d’un ballon de baudruche. Les petites grenouilles la suppliaient : « Ça suffit, petite maman, arrête ! » Mais elle, têtue, continuait :\n– Et maintenant ? Et maintenant ?",
+        "Jusqu’à ce que, avec un PFFF ! très fort, tout l’air sorte d’un seul coup. La pauvre grenouille a filé à travers le pré comme un ballon crevé, a fait trois pirouettes et est retombée dans la mare avec une éclaboussure. Quand elle est remontée à la surface, elle était petite comme avant, un peu cabossée et beaucoup plus sage.\n– Bon – a-t-elle marmonné. – Le bœuf fait le bœuf, et moi je fais la grenouille.",
+        "Cette fable d’Ésope nous est parvenue surtout grâce à Phèdre, un poète latin. Dans sa version, comme chez La Fontaine, la grenouille finit plus mal : elle crève vraiment. La morale, pourtant, est la même : qui veut paraître plus grand qu’il n’est finit par se ridiculiser. En italien, d’une telle personne on dit qu’elle « si dà delle arie » (se donne des airs)."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "U rybníka je zelená louka. V rybníce bydlí hodně žab. Jsou malé, zelené a milé.",
+        "Jednoho dne přijde na louku vůl. Je velký, obrovský a je bílý. Klidně žere trávu.\nMalé žabky se na něj dívají.\n– Mami, kdo to je? – ptá se jedna žabka. – Je to příšera?\n– Ne, to je vůl – říká maminka žába. – Jaký je? Je hodně velký?",
+        "– Ano, mami! Ty jsi malá, on je obrovský!\nMaminka žába není spokojená. „Já jsem taky velká,“ myslí si. Nabere vzduch a nafoukne se.\n– A teď? Jsem velká jako vůl?\n– Ne, mami, pořád jsi malá.",
+        "Žába znovu nabere vzduch. Její břicho je kulaté jako míč.\n– A teď? Jsme stejní?\n– Ne, mami! Dost, prosím!",
+        "Ale žába neposlouchá. Je tvrdohlavá. Nabírá vzduch znovu a znovu. Je nafouknutá, strašně nafouknutá… A najednou: PFFF! Všechen vzduch vyletí ven. Žába letí přes louku jako balónek a spadne do rybníka: ŠPLÍCH!",
+        "Teď je žába zase malá a celá mokrá. Žabky se smějí a maminka žába se směje s nimi.\n– Dobře – říká. – Já jsem žába a vůl je vůl. Jsme jiní, a tak je to v pořádku.",
+        "To je ponaučení bajky: je zbytečné chtít být jako ostatní. Každý je krásný takový, jaký je."
+      ],
+      "b1": [
+        "V rybníčku na okraji louky žila žabí rodina: maminka, baculatá a trochu ješitná, a asi deset čilých žabiček, které trávily dny skákáním mezi listy leknínů a zpívaly svými tenkými hlásky.",
+        "Jednoho rána, když si hrály v trávě u břehu, uviděly žabičky přicházet obrovské zvíře: bílého vola s širokým hlaviskem a pupkem, který se mu při každém kroku houpal. Vyděšené k smrti utíkaly zpátky do rybníka.",
+        "– Mami, mami! Viděly jsme příšeru! – křičely. – Má hlavu velkou jako domeček a nohy jako stromečky!\nMaminka žába se nedala vyvést z míry.\n– To bude nějaké polní zvířátko. Bylo větší než já?\n– Mnohem, mnohem větší!",
+        "Dotčená ve své pýše se žába zhluboka nadechla a začala se nafukovat. Její bříško se zakulatilo, pak úplně zakulatilo, pak se z něj stalo pořádné panděro.\n– Bylo takhle velké?\n– Ale kdepak, mami! Bylo stokrát větší!",
+        "Žába se nechtěla vzdát. Nafukovala se a nafukovala, víc a víc: očička jí lezla z hlavy, zelená kůže byla tenká jako balónek. Žabičky ji prosily: „Dost, maminko, přestaň!“ Ale ona tvrdohlavě pokračovala:\n– A teď? A teď?",
+        "Až nakonec s hlasitým PFFF! vyšel všechen vzduch najednou. Chudák žába vystřelila přes louku jako propíchnutý balónek, třikrát se otočila a s šplouchnutím spadla zpátky do rybníka. Když vyplavala na hladinu, byla malá jako předtím, trochu otlučená a mnohem moudřejší.\n– No dobře – zabručela. – Vůl ať je vůl, a já budu žába.",
+        "Tato Ezopova bajka se k nám dostala hlavně díky Faedrovi, latinskému básníkovi. V jeho verzi to se žábou dopadne hůř: opravdu praskne. Ponaučení je ale stejné: kdo chce vypadat větší, než je, nakonec se ztrapní. Italsky se o takovém člověku říká, že „si dà delle arie“ (vytahuje se)."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "Obok stawu jest zielona łąka. W stawie mieszka dużo żab. Są małe, zielone i sympatyczne.",
+        "Pewnego dnia na łąkę przychodzi wół. Jest duży, ogromny i jest biały. Spokojnie je trawę.\nMałe żabki na niego patrzą.\n– Mamo, kto to jest? – pyta jedna żabka. – Czy to potwór?\n– Nie, to wół – mówi mama żaba. – Jaki on jest? Jest bardzo duży?",
+        "– Tak, mamo! Ty jesteś mała, a on jest ogromny!\nMama żaba nie jest zadowolona. „Ja też jestem duża” – myśli. Nabiera powietrza i się nadyma.\n– A teraz? Jestem tak duża jak wół?\n– Nie, mamo, nadal jesteś mała.",
+        "Żaba znowu nabiera powietrza. Jej brzuch jest okrągły jak piłka.\n– A teraz? Jesteśmy tacy sami?\n– Nie, mamo! Dość, proszę!",
+        "Ale żaba nie słucha. Jest uparta. Nabiera powietrza, jeszcze i jeszcze. Jest nadęta, bardzo nadęta… I w pewnej chwili: PFFF! Całe powietrze uchodzi. Żaba leci przez łąkę jak balonik i wpada do stawu: CHLUP!",
+        "Teraz żaba znowu jest mała i cała mokra. Żabki się śmieją, a mama żaba śmieje się razem z nimi.\n– Dobrze – mówi. – Ja jestem żabą, a wół jest wołem. Jesteśmy różni i tak jest dobrze.",
+        "Oto morał bajki: nie ma sensu chcieć być jak inni. Każdy jest piękny taki, jaki jest."
+      ],
+      "b1": [
+        "W stawku na skraju łąki mieszkała żabia rodzina: mama, pulchna i trochę próżna, oraz kilkanaście żwawych żabek, które spędzały dni na skakaniu między liśćmi lilii wodnych i śpiewaniu cienkimi głosikami.",
+        "Pewnego ranka, kiedy bawiły się w trawie przy brzegu, żabki zobaczyły, że nadchodzi ogromne bydlę: biały wół z szeroką łepetyną i brzuszyskiem, które kołysało się przy każdym kroku. Przerażone pobiegły z powrotem do stawu.",
+        "– Mamo, mamo! Widziałyśmy potwora! – krzyczały. – Ma głowę wielką jak domek i nogi jak drzewka!\nMama żaba nie straciła spokoju.\n– To pewnie jakieś polne zwierzątko. Był większy ode mnie?\n– Dużo, dużo większy!",
+        "Urażona w swojej dumie żaba wzięła głęboki oddech i zaczęła się nadymać. Jej brzuszek zrobił się okrągły, potem okrąglutki, a potem z niego prawdziwe brzuszysko.\n– Był taki duży?\n– Skądże, mamo! Był sto razy większy!",
+        "Żaba nie chciała się poddać. Nadymała się i nadymała, coraz bardziej: oczka wychodziły jej z głowy, zielona skóra robiła się cienka jak balonik. Żabki ją błagały: „Dość, mamusiu, przestań!”. Ale ona, uparta, nie przestawała:\n– A teraz? A teraz?",
+        "Aż w końcu z głośnym PFFF! całe powietrze uszło za jednym razem. Biedna żaba śmignęła przez łąkę jak przebity balonik, zrobiła trzy obroty i z pluskiem wpadła z powrotem do stawu. Kiedy wypłynęła na powierzchnię, była mała jak przedtem, trochę poobijana i dużo mądrzejsza.\n– No dobrze – mruknęła. – Wół niech będzie wołem, a ja będę żabą.",
+        "Ta bajka Ezopa dotarła do nas przede wszystkim dzięki Fedrusowi, łacińskiemu poecie. W jego wersji żaba kończy gorzej: naprawdę pęka. Morał jest jednak ten sam: kto chce wyglądać na większego, niż jest, w końcu się ośmiesza. Po włosku o takiej osobie mówi się, że „si dà delle arie” (zadziera nosa)."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Bir göletin yakınında yeşil bir çayır var. Gölette birçok kurbağa yaşıyor. Küçük, yeşil ve sevimliler.",
+        "Bir gün çayıra bir öküz geliyor. Büyük, kocaman ve beyaz. Sakin sakin ot yiyor.\nKüçük kurbağalar ona bakıyor.\n– Anne, bu kim? – diye soruyor küçük bir kurbağa. – Bir canavar mı?\n– Hayır, bu bir öküz – diyor anne kurbağa. – Nasıl biri? Çok mu büyük?",
+        "– Evet anne! Sen küçüksün, o kocaman!\nAnne kurbağa memnun değil. “Ben de büyüğüm,” diye düşünüyor. Hava alıyor ve şişiyor.\n– Ya şimdi? Öküz kadar büyük müyüm?\n– Hayır anne, hâlâ küçüksün.",
+        "Kurbağa yine hava alıyor. Karnı top gibi yuvarlak.\n– Ya şimdi? Aynı mıyız?\n– Hayır anne! Yeter, lütfen!",
+        "Ama kurbağa dinlemiyor. İnatçı. Hava alıyor, tekrar tekrar. Şişmiş, iyice şişmiş… Ve bir anda: PFFF! Bütün hava çıkıyor. Kurbağa çayırda bir balon gibi uçuyor ve gölete düşüyor: ŞLAP!",
+        "Şimdi kurbağa yine küçük ve sırılsıklam. Küçük kurbağalar gülüyor, anne kurbağa da onlarla birlikte gülüyor.\n– Tamam – diyor. – Ben bir kurbağayım, öküz de bir öküz. Farklıyız ve böyle iyi.",
+        "Masalın ana fikri şu: başkaları gibi olmak istemek boşuna. Herkes olduğu gibi güzeldir."
+      ],
+      "b1": [
+        "Bir çayırın kenarındaki küçük bir gölette bir kurbağa ailesi yaşıyordu: tombul ve biraz kibirli anne ile günlerini nilüfer yaprakları arasında zıplayarak ve ince sesleriyle şarkı söyleyerek geçiren on kadar hareketli kurbağacık.",
+        "Bir sabah, kıyının yakınında çimenlerde oynarken kurbağacıklar kocaman bir hayvanın geldiğini gördü: geniş koca kafalı ve her adımda sallanan koca göbekli beyaz bir öküz. Ödleri kopmuş hâlde koşarak gölete döndüler.",
+        "– Anne, anne! Bir canavar gördük! – diye bağırıyorlardı. – Kafası küçük bir ev kadar büyük, bacakları da ağaççıklar gibi!\nAnne kurbağa istifini hiç bozmadı.\n– Kırlardan küçük bir hayvancık olmalı. Benden büyük müydü?\n– Çok, çok daha büyük!",
+        "Gururu incinen kurbağa derin bir nefes aldı ve şişinmeye başladı. Göbekçiği yuvarlaklaştı, sonra iyice yuvarlaklaştı, sonra gerçek bir koca göbek oldu.\n– Bu kadar büyük müydü?\n– Ne gezer anne! Yüz kat daha iriydi!",
+        "Kurbağa pes etmek istemiyordu. Şişindikçe şişiniyordu: gözcükleri yuvalarından fırlıyordu, yeşil derisi bir balonunki kadar inceliyordu. Kurbağacıklar ona yalvarıyordu: “Yeter, anneciğim, kes şunu!” Ama o, inatla devam ediyordu:\n– Ya şimdi? Ya şimdi?",
+        "Ta ki çok güçlü bir PFFF! sesiyle bütün hava bir anda çıkana kadar. Zavallı kurbağa patlak bir balon gibi çayırın üzerinden fırladı, üç takla attı ve suyu sıçratarak gölete geri düştü. Suyun yüzüne çıktığında eskisi gibi küçüktü, biraz hırpalanmış ve çok daha akıllanmıştı.\n– Peki – diye söylendi. – Öküz öküzlüğünü yapsın, ben de kurbağalığımı.",
+        "Ezop’un bu masalı bize daha çok Latin şair Phaedrus sayesinde ulaştı. Onun versiyonunda kurbağanın sonu daha kötü: gerçekten patlıyor. Ama ana fikir aynı: olduğundan büyük görünmek isteyen sonunda rezil olur. İtalyancada böyle biri için “si dà delle arie” (hava atıyor) denir."
+      ]
+    },
+    "de": {
+      "a1": [
+        "Neben einem Teich ist eine grüne Wiese. Im Teich wohnen viele Frösche. Sie sind klein, grün und nett.",
+        "Eines Tages kommt ein Ochse auf die Wiese. Er ist groß, riesengroß, und er ist weiß. Er frisst ruhig das Gras.\nDie kleinen Frösche schauen ihn an.\n– Mama, wer ist das? – fragt ein Fröschlein. – Ist das ein Monster?\n– Nein, das ist ein Ochse – sagt Mama Frosch. – Wie ist er? Ist er sehr groß?",
+        "– Ja, Mama! Du bist klein, er ist riesig!\nMama Frosch ist nicht zufrieden. „Ich bin auch groß“, denkt sie. Sie holt Luft und bläst sich auf.\n– Und jetzt? Bin ich so groß wie der Ochse?\n– Nein, Mama, du bist immer noch klein.",
+        "Der Frosch holt noch einmal Luft. Ihr Bauch ist rund wie ein Ball.\n– Und jetzt? Sind wir gleich?\n– Nein, Mama! Genug, bitte!",
+        "Aber der Frosch hört nicht zu. Sie ist stur. Sie holt Luft, immer wieder. Sie ist aufgeblasen, ganz aufgeblasen… Und plötzlich: PFFF! Die ganze Luft kommt heraus. Der Frosch fliegt wie ein Luftballon über die Wiese und fällt in den Teich: PLATSCH!",
+        "Jetzt ist der Frosch wieder klein, und sie ist ganz nass. Die Fröschlein lachen, und Mama Frosch lacht mit ihnen.\n– Na gut – sagt sie. – Ich bin ein Frosch, und der Ochse ist ein Ochse. Wir sind verschieden, und das ist gut so.",
+        "Das ist die Moral der Fabel: Es ist sinnlos, so sein zu wollen wie die anderen. Jeder ist schön, so wie er ist."
+      ],
+      "b1": [
+        "In einem kleinen Teich am Rand einer Wiese lebte eine Froschfamilie: die Mutter, rundlich und ein bisschen eitel, und etwa zehn lebhafte Fröschlein, die ihre Tage damit verbrachten, zwischen den Seerosenblättern herumzuspringen und mit ihren hohen Stimmchen zu singen.",
+        "Eines Morgens, als sie im Gras am Ufer spielten, sahen die Fröschlein ein Riesenvieh kommen: einen weißen Ochsen mit einem breiten Dickschädel und einem Riesenbauch, der bei jedem Schritt hin und her schaukelte. Zu Tode erschrocken rannten sie zurück zum Teich.",
+        "– Mama, Mama! Wir haben ein Monster gesehen! – riefen sie. – Es hat einen Kopf so groß wie ein Häuschen und Beine wie Bäumchen!\nMama Frosch ließ sich nicht aus der Fassung bringen.\n– Das wird irgendein Tierchen vom Land sein. War es größer als ich?\n– Viel, viel größer!",
+        "In ihrem Stolz gekränkt, holte der Frosch tief Luft und begann, sich aufzublasen. Ihr Bäuchlein wurde rund, dann kugelrund, dann ein richtiger Riesenbauch.\n– War er so groß?\n– Ach was, Mama! Er war hundertmal dicker!",
+        "Der Frosch wollte nicht aufgeben. Sie blies sich auf und blies sich auf, immer mehr: Die Äuglein quollen ihr aus dem Kopf, die grüne Haut wurde so dünn wie die eines Luftballons. Die Fröschlein flehten sie an: „Genug, Mami, hör auf!“ Aber sie machte stur weiter:\n– Und jetzt? Und jetzt?",
+        "Bis mit einem lauten PFFF! die ganze Luft auf einmal entwich. Der arme Frosch schoss wie ein Luftballon mit Loch über die Wiese, drehte sich dreimal und fiel mit einem Platscher zurück in den Teich. Als sie wieder auftauchte, war sie so klein wie vorher, ein bisschen ramponiert und viel klüger.\n– Na gut – brummte sie. – Der Ochse ist der Ochse, und ich bin der Frosch.",
+        "Diese Fabel von Äsop ist vor allem dank Phaedrus, einem lateinischen Dichter, zu uns gekommen. In seiner Fassung nimmt es mit dem Frosch ein schlimmeres Ende: Er platzt wirklich. Die Moral ist aber dieselbe: Wer größer scheinen will, als er ist, blamiert sich am Ende. Auf Italienisch sagt man von so jemandem, dass er „si dà delle arie“ (sich wichtig macht)."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "池の近くに、緑の草原があります。池にはたくさんのカエルが住んでいます。小さくて、緑色で、かわいいカエルたちです。",
+        "ある日、草原に一頭の牛がやってきます。大きくて、とても大きくて、白い牛です。のんびり草を食べています。\n小さなカエルたちは牛を見ます。\n「お母さん、あれはだれ？」と一匹の子ガエルがききます。「怪物？」\n「いいえ、あれは牛よ」とお母さんガエルは言います。「どんなようす？とても大きいの？」",
+        "「うん、お母さん！お母さんは小さいけど、あれは巨大だよ！」\nお母さんガエルはおもしろくありません。「私だって大きいわ」と思います。空気を吸って、ふくらみます。\n「これでどう？牛と同じくらい大きい？」\n「ううん、お母さん、まだ小さいよ」",
+        "カエルはまた空気を吸います。おなかがボールのようにまん丸です。\n「これでどう？同じになった？」\n「ちがうよ、お母さん！もうやめて、お願い！」",
+        "でも、カエルは聞きません。頑固なのです。何度も何度も空気を吸います。ふくらんで、ぱんぱんにふくらんで…そして突然、プシューッ！空気が全部出てしまいます。カエルは風船のように草原を飛んでいき、池に落ちます。ポチャン！",
+        "今、カエルはまた小さくなって、びしょぬれです。子ガエルたちは笑い、お母さんガエルもいっしょに笑います。\n「わかったわ」とお母さんは言います。「私はカエル、牛は牛。私たちはちがう。それでいいのよ」",
+        "これがこのお話の教訓です。ほかの人のようになろうとしても、むだなこと。だれもが、そのままで美しいのです。"
+      ],
+      "b1": [
+        "草原のはずれの小さな池に、カエルの家族が住んでいました。ぽっちゃりして少しうぬぼれ屋のお母さんと、十匹ほどの元気な子ガエルたちです。子ガエルたちは毎日、スイレンの葉の間をはね回り、かん高い小さな声で歌って過ごしていました。",
+        "ある朝、岸の近くの草の上で遊んでいた子ガエルたちは、大きな獣がやってくるのを見ました。幅の広い大きな頭と、歩くたびにゆれる太鼓腹をした、白い牛です。すっかりおびえた子ガエルたちは、走って池にもどりました。",
+        "「お母さん、お母さん！怪物を見たよ！」と子ガエルたちは叫びました。「頭は小さな家くらい大きくて、足は小さな木みたいなんだ！」\nお母さんガエルはちっとも動じませんでした。\n「きっと田舎の小さな動物でしょう。私より大きかった？」\n「ずっと、ずっと大きかったよ！」",
+        "プライドを傷つけられたカエルは、大きく息を吸って、ふくらみ始めました。小さなおなかが丸くなり、まん丸になり、そして立派な太鼓腹になりました。\n「これくらい大きかった？」\n「とんでもない、お母さん！百倍も大きかったよ！」",
+        "カエルはあきらめようとしませんでした。ふくらんで、ふくらんで、どんどんふくらみます。小さな目は頭から飛び出しそうになり、緑の皮は風船のように薄くなっていきました。子ガエルたちは頼みました。「もういいよ、お母さん、やめて！」でもお母さんは頑固に続けます。\n「これでどう？これでどう？」",
+        "とうとう、ものすごいプシューッ！という音とともに、空気がいっぺんに抜けました。かわいそうなカエルは、穴のあいた風船のように草原を飛んでいき、くるりと三回まわって、しぶきを上げて池にもどりました。水面に浮かび上がったときには、もとどおり小さくなって、少しへこんで、ずっと賢くなっていました。\n「わかったわよ」とカエルはぶつぶつ言いました。「牛は牛、私はカエルでいるわ」",
+        "このイソップのお話は、主にラテン語の詩人パエドルスのおかげで今に伝わっています。パエドルスのお話では、カエルはもっとひどい目にあいます。本当に破裂してしまうのです。でも教訓は同じです。本当の自分より大きく見せようとする人は、最後には恥をかきます。イタリア語では、そういう人のことを「si dà delle arie」（いばっている、気取っている）と言います。"
+      ]
+    }
+  }
+}

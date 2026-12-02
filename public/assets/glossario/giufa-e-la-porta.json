@@ -1,0 +1,595 @@
+{
+  "id": "giufa-e-la-porta",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "il paese",
+      "forme": ["paese"],
+      "formeEsempi": ["paesi"],
+      "esempi": ["Mia nonna abita in un piccolo paese.", "In paese tutti si conoscono.", "D’estate il paese è pieno di turisti."],
+      "traduzioni": { "en": "village, small town", "es": "pueblo", "pt": "vilarejo, cidadezinha", "fr": "village", "cs": "vesnice, městečko", "pl": "miasteczko, wieś", "tr": "köy, kasaba", "de": "Dorf", "ja": "村、町" }
+    },
+    {
+      "parola": "il ragazzo",
+      "forme": ["ragazzo"],
+      "formeEsempi": ["ragazzi", "ragazza"],
+      "esempi": ["Quel ragazzo gioca a calcio.", "I ragazzi sono in piazza.", "Mia sorella è una ragazza simpatica."],
+      "traduzioni": { "en": "boy, young man", "es": "chico", "pt": "rapaz, menino", "fr": "garçon, jeune homme", "cs": "kluk, mladík", "pl": "chłopak", "tr": "oğlan, genç", "de": "Junge, junger Mann", "ja": "若者、男の子" }
+    },
+    {
+      "parola": "buono",
+      "forme": ["buono"],
+      "formeEsempi": ["buona", "buoni"],
+      "esempi": ["Mio nonno è un uomo buono.", "Questa torta è molto buona.", "Sii buono con tuo fratello!"],
+      "traduzioni": { "en": "good, kind", "es": "bueno", "pt": "bom, bondoso", "fr": "bon, gentil", "cs": "hodný, dobrý", "pl": "dobry", "tr": "iyi, iyi kalpli", "de": "gut, gutmütig", "ja": "やさしい、よい" }
+    },
+    {
+      "parola": "distratto",
+      "forme": ["distratto"],
+      "formeEsempi": ["distratta", "distratti"],
+      "esempi": ["Scusa, ero distratto.", "Marco è distratto: dimentica sempre le chiavi.", "A scuola ero una bambina distratta."],
+      "traduzioni": { "en": "absent-minded", "es": "despistado", "pt": "distraído", "fr": "distrait, étourdi", "cs": "roztržitý", "pl": "roztargniony", "tr": "dalgın", "de": "zerstreut", "ja": "うっかりした、ぼんやりした" }
+    },
+    {
+      "parola": "parola per parola",
+      "forme": ["parola"],
+      "formeEsempi": ["parole"],
+      "esempi": ["Ripeti la frase parola per parola.", "Non capisco questa parola.", "Ha tradotto il testo parola per parola."],
+      "traduzioni": { "en": "word for word", "es": "palabra por palabra", "pt": "palavra por palavra", "fr": "mot pour mot", "cs": "slovo od slova", "pl": "słowo w słowo", "tr": "kelimesi kelimesine", "de": "Wort für Wort", "ja": "一言一句、言葉どおりに" }
+    },
+    {
+      "parola": "uscire",
+      "forme": ["uscita", "uscito", "esci", "uscire"],
+      "formeEsempi": ["esco", "usciamo"],
+      "esempi": ["Stasera esco con gli amici.", "La mamma è uscita alle otto.", "Se esci, prendi l’ombrello!"],
+      "traduzioni": { "en": "to go out", "es": "salir", "pt": "sair", "fr": "sortir", "cs": "jít ven, odejít", "pl": "wyjść", "tr": "dışarı çıkmak", "de": "hinausgehen, ausgehen", "ja": "出かける、外に出る" }
+    },
+    {
+      "parola": "il mercato",
+      "forme": ["mercato"],
+      "formeEsempi": ["mercati"],
+      "esempi": ["Il sabato vado al mercato.", "Al mercato la frutta costa poco.", "Ci vediamo davanti al mercato."],
+      "traduzioni": { "en": "market", "es": "mercado", "pt": "feira, mercado", "fr": "marché", "cs": "trh", "pl": "targ, rynek", "tr": "pazar", "de": "Markt", "ja": "市場" }
+    },
+    {
+      "parola": "dire",
+      "forme": ["detto", "dicevano", "dicevi"],
+      "formeEsempi": ["dico", "dice"],
+      "esempi": ["Che cosa hai detto?", "Dico sempre la verità.", "Mi ha detto di aspettare qui."],
+      "traduzioni": { "en": "to say, to tell (detto = said)", "es": "decir (detto = dicho)", "pt": "dizer (detto = dito)", "fr": "dire (detto = dit)", "cs": "říct (detto = řekl)", "pl": "powiedzieć (detto = powiedział)", "tr": "söylemek (detto = söyledi)", "de": "sagen (detto = gesagt)", "ja": "言う（detto = 言った）" }
+    },
+    {
+      "parola": "tirarsi dietro la porta",
+      "forme": ["tirati", "tirato", "tiro", "tirarmela"],
+      "formeEsempi": ["tirarsi"],
+      "esempi": ["Quando esci, tirati dietro la porta.", "Si è tirato dietro la porta ed è partito.", "Mi tiro dietro la porta e vado."],
+      "traduzioni": { "en": "to pull the door shut behind you (Giufà takes it literally: “to drag the door behind you”)", "es": "cerrar la puerta al salir (Giufà lo entiende al pie de la letra: «arrastrar la puerta»)", "pt": "puxar a porta ao sair (Giufà entende ao pé da letra: «arrastar a porta»)", "fr": "tirer la porte derrière soi (Giufà comprend «traîner la porte»)", "cs": "přibouchnout za sebou dveře (Giufà to chápe doslova: „táhnout dveře za sebou“)", "pl": "zamknąć za sobą drzwi (dosłownie: „pociągnąć drzwi za sobą”)", "tr": "çıkarken kapıyı çekmek (Giufà harfi harfine anlıyor: “kapıyı arkasından sürüklemek”)", "de": "die Tür hinter sich zuziehen (Giufà versteht: „die Tür hinter sich herziehen“)", "ja": "出るときにドアを引いて閉める（ジュファは「ドアを後ろに引きずる」と受け取る）" }
+    },
+    {
+      "parola": "la porta",
+      "forme": ["porta"],
+      "formeEsempi": ["porte"],
+      "esempi": ["Chiudi la porta, per favore.", "Qualcuno bussa alla porta.", "La porta della cucina è aperta."],
+      "traduzioni": { "en": "door", "es": "puerta", "pt": "porta", "fr": "porte", "cs": "dveře", "pl": "drzwi", "tr": "kapı", "de": "Tür", "ja": "ドア" }
+    },
+    {
+      "parola": "decidere",
+      "forme": ["deciso"],
+      "formeEsempi": ["decido", "decidi"],
+      "esempi": ["Ho deciso: studio l’italiano!", "Decidi tu dove andiamo.", "Abbiamo deciso di partire domani."],
+      "traduzioni": { "en": "to decide", "es": "decidir", "pt": "decidir", "fr": "décider", "cs": "rozhodnout se", "pl": "zdecydować", "tr": "karar vermek", "de": "beschließen, entscheiden", "ja": "決める" }
+    },
+    {
+      "parola": "la piazza",
+      "forme": ["piazza"],
+      "formeEsempi": ["piazze"],
+      "esempi": ["Ci vediamo in piazza alle sei.", "In piazza c’è il mercato.", "Le piazze italiane sono bellissime."],
+      "traduzioni": { "en": "square", "es": "plaza", "pt": "praça", "fr": "place", "cs": "náměstí", "pl": "plac, rynek", "tr": "meydan", "de": "Platz", "ja": "広場" }
+    },
+    {
+      "parola": "aprire",
+      "forme": ["aperto", "aperta"],
+      "formeEsempi": ["apro", "apri"],
+      "esempi": ["Apro la finestra: fa caldo.", "Il negozio è aperto fino alle otto.", "Hai aperto il regalo?"],
+      "traduzioni": { "en": "to open (aperto = opened, open)", "es": "abrir (aperto = abierto)", "pt": "abrir (aperto = aberto)", "fr": "ouvrir (aperto = ouvert)", "cs": "otevřít (aperto = otevřený)", "pl": "otworzyć (aperto = otwarty)", "tr": "açmak (aperto = açık)", "de": "öffnen (aperto = offen)", "ja": "開ける（aperto = 開いた）" }
+    },
+    {
+      "parola": "ricordarsi",
+      "forme": ["ricordato"],
+      "formeEsempi": ["ricordo", "ricordi"],
+      "esempi": ["Ti ricordi di me?", "Mi sono ricordato del tuo compleanno.", "Non mi ricordo dove ho messo le chiavi."],
+      "traduzioni": { "en": "to remember", "es": "acordarse", "pt": "lembrar-se", "fr": "se souvenir", "cs": "vzpomenout si", "pl": "przypomnieć sobie", "tr": "hatırlamak", "de": "sich erinnern", "ja": "思い出す" }
+    },
+    {
+      "parola": "prendere",
+      "forme": ["preso", "presa", "prendeva"],
+      "formeEsempi": ["prendo", "prendi"],
+      "esempi": ["Prendo un caffè, grazie.", "Chi ha preso la mia penna?", "Ho preso il treno delle otto."],
+      "traduzioni": { "en": "to take (preso = taken)", "es": "coger, tomar (preso = cogido)", "pt": "pegar, tomar (preso = pegado)", "fr": "prendre (preso = pris)", "cs": "vzít (preso = vzal)", "pl": "wziąć (preso = wziął)", "tr": "almak (preso = aldı)", "de": "nehmen (preso = genommen)", "ja": "取る（preso = 取った）" }
+    },
+    {
+      "parola": "togliere",
+      "forme": ["tolta"],
+      "formeEsempi": ["tolto", "tolgo", "togli"],
+      "esempi": ["Ho tolto le scarpe.", "Togli il libro dal tavolo, per favore.", "La porta è stata tolta."],
+      "traduzioni": { "en": "to take off, to remove", "es": "quitar", "pt": "tirar", "fr": "enlever, ôter", "cs": "sundat", "pl": "zdjąć", "tr": "çıkarmak, sökmek", "de": "wegnehmen, aushängen", "ja": "取りはずす" }
+    },
+    {
+      "parola": "i cardini",
+      "forme": ["cardini"],
+      "formeEsempi": ["cardine"],
+      "esempi": ["La porta è uscita dai cardini.", "Il cardine della finestra è rotto.", "Questi cardini fanno rumore."],
+      "traduzioni": { "en": "hinges", "es": "las bisagras", "pt": "as dobradiças", "fr": "les gonds", "cs": "panty", "pl": "zawiasy", "tr": "menteşeler", "de": "die Türangeln", "ja": "蝶番" }
+    },
+    {
+      "parola": "mettere",
+      "forme": ["messa", "mettila"],
+      "formeEsempi": ["messo", "metto"],
+      "esempi": ["Dove hai messo le chiavi?", "Metto il latte nel frigo.", "Si è messa il cappotto ed è uscita."],
+      "traduzioni": { "en": "to put (messo = put)", "es": "poner (messo = puesto)", "pt": "pôr, colocar (messo = posto)", "fr": "mettre (messo = mis)", "cs": "dát, položit (messo = dal)", "pl": "położyć (messo = położył)", "tr": "koymak (messo = koydu)", "de": "legen, setzen (messo = gelegt)", "ja": "置く、のせる（messo = 置いた）" }
+    },
+    {
+      "parola": "le spalle",
+      "forme": ["spalle", "spalla"],
+      "esempi": ["Porto lo zaino sulle spalle.", "Mi fa male la spalla.", "Il papà porta il bambino sulle spalle."],
+      "traduzioni": { "en": "shoulders, back", "es": "los hombros", "pt": "as costas, os ombros", "fr": "les épaules", "cs": "ramena, záda", "pl": "ramiona, plecy", "tr": "omuzlar, sırt", "de": "die Schultern", "ja": "肩" }
+    },
+    {
+      "parola": "scendere",
+      "forme": ["sceso"],
+      "formeEsempi": ["scendo", "scesi", "scendi"],
+      "esempi": ["Scendo dal treno a Roma.", "Siamo scesi in strada.", "Scendi le scale piano!"],
+      "traduzioni": { "en": "to go down", "es": "bajar", "pt": "descer", "fr": "descendre", "cs": "sejít", "pl": "zejść", "tr": "inmek", "de": "hinuntergehen", "ja": "下りる" }
+    },
+    {
+      "parola": "la gente",
+      "forme": ["gente"],
+      "esempi": ["In piazza c’è tanta gente.", "La gente è gentile qui.", "Non mi piace la gente maleducata."],
+      "traduzioni": { "en": "people (singular in Italian: la gente è…)", "es": "la gente", "pt": "as pessoas, o povo", "fr": "les gens (singulier en italien)", "cs": "lidé", "pl": "ludzie", "tr": "insanlar, halk", "de": "die Leute (im Italienischen Singular)", "ja": "人々" }
+    },
+    {
+      "parola": "vedere",
+      "forme": ["visto"],
+      "formeEsempi": ["vedo", "vedi"],
+      "esempi": ["Hai visto il film?", "Ti vedo domani.", "Non ho mai visto il mare."],
+      "traduzioni": { "en": "to see (visto = seen)", "es": "ver (visto = visto)", "pt": "ver (visto = visto)", "fr": "voir (visto = vu)", "cs": "vidět (visto = viděl)", "pl": "zobaczyć (visto = zobaczył)", "tr": "görmek (visto = gördü)", "de": "sehen (visto = gesehen)", "ja": "見る（visto = 見た）" }
+    },
+    {
+      "parola": "ridere",
+      "forme": ["riso", "ridere", "ridendo"],
+      "formeEsempi": ["rido", "ride", "ridi"],
+      "esempi": ["Abbiamo riso tutta la sera.", "Perché ridi?", "Il bambino ride quando vede il cane."],
+      "traduzioni": { "en": "to laugh (riso = laughed)", "es": "reír (riso = reído)", "pt": "rir (riso = rido)", "fr": "rire (riso = ri)", "cs": "smát se (riso = smál se)", "pl": "śmiać się (riso = śmiał się)", "tr": "gülmek (riso = güldü)", "de": "lachen (riso = gelacht)", "ja": "笑う（riso = 笑った）" }
+    },
+    {
+      "parola": "rispondere",
+      "forme": ["risposto", "rispondeva"],
+      "formeEsempi": ["rispondo", "risponde", "rispondere"],
+      "esempi": ["Non ha risposto al telefono.", "Rispondo subito alla mail.", "Chi sa rispondere alla domanda?"],
+      "traduzioni": { "en": "to answer (risposto = answered)", "es": "responder (risposto = respondido)", "pt": "responder (risposto = respondido)", "fr": "répondre (risposto = répondu)", "cs": "odpovědět", "pl": "odpowiedzieć", "tr": "cevap vermek", "de": "antworten (risposto = geantwortet)", "ja": "答える" }
+    },
+    {
+      "parola": "contento",
+      "forme": ["contento"],
+      "formeEsempi": ["contenta", "contenti"],
+      "esempi": ["Sono contento di vederti.", "Mia madre è contenta del regalo.", "Siamo contenti della nuova casa."],
+      "traduzioni": { "en": "happy, pleased", "es": "contento", "pt": "contente, feliz", "fr": "content", "cs": "spokojený, rád", "pl": "zadowolony", "tr": "memnun, mutlu", "de": "zufrieden, froh", "ja": "うれしい、満足した" }
+    },
+    {
+      "parola": "intanto",
+      "forme": ["intanto"],
+      "esempi": ["Io cucino, tu intanto apparecchia.", "Intanto è arrivata la pioggia.", "Aspetto il treno e intanto leggo."],
+      "traduzioni": { "en": "meanwhile", "es": "mientras tanto", "pt": "enquanto isso", "fr": "pendant ce temps", "cs": "mezitím", "pl": "tymczasem", "tr": "bu arada", "de": "inzwischen", "ja": "その間に" }
+    },
+    {
+      "parola": "il ladro",
+      "forme": ["ladri"],
+      "formeEsempi": ["ladro"],
+      "esempi": ["Il ladro è scappato dalla finestra.", "La polizia ha preso i ladri.", "Attenzione ai ladri in metro!"],
+      "traduzioni": { "en": "thief", "es": "el ladrón", "pt": "o ladrão", "fr": "le voleur", "cs": "zloděj", "pl": "złodziej", "tr": "hırsız", "de": "der Dieb", "ja": "泥棒" }
+    },
+    {
+      "parola": "entrare",
+      "forme": ["entrati", "entrare", "entrato"],
+      "formeEsempi": ["entro", "entra"],
+      "esempi": ["Posso entrare?", "Siamo entrati nel museo alle dieci.", "Entra pure, la porta è aperta!"],
+      "traduzioni": { "en": "to come in, to go in", "es": "entrar", "pt": "entrar", "fr": "entrer", "cs": "vejít", "pl": "wejść", "tr": "girmek", "de": "hineingehen, hereinkommen", "ja": "入る" }
+    },
+    {
+      "parola": "la coperta",
+      "forme": ["coperta"],
+      "formeEsempi": ["coperte"],
+      "esempi": ["D’inverno dormo con due coperte.", "Questa coperta è calda.", "Mettiamo la coperta sul divano."],
+      "traduzioni": { "en": "blanket", "es": "la manta", "pt": "o cobertor", "fr": "la couverture", "cs": "deka", "pl": "koc", "tr": "battaniye", "de": "die Decke", "ja": "毛布" }
+    },
+    {
+      "parola": "la lana",
+      "forme": ["lana"],
+      "esempi": ["Ho un maglione di lana.", "La lana tiene caldo.", "Questi calzini sono di lana."],
+      "traduzioni": { "en": "wool", "es": "la lana", "pt": "a lã", "fr": "la laine", "cs": "vlna", "pl": "wełna", "tr": "yün", "de": "die Wolle", "ja": "羊毛、ウール" }
+    },
+    {
+      "parola": "tornare",
+      "forme": ["tornata"],
+      "formeEsempi": ["torno", "tornato", "torni"],
+      "esempi": ["A che ora torni a casa?", "Sono tornata dalle vacanze ieri.", "Torno subito!"],
+      "traduzioni": { "en": "to come back", "es": "volver", "pt": "voltar", "fr": "revenir, rentrer", "cs": "vrátit se", "pl": "wrócić", "tr": "dönmek", "de": "zurückkommen", "ja": "帰る、戻る" }
+    },
+    {
+      "parola": "vuoto",
+      "forme": ["vuota"],
+      "formeEsempi": ["vuoto", "vuoti"],
+      "esempi": ["Il frigo è vuoto.", "La sala è vuota: dove sono tutti?", "Ho la pancia vuota."],
+      "traduzioni": { "en": "empty", "es": "vacío", "pt": "vazio", "fr": "vide", "cs": "prázdný", "pl": "pusty", "tr": "boş", "de": "leer", "ja": "空っぽの" }
+    },
+    {
+      "parola": "fare",
+      "forme": ["fatto"],
+      "formeEsempi": ["faccio", "fai"],
+      "esempi": ["Che cosa hai fatto oggi?", "Faccio colazione alle sette.", "Ho fatto un errore."],
+      "traduzioni": { "en": "to do, to make (fatto = done)", "es": "hacer (fatto = hecho)", "pt": "fazer (fatto = feito)", "fr": "faire (fatto = fait)", "cs": "dělat (fatto = udělal)", "pl": "robić (fatto = zrobił)", "tr": "yapmak (fatto = yaptı)", "de": "machen (fatto = gemacht)", "ja": "する（fatto = した）" }
+    },
+    {
+      "parola": "piangere",
+      "forme": ["piangere"],
+      "formeEsempi": ["piango", "piange", "pianto"],
+      "esempi": ["Il bambino piange perché ha fame.", "Non piangere, va tutto bene!", "Ho pianto alla fine del film."],
+      "traduzioni": { "en": "to cry", "es": "llorar", "pt": "chorar", "fr": "pleurer", "cs": "plakat", "pl": "płakać", "tr": "ağlamak", "de": "weinen", "ja": "泣く" }
+    },
+    {
+      "parola": "il personaggio",
+      "forme": ["personaggio"],
+      "formeEsempi": ["personaggi"],
+      "esempi": ["Chi è il tuo personaggio preferito?", "Pinocchio è un personaggio famoso.", "Nel libro ci sono tanti personaggi."],
+      "traduzioni": { "en": "character", "es": "el personaje", "pt": "o personagem", "fr": "le personnage", "cs": "postava", "pl": "postać", "tr": "karakter, kahraman", "de": "die Figur", "ja": "登場人物" }
+    },
+    {
+      "parola": "ingenuo",
+      "forme": ["ingenuo"],
+      "formeEsempi": ["ingenua", "ingenui"],
+      "esempi": ["Sei troppo ingenuo: credi a tutti!", "Ha fatto una domanda ingenua.", "I bambini sono spesso ingenui."],
+      "traduzioni": { "en": "naive", "es": "ingenuo", "pt": "ingênuo", "fr": "naïf", "cs": "naivní", "pl": "naiwny", "tr": "saf", "de": "naiv", "ja": "お人よしの、素朴な" }
+    },
+    {
+      "parola": "alla lettera",
+      "forme": ["lettera"],
+      "esempi": ["Non prendere tutto alla lettera!", "Ha seguito la ricetta alla lettera.", "Ho preso le sue parole alla lettera."],
+      "traduzioni": { "en": "literally («prendere alla lettera» = to take literally)", "es": "al pie de la letra", "pt": "ao pé da letra", "fr": "au pied de la lettre", "cs": "doslova", "pl": "dosłownie", "tr": "harfi harfine", "de": "wörtlich", "ja": "文字どおりに" }
+    },
+    {
+      "parola": "il secolo",
+      "forme": ["secoli"],
+      "formeEsempi": ["secolo"],
+      "esempi": ["Questa casa ha tre secoli.", "Viviamo nel ventunesimo secolo.", "Non ti vedo da secoli!"],
+      "traduzioni": { "en": "century", "es": "el siglo", "pt": "o século", "fr": "le siècle", "cs": "století", "pl": "wiek, stulecie", "tr": "yüzyıl", "de": "das Jahrhundert", "ja": "世紀" }
+    },
+    {
+      "parola": "il cuore d’oro",
+      "forme": ["cuore"],
+      "formeEsempi": ["cuori"],
+      "esempi": ["Mia zia ha un cuore d’oro.", "Ti ringrazio con tutto il cuore.", "È un ragazzo dal cuore d’oro."],
+      "traduzioni": { "en": "heart («un cuore d’oro» = a heart of gold)", "es": "corazón («un cuore d’oro» = un corazón de oro)", "pt": "coração («un cuore d’oro» = um coração de ouro)", "fr": "cœur («un cuore d’oro» = un cœur d’or)", "cs": "srdce („zlaté srdce“)", "pl": "serce („złote serce”)", "tr": "kalp («altın kalpli»)", "de": "Herz („ein Herz aus Gold“)", "ja": "心（「金の心」= 心のやさしい人）" }
+    },
+    {
+      "parola": "in bocca al lupo!",
+      "forme": ["lupo"],
+      "formeEsempi": ["lupi"],
+      "esempi": ["Domani hai l’esame? In bocca al lupo!", "– In bocca al lupo! – Crepi!", "In bocca al lupo per il nuovo lavoro!"],
+      "traduzioni": { "en": "good luck! (literally “into the wolf’s mouth”; you answer “Crepi!”)", "es": "¡suerte! (literal: «en la boca del lobo»)", "pt": "boa sorte! (literal: «na boca do lobo»)", "fr": "bonne chance ! (littéralement « dans la gueule du loup »)", "cs": "hodně štěstí! (doslova „do vlčí tlamy“)", "pl": "powodzenia! (dosłownie „w paszczę wilka”)", "tr": "bol şans! (kelimesi kelimesine “kurdun ağzına”)", "de": "viel Glück! (wörtlich „ins Maul des Wolfs“)", "ja": "がんばって！（直訳は「オオカミの口の中へ」）" }
+    },
+    {
+      "parola": "il matrimonio",
+      "forme": ["matrimonio"],
+      "formeEsempi": ["matrimoni"],
+      "esempi": ["Sabato vado a un matrimonio.", "Il matrimonio di mia cugina è a giugno.", "È stato un matrimonio molto allegro."],
+      "traduzioni": { "en": "wedding", "es": "la boda", "pt": "o casamento", "fr": "le mariage", "cs": "svatba", "pl": "ślub, wesele", "tr": "düğün", "de": "die Hochzeit", "ja": "結婚式" }
+    },
+    {
+      "parola": "la raccomandazione",
+      "forme": ["raccomandazioni"],
+      "formeEsempi": ["raccomandazione"],
+      "esempi": ["Prima di partire, la mamma mi fa mille raccomandazioni.", "Grazie per le tue raccomandazioni.", "Ultima raccomandazione: chiudi il gas!"],
+      "traduzioni": { "en": "piece of advice, instruction", "es": "la recomendación", "pt": "a recomendação", "fr": "la recommandation", "cs": "pokyn, rada", "pl": "zalecenie, rada", "tr": "tembih, öğüt", "de": "die Ermahnung, der Rat", "ja": "言いつけ、注意" }
+    },
+    {
+      "parola": "ascoltare",
+      "forme": ["ascoltami", "ascoltare"],
+      "formeEsempi": ["ascolto", "ascolta"],
+      "esempi": ["Ascoltami bene, è importante.", "Mi piace ascoltare la musica.", "Ascolta, ho un’idea!"],
+      "traduzioni": { "en": "to listen", "es": "escuchar", "pt": "escutar, ouvir", "fr": "écouter", "cs": "poslouchat", "pl": "słuchać", "tr": "dinlemek", "de": "zuhören", "ja": "聞く" }
+    },
+    {
+      "parola": "la gallina",
+      "forme": ["galline"],
+      "formeEsempi": ["gallina"],
+      "esempi": ["La nonna ha cinque galline.", "Le galline mangiano il grano.", "Il gallo e la gallina sono nel cortile."],
+      "traduzioni": { "en": "hen", "es": "la gallina", "pt": "a galinha", "fr": "la poule", "cs": "slepice", "pl": "kura", "tr": "tavuk", "de": "das Huhn", "ja": "めんどり" }
+    },
+    {
+      "parola": "ripetere",
+      "forme": ["ripetimelo", "ripetuto"],
+      "formeEsempi": ["ripeto", "ripeti", "ripetere"],
+      "esempi": ["Puoi ripetere, per favore?", "Ripeti la frase ad alta voce.", "Te l’ho ripetuto mille volte!"],
+      "traduzioni": { "en": "to repeat", "es": "repetir", "pt": "repetir", "fr": "répéter", "cs": "zopakovat", "pl": "powtórzyć", "tr": "tekrarlamak", "de": "wiederholen", "ja": "くり返す" }
+    },
+    {
+      "parola": "ubbidire",
+      "forme": ["ubbidito"],
+      "formeEsempi": ["ubbidisce", "ubbidisci"],
+      "esempi": ["Il cane ubbidisce al padrone.", "Ubbidisci alla mamma!", "I bambini hanno ubbidito subito."],
+      "traduzioni": { "en": "to obey", "es": "obedecer", "pt": "obedecer", "fr": "obéir", "cs": "poslechnout", "pl": "słuchać, być posłusznym", "tr": "itaat etmek, söz dinlemek", "de": "gehorchen", "ja": "言うことを聞く" }
+    },
+    {
+      "parola": "bussare",
+      "forme": ["bussato"],
+      "formeEsempi": ["busso", "bussa"],
+      "esempi": ["Qualcuno bussa alla porta.", "Prima di entrare, bussa!", "Ho bussato, ma nessuno ha risposto."],
+      "traduzioni": { "en": "to knock", "es": "llamar a la puerta", "pt": "bater (à porta)", "fr": "frapper", "cs": "klepat", "pl": "pukać", "tr": "kapıyı çalmak", "de": "klopfen", "ja": "ノックする" }
+    },
+    {
+      "parola": "il vicino",
+      "forme": ["vicino"],
+      "formeEsempi": ["vicini", "vicina"],
+      "esempi": ["Il mio vicino è molto gentile.", "I vicini fanno una festa.", "La farmacia è vicino a casa."],
+      "traduzioni": { "en": "neighbour (also: near)", "es": "el vecino (y también: cerca)", "pt": "o vizinho (e também: perto)", "fr": "le voisin (et aussi : près)", "cs": "soused (a také: blízko)", "pl": "sąsiad (i też: blisko)", "tr": "komşu (ve: yakın)", "de": "der Nachbar (auch: nahe)", "ja": "隣の人（「近くに」の意味も）" }
+    },
+    {
+      "parola": "la festa",
+      "forme": ["festa"],
+      "formeEsempi": ["feste"],
+      "esempi": ["Sabato faccio una festa.", "Alla festa c’era tanta musica.", "Le feste in paese sono allegre."],
+      "traduzioni": { "en": "party, village festival", "es": "la fiesta", "pt": "a festa", "fr": "la fête", "cs": "slavnost, oslava", "pl": "zabawa, święto", "tr": "şenlik, parti", "de": "das Fest", "ja": "お祭り、パーティー" }
+    },
+    {
+      "parola": "la soglia",
+      "forme": ["soglia"],
+      "esempi": ["Si è fermato sulla soglia di casa.", "Non restare sulla soglia, entra!", "Il gatto dorme sulla soglia."],
+      "traduzioni": { "en": "threshold, doorstep", "es": "el umbral", "pt": "a soleira", "fr": "le seuil", "cs": "práh", "pl": "próg", "tr": "eşik", "de": "die Schwelle", "ja": "敷居、戸口" }
+    },
+    {
+      "parola": "sollevare",
+      "forme": ["sollevato"],
+      "formeEsempi": ["sollevo", "solleva", "sollevare"],
+      "esempi": ["Non riesco a sollevare questa valigia.", "Ha sollevato il bambino in alto.", "Solleva la mano, se sai la risposta."],
+      "traduzioni": { "en": "to lift", "es": "levantar", "pt": "levantar", "fr": "soulever", "cs": "zvednout", "pl": "podnieść", "tr": "kaldırmak", "de": "hochheben", "ja": "持ち上げる" }
+    },
+    {
+      "parola": "caricarsi",
+      "forme": ["caricata"],
+      "formeEsempi": ["carico", "caricato"],
+      "esempi": ["Si è caricato lo zaino sulle spalle.", "Carico la spesa in macchina.", "Ha caricato tutto sul camion."],
+      "traduzioni": { "en": "to load (onto oneself), to heave onto one’s back", "es": "cargarse", "pt": "carregar", "fr": "se charger", "cs": "naložit si", "pl": "zarzucić sobie", "tr": "yüklenmek, sırtlamak", "de": "sich aufladen", "ja": "背負う、積む" }
+    },
+    {
+      "parola": "soddisfatto",
+      "forme": ["soddisfatto"],
+      "formeEsempi": ["soddisfatta", "soddisfatti"],
+      "esempi": ["Sono soddisfatto del mio lavoro.", "La cliente è soddisfatta.", "Non sei mai soddisfatto!"],
+      "traduzioni": { "en": "satisfied, pleased", "es": "satisfecho", "pt": "satisfeito", "fr": "satisfait", "cs": "spokojený", "pl": "zadowolony", "tr": "memnun", "de": "zufrieden", "ja": "満足した" }
+    },
+    {
+      "parola": "gridare",
+      "forme": ["gridavano"],
+      "formeEsempi": ["grido", "gridare", "gridato"],
+      "esempi": ["Non gridare, ti sento!", "I bambini gridavano in cortile.", "Ha gridato «Aiuto!»."],
+      "traduzioni": { "en": "to shout", "es": "gritar", "pt": "gritar", "fr": "crier", "cs": "křičet", "pl": "krzyczeć", "tr": "bağırmak", "de": "schreien, rufen", "ja": "叫ぶ" }
+    },
+    {
+      "parola": "toccare",
+      "forme": ["toccatela"],
+      "formeEsempi": ["tocco", "toccare", "toccato"],
+      "esempi": ["Non toccare, è caldo!", "Posso toccare il cane?", "Ho toccato la neve per la prima volta."],
+      "traduzioni": { "en": "to touch", "es": "tocar", "pt": "tocar", "fr": "toucher", "cs": "dotknout se, sahat", "pl": "dotknąć", "tr": "dokunmak", "de": "anfassen, berühren", "ja": "さわる" }
+    },
+    {
+      "parola": "spalancato",
+      "forme": ["spalancata"],
+      "formeEsempi": ["spalancato", "spalancate", "spalancati"],
+      "esempi": ["La finestra è spalancata: ho freddo!", "Ha guardato con gli occhi spalancati.", "Ha lasciato la porta spalancata."],
+      "traduzioni": { "en": "wide open", "es": "abierto de par en par", "pt": "escancarado", "fr": "grand ouvert", "cs": "dokořán", "pl": "otwarty na oścież", "tr": "ardına kadar açık", "de": "sperrangelweit offen", "ja": "開けっぱなしの" }
+    },
+    {
+      "parola": "arrabbiarsi",
+      "forme": ["arrabbiarti"],
+      "formeEsempi": ["arrabbio", "arrabbiato", "arrabbia"],
+      "esempi": ["Non arrabbiarti, era uno scherzo!", "Mio padre si arrabbia se torno tardi.", "Perché ti sei arrabbiato?"],
+      "traduzioni": { "en": "to get angry", "es": "enfadarse", "pt": "ficar bravo, zangar-se", "fr": "se fâcher", "cs": "zlobit se", "pl": "złościć się", "tr": "kızmak", "de": "sich ärgern", "ja": "怒る" }
+    },
+    {
+      "parola": "sano e salvo",
+      "forme": ["sana", "salva"],
+      "formeEsempi": ["sano", "salvo", "sani", "salvi"],
+      "esempi": ["Sono arrivati a casa sani e salvi.", "La gatta è tornata sana e salva.", "Dopo il viaggio sono tornato sano e salvo."],
+      "traduzioni": { "en": "safe and sound", "es": "sano y salvo", "pt": "são e salvo", "fr": "sain et sauf", "cs": "živý a zdravý", "pl": "cały i zdrowy", "tr": "sağ salim", "de": "heil und gesund, wohlbehalten", "ja": "無事に" }
+    },
+    {
+      "parola": "scegliere",
+      "forme": ["sceglietele"],
+      "formeEsempi": ["scelgo", "scegli", "scegliere", "scelto"],
+      "esempi": ["Scegli tu il ristorante!", "Non so quale vestito scegliere.", "Ho scelto il gelato al limone."],
+      "traduzioni": { "en": "to choose", "es": "elegir", "pt": "escolher", "fr": "choisir", "cs": "vybrat", "pl": "wybrać", "tr": "seçmek", "de": "wählen, aussuchen", "ja": "選ぶ" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "Once upon a time, in a village in Sicily, there was a boy called Giufà. He was kind and nice, but a bit absent-minded: he always did what people told him, word for word.",
+        "One morning his mother went out early to go to the market. Before leaving she said to Giufà:\n– I’m going into the village. If you go out too, pull the door behind you!\n– All right, mum – answered Giufà.",
+        "Later Giufà decided to go to the square to see his friends. He opened the door, went out… and remembered his mother’s words: “Pull the door behind you.” So he took the door, lifted it off its hinges and put it on his shoulders.",
+        "So he went down the street with the door on his shoulders. People saw him and laughed.\n– Giufà, what are you doing with that door?\n– Mum told me to pull it behind me! – he answered, happy.",
+        "Meanwhile, two thieves walked past the house without a door. They saw the house open and went in. They took everything: the bread, the oil, the pots and even the wool blanket.",
+        "In the evening his mother came back and saw the empty house.\n– Giufà! What have you done?\n– I did what you told me: I pulled the door behind me! Here it is. Nobody took it!",
+        "His mother didn’t know whether to laugh or cry. Giufà is the most famous character in Sicilian folk tales: he’s naive and takes everything literally, but his stories have made people laugh for centuries."
+      ],
+      "b1": [
+        "Giufà lived with his mother in a little house at the end of the village. He was a boy with a heart of gold, but he took everything literally: if you said “In bocca al lupo!” (good luck, literally “into the wolf’s mouth”), he would look around for the wolf.",
+        "One day his mother had to go to a cousin’s wedding in a nearby village, and she wouldn’t be back until the evening. Before leaving she gave him a thousand instructions:\n– Giufà, listen to me carefully. Give the hens their water, don’t let anyone into the house and, if you go out, pull the door behind you. Have you understood? Repeat it to me!\n– Water for the hens, nobody in the house, the door behind – he repeated. – Don’t worry, mum!",
+        "All morning Giufà obeyed. He gave the hens their water and, when the neighbour knocked to ask for a little salt, he answered from behind the door:\n– I’m sorry, I can’t let you in. Come back this evening!",
+        "In the afternoon, however, he heard the music of the festival in the square and decided to go. On the doorstep he stopped: “If you go out, pull the door behind you.” So he lifted the door off its hinges, heaved it onto his shoulders and set off towards the square, sweaty but pleased with himself.",
+        "– Giufà, put it down! – everybody shouted at him, laughing. – What do you want a door for?\n– Don’t touch it! – he answered. – My mother told me: pull the door behind you. And I’m pulling it behind me.",
+        "In the evening his mother came back and found the house wide open and empty: some thieves had got in and carried everything off. When she saw her son arriving with the door on his shoulder, she understood at once.\n– Giufà, what on earth have you done?\n– Mum, don’t get angry: I did exactly what you told me. Here’s the door, safe and sound!",
+        "Giufà is the most famous character in Sicilian folk tales. His stories come from the Arab world, where he is called Juha and is a cousin of the Turkish Nasreddin Hodja. They remind us that words have to be understood, not just heard. And if one day you have to give an order to someone like Giufà, choose your words carefully!"
+      ]
+    },
+    "es": {
+      "a2": [
+        "Érase una vez, en un pueblo de Sicilia, un chico que se llamaba Giufà. Era bueno y simpático, pero un poco despistado: siempre hacía lo que le decían, palabra por palabra.",
+        "Una mañana su madre salió temprano para ir al mercado. Antes de irse le dijo a Giufà:\n– Me voy al pueblo. Si sales tú también, ¡tira de la puerta al salir!\n– Vale, mamá – contestó Giufà.",
+        "Más tarde Giufà decidió ir a la plaza a ver a sus amigos. Abrió la puerta, salió… y se acordó de las palabras de su madre: «Tira de la puerta al salir». Entonces cogió la puerta, la sacó de las bisagras y se la puso a hombros.",
+        "Así bajó por la calle con la puerta a hombros. La gente lo vio y se rio.\n– Giufà, ¿qué haces con esa puerta?\n– ¡Mi madre me dijo que tirara de ella al salir! – contestó él, contento.",
+        "Mientras tanto, delante de la casa sin puerta pasaron dos ladrones. Vieron la casa abierta y entraron. Se lo llevaron todo: el pan, el aceite, las ollas y hasta la manta de lana.",
+        "Por la tarde su madre volvió y vio la casa vacía.\n– ¡Giufà! ¿Qué has hecho?\n– He hecho lo que me dijiste: ¡he tirado de la puerta! Aquí la tienes. ¡Nadie se la ha llevado!",
+        "Su madre no sabía si reír o llorar. Giufà es el personaje más famoso de los cuentos populares sicilianos: es ingenuo y lo entiende todo al pie de la letra, pero con sus historias hace reír desde hace siglos."
+      ],
+      "b1": [
+        "Giufà vivía con su madre en una casita al final del pueblo. Era un chico con un corazón de oro, pero se lo tomaba todo al pie de la letra: si le decías «In bocca al lupo!» (¡suerte!, literalmente «en la boca del lobo»), miraba a su alrededor buscando al lobo.",
+        "Un día su madre tenía que ir a la boda de una prima, en un pueblo cercano, y no volvería hasta la noche. Antes de irse le hizo mil recomendaciones:\n– Giufà, escúchame bien. Dales agua a las gallinas, no dejes entrar a nadie en casa y, si sales, tira de la puerta. ¿Lo has entendido? ¡Repítemelo!\n– Agua a las gallinas, nadie en casa, la puerta detrás – repitió él. – ¡Tranquila, mamá!",
+        "Durante toda la mañana Giufà obedeció. Les dio agua a las gallinas y, cuando el vecino llamó a la puerta para pedir un poco de sal, le contestó desde detrás de la puerta:\n– Lo siento, no puedo dejarte entrar. ¡Vuelve esta noche!",
+        "Por la tarde, sin embargo, oyó la música de la fiesta en la plaza y decidió ir. En el umbral se detuvo: «Si sales, tira de la puerta». Entonces levantó la puerta de las bisagras, se la cargó a hombros y se puso en camino hacia la plaza, sudado pero satisfecho.",
+        "– ¡Giufà, déjala en el suelo! – le gritaban todos, riéndose. – ¿Para qué quieres una puerta?\n– ¡No la toquéis! – contestaba él. – Me lo dijo mi madre: tira de la puerta. Y yo tiro de ella.",
+        "Por la noche su madre volvió y encontró la casa abierta de par en par y vacía: unos ladrones habían entrado y se lo habían llevado todo. Cuando vio llegar a su hijo con la puerta a cuestas, lo entendió enseguida.\n– Giufà, pero ¿qué has hecho?\n– Mamá, no te enfades: he hecho exactamente lo que me dijiste. ¡La puerta está aquí, sana y salva!",
+        "Giufà es el personaje más famoso de los cuentos populares sicilianos. Sus historias vienen del mundo árabe, donde se llama Yuha y es primo del turco Nasreddín Hoca. Nos recuerdan que las palabras hay que entenderlas, no solo oírlas. ¡Y si un día tenéis que darle una orden a alguien como Giufà, elegidlas bien!"
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Era uma vez, numa vila da Sicília, um rapaz chamado Giufà. Era bom e simpático, mas um pouco distraído: sempre fazia o que lhe diziam, palavra por palavra.",
+        "Uma manhã a mãe saiu cedo para ir à feira. Antes de sair, disse a Giufà:\n– Vou à vila. Se você sair também, puxe a porta atrás de você!\n– Está bem, mãe – respondeu Giufà.",
+        "Mais tarde Giufà decidiu ir à praça encontrar os amigos. Abriu a porta, saiu… e lembrou-se das palavras da mãe: «Puxe a porta atrás de você». Então pegou a porta, tirou-a das dobradiças e a pôs nas costas.",
+        "Assim desceu a rua com a porta nas costas. As pessoas o viram e riram.\n– Giufà, o que você está fazendo com essa porta?\n– A mamãe me disse para puxá-la atrás de mim! – respondeu ele, contente.",
+        "Enquanto isso, passaram dois ladrões em frente à casa sem porta. Viram a casa aberta e entraram. Levaram tudo: o pão, o azeite, as panelas e até o cobertor de lã.",
+        "À noite a mãe voltou e viu a casa vazia.\n– Giufà! O que você fez?\n– Fiz o que você me disse: puxei a porta atrás de mim! Aqui está ela. Ninguém a levou!",
+        "A mãe não sabia se ria ou chorava. Giufà é o personagem mais famoso das histórias populares sicilianas: é ingênuo e entende tudo ao pé da letra, mas com as suas histórias faz rir há séculos."
+      ],
+      "b1": [
+        "Giufà vivia com a mãe numa casinha no fim da vila. Era um rapaz de coração de ouro, mas levava tudo ao pé da letra: se você lhe dizia «In bocca al lupo!» (boa sorte!, literalmente «na boca do lobo»), ele olhava em volta procurando o lobo.",
+        "Um dia a mãe precisava ir ao casamento de uma prima, numa vila vizinha, e só voltaria à noite. Antes de partir, fez a ele mil recomendações:\n– Giufà, escute bem. Dê água às galinhas, não deixe ninguém entrar em casa e, se sair, puxe a porta atrás de você. Entendeu? Repita para mim!\n– Água às galinhas, ninguém em casa, a porta atrás – repetiu ele. – Fique tranquila, mãe!",
+        "A manhã inteira Giufà obedeceu. Deu água às galinhas e, quando o vizinho bateu à porta para pedir um pouco de sal, respondeu de trás da porta:\n– Sinto muito, não posso deixar você entrar. Volte à noite!",
+        "À tarde, porém, ouviu a música da festa na praça e decidiu ir. Na soleira parou: «Se sair, puxe a porta atrás de você». Então levantou a porta das dobradiças, carregou-a nas costas e foi andando para a praça, suado mas satisfeito.",
+        "– Giufà, põe isso no chão! – gritavam todos, rindo. – Para que você quer uma porta?\n– Não toquem nela! – respondia ele. – Foi a minha mãe que disse: puxe a porta atrás de você. E eu estou puxando.",
+        "À noite a mãe voltou e encontrou a casa escancarada e vazia: uns ladrões tinham entrado e levado tudo. Quando viu o filho chegar com a porta nas costas, entendeu na hora.\n– Giufà, mas o que você fez?\n– Mãe, não fica brava: fiz exatamente o que você me disse. A porta está aqui, sã e salva!",
+        "Giufà é o personagem mais famoso dos contos populares sicilianos. As suas histórias vêm do mundo árabe, onde ele se chama Juha e é primo do turco Nasreddin Hoca. Elas nos lembram que as palavras devem ser entendidas, não só ouvidas. E se um dia vocês tiverem que dar uma ordem a alguém como Giufà, escolham bem as palavras!"
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Il était une fois, dans un village de Sicile, un garçon qui s’appelait Giufà. Il était gentil et sympathique, mais un peu étourdi : il faisait toujours ce qu’on lui disait, mot pour mot.",
+        "Un matin, sa mère est sortie tôt pour aller au marché. Avant de partir, elle a dit à Giufà :\n– Je vais au village. Si tu sors toi aussi, tire la porte derrière toi !\n– D’accord, maman – a répondu Giufà.",
+        "Plus tard, Giufà a décidé d’aller sur la place retrouver ses amis. Il a ouvert la porte, il est sorti… et il s’est souvenu des paroles de sa mère : « Tire la porte derrière toi. » Alors il a pris la porte, il l’a enlevée de ses gonds et il se l’est mise sur les épaules.",
+        "Il est donc descendu dans la rue avec la porte sur les épaules. Les gens l’ont vu et ils ont ri.\n– Giufà, qu’est-ce que tu fais avec cette porte ?\n– Maman m’a dit de la tirer derrière moi ! – a-t-il répondu, content.",
+        "Pendant ce temps, deux voleurs sont passés devant la maison sans porte. Ils ont vu la maison ouverte et ils sont entrés. Ils ont tout pris : le pain, l’huile, les casseroles et même la couverture en laine.",
+        "Le soir, sa mère est rentrée et a vu la maison vide.\n– Giufà ! Qu’est-ce que tu as fait ?\n– J’ai fait ce que tu m’as dit : j’ai tiré la porte derrière moi ! La voici. Personne ne l’a prise !",
+        "Sa mère ne savait pas s’il fallait rire ou pleurer. Giufà est le personnage le plus célèbre des contes populaires siciliens : il est naïf et prend tout au pied de la lettre, mais ses histoires font rire depuis des siècles."
+      ],
+      "b1": [
+        "Giufà vivait avec sa mère dans une maisonnette au bout du village. C’était un garçon au cœur d’or, mais il prenait tout au pied de la lettre : si on lui disait « In bocca al lupo ! » (bonne chance, littéralement « dans la gueule du loup »), il regardait autour de lui pour chercher le loup.",
+        "Un jour, sa mère devait aller au mariage d’une cousine, dans un village voisin, et ne rentrerait que le soir. Avant de partir, elle lui a fait mille recommandations :\n– Giufà, écoute-moi bien. Donne de l’eau aux poules, ne laisse entrer personne dans la maison et, si tu sors, tire la porte derrière toi. Tu as compris ? Répète-le-moi !\n– De l’eau aux poules, personne à la maison, la porte derrière – a-t-il répété. – Ne t’inquiète pas, maman !",
+        "Toute la matinée, Giufà a obéi. Il a donné de l’eau aux poules et, quand le voisin a frappé pour demander un peu de sel, il lui a répondu derrière la porte :\n– Désolé, je ne peux pas te faire entrer. Reviens ce soir !",
+        "L’après-midi, pourtant, il a entendu la musique de la fête sur la place et il a décidé d’y aller. Sur le seuil, il s’est arrêté : « Si tu sors, tire la porte derrière toi. » Alors il a soulevé la porte de ses gonds, se l’est chargée sur les épaules et s’est mis en route vers la place, en sueur mais satisfait.",
+        "– Giufà, pose-la ! – lui criaient tous en riant. – Qu’est-ce que tu fais d’une porte ?\n– N’y touchez pas ! – répondait-il. – C’est ma mère qui me l’a dit : tire la porte derrière toi. Et moi, je la tire derrière moi.",
+        "Le soir, sa mère est rentrée et a trouvé la maison grande ouverte et vide : des voleurs étaient entrés et avaient tout emporté. Quand elle a vu arriver son fils avec la porte sur l’épaule, elle a tout de suite compris.\n– Giufà, mais qu’est-ce que tu as fait ?\n– Maman, ne te fâche pas : j’ai fait exactement ce que tu m’as dit. La porte, la voici, saine et sauve !",
+        "Giufà est le personnage le plus célèbre des contes populaires siciliens. Ses histoires viennent du monde arabe, où il s’appelle Djeha et où il est le cousin du Turc Nasreddin Hodja. Elles nous rappellent que les mots doivent être compris, pas seulement entendus. Et si un jour vous devez donner un ordre à quelqu’un comme Giufà, choisissez-les bien !"
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Byl jednou v jedné sicilské vesnici kluk, který se jmenoval Giufà. Byl hodný a milý, ale trochu roztržitý: vždycky dělal to, co mu kdo řekl, slovo od slova.",
+        "Jednoho rána máma brzy odešla na trh. Než odešla, řekla Giufovi:\n– Jdu do vesnice. Jestli půjdeš ven i ty, přitáhni za sebou dveře!\n– Dobře, mami – odpověděl Giufà.",
+        "Později se Giufà rozhodl jít na náměstí za kamarády. Otevřel dveře, vyšel ven… a vzpomněl si na mámina slova: „Přitáhni za sebou dveře.“ Tak vzal dveře, sundal je z pantů a dal si je na ramena.",
+        "Tak šel dolů ulicí s dveřmi na ramenou. Lidé ho viděli a smáli se.\n– Giufà, co to děláš s těmi dveřmi?\n– Máma mi řekla, ať je táhnu za sebou! – odpověděl spokojeně.",
+        "Mezitím kolem domu bez dveří šli dva zloději. Viděli otevřený dům a vešli dovnitř. Vzali všechno: chleba, olej, hrnce, a dokonce i vlněnou deku.",
+        "Večer se máma vrátila a uviděla prázdný dům.\n– Giufà! Co jsi to udělal?\n– Udělal jsem, co jsi mi řekla: přitáhl jsem za sebou dveře! Tady jsou. Nikdo je nevzal!",
+        "Máma nevěděla, jestli se má smát, nebo plakat. Giufà je nejslavnější postava sicilských lidových příběhů: je naivní a všechno bere doslova, ale svými příběhy rozesmívá lidi už celá staletí."
+      ],
+      "b1": [
+        "Giufà žil s maminkou v domečku na konci vesnice. Byl to kluk se zlatým srdcem, ale všechno bral doslova: když jste mu řekli „In bocca al lupo!“ (hodně štěstí, doslova „do vlčí tlamy“), rozhlížel se kolem a hledal vlka.",
+        "Jednoho dne musela maminka jet na svatbu sestřenice do vedlejší vesnice a vrátit se měla až večer. Než odjela, dala mu tisíc pokynů:\n– Giufà, dobře mě poslouchej. Dej slepicím vodu, nikoho nepouštěj do domu, a jestli půjdeš ven, přitáhni za sebou dveře. Rozumíš? Zopakuj mi to!\n– Voda pro slepice, nikoho do domu, dveře za sebou – zopakoval. – Neboj se, mami!",
+        "Celé dopoledne Giufà poslouchal. Dal slepicím vodu, a když soused zaklepal, aby si půjčil trochu soli, odpověděl mu zpoza dveří:\n– Promiň, nemůžu tě pustit dovnitř. Přijď večer!",
+        "Odpoledne ale uslyšel hudbu ze slavnosti na náměstí a rozhodl se tam jít. Na prahu se zastavil: „Jestli půjdeš ven, přitáhni za sebou dveře.“ Tak zvedl dveře z pantů, naložil si je na ramena a vydal se k náměstí, zpocený, ale spokojený.",
+        "– Giufà, polož je! – křičeli na něj všichni a smáli se. – K čemu ti jsou dveře?\n– Nesahejte na ně! – odpovídal. – Řekla mi to máma: přitáhni za sebou dveře. Tak je táhnu za sebou.",
+        "Večer se maminka vrátila a našla dům otevřený dokořán a prázdný: vešli do něj zloději a všechno odnesli. Když uviděla syna přicházet s dveřmi na rameni, hned pochopila.\n– Giufà, co jsi to udělal?\n– Mami, nezlob se: udělal jsem přesně to, co jsi mi řekla. Dveře jsou tady, celé a v pořádku!",
+        "Giufà je nejslavnější postava sicilských lidových vyprávění. Jeho příběhy pocházejí z arabského světa, kde se jmenuje Džuha a je bratrancem tureckého Nasreddina Hodži. Připomínají nám, že slovům je třeba rozumět, ne je jen slyšet. A jestli budete jednou dávat pokyn někomu jako Giufà, vybírejte slova pečlivě!"
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Dawno temu w pewnym sycylijskim miasteczku żył chłopak, który nazywał się Giufà. Był dobry i sympatyczny, ale trochę roztargniony: zawsze robił to, co mu mówiono, słowo w słowo.",
+        "Pewnego ranka mama wcześnie wyszła na targ. Przed wyjściem powiedziała do Giufy:\n– Idę do miasteczka. Jak też wyjdziesz, zamknij za sobą drzwi!\n– Dobrze, mamo – odpowiedział Giufà.",
+        "Później Giufà postanowił pójść na plac do kolegów. Otworzył drzwi, wyszedł… i przypomniał sobie słowa mamy: „Pociągnij za sobą drzwi”. Wziął więc drzwi, zdjął je z zawiasów i położył sobie na ramionach.",
+        "I tak zszedł ulicą z drzwiami na ramionach. Ludzie go zobaczyli i się śmiali.\n– Giufà, co ty robisz z tymi drzwiami?\n– Mama kazała mi ciągnąć je za sobą! – odpowiedział zadowolony.",
+        "Tymczasem obok domu bez drzwi przechodziło dwóch złodziei. Zobaczyli otwarty dom i weszli do środka. Zabrali wszystko: chleb, oliwę, garnki, a nawet wełniany koc.",
+        "Wieczorem mama wróciła i zobaczyła pusty dom.\n– Giufà! Co ty zrobiłeś?\n– Zrobiłem to, co mi powiedziałaś: pociągnąłem drzwi za sobą! Oto one. Nikt ich nie zabrał!",
+        "Mama nie wiedziała, czy się śmiać, czy płakać. Giufà to najsłynniejsza postać sycylijskich opowieści ludowych: jest naiwny i wszystko rozumie dosłownie, ale swoimi historiami od wieków rozśmiesza ludzi."
+      ],
+      "b1": [
+        "Giufà mieszkał z mamą w domku na końcu miasteczka. Był chłopakiem o złotym sercu, ale wszystko brał dosłownie: kiedy ktoś mówił mu „In bocca al lupo!” (powodzenia, dosłownie „w paszczę wilka”), rozglądał się, szukając wilka.",
+        "Pewnego dnia mama musiała jechać na ślub kuzynki do sąsiedniej miejscowości i miała wrócić dopiero wieczorem. Przed wyjazdem dała mu tysiąc zaleceń:\n– Giufà, posłuchaj mnie uważnie. Daj kurom wody, nie wpuszczaj nikogo do domu, a jak wyjdziesz, zamknij za sobą drzwi. Zrozumiałeś? Powtórz mi to!\n– Woda dla kur, nikogo w domu, drzwi za sobą – powtórzył. – Bądź spokojna, mamo!",
+        "Przez cały ranek Giufà był posłuszny. Dał kurom wody, a kiedy sąsiad zapukał, żeby pożyczyć trochę soli, odpowiedział mu zza drzwi:\n– Przykro mi, nie mogę cię wpuścić. Przyjdź wieczorem!",
+        "Po południu jednak usłyszał muzykę z zabawy na placu i postanowił tam pójść. Na progu się zatrzymał: „Jak wyjdziesz, pociągnij za sobą drzwi”. Zdjął więc drzwi z zawiasów, zarzucił je sobie na ramiona i ruszył w stronę placu, spocony, ale zadowolony.",
+        "– Giufà, postaw je! – krzyczeli do niego wszyscy ze śmiechem. – Po co ci drzwi?\n– Nie dotykajcie ich! – odpowiadał. – Mama mi powiedziała: pociągnij za sobą drzwi. No to je za sobą ciągnę.",
+        "Wieczorem mama wróciła i zastała dom otwarty na oścież i pusty: weszli złodzieje i wszystko wynieśli. Kiedy zobaczyła syna, który szedł z drzwiami na ramieniu, od razu zrozumiała.\n– Giufà, coś ty narobił?\n– Mamo, nie złość się: zrobiłem dokładnie to, co mi kazałaś. Drzwi są tutaj, całe i zdrowe!",
+        "Giufà to najsłynniejsza postać sycylijskich opowieści ludowych. Jego historie pochodzą ze świata arabskiego, gdzie nazywa się Dżuha i jest kuzynem tureckiego Nasreddina Hodży. Przypominają nam, że słowa trzeba rozumieć, a nie tylko słyszeć. A jeśli kiedyś będziecie wydawać polecenie komuś takiemu jak Giufà, dobrze je wybierzcie!"
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Bir zamanlar Sicilya’nın bir köyünde Giufà adında bir genç yaşarmış. İyi kalpli ve sevimliymiş ama biraz dalgınmış: kendisine söyleneni hep kelimesi kelimesine yaparmış.",
+        "Bir sabah annesi pazara gitmek için erkenden çıktı. Çıkmadan önce Giufà’ya şöyle dedi:\n– Ben köye gidiyorum. Sen de çıkarsan, kapıyı arkandan çek!\n– Tamam anne – diye cevap verdi Giufà.",
+        "Daha sonra Giufà arkadaşlarının yanına, meydana gitmeye karar verdi. Kapıyı açtı, dışarı çıktı… ve annesinin sözlerini hatırladı: “Kapıyı arkandan çek.” Bunun üzerine kapıyı aldı, menteşelerinden söktü ve omuzlarına koydu.",
+        "Böylece kapı omuzlarında sokaktan aşağı indi. İnsanlar onu gördü ve güldü.\n– Giufà, o kapıyla ne yapıyorsun?\n– Annem onu arkamdan çekmemi söyledi! – diye cevap verdi, memnun bir şekilde.",
+        "Bu arada kapısız evin önünden iki hırsız geçti. Evi açık gördüler ve içeri girdiler. Her şeyi aldılar: ekmeği, zeytinyağını, tencereleri, hatta yün battaniyeyi bile.",
+        "Akşam annesi döndü ve evi boş gördü.\n– Giufà! Ne yaptın sen?\n– Bana söylediğini yaptım: kapıyı arkamdan çektim! İşte burada. Kimse almadı!",
+        "Annesi gülsün mü ağlasın mı bilemedi. Giufà, Sicilya halk hikâyelerinin en ünlü kahramanıdır: saftır ve her şeyi harfi harfine anlar, ama hikâyeleriyle yüzyıllardır insanları güldürür."
+      ],
+      "b1": [
+        "Giufà, annesiyle köyün sonundaki küçük bir evde yaşıyordu. Altın kalpli bir gençti ama her şeyi harfi harfine anlıyordu: ona “In bocca al lupo!” (bol şans, kelimesi kelimesine “kurdun ağzına”) dediğinizde, kurdu bulmak için etrafına bakınırdı.",
+        "Bir gün annesi yakındaki bir köyde bir kuzeninin düğününe gitmek zorundaydı ve ancak akşam dönecekti. Gitmeden önce ona bin bir tembihte bulundu:\n– Giufà, beni iyi dinle. Tavuklara su ver, eve kimseyi alma ve çıkarsan kapıyı arkandan çek. Anladın mı? Bana tekrarla!\n– Tavuklara su, evde kimse yok, kapı arkada – diye tekrarladı. – Merak etme anne!",
+        "Bütün sabah Giufà söz dinledi. Tavuklara su verdi ve komşu biraz tuz istemek için kapıyı çaldığında, kapının arkasından cevap verdi:\n– Kusura bakma, seni içeri alamam. Akşam gel!",
+        "Ama öğleden sonra meydandaki şenliğin müziğini duydu ve oraya gitmeye karar verdi. Eşikte durdu: “Çıkarsan kapıyı arkandan çek.” Bunun üzerine kapıyı menteşelerinden kaldırdı, sırtına yüklendi ve terlemiş ama memnun bir hâlde meydana doğru yola koyuldu.",
+        "– Giufà, indir onu! – diye bağırıyordu herkes gülerek. – Kapıyı ne yapacaksın?\n– Dokunmayın ona! – diye cevap veriyordu. – Annem söyledi: kapıyı arkandan çek. Ben de arkamdan çekiyorum.",
+        "Akşam annesi döndü ve evi ardına kadar açık ve bomboş buldu: hırsızlar girmiş ve her şeyi götürmüştü. Oğlunu sırtında kapıyla gelirken görünce hemen anladı.\n– Giufà, ne yaptın sen?\n– Anne, kızma: tam olarak bana söylediğini yaptım. Kapı burada, sapasağlam!",
+        "Giufà, Sicilya halk anlatılarının en ünlü kahramanıdır. Hikâyeleri, Cuha adıyla bilindiği Arap dünyasından gelir; Türklerin Nasreddin Hoca’sının da kuzenidir. Bize sözlerin sadece duyulmaması, anlaşılması gerektiğini hatırlatırlar. Bir gün Giufà gibi birine emir vermeniz gerekirse, sözlerinizi iyi seçin!"
+      ]
+    },
+    "de": {
+      "a2": [
+        "Es war einmal in einem Dorf auf Sizilien ein Junge, der Giufà hieß. Er war gutmütig und nett, aber ein bisschen zerstreut: Er tat immer, was man ihm sagte, Wort für Wort.",
+        "Eines Morgens ging die Mutter früh aus dem Haus, um auf den Markt zu gehen. Bevor sie ging, sagte sie zu Giufà:\n– Ich gehe ins Dorf. Wenn du auch rausgehst, zieh die Tür hinter dir zu!\n– In Ordnung, Mama – antwortete Giufà.",
+        "Später beschloss Giufà, zu seinen Freunden auf den Platz zu gehen. Er öffnete die Tür, ging hinaus… und erinnerte sich an die Worte seiner Mutter: „Zieh die Tür hinter dir zu.“ Also nahm er die Tür, hob sie aus den Angeln und legte sie sich auf die Schultern.",
+        "So ging er mit der Tür auf den Schultern die Straße hinunter. Die Leute sahen ihn und lachten.\n– Giufà, was machst du mit dieser Tür?\n– Mama hat gesagt, ich soll sie hinter mir herziehen! – antwortete er zufrieden.",
+        "Inzwischen kamen zwei Diebe an dem Haus ohne Tür vorbei. Sie sahen das offene Haus und gingen hinein. Sie nahmen alles mit: das Brot, das Öl, die Töpfe und sogar die Wolldecke.",
+        "Am Abend kam die Mutter zurück und sah das leere Haus.\n– Giufà! Was hast du gemacht?\n– Ich habe gemacht, was du mir gesagt hast: Ich habe die Tür hinter mir hergezogen! Hier ist sie. Niemand hat sie genommen!",
+        "Die Mutter wusste nicht, ob sie lachen oder weinen sollte. Giufà ist die berühmteste Figur der sizilianischen Volkserzählungen: Er ist naiv und nimmt alles wörtlich, aber mit seinen Geschichten bringt er die Leute seit Jahrhunderten zum Lachen."
+      ],
+      "b1": [
+        "Giufà lebte mit seiner Mutter in einem Häuschen am Ende des Dorfes. Er war ein Junge mit einem Herz aus Gold, aber er nahm alles wörtlich: Wenn man ihm „In bocca al lupo!“ sagte (viel Glück, wörtlich „ins Maul des Wolfs“), schaute er sich nach dem Wolf um.",
+        "Eines Tages musste die Mutter zur Hochzeit einer Cousine in ein Nachbardorf und würde erst am Abend zurückkommen. Bevor sie ging, gab sie ihm tausend Ermahnungen:\n– Giufà, hör mir gut zu. Gib den Hühnern Wasser, lass niemanden ins Haus, und wenn du rausgehst, zieh die Tür hinter dir zu. Hast du verstanden? Wiederhol es mir!\n– Wasser für die Hühner, niemand ins Haus, die Tür hinter mir – wiederholte er. – Mach dir keine Sorgen, Mama!",
+        "Den ganzen Vormittag gehorchte Giufà. Er gab den Hühnern Wasser, und als der Nachbar klopfte, um ein bisschen Salz zu leihen, antwortete er ihm hinter der Tür:\n– Tut mir leid, ich darf dich nicht hereinlassen. Komm heute Abend wieder!",
+        "Am Nachmittag aber hörte er die Musik vom Fest auf dem Platz und beschloss hinzugehen. Auf der Schwelle blieb er stehen: „Wenn du rausgehst, zieh die Tür hinter dir zu.“ Also hob er die Tür aus den Angeln, lud sie sich auf die Schultern und machte sich auf den Weg zum Platz, verschwitzt, aber zufrieden.",
+        "– Giufà, stell sie ab! – riefen ihm alle lachend zu. – Was willst du mit einer Tür?\n– Fasst sie nicht an! – antwortete er. – Meine Mutter hat es mir gesagt: Zieh die Tür hinter dir her. Und ich ziehe sie hinter mir her.",
+        "Am Abend kam die Mutter zurück und fand das Haus sperrangelweit offen und leer: Diebe waren hineingegangen und hatten alles mitgenommen. Als sie ihren Sohn mit der Tür auf der Schulter kommen sah, verstand sie sofort.\n– Giufà, was hast du bloß gemacht?\n– Mama, ärgere dich nicht: Ich habe genau das gemacht, was du mir gesagt hast. Die Tür ist hier, heil und unversehrt!",
+        "Giufà ist die berühmteste Figur der sizilianischen Volkserzählungen. Seine Geschichten stammen aus der arabischen Welt, wo er Dschuha heißt und ein Vetter des türkischen Nasreddin Hodscha ist. Sie erinnern uns daran, dass man Worte verstehen und nicht nur hören muss. Und wenn ihr eines Tages jemandem wie Giufà einen Auftrag geben müsst, wählt die Worte gut!"
+      ]
+    },
+    "ja": {
+      "a2": [
+        "むかしむかし、シチリアのある村に、ジュファという若者がいました。やさしくて感じのいい若者でしたが、少しうっかり者で、言われたことをいつも一言一句そのとおりにしていました。",
+        "ある朝、お母さんは市場へ行くために早く出かけました。出かける前に、ジュファにこう言いました。\n「村へ行ってくるよ。おまえも出かけるなら、ドアを後ろに引いて閉めなさい！」\n「わかったよ、お母さん」とジュファは答えました。",
+        "あとでジュファは、広場の友だちのところへ行くことにしました。ドアを開けて外へ出ると…お母さんの言葉を思い出しました。「ドアを後ろに引いて」。そこでドアを取り、蝶番からはずして、肩にのせました。",
+        "こうしてジュファは、ドアを肩にのせて通りを下りていきました。人々はそれを見て笑いました。\n「ジュファ、そのドアをどうするんだい？」\n「お母さんが、後ろに引いていけって言ったんだ！」と、ジュファはうれしそうに答えました。",
+        "そのころ、ドアのない家の前を二人の泥棒が通りかかりました。開いている家を見て、中に入りました。パンも油も鍋も、ウールの毛布まで、何もかも持っていきました。",
+        "夕方、お母さんが帰ってくると、家は空っぽでした。\n「ジュファ！何をしたの？」\n「言われたとおりにしたよ。ドアを後ろに引いてきたんだ！ほら、ここにある。だれにも取られなかったよ！」",
+        "お母さんは笑っていいのか泣いていいのか、わかりませんでした。ジュファはシチリア民話でいちばん有名な人物です。お人よしで何でも文字どおりに受け取りますが、そのお話は何百年も人々を笑わせてきました。"
+      ],
+      "b1": [
+        "ジュファはお母さんと、村のはずれの小さな家に住んでいました。心のやさしい若者でしたが、何でも文字どおりに受け取ってしまいます。「In bocca al lupo!」（がんばって！直訳は「オオカミの口の中へ」）と言われると、オオカミを探してきょろきょろするのでした。",
+        "ある日、お母さんは近くの村のいとこの結婚式に行かなければならず、帰りは夜になる予定でした。出かける前に、ジュファにたくさんの言いつけをしました。\n「ジュファ、よく聞きなさい。めんどりに水をやって、だれも家に入れないこと。それから、出かけるならドアを後ろに引いて閉めなさい。わかった？くり返してごらん！」\n「めんどりに水、家にはだれも入れない、ドアは後ろ」とジュファはくり返しました。「心配しないで、お母さん！」",
+        "午前中ずっと、ジュファは言いつけを守りました。めんどりに水をやり、隣の人が塩を少し借りにノックしたときも、ドアの向こうから答えました。\n「ごめんなさい、中には入れられないんだ。夜にまた来て！」",
+        "ところが午後、広場のお祭りの音楽が聞こえてきて、ジュファは行ってみることにしました。戸口で立ち止まります。「出かけるならドアを後ろに引いて」。そこでドアを蝶番から持ち上げ、背負って、汗だくになりながらも満足して広場へ向かいました。",
+        "「ジュファ、それを下ろしなよ！」とみんなが笑いながら叫びました。「ドアなんかどうするんだい？」\n「さわらないで！」とジュファは答えました。「お母さんが言ったんだ。ドアを後ろに引いていきなさいって。だから引いていくんだよ」",
+        "夜、お母さんが帰ってくると、家は開けっぱなしで空っぽでした。泥棒が入って、何もかも持っていってしまったのです。ドアを肩にかついで帰ってくる息子を見て、お母さんはすぐにわかりました。\n「ジュファ、いったい何をしたの？」\n「お母さん、怒らないで。言われたとおりにしただけだよ。ドアはここにあるよ、無事だよ！」",
+        "ジュファはシチリアの民話でいちばん有名な人物です。そのお話はアラブの世界から伝わったもので、そこではジュハと呼ばれ、トルコのナスレッディン・ホジャのいとこにあたります。言葉はただ聞くだけでなく、理解しなければならないことを教えてくれます。いつかジュファのような人に何かを頼むときは、言葉をよく選びましょう！"
+      ]
+    }
+  }
+}

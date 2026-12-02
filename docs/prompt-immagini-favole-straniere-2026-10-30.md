@@ -239,3 +239,19 @@ La vendemmia: i tre figli, dopo aver zappato tutta la vigna cercando il tesoro, 
 ```
 Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, golden late-summer light, no black outlines. A sunny hillside vineyard in the Italian countryside with rows of vines heavy with ripe purple grapes, freshly dug dark soil between the rows, a farmhouse with a terracotta roof in the background. Three young brothers in simple modest long-sleeved work shirts and trousers smile with amazement as they fill big wicker baskets with bunches of grapes; two spades lean against a wooden post. The youngest holds up a huge bunch of grapes. Warm, joyful atmosphere. Clean composition, a single clear scene. No wine bottles, no religious symbols, no crosses, no text, no words, no letters.
 ```
+
+## 29. `story-giufa-porta` — «Giufà e la porta» (Sicilia) — 2026-12-02
+
+Giufà scende per la strada del paese con la porta di casa sulle spalle, e i vicini ridono dalle finestre.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated fables book, bright Mediterranean afternoon light, no black outlines. A narrow sunny street of an old Sicilian village with ochre and pastel stone houses, flower pots on balconies and drying laundry. A cheerful naive young man with curly dark hair, in a simple modest long-sleeved white shirt, brown waistcoat and long trousers, walks proudly down the street carrying an old green wooden front door on his back, holding it with both hands, smiling innocently. Neighbours of different ages, modestly dressed, lean out of windows and doorways laughing at him; a cat watches from a step. Humorous, warm atmosphere. Clean composition, a single clear scene. No religious symbols, no crosses, no churches, no food, no text, no words, no letters.
+```
+
+## 30. `story-rana-bue` — «La rana e il bue» (Esopo, Fedro) — 2026-12-02
+
+La mamma rana gonfia come una palla e, dietro, il bue che pascola. Primo tentativo scartato: il modello aveva disegnato una mucca (con la mammella); nel secondo è stato chiesto un bue maschio di razza Chianina (0,14 $ in più).
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, soft morning light, no black outlines. The grassy bank of a small pond with water lilies and reeds in a green Italian meadow. In the foreground, a funny vain green frog sits on a lily pad, puffed up as round as a ball, cheeks full, eyes bulging, trying to look big; next to her four tiny frogs look up at her worried. In the background, a huge massive white Italian Chianina ox, a big muscular male bovine with a broad neck, a large dewlap and short curved horns, seen from the front-side, grazing calmly, completely unaware; no udder, it is clearly a male ox, not a cow. Humorous, gentle atmosphere. Clean composition, a single clear scene. No people, no religious symbols, no text, no words, no letters.
+```

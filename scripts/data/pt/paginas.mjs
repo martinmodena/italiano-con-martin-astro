@@ -261,4 +261,6 @@ export const PAGES = [
   { it: 'favole/il-vento-e-il-sole.html', pt: 'pt/fabulas/o-vento-e-o-sol-esopo-em-italiano.html' },
   { it: 'favole/la-volpe-e-la-cicogna.html', pt: 'pt/fabulas/a-raposa-e-a-cegonha-esopo-em-italiano.html' },
   { it: 'favole/il-contadino-e-i-suoi-figli.html', pt: 'pt/fabulas/o-lavrador-e-seus-filhos-esopo-em-italiano.html' },
+  { it: 'favole/giufa-e-la-porta.html', pt: 'pt/fabulas/giufa-e-a-porta-conto-siciliano-em-italiano.html' },
+  { it: 'favole/la-rana-e-il-bue.html', pt: 'pt/fabulas/a-ra-e-o-boi-esopo-em-italiano.html' },
 ];
