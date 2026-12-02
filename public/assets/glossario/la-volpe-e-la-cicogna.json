@@ -1,0 +1,546 @@
+{
+  "id": "la-volpe-e-la-cicogna",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "la volpe",
+      "forme": ["volpe"],
+      "formeEsempi": ["volpi"],
+      "esempi": ["La volpe vive nel bosco.", "La volpe ha la coda rossa.", "Nella favola la volpe è furba."],
+      "traduzioni": { "en": "fox", "es": "zorra", "pt": "raposa", "fr": "renard", "cs": "liška", "pl": "lis", "tr": "tilki", "de": "Fuchs", "ja": "キツネ" }
+    },
+    {
+      "parola": "la cicogna",
+      "forme": ["cicogna"],
+      "formeEsempi": ["cicogne"],
+      "esempi": ["La cicogna ha le gambe lunghe.", "In primavera tornano le cicogne.", "La cicogna fa il nido sul tetto."],
+      "traduzioni": { "en": "stork", "es": "cigüeña", "pt": "cegonha", "fr": "cigogne", "cs": "čáp", "pl": "bocian", "tr": "leylek", "de": "Storch", "ja": "コウノトリ" }
+    },
+    {
+      "parola": "incontrare",
+      "forme": ["incontra"],
+      "formeEsempi": ["incontro", "incontrato"],
+      "esempi": ["Incontro Marco al bar.", "La nonna incontra le amiche al mercato.", "Ieri ho incontrato il professore."],
+      "traduzioni": { "en": "to meet", "es": "encontrarse con", "pt": "encontrar", "fr": "rencontrer", "cs": "potkat", "pl": "spotkać", "tr": "karşılaşmak, rastlamak", "de": "treffen", "ja": "出会う、会う" }
+    },
+    {
+      "parola": "la cena",
+      "forme": ["cena"],
+      "formeEsempi": ["cene"],
+      "esempi": ["Stasera vieni a cena da me?", "A cena mangiamo la pasta.", "La cena è pronta!"],
+      "traduzioni": { "en": "dinner («a cena da me» = to dinner at my place)", "es": "cena («a cena da me» = a cenar a mi casa)", "pt": "jantar («a cena da me» = jantar na minha casa)", "fr": "dîner («a cena da me» = dîner chez moi)", "cs": "večeře («a cena da me» = na večeři ke mně)", "pl": "kolacja («a cena da me» = na kolację do mnie)", "tr": "akşam yemeği («a cena da me» = bana akşam yemeğine)", "de": "Abendessen («a cena da me» = zu mir zum Abendessen)", "ja": "夕食（«a cena da me» = うちに夕食に）" }
+    },
+    {
+      "parola": "la minestra",
+      "forme": ["minestra"],
+      "esempi": ["La nonna fa una buona minestra.", "D’inverno mangio la minestra calda.", "La minestra è troppo salata."],
+      "traduzioni": { "en": "soup", "es": "sopa", "pt": "sopa", "fr": "soupe", "cs": "polévka", "pl": "zupa", "tr": "çorba", "de": "Suppe", "ja": "スープ" }
+    },
+    {
+      "parola": "volentieri",
+      "forme": ["volentieri"],
+      "esempi": ["Vengo volentieri alla tua festa.", "– Un caffè? – Volentieri!", "Lavoro volentieri con te."],
+      "traduzioni": { "en": "gladly, with pleasure", "es": "con gusto, encantado", "pt": "com prazer", "fr": "volontiers", "cs": "rád, s radostí", "pl": "chętnie", "tr": "memnuniyetle, seve seve", "de": "gern", "ja": "喜んで" }
+    },
+    {
+      "parola": "il piatto",
+      "forme": ["piatto"],
+      "formeEsempi": ["piatti"],
+      "esempi": ["Metto la pasta nel piatto.", "Lavo i piatti dopo cena.", "Questo piatto è molto buono."],
+      "traduzioni": { "en": "plate", "es": "plato", "pt": "prato", "fr": "assiette", "cs": "talíř", "pl": "talerz", "tr": "tabak", "de": "Teller", "ja": "お皿" }
+    },
+    {
+      "parola": "piano",
+      "forme": ["piano"],
+      "esempi": ["La pizza è in un piatto piano.", "Dammi un piatto piano, non fondo.", "Il tavolo è piano e liscio."],
+      "traduzioni": { "en": "flat («piatto piano» = flat plate)", "es": "llano («piatto piano» = plato llano)", "pt": "raso («piatto piano» = prato raso)", "fr": "plat («piatto piano» = assiette plate)", "cs": "mělký, rovný («piatto piano» = mělký talíř)", "pl": "płaski («piatto piano» = płaski talerz)", "tr": "düz («piatto piano» = düz tabak)", "de": "flach («piatto piano» = flacher Teller)", "ja": "平らな（«piatto piano» = 平らなお皿）" }
+    },
+    {
+      "parola": "il becco",
+      "forme": ["becco"],
+      "esempi": ["L’uccellino apre il becco.", "Il pappagallo ha un becco forte.", "La gallina prende il grano con il becco."],
+      "traduzioni": { "en": "beak", "es": "pico", "pt": "bico", "fr": "bec", "cs": "zobák", "pl": "dziób", "tr": "gaga", "de": "Schnabel", "ja": "くちばし" }
+    },
+    {
+      "parola": "sottile",
+      "forme": ["sottile"],
+      "formeEsempi": ["sottili"],
+      "esempi": ["Il foglio è sottile.", "Taglia il pane a fette sottili.", "Ha le dita lunghe e sottili."],
+      "traduzioni": { "en": "thin", "es": "fino, delgado", "pt": "fino", "fr": "fin", "cs": "tenký", "pl": "cienki", "tr": "ince", "de": "dünn", "ja": "細い" }
+    },
+    {
+      "parola": "provare",
+      "forme": ["prova", "provava"],
+      "formeEsempi": ["provo", "provato"],
+      "esempi": ["Prova questa torta!", "Provo ad aprire la porta, ma è chiusa.", "Ho provato a chiamarti."],
+      "traduzioni": { "en": "to try", "es": "intentar, probar", "pt": "tentar, experimentar", "fr": "essayer", "cs": "zkoušet", "pl": "próbować", "tr": "denemek", "de": "versuchen, probieren", "ja": "やってみる、試す" }
+    },
+    {
+      "parola": "che peccato",
+      "forme": ["peccato"],
+      "esempi": ["– Non posso venire. – Che peccato!", "Peccato, il museo è chiuso.", "È un peccato non vederti."],
+      "traduzioni": { "en": "what a shame", "es": "qué pena, qué lástima", "pt": "que pena", "fr": "quel dommage", "cs": "to je škoda", "pl": "szkoda", "tr": "ne yazık", "de": "wie schade", "ja": "残念" }
+    },
+    {
+      "parola": "vuoto",
+      "forme": ["vuota"],
+      "formeEsempi": ["vuoto", "vuoti"],
+      "esempi": ["Il frigorifero è vuoto.", "La bottiglia è vuota.", "La sera i negozi sono vuoti."],
+      "traduzioni": { "en": "empty («con la pancia vuota» = on an empty stomach, hungry)", "es": "vacío («con la pancia vuota» = con el estómago vacío)", "pt": "vazio («con la pancia vuota» = de barriga vazia)", "fr": "vide («con la pancia vuota» = le ventre vide)", "cs": "prázdný («con la pancia vuota» = s prázdným břichem)", "pl": "pusty («con la pancia vuota» = z pustym brzuchem)", "tr": "boş («con la pancia vuota» = aç karnına)", "de": "leer («con la pancia vuota» = mit leerem Magen)", "ja": "空の（«con la pancia vuota» = おなかをすかせて）" }
+    },
+    {
+      "parola": "la pancia",
+      "forme": ["pancia"],
+      "esempi": ["Ho mal di pancia.", "Il bambino dorme a pancia in giù.", "Dopo la cena ho la pancia piena."],
+      "traduzioni": { "en": "belly, tummy", "es": "barriga, tripa", "pt": "barriga", "fr": "ventre", "cs": "břicho", "pl": "brzuch", "tr": "karın", "de": "Bauch", "ja": "おなか" }
+    },
+    {
+      "parola": "la fame",
+      "forme": ["fame"],
+      "esempi": ["Ho fame: mangiamo?", "Dopo la palestra ho sempre fame.", "Non ho fame, grazie."],
+      "traduzioni": { "en": "hunger («avere fame» = to be hungry)", "es": "hambre («avere fame» = tener hambre)", "pt": "fome («avere fame» = estar com fome)", "fr": "faim («avere fame» = avoir faim)", "cs": "hlad («avere fame» = mít hlad)", "pl": "głód («avere fame» = być głodnym)", "tr": "açlık («avere fame» = acıkmak)", "de": "Hunger («avere fame» = Hunger haben)", "ja": "空腹（«avere fame» = おなかがすいた）" }
+    },
+    {
+      "parola": "la zuppa",
+      "forme": ["zuppa"],
+      "esempi": ["La zuppa di verdure è pronta.", "D’inverno mangio spesso la zuppa.", "Questa zuppa è buonissima."],
+      "traduzioni": { "en": "soup", "es": "sopa", "pt": "sopa", "fr": "soupe", "cs": "polévka", "pl": "zupa", "tr": "çorba", "de": "Suppe, Eintopf", "ja": "スープ" }
+    },
+    {
+      "parola": "la verdura",
+      "forme": ["verdure"],
+      "formeEsempi": ["verdura"],
+      "esempi": ["Mangio tanta verdura.", "Al mercato compro frutta e verdura.", "Le verdure fanno bene."],
+      "traduzioni": { "en": "vegetables", "es": "verdura", "pt": "verdura, legumes", "fr": "légumes", "cs": "zelenina", "pl": "warzywa", "tr": "sebze", "de": "Gemüse", "ja": "野菜" }
+    },
+    {
+      "parola": "profumato",
+      "forme": ["profumata"],
+      "formeEsempi": ["profumato", "profumati"],
+      "esempi": ["Il pane è caldo e profumato.", "Che rosa profumata!", "I limoni sono molto profumati."],
+      "traduzioni": { "en": "fragrant, smelling good", "es": "perfumado, aromático", "pt": "cheiroso, perfumado", "fr": "parfumé", "cs": "voňavý", "pl": "pachnący", "tr": "mis kokulu", "de": "duftend", "ja": "いいにおいの" }
+    },
+    {
+      "parola": "il vaso",
+      "forme": ["vaso", "vasi"],
+      "esempi": ["Metto i fiori nel vaso.", "Sul balcone ci sono tre vasi.", "Il vaso di marmellata è vuoto."],
+      "traduzioni": { "en": "jar, vase", "es": "jarrón, tarro", "pt": "vaso, jarra", "fr": "vase, pot", "cs": "váza, džbán", "pl": "dzban, wazon", "tr": "küp, vazo", "de": "Krug, Vase", "ja": "つぼ、花びん" }
+    },
+    {
+      "parola": "il collo",
+      "forme": ["collo"],
+      "esempi": ["La giraffa ha il collo lungo.", "Metto la sciarpa al collo.", "La bottiglia ha il collo stretto."],
+      "traduzioni": { "en": "neck", "es": "cuello", "pt": "gargalo, pescoço", "fr": "col, cou", "cs": "hrdlo, krk", "pl": "szyjka, szyja", "tr": "boyun", "de": "Hals", "ja": "首、口の細い部分" }
+    },
+    {
+      "parola": "stretto",
+      "forme": ["stretto"],
+      "formeEsempi": ["stretta", "stretti"],
+      "esempi": ["La strada è stretta.", "Questi pantaloni sono stretti.", "Il passaggio è molto stretto."],
+      "traduzioni": { "en": "narrow", "es": "estrecho", "pt": "estreito", "fr": "étroit", "cs": "úzký", "pl": "wąski", "tr": "dar", "de": "eng, schmal", "ja": "細い、狭い" }
+    },
+    {
+      "parola": "felice",
+      "forme": ["felice"],
+      "formeEsempi": ["felici"],
+      "esempi": ["Sono felice di vederti.", "I bambini sono felici in vacanza.", "La nonna è felice quando arriviamo."],
+      "traduzioni": { "en": "happy", "es": "feliz", "pt": "feliz", "fr": "heureux", "cs": "šťastný", "pl": "szczęśliwy", "tr": "mutlu", "de": "glücklich", "ja": "うれしい、幸せな" }
+    },
+    {
+      "parola": "il muso",
+      "forme": ["muso"],
+      "esempi": ["Il cane appoggia il muso sulle mie gambe.", "Il gatto ha il muso bianco.", "La volpe ha il muso lungo."],
+      "traduzioni": { "en": "snout, muzzle", "es": "hocico", "pt": "focinho", "fr": "museau", "cs": "čumák", "pl": "pysk", "tr": "burun (hayvanda)", "de": "Schnauze", "ja": "鼻先、口先" }
+    },
+    {
+      "parola": "il profumo",
+      "forme": ["profumo"],
+      "esempi": ["Che buon profumo di caffè!", "Sento il profumo del pane.", "Questo profumo è di mia madre."],
+      "traduzioni": { "en": "smell, scent", "es": "olor, aroma", "pt": "cheiro, aroma", "fr": "parfum, odeur", "cs": "vůně", "pl": "zapach", "tr": "koku", "de": "Duft", "ja": "いいにおい、香り" }
+    },
+    {
+      "parola": "tornare",
+      "forme": ["torna", "tornata"],
+      "formeEsempi": ["torno", "tornato"],
+      "esempi": ["Torno a casa alle sei.", "Quando torna Luca?", "Ieri sono tornato tardi."],
+      "traduzioni": { "en": "to go back, to return", "es": "volver", "pt": "voltar", "fr": "rentrer, revenir", "cs": "vrátit se", "pl": "wrócić", "tr": "dönmek", "de": "zurückkehren", "ja": "帰る、戻る" }
+    },
+    {
+      "parola": "lo scherzo",
+      "forme": ["scherzo"],
+      "formeEsempi": ["scherzi"],
+      "esempi": ["Era solo uno scherzo!", "Mio fratello mi fa sempre scherzi.", "Non mi piace questo scherzo."],
+      "traduzioni": { "en": "joke, prank, trick", "es": "broma", "pt": "brincadeira, peça", "fr": "farce, blague", "cs": "žert, vtip", "pl": "żart, psikus", "tr": "şaka", "de": "Streich, Scherz", "ja": "いたずら、冗談" }
+    },
+    {
+      "parola": "la morale",
+      "forme": ["morale"],
+      "esempi": ["Qual è la morale della storia?", "La morale è semplice.", "Ogni favola ha una morale."],
+      "traduzioni": { "en": "moral (of a story)", "es": "moraleja", "pt": "moral", "fr": "morale", "cs": "ponaučení", "pl": "morał", "tr": "ana fikir, kıssadan hisse", "de": "Moral, Lehre", "ja": "教訓" }
+    },
+    {
+      "parola": "chi la fa, l’aspetti",
+      "forme": ["aspetti"],
+      "esempi": ["– Mi ha fatto uno scherzo e io l’ho fatto a lui. – Chi la fa, l’aspetti!", "Chi la fa, l’aspetti, dice sempre la nonna.", "Mi ha fatto aspettare, ora aspetta lui: chi la fa, l’aspetti!"],
+      "traduzioni": { "en": "what goes around comes around", "es": "donde las dan, las toman", "pt": "aqui se faz, aqui se paga", "fr": "à trompeur, trompeur et demi", "cs": "jak se do lesa volá, tak se z lesa ozývá", "pl": "kto pod kim dołki kopie, ten sam w nie wpada", "tr": "ne ekersen onu biçersin", "de": "wie du mir, so ich dir", "ja": "自分のしたことは自分に返ってくる" }
+    },
+    {
+      "parola": "divertirsi",
+      "forme": ["divertirsi"],
+      "formeEsempi": ["diverto", "diverte", "divertiti"],
+      "esempi": ["Alla festa mi diverto molto.", "Il bambino si diverte al parco.", "Ci siamo divertiti tanto!"],
+      "traduzioni": { "en": "to have fun («alle spalle di» = at someone’s expense)", "es": "divertirse («alle spalle di» = a costa de)", "pt": "divertir-se («alle spalle di» = à custa de)", "fr": "s’amuser («alle spalle di» = aux dépens de)", "cs": "bavit se («alle spalle di» = na úkor někoho)", "pl": "bawić się («alle spalle di» = czyimś kosztem)", "tr": "eğlenmek («alle spalle di» = birinin sırtından)", "de": "sich amüsieren («alle spalle di» = auf Kosten von)", "ja": "楽しむ（«alle spalle di» = 人をからかって）" }
+    },
+    {
+      "parola": "servire",
+      "forme": ["servito"],
+      "formeEsempi": ["servo", "serve", "servita"],
+      "esempi": ["Il cameriere serve il vino.", "Servo la pasta nei piatti.", "La cena è servita!"],
+      "traduzioni": { "en": "to serve", "es": "servir", "pt": "servir", "fr": "servir", "cs": "podávat, servírovat", "pl": "podawać", "tr": "servis etmek, sunmak", "de": "servieren", "ja": "出す、よそう" }
+    },
+    {
+      "parola": "largo",
+      "forme": ["largo"],
+      "formeEsempi": ["larga", "larghi"],
+      "esempi": ["Il fiume è largo.", "Questa giacca è troppo larga.", "Prendi un piatto largo per la pizza."],
+      "traduzioni": { "en": "wide", "es": "ancho", "pt": "largo", "fr": "large", "cs": "široký", "pl": "szeroki", "tr": "geniş", "de": "breit", "ja": "幅の広い" }
+    },
+    {
+      "parola": "basso",
+      "forme": ["basso"],
+      "formeEsempi": ["bassa", "bassi"],
+      "esempi": ["Il tavolo è basso.", "Mio fratello è più basso di me.", "Parla a voce bassa."],
+      "traduzioni": { "en": "low, shallow", "es": "bajo", "pt": "baixo, raso", "fr": "bas", "cs": "nízký, mělký", "pl": "niski, płytki", "tr": "alçak, sığ", "de": "niedrig, flach", "ja": "低い、浅い" }
+    },
+    {
+      "parola": "riuscire",
+      "forme": ["riusciva"],
+      "formeEsempi": ["riesco", "riuscito"],
+      "esempi": ["Non riesco a dormire.", "Sei riuscito a trovare casa?", "Con gli occhiali riesco a leggere."],
+      "traduzioni": { "en": "to manage, to be able", "es": "conseguir, lograr", "pt": "conseguir", "fr": "réussir, arriver à", "cs": "podařit se, dokázat", "pl": "zdołać, dać radę", "tr": "başarmak, -ebilmek", "de": "schaffen, können", "ja": "〜できる、うまくいく" }
+    },
+    {
+      "parola": "la goccia",
+      "forme": ["goccia"],
+      "formeEsempi": ["gocce"],
+      "esempi": ["Cade una goccia di pioggia.", "Metti due gocce di limone.", "Non c’è una goccia d’acqua."],
+      "traduzioni": { "en": "drop", "es": "gota", "pt": "gota", "fr": "goutte", "cs": "kapka", "pl": "kropla", "tr": "damla", "de": "Tropfen", "ja": "しずく、一滴" }
+    },
+    {
+      "parola": "leccare",
+      "forme": ["leccava", "leccarlo"],
+      "formeEsempi": ["lecca", "lecco"],
+      "esempi": ["Il gatto lecca il latte.", "Il bambino lecca il gelato.", "Il cane mi lecca la mano."],
+      "traduzioni": { "en": "to lick", "es": "lamer", "pt": "lamber", "fr": "lécher", "cs": "lízat", "pl": "lizać", "tr": "yalamak", "de": "lecken, ablecken", "ja": "なめる" }
+    },
+    {
+      "parola": "il gusto",
+      "forme": ["gusto"],
+      "esempi": ["Mangia con gusto.", "Questo gelato ha un gusto strano.", "Che gusto preferisci, fragola o cioccolato?"],
+      "traduzioni": { "en": "relish, taste («con gusto» = with relish)", "es": "gusto («con gusto» = con ganas)", "pt": "gosto («con gusto» = com vontade)", "fr": "goût («con gusto» = avec appétit)", "cs": "chuť («con gusto» = s chutí)", "pl": "smak («con gusto» = ze smakiem)", "tr": "tat, zevk («con gusto» = iştahla)", "de": "Geschmack («con gusto» = genüsslich)", "ja": "味（«con gusto» = おいしそうに）" }
+    },
+    {
+      "parola": "dispiacere",
+      "forme": ["dispiace"],
+      "esempi": ["Mi dispiace, sono in ritardo.", "Ti dispiace chiudere la finestra?", "Mi dispiace tanto per tuo padre."],
+      "traduzioni": { "en": "to be sorry («mi dispiace» = I’m sorry)", "es": "sentir («mi dispiace» = lo siento)", "pt": "sentir muito («mi dispiace» = sinto muito)", "fr": "regretter («mi dispiace» = je suis désolé)", "cs": "mrzet («mi dispiace» = je mi líto)", "pl": "żałować («mi dispiace» = przykro mi)", "tr": "üzülmek («mi dispiace» = üzgünüm)", "de": "leidtun («mi dispiace» = es tut mir leid)", "ja": "残念に思う（«mi dispiace» = ごめんなさい）" }
+    },
+    {
+      "parola": "ringraziare",
+      "forme": ["ringraziata"],
+      "formeEsempi": ["ringrazio", "ringrazia"],
+      "esempi": ["Ti ringrazio per il regalo.", "La ragazza ringrazia il medico.", "L’ho ringraziata con un fiore."],
+      "traduzioni": { "en": "to thank", "es": "dar las gracias, agradecer", "pt": "agradecer", "fr": "remercier", "cs": "poděkovat", "pl": "podziękować", "tr": "teşekkür etmek", "de": "danken, sich bedanken", "ja": "お礼を言う" }
+    },
+    {
+      "parola": "a sua volta",
+      "forme": ["volta"],
+      "contesto": "invitata",
+      "esempi": ["Lei mi ha aiutato e io, a mia volta, aiuto lei.", "Il figlio, a sua volta, è diventato medico.", "Mi ha invitato e io l’ho invitato a mia volta."],
+      "traduzioni": { "en": "in turn, back", "es": "a su vez", "pt": "por sua vez", "fr": "à son tour", "cs": "zase, na oplátku", "pl": "z kolei, w rewanżu", "tr": "o da, karşılığında", "de": "seinerseits", "ja": "今度は〜も、お返しに" }
+    },
+    {
+      "parola": "ti va?",
+      "forme": ["va"],
+      "contesto": "Ti va",
+      "esempi": ["Andiamo al cinema, ti va?", "Ti va un gelato?", "Oggi non mi va di uscire."],
+      "traduzioni": { "en": "do you fancy it? how about it?", "es": "¿te apetece? ¿te parece?", "pt": "topa? você quer?", "fr": "ça te dit ?", "cs": "máš chuť?", "pl": "masz ochotę?", "tr": "ister misin?", "de": "hast du Lust?", "ja": "どう？したい？" }
+    },
+    {
+      "parola": "puntuale",
+      "forme": ["puntuale"],
+      "esempi": ["Il treno è puntuale.", "Sono sempre puntuale al lavoro.", "Arriva puntuale alle otto."],
+      "traduzioni": { "en": "on time, punctual", "es": "puntual", "pt": "pontual", "fr": "ponctuel, à l’heure", "cs": "dochvilný, včas", "pl": "punktualny", "tr": "dakik, tam vaktinde", "de": "pünktlich", "ja": "時間どおりの" }
+    },
+    {
+      "parola": "affamato",
+      "forme": ["affamata"],
+      "formeEsempi": ["affamato", "affamati"],
+      "esempi": ["Dopo la partita sono affamato.", "I gatti sono affamati.", "Torna a casa affamata."],
+      "traduzioni": { "en": "starving, very hungry", "es": "hambriento", "pt": "faminto", "fr": "affamé", "cs": "hladový", "pl": "głodny", "tr": "aç", "de": "hungrig", "ja": "おなかをすかせた" }
+    },
+    {
+      "parola": "meraviglioso",
+      "forme": ["meraviglioso"],
+      "formeEsempi": ["meravigliosa"],
+      "esempi": ["Che giornata meravigliosa!", "Questo panorama è meraviglioso.", "Hai una voce meravigliosa."],
+      "traduzioni": { "en": "wonderful", "es": "maravilloso", "pt": "maravilhoso", "fr": "merveilleux", "cs": "nádherný", "pl": "cudowny", "tr": "harika", "de": "wunderbar", "ja": "すばらしい" }
+    },
+    {
+      "parola": "uguale",
+      "forme": ["uguale"],
+      "formeEsempi": ["uguali"],
+      "esempi": ["Ho una borsa uguale alla tua.", "I due fratelli sono uguali.", "Per me è uguale: decidi tu."],
+      "traduzioni": { "en": "identical, the same", "es": "igual", "pt": "igual", "fr": "pareil, identique", "cs": "stejný", "pl": "taki sam", "tr": "aynı", "de": "gleich", "ja": "同じ" }
+    },
+    {
+      "parola": "infilare",
+      "forme": ["infilava"],
+      "formeEsempi": ["infilo", "infila"],
+      "esempi": ["Infilo la chiave nella porta.", "Il bambino infila le mani in tasca.", "Infila il filo nell’ago."],
+      "traduzioni": { "en": "to put in, to slip in", "es": "meter", "pt": "enfiar", "fr": "glisser, enfoncer", "cs": "strčit", "pl": "wsunąć, włożyć", "tr": "sokmak", "de": "hineinstecken", "ja": "差しこむ" }
+    },
+    {
+      "parola": "girare intorno",
+      "forme": ["girava"],
+      "formeEsempi": ["gira", "giro"],
+      "esempi": ["Il cane gira intorno al tavolo.", "La Terra gira intorno al Sole.", "Giro intorno alla casa per trovare la porta."],
+      "traduzioni": { "en": "to walk around, to circle", "es": "dar vueltas alrededor", "pt": "dar voltas em torno", "fr": "tourner autour", "cs": "obcházet, kroužit kolem", "pl": "krążyć wokół", "tr": "etrafında dolaşmak", "de": "herumlaufen um", "ja": "ぐるぐる回る" }
+    },
+    {
+      "parola": "annusare",
+      "forme": ["annusava"],
+      "formeEsempi": ["annusa", "annuso"],
+      "esempi": ["Il cane annusa tutto.", "Annuso il fiore: che profumo!", "Il gatto annusa il piatto e se ne va."],
+      "traduzioni": { "en": "to sniff", "es": "olfatear, oler", "pt": "farejar, cheirar", "fr": "renifler", "cs": "očichávat", "pl": "obwąchiwać", "tr": "koklamak", "de": "schnuppern", "ja": "においをかぐ" }
+    },
+    {
+      "parola": "la coda",
+      "forme": ["coda"],
+      "esempi": ["Il cane muove la coda.", "Il gatto ha una coda lunga.", "Il pavone apre la coda."],
+      "traduzioni": { "en": "tail («con la coda bassa» = with its tail between its legs)", "es": "cola («con la coda bassa» = con el rabo entre las piernas)", "pt": "rabo («con la coda bassa» = com o rabo entre as pernas)", "fr": "queue («con la coda bassa» = la queue basse)", "cs": "ocas («con la coda bassa» = se staženým ocasem)", "pl": "ogon («con la coda bassa» = z podkulonym ogonem)", "tr": "kuyruk («con la coda bassa» = kuyruğunu kısarak)", "de": "Schwanz («con la coda bassa» = mit eingezogenem Schwanz)", "ja": "しっぽ（«con la coda bassa» = しょんぼりして）" }
+    },
+    {
+      "parola": "il lupo",
+      "forme": ["lupo"],
+      "formeEsempi": ["lupi"],
+      "esempi": ["Il lupo vive in montagna.", "Di notte si sente il lupo.", "Nelle favole il lupo è spesso cattivo."],
+      "traduzioni": { "en": "wolf", "es": "lobo", "pt": "lobo", "fr": "loup", "cs": "vlk", "pl": "wilk", "tr": "kurt", "de": "Wolf", "ja": "オオカミ" }
+    },
+    {
+      "parola": "lasciamo perdere",
+      "forme": ["perdere"],
+      "esempi": ["– Com’è andato l’esame? – Lasciamo perdere!", "Lascia perdere, non è importante.", "Lasciamo perdere e andiamo a casa."],
+      "traduzioni": { "en": "let’s forget it, never mind", "es": "déjalo, olvídalo", "pt": "deixa pra lá", "fr": "laisse tomber", "cs": "nech to být", "pl": "daj spokój, nieważne", "tr": "boş ver", "de": "vergiss es, lass gut sein", "ja": "もういいよ、その話はやめよう" }
+    },
+    {
+      "parola": "insegnare",
+      "forme": ["insegna"],
+      "formeEsempi": ["insegno", "insegnato"],
+      "esempi": ["Mia madre insegna italiano.", "Chi ti ha insegnato a nuotare?", "Ti insegno a fare la pizza."],
+      "traduzioni": { "en": "to teach", "es": "enseñar", "pt": "ensinar", "fr": "enseigner, apprendre", "cs": "učit", "pl": "uczyć", "tr": "öğretmek", "de": "lehren, beibringen", "ja": "教える" }
+    },
+    {
+      "parola": "aspettarsi",
+      "forme": ["aspettarsi"],
+      "formeEsempi": ["aspettavo", "aspettarti"],
+      "esempi": ["Non mi aspettavo un regalo!", "Non devi aspettarti troppo.", "Bisogna aspettarsi un po’ di pioggia."],
+      "traduzioni": { "en": "to expect", "es": "esperar(se)", "pt": "esperar", "fr": "s’attendre à", "cs": "očekávat", "pl": "spodziewać się", "tr": "beklemek, ummak", "de": "erwarten", "ja": "予想する、覚悟する" }
+    },
+    {
+      "parola": "il trattamento",
+      "forme": ["trattamento"],
+      "esempi": ["In questo albergo il trattamento è ottimo.", "Non merito questo trattamento!", "Ha ricevuto un trattamento speciale."],
+      "traduzioni": { "en": "treatment", "es": "trato", "pt": "tratamento", "fr": "traitement", "cs": "zacházení", "pl": "traktowanie", "tr": "muamele", "de": "Behandlung", "ja": "扱い" }
+    },
+    {
+      "parola": "il proverbio",
+      "forme": ["proverbio"],
+      "formeEsempi": ["proverbi"],
+      "esempi": ["Mia nonna conosce tanti proverbi.", "Questo proverbio è molto antico.", "Che cosa vuol dire questo proverbio?"],
+      "traduzioni": { "en": "proverb, saying", "es": "refrán, proverbio", "pt": "provérbio, ditado", "fr": "proverbe, dicton", "cs": "přísloví", "pl": "przysłowie", "tr": "atasözü", "de": "Sprichwort", "ja": "ことわざ" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "The fox meets the stork near the lake.\n– Hello, stork! How are you?\n– I’m fine, thanks. And you?\n– Very well. Listen, will you come to dinner at my place this evening? I’m making a delicious soup.\n– Thank you, I’d love to come!",
+        "In the evening the stork goes to the fox’s house. The fox gives the soup to the stork on a flat plate, a really flat one. The stork has a long, thin beak: she tries and tries, but she can’t eat anything.",
+        "The fox, on the other hand, drinks up the soup in a minute. Then she says:\n– Don’t you like it? What a shame! Then I’ll eat it.\nThe stork doesn’t say anything. She leaves the fox’s house with an empty tummy.",
+        "A few days later the stork says to the fox:\n– Will you come to dinner at my place tomorrow?\n– Yes, of course! I’ll come, I’ll come!\nThe fox is always hungry.",
+        "The stork makes a vegetable soup, hot and fragrant. But she puts it in two tall jars, with a long, narrow neck. The stork puts her beak in the jar and eats everything, happy.",
+        "The fox looks at her jar. Her snout is too big: it doesn’t go in. The fox smells the soup, but she can’t eat anything. So she goes home with an empty tummy.",
+        "– I’m doing what you do – says the stork. This is the moral of the fable: if you play a trick on others, then others play it on you. In Italian they say: “Chi la fa, l’aspetti” (what goes around comes around)."
+      ],
+      "a2": [
+        "Once the fox wanted to have a bit of fun at the stork’s expense. She said to her with a big smile:\n– Dear friend, will you come to dinner at my place tomorrow evening? I’ll make you a special soup.\nThe stork said yes straight away.",
+        "The next evening the fox served her the soup on a flat plate, wide and shallow. The stork, with her long, thin beak, could only take a few drops. The fox, instead, licked her plate with relish.\n– Don’t you like it? – she asked her. – I’m so sorry!",
+        "The stork understood the trick, but she didn’t say anything to her. At the end she thanked her kindly and invited her back:\n– Now it’s my turn. Will you come to lunch at my place on Saturday? How about it?\n– Of course, I’d be delighted! – the fox answered her, because she was always hungry.",
+        "On Saturday the fox arrived on time and starving. A wonderful smell of vegetable soup was coming from the kitchen. The stork brought her the soup in a tall jar, with a long, narrow neck, and took an identical jar for herself.",
+        "The stork slipped her beak into the jar and ate calmly. The fox walked around her jar, sniffed it, tried to lick it from the outside, but her snout wouldn’t go in.\n– Don’t you like it? – the stork asked her, very kindly. – I’m so sorry!",
+        "The fox went home with an empty stomach and her tail between her legs. The next day a wolf asked her:\n– So, how was lunch at the stork’s?\nThe fox only answered him:\n– Let’s not talk about it.",
+        "This fable by Aesop, also told by Phaedrus and La Fontaine, teaches that whoever plays a trick on others should expect the same treatment. In Italian there is a perfect proverb: “Chi la fa, l’aspetti” (what goes around comes around)."
+      ]
+    },
+    "es": {
+      "a1": [
+        "La zorra se encuentra con la cigüeña cerca del lago.\n– ¡Hola, cigüeña! ¿Cómo estás?\n– Estoy bien, gracias. ¿Y tú?\n– Muy bien. Oye, ¿vienes a cenar a mi casa esta noche? Hago una sopa buenísima.\n– ¡Gracias, voy con mucho gusto!",
+        "Por la noche la cigüeña va a casa de la zorra. La zorra le da la sopa a la cigüeña en un plato llano, llanísimo. La cigüeña tiene un pico largo y fino: lo intenta una y otra vez, pero no puede comer nada.",
+        "La zorra, en cambio, se toma la sopa en un minuto. Luego dice:\n– ¿No te gusta? ¡Qué pena! Entonces me la como yo.\nLa cigüeña no dice nada. Sale de casa de la zorra con la barriga vacía.",
+        "Unos días después, la cigüeña le dice a la zorra:\n– ¿Mañana vienes tú a cenar a mi casa?\n– ¡Sí, claro! ¡Voy, voy!\nLa zorra siempre tiene hambre.",
+        "La cigüeña hace una sopa de verduras, caliente y aromática. Pero la pone en dos jarrones altos, con el cuello largo y estrecho. La cigüeña mete el pico en el jarrón y se lo come todo, feliz.",
+        "La zorra mira su jarrón. Su hocico es demasiado grande: no entra. La zorra huele la sopa, pero no puede comer nada. Así que vuelve a casa con la barriga vacía.",
+        "– Hago lo mismo que haces tú – dice la cigüeña. Es la moraleja de la fábula: si le gastas una broma a los demás, luego los demás te la gastan a ti. En italiano se dice: «Chi la fa, l’aspetti» (donde las dan, las toman)."
+      ],
+      "a2": [
+        "Una vez la zorra quería divertirse un poco a costa de la cigüeña. Le dijo con una gran sonrisa:\n– Querida amiga, ¿vienes a cenar a mi casa mañana por la noche? Te preparo una sopa especial.\nLa cigüeña le dijo enseguida que sí.",
+        "La noche siguiente la zorra le sirvió la sopa en un plato llano, ancho y bajo. La cigüeña, con su pico largo y fino, solo conseguía tomar alguna gota. La zorra, en cambio, lamía su plato con gusto.\n– ¿No te gusta? – le preguntó. – ¡Lo siento mucho!",
+        "La cigüeña entendió la broma, pero no le dijo nada. Al final le dio las gracias con amabilidad y la invitó a su vez:\n– Ahora me toca a mí. ¿El sábado vienes a comer a mi casa? ¿Te apetece?\n– ¡Claro, me encantaría! – le respondió la zorra, que siempre tenía hambre.",
+        "El sábado la zorra llegó puntual y hambrienta. De la cocina salía un olor maravilloso a sopa de verduras. La cigüeña le trajo la sopa en un jarrón alto, con el cuello largo y estrecho, y cogió un jarrón igual para ella.",
+        "La cigüeña metía el pico en el jarrón y comía tranquila. La zorra daba vueltas alrededor de su jarrón, lo olfateaba, intentaba lamerlo por fuera, pero el hocico no entraba.\n– ¿No te gusta? – le preguntó la cigüeña, amabilísima. – ¡Lo siento mucho!",
+        "La zorra volvió a casa con la barriga vacía y el rabo entre las piernas. Al día siguiente un lobo le preguntó:\n– Entonces, ¿qué tal la comida en casa de la cigüeña?\nLa zorra solo le respondió:\n– Déjalo, mejor no hablemos.",
+        "Esta fábula de Esopo, contada también por Fedro y por La Fontaine, enseña que quien le gasta una broma a los demás debe esperar el mismo trato. En italiano hay un refrán perfecto: «Chi la fa, l’aspetti» (donde las dan, las toman)."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "A raposa encontra a cegonha perto do lago.\n– Oi, cegonha! Tudo bem?\n– Tudo bem, obrigada. E você?\n– Muito bem. Escuta, você vem jantar na minha casa hoje à noite? Vou fazer uma sopa deliciosa.\n– Obrigada, vou com prazer!",
+        "À noite a cegonha vai à casa da raposa. A raposa dá a sopa à cegonha num prato raso, rasinho. A cegonha tem um bico comprido e fino: tenta, tenta, mas não consegue comer nada.",
+        "A raposa, ao contrário, toma a sopa num minuto. Depois diz:\n– Não gostou? Que pena! Então eu como.\nA cegonha não diz nada. Sai da casa da raposa de barriga vazia.",
+        "Alguns dias depois a cegonha diz à raposa:\n– Amanhã você vem jantar na minha casa?\n– Sim, claro! Vou, vou!\nA raposa está sempre com fome.",
+        "A cegonha faz uma sopa de legumes, quente e cheirosa. Mas coloca a sopa em dois vasos altos, com o gargalo comprido e estreito. A cegonha põe o bico no vaso e come tudo, feliz.",
+        "A raposa olha para o seu vaso. O focinho dela é grande demais: não entra. A raposa sente o cheiro, mas não consegue comer nada. Então volta para casa de barriga vazia.",
+        "– Faço como você faz – diz a cegonha. É a moral da fábula: se você prega uma peça nos outros, depois os outros pregam em você. Em italiano se diz: «Chi la fa, l’aspetti» (aqui se faz, aqui se paga)."
+      ],
+      "a2": [
+        "Uma vez a raposa quis se divertir um pouco à custa da cegonha. Disse a ela com um grande sorriso:\n– Querida amiga, você vem jantar na minha casa amanhã à noite? Vou preparar uma sopa especial para você.\nA cegonha respondeu logo que sim.",
+        "Na noite seguinte a raposa serviu a sopa num prato raso, largo e baixo. A cegonha, com o seu bico comprido e fino, só conseguia pegar algumas gotas. A raposa, ao contrário, lambia o prato com vontade.\n– Não gostou? – perguntou a ela. – Sinto muito!",
+        "A cegonha entendeu a brincadeira, mas não disse nada. No fim agradeceu com gentileza e retribuiu o convite:\n– Agora é a minha vez. No sábado você vem almoçar na minha casa? Topa?\n– Claro, com muito prazer! – respondeu a raposa, que estava sempre com fome.",
+        "No sábado a raposa chegou pontual e faminta. Da cozinha vinha um cheiro maravilhoso de sopa de legumes. A cegonha trouxe a sopa num vaso alto, com o gargalo comprido e estreito, e pegou um vaso igual para si.",
+        "A cegonha enfiava o bico no vaso e comia tranquila. A raposa dava voltas em torno do seu vaso, farejava, tentava lambê-lo por fora, mas o focinho não entrava.\n– Não gostou? – perguntou a cegonha, gentilíssima. – Sinto muito!",
+        "A raposa voltou para casa de barriga vazia e com o rabo entre as pernas. No dia seguinte um lobo perguntou a ela:\n– E aí, como foi o almoço na casa da cegonha?\nA raposa só respondeu:\n– Deixa pra lá.",
+        "Esta fábula de Esopo, contada também por Fedro e por La Fontaine, ensina que quem prega uma peça nos outros deve esperar o mesmo tratamento. Em italiano existe um provérbio perfeito: «Chi la fa, l’aspetti» (aqui se faz, aqui se paga)."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Le renard rencontre la cigogne près du lac.\n– Bonjour, cigogne ! Comment vas-tu ?\n– Je vais bien, merci. Et toi ?\n– Très bien. Dis, tu viens dîner chez moi ce soir ? Je fais une soupe délicieuse.\n– Merci, je viens volontiers !",
+        "Le soir, la cigogne va chez le renard. Le renard donne la soupe à la cigogne dans une assiette plate, toute plate. La cigogne a un bec long et fin : elle essaie, elle essaie, mais elle ne peut rien manger.",
+        "Le renard, lui, boit la soupe en une minute. Puis il dit :\n– Tu n’aimes pas ? Quel dommage ! Alors je la mange, moi.\nLa cigogne ne dit rien. Elle sort de chez le renard le ventre vide.",
+        "Quelques jours plus tard, la cigogne dit au renard :\n– Demain, tu viens dîner chez moi ?\n– Oui, bien sûr ! Je viens, je viens !\nLe renard a toujours faim.",
+        "La cigogne fait une soupe de légumes, chaude et parfumée. Mais elle la met dans deux vases hauts, avec un col long et étroit. La cigogne met son bec dans le vase et mange tout, heureuse.",
+        "Le renard regarde son vase. Son museau est trop gros : il n’entre pas. Le renard sent l’odeur, mais il ne peut rien manger. Alors il rentre chez lui le ventre vide.",
+        "– Je fais comme toi – dit la cigogne. C’est la morale de la fable : si tu joues un tour aux autres, après les autres te le jouent à toi. En italien, on dit : « Chi la fa, l’aspetti » (à trompeur, trompeur et demi)."
+      ],
+      "a2": [
+        "Un jour, le renard voulait s’amuser un peu aux dépens de la cigogne. Il lui a dit avec un grand sourire :\n– Chère amie, tu viens dîner chez moi demain soir ? Je te prépare une soupe spéciale.\nLa cigogne lui a répondu oui tout de suite.",
+        "Le lendemain soir, le renard lui a servi la soupe dans une assiette plate, large et basse. La cigogne, avec son long bec fin, n’arrivait à prendre que quelques gouttes. Le renard, au contraire, léchait son assiette avec appétit.\n– Tu n’aimes pas ? – lui a-t-il demandé. – Je suis vraiment désolé !",
+        "La cigogne a compris le tour, mais elle ne lui a rien dit. À la fin, elle l’a remercié gentiment et l’a invité à son tour :\n– Maintenant, c’est mon tour. Samedi, tu viens déjeuner chez moi ? Ça te dit ?\n– Bien sûr, avec plaisir ! – lui a répondu le renard, qui avait toujours faim.",
+        "Samedi, le renard est arrivé à l’heure et affamé. De la cuisine venait une odeur merveilleuse de soupe de légumes. La cigogne lui a apporté la soupe dans un vase haut, avec un col long et étroit, et elle a pris un vase pareil pour elle.",
+        "La cigogne glissait son bec dans le vase et mangeait tranquillement. Le renard tournait autour de son vase, le reniflait, essayait de le lécher de l’extérieur, mais son museau n’entrait pas.\n– Tu n’aimes pas ? – lui a demandé la cigogne, très aimable. – Je suis vraiment désolée !",
+        "Le renard est rentré chez lui le ventre vide et la queue basse. Le lendemain, un loup lui a demandé :\n– Alors, comment c’était, le déjeuner chez la cigogne ?\nLe renard lui a seulement répondu :\n– Laisse tomber.",
+        "Cette fable d’Ésope, racontée aussi par Phèdre et par La Fontaine, enseigne que celui qui joue un tour aux autres doit s’attendre au même traitement. En italien, il y a un proverbe parfait : « Chi la fa, l’aspetti » (à trompeur, trompeur et demi)."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "Liška potká čápa u jezera.\n– Ahoj, čápe! Jak se máš?\n– Mám se dobře, děkuju. A ty?\n– Výborně. Poslyš, přijdeš dnes večer ke mně na večeři? Dělám výbornou polévku.\n– Děkuju, rád přijdu!",
+        "Večer jde čáp k lišce. Liška dá čápovi polévku na mělký talíř, úplně placatý. Čáp má dlouhý a tenký zobák: zkouší to a zkouší, ale nemůže nic sníst.",
+        "Liška naopak vypije polévku za minutu. Pak řekne:\n– Nechutná ti? To je škoda! Tak ji sním já.\nČáp nic neříká. Odchází od lišky s prázdným břichem.",
+        "O pár dní později řekne čáp lišce:\n– Přijdeš zítra ty na večeři ke mně?\n– Ano, jistě! Přijdu, přijdu!\nLiška má pořád hlad.",
+        "Čáp uvaří zeleninovou polévku, teplou a voňavou. Ale nalije ji do dvou vysokých váz s dlouhým a úzkým hrdlem. Čáp strčí zobák do vázy a všechno sní, spokojený.",
+        "Liška se dívá na svou vázu. Její čumák je moc velký: nevejde se dovnitř. Liška cítí vůni, ale nemůže nic sníst. A tak jde domů s prázdným břichem.",
+        "– Dělám to co ty – říká čáp. To je ponaučení bajky: když vyvedeš žert druhým, pak ho druzí vyvedou tobě. Italsky se říká: „Chi la fa, l’aspetti“ (jak se do lesa volá, tak se z lesa ozývá)."
+      ],
+      "a2": [
+        "Jednou se liška chtěla trochu pobavit na úkor čápa. S velkým úsměvem mu řekla:\n– Milý příteli, přijdeš zítra večer ke mně na večeři? Připravím ti zvláštní polévku.\nČáp jí hned odpověděl, že ano.",
+        "Druhý den večer mu liška naservírovala polévku na mělkém talíři, širokém a nízkém. Čáp s dlouhým tenkým zobákem dokázal nabrat jen pár kapek. Liška naopak s chutí olizovala svůj talíř.\n– Nechutná ti? – zeptala se ho. – To je mi moc líto!",
+        "Čáp ten žert pochopil, ale nic jí neřekl. Nakonec jí laskavě poděkoval a pozval ji zase on:\n– Teď jsem na řadě já. Přijdeš v sobotu ke mně na oběd? Máš chuť?\n– Jistě, moc ráda! – odpověděla mu liška, která měla pořád hlad.",
+        "V sobotu liška přišla včas a hladová. Z kuchyně se linula nádherná vůně zeleninové polévky. Čáp jí přinesl polévku ve vysoké váze s dlouhým úzkým hrdlem a pro sebe si vzal stejnou vázu.",
+        "Čáp strkal zobák do vázy a v klidu jedl. Liška obcházela kolem své vázy, očichávala ji, zkoušela ji olizovat zvenku, ale čumák se dovnitř nevešel.\n– Nechutná ti? – zeptal se jí čáp, moc vlídně. – To je mi moc líto!",
+        "Liška se vrátila domů s prázdným břichem a se staženým ocasem. Druhý den se jí vlk zeptal:\n– Tak jaký byl oběd u čápa?\nLiška mu jen odpověděla:\n– Nech to být.",
+        "Tahle Ezopova bajka, kterou vyprávěli i Faidros a La Fontaine, učí, že kdo dělá druhým žerty, musí čekat stejné zacházení. Italština na to má dokonalé přísloví: „Chi la fa, l’aspetti“ (jak se do lesa volá, tak se z lesa ozývá)."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "Lis spotyka bociana nad jeziorem.\n– Cześć, bocianie! Co słychać?\n– Dobrze, dziękuję. A u ciebie?\n– Świetnie. Słuchaj, przyjdziesz dziś wieczorem do mnie na kolację? Robię pyszną zupę.\n– Dziękuję, chętnie przyjdę!",
+        "Wieczorem bocian idzie do domu lisa. Lis daje bocianowi zupę na płaskim talerzu, zupełnie płaskim. Bocian ma długi i cienki dziób: próbuje i próbuje, ale nie może nic zjeść.",
+        "Lis za to wypija zupę w minutę. Potem mówi:\n– Nie smakuje ci? Szkoda! To ja ją zjem.\nBocian nic nie mówi. Wychodzi od lisa z pustym brzuchem.",
+        "Kilka dni później bocian mówi do lisa:\n– Przyjdziesz jutro ty do mnie na kolację?\n– Tak, oczywiście! Przyjdę, przyjdę!\nLis jest zawsze głodny.",
+        "Bocian robi zupę warzywną, gorącą i pachnącą. Ale wlewa ją do dwóch wysokich dzbanów z długą i wąską szyjką. Bocian wkłada dziób do dzbana i zjada wszystko, szczęśliwy.",
+        "Lis patrzy na swój dzban. Jego pysk jest za duży: nie wchodzi do środka. Lis czuje zapach, ale nie może nic zjeść. Więc wraca do domu z pustym brzuchem.",
+        "– Robię tak jak ty – mówi bocian. Oto morał bajki: jeśli robisz innym psikusa, potem inni robią go tobie. Po włosku mówi się: „Chi la fa, l’aspetti” (kto pod kim dołki kopie, ten sam w nie wpada)."
+      ],
+      "a2": [
+        "Pewnego razu lis chciał trochę zabawić się kosztem bociana. Powiedział mu z szerokim uśmiechem:\n– Drogi przyjacielu, przyjdziesz jutro wieczorem do mnie na kolację? Przygotuję ci specjalną zupę.\nBocian od razu odpowiedział, że tak.",
+        "Następnego wieczoru lis podał mu zupę na płaskim talerzu, szerokim i niskim. Bocian swoim długim, cienkim dziobem mógł nabrać tylko kilka kropel. Lis natomiast ze smakiem wylizywał swój talerz.\n– Nie smakuje ci? – zapytał go. – Bardzo mi przykro!",
+        "Bocian zrozumiał żart, ale nic mu nie powiedział. Na koniec uprzejmie mu podziękował i zaprosił go w rewanżu:\n– Teraz moja kolej. Przyjdziesz w sobotę do mnie na obiad? Masz ochotę?\n– Oczywiście, bardzo chętnie! – odpowiedział lis, który zawsze był głodny.",
+        "W sobotę lis przyszedł punktualnie i głodny. Z kuchni dochodził cudowny zapach zupy warzywnej. Bocian przyniósł mu zupę w wysokim dzbanie z długą, wąską szyjką, a sobie wziął taki sam dzban.",
+        "Bocian wkładał dziób do dzbana i jadł spokojnie. Lis krążył wokół swojego dzbana, obwąchiwał go, próbował lizać go z zewnątrz, ale pysk nie wchodził do środka.\n– Nie smakuje ci? – zapytał go bocian, bardzo uprzejmie. – Bardzo mi przykro!",
+        "Lis wrócił do domu z pustym brzuchem i z podkulonym ogonem. Następnego dnia wilk go zapytał:\n– No i jak było na obiedzie u bociana?\nLis odpowiedział mu tylko:\n– Daj spokój.",
+        "Ta bajka Ezopa, którą opowiadali też Fedrus i La Fontaine, uczy, że kto robi innym psikusy, musi się spodziewać takiego samego traktowania. Po włosku jest na to idealne przysłowie: „Chi la fa, l’aspetti” (kto pod kim dołki kopie, ten sam w nie wpada)."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Tilki gölün yanında leylekle karşılaşıyor.\n– Merhaba leylek! Nasılsın?\n– İyiyim, teşekkürler. Ya sen?\n– Çok iyiyim. Bak, bu akşam bana yemeğe gelir misin? Çok güzel bir çorba yapıyorum.\n– Teşekkürler, memnuniyetle gelirim!",
+        "Akşam leylek tilkinin evine gidiyor. Tilki çorbayı leyleğe düz bir tabakta, dümdüz bir tabakta veriyor. Leyleğin uzun ve ince bir gagası var: deniyor, deniyor ama hiçbir şey yiyemiyor.",
+        "Tilki ise çorbayı bir dakikada içiyor. Sonra diyor ki:\n– Beğenmedin mi? Ne yazık! O zaman ben yerim.\nLeylek hiçbir şey söylemiyor. Tilkinin evinden aç karnına çıkıyor.",
+        "Birkaç gün sonra leylek tilkiye diyor ki:\n– Yarın da sen bana yemeğe gelir misin?\n– Evet, tabii! Gelirim, gelirim!\nTilki her zaman açtır.",
+        "Leylek sıcak ve mis kokulu bir sebze çorbası yapıyor. Ama çorbayı uzun ve dar boyunlu, iki yüksek küpe koyuyor. Leylek gagasını küpe sokuyor ve her şeyi mutlu mutlu yiyor.",
+        "Tilki kendi küpüne bakıyor. Burnu çok büyük: içeri girmiyor. Tilki kokuyu alıyor ama hiçbir şey yiyemiyor. Böylece evine aç karnına dönüyor.",
+        "– Ben de senin yaptığını yapıyorum – diyor leylek. Masalın ana fikri şu: başkalarına şaka yaparsan, sonra başkaları da sana yapar. İtalyancada şöyle denir: “Chi la fa, l’aspetti” (ne ekersen onu biçersin)."
+      ],
+      "a2": [
+        "Bir gün tilki leyleğin sırtından biraz eğlenmek istedi. Ona büyük bir gülümsemeyle dedi ki:\n– Sevgili dostum, yarın akşam bana yemeğe gelir misin? Sana özel bir çorba hazırlayacağım.\nLeylek ona hemen evet dedi.",
+        "Ertesi akşam tilki ona çorbayı düz, geniş ve sığ bir tabakta sundu. Leylek uzun ve ince gagasıyla ancak birkaç damla alabiliyordu. Tilki ise kendi tabağını iştahla yalıyordu.\n– Beğenmedin mi? – diye sordu ona. – Çok üzgünüm!",
+        "Leylek şakayı anladı ama ona hiçbir şey söylemedi. Sonunda ona nazikçe teşekkür etti ve bu sefer o tilkiyi davet etti:\n– Şimdi sıra bende. Cumartesi bana öğle yemeğine gelir misin? İster misin?\n– Tabii, çok sevinirim! – diye cevap verdi tilki, çünkü her zaman açtı.",
+        "Cumartesi günü tilki tam vaktinde ve aç karnına geldi. Mutfaktan harika bir sebze çorbası kokusu geliyordu. Leylek ona çorbayı uzun ve dar boyunlu, yüksek bir küpte getirdi, kendisi için de aynı küpten aldı.",
+        "Leylek gagasını küpe sokuyor ve sakin sakin yiyordu. Tilki küpünün etrafında dolaşıyor, onu kokluyor, dışından yalamaya çalışıyordu ama burnu içeri girmiyordu.\n– Beğenmedin mi? – diye sordu leylek, çok nazik bir şekilde. – Çok üzgünüm!",
+        "Tilki evine aç karnına ve kuyruğunu kısarak döndü. Ertesi gün bir kurt ona sordu:\n– Eee, leylekteki öğle yemeği nasıldı?\nTilki ona sadece şöyle cevap verdi:\n– Boş ver.",
+        "Ezop’un bu masalı, Fedrus ve La Fontaine tarafından da anlatılmıştır ve başkalarına şaka yapan kişinin aynı muameleyi beklemesi gerektiğini öğretir. İtalyancada bunun için mükemmel bir atasözü var: “Chi la fa, l’aspetti” (ne ekersen onu biçersin)."
+      ]
+    },
+    "de": {
+      "a1": [
+        "Der Fuchs trifft den Storch am See.\n– Hallo, Storch! Wie geht’s?\n– Mir geht’s gut, danke. Und dir?\n– Sehr gut. Hör mal, kommst du heute Abend zu mir zum Abendessen? Ich mache eine köstliche Suppe.\n– Danke, ich komme gern!",
+        "Am Abend geht der Storch zum Fuchs. Der Fuchs gibt dem Storch die Suppe auf einem flachen Teller, ganz flach. Der Storch hat einen langen, dünnen Schnabel: Er versucht es immer wieder, aber er kann nichts essen.",
+        "Der Fuchs dagegen trinkt die Suppe in einer Minute aus. Dann sagt er:\n– Schmeckt es dir nicht? Wie schade! Dann esse ich sie.\nDer Storch sagt nichts. Er geht mit leerem Magen aus dem Haus des Fuchses.",
+        "Ein paar Tage später sagt der Storch zum Fuchs:\n– Kommst du morgen zu mir zum Abendessen?\n– Ja, klar! Ich komme, ich komme!\nDer Fuchs hat immer Hunger.",
+        "Der Storch macht eine Gemüsesuppe, heiß und duftend. Aber er füllt sie in zwei hohe Krüge mit einem langen, engen Hals. Der Storch steckt den Schnabel in den Krug und isst alles auf, glücklich.",
+        "Der Fuchs schaut seinen Krug an. Seine Schnauze ist zu groß: Sie passt nicht hinein. Der Fuchs riecht den Duft, aber er kann nichts essen. Also geht er mit leerem Magen nach Hause.",
+        "– Ich mache es wie du – sagt der Storch. Das ist die Moral der Fabel: Wenn du anderen einen Streich spielst, spielen die anderen ihn dann dir. Auf Italienisch sagt man: „Chi la fa, l’aspetti“ (wie du mir, so ich dir)."
+      ],
+      "a2": [
+        "Einmal wollte sich der Fuchs ein bisschen auf Kosten des Storchs amüsieren. Er sagte mit einem breiten Lächeln zu ihm:\n– Lieber Freund, kommst du morgen Abend zu mir zum Abendessen? Ich koche dir eine besondere Suppe.\nDer Storch sagte sofort Ja.",
+        "Am nächsten Abend servierte ihm der Fuchs die Suppe auf einem flachen Teller, breit und niedrig. Der Storch konnte mit seinem langen, dünnen Schnabel nur ein paar Tropfen nehmen. Der Fuchs dagegen leckte genüsslich seinen Teller ab.\n– Schmeckt es dir nicht? – fragte er ihn. – Das tut mir so leid!",
+        "Der Storch verstand den Streich, aber er sagte nichts. Am Ende bedankte er sich freundlich und lud ihn seinerseits ein:\n– Jetzt bin ich dran. Kommst du am Samstag zu mir zum Mittagessen? Hast du Lust?\n– Natürlich, sehr gern! – antwortete ihm der Fuchs, der immer Hunger hatte.",
+        "Am Samstag kam der Fuchs pünktlich und hungrig. Aus der Küche kam ein wunderbarer Duft von Gemüsesuppe. Der Storch brachte ihm die Suppe in einem hohen Krug mit einem langen, engen Hals und nahm sich selbst einen gleichen Krug.",
+        "Der Storch steckte den Schnabel in den Krug und aß in aller Ruhe. Der Fuchs lief um seinen Krug herum, schnupperte daran, versuchte, ihn von außen abzulecken, aber die Schnauze passte nicht hinein.\n– Schmeckt es dir nicht? – fragte ihn der Storch, sehr freundlich. – Das tut mir so leid!",
+        "Der Fuchs ging mit leerem Magen und eingezogenem Schwanz nach Hause. Am nächsten Tag fragte ihn ein Wolf:\n– Na, wie war das Mittagessen beim Storch?\nDer Fuchs antwortete ihm nur:\n– Vergiss es.",
+        "Diese Fabel von Äsop, die auch Phaedrus und La Fontaine erzählt haben, lehrt: Wer anderen einen Streich spielt, muss mit der gleichen Behandlung rechnen. Im Italienischen gibt es dafür ein perfektes Sprichwort: „Chi la fa, l’aspetti“ (wie du mir, so ich dir)."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "キツネは湖のそばでコウノトリに会います。\n「こんにちは、コウノトリさん！元気？」\n「元気よ、ありがとう。あなたは？」\n「とても元気。ねえ、今晩うちに夕食に来ない？とてもおいしいスープを作るの。」\n「ありがとう、喜んで行くわ！」",
+        "夜、コウノトリはキツネの家へ行きます。キツネはコウノトリに、平らな、まっ平らなお皿でスープを出します。コウノトリのくちばしは長くて細いので、何度やってみても、何も食べられません。",
+        "いっぽうキツネは、1分でスープを飲んでしまいます。それから言います。\n「気に入らない？残念！じゃあ、わたしが食べるね。」\nコウノトリは何も言いません。おなかをすかせたまま、キツネの家を出ます。",
+        "数日後、コウノトリはキツネに言います。\n「明日は、あなたがうちに夕食に来ない？」\n「うん、もちろん！行く、行く！」\nキツネはいつもおなかをすかせているのです。",
+        "コウノトリは、温かくていいにおいの野菜スープを作ります。でも、それを首の長くて細い、背の高いつぼ二つに入れます。コウノトリはつぼにくちばしを入れて、うれしそうに全部食べます。",
+        "キツネは自分のつぼを見ます。鼻先が大きすぎて、中に入りません。においはするのに、何も食べられません。それで、おなかをすかせたまま家に帰ります。",
+        "「あなたと同じことをしただけよ」とコウノトリは言います。これがこのお話の教訓です。人にいたずらをすると、あとで自分もされます。イタリア語では「Chi la fa, l’aspetti」（自分のしたことは自分に返ってくる）と言います。"
+      ],
+      "a2": [
+        "あるとき、キツネはコウノトリをちょっとからかって楽しもうと思いました。にっこり笑って、コウノトリに言いました。\n「ねえ、明日の晩、うちに夕食に来ない？特別なスープを作ってあげる。」\nコウノトリはすぐに「行くわ」と答えました。",
+        "次の晩、キツネは平らで、広くて浅いお皿でスープを出しました。長くて細いくちばしのコウノトリは、ほんの数滴しか取れませんでした。いっぽうキツネは、おいしそうに自分のお皿をなめていました。\n「気に入らない？」とキツネはききました。「本当にごめんね！」",
+        "コウノトリはいたずらだとわかりましたが、何も言いませんでした。最後にていねいにお礼を言い、今度は自分がキツネを招きました。\n「今度はわたしの番。土曜日、うちにお昼を食べに来ない？どう？」\n「もちろん、喜んで！」と、いつもおなかをすかせているキツネは答えました。",
+        "土曜日、キツネは時間どおりに、おなかぺこぺこでやって来ました。台所から野菜スープのすばらしいにおいがしていました。コウノトリは、首の長くて細い背の高いつぼにスープを入れて持ってきて、自分にも同じつぼを用意しました。",
+        "コウノトリはつぼにくちばしを差しこんで、のんびり食べていました。キツネは自分のつぼのまわりをぐるぐる回り、においをかぎ、外側をなめてみましたが、鼻先は中に入りませんでした。\n「気に入らない？」とコウノトリはとてもやさしくききました。「本当にごめんね！」",
+        "キツネはおなかをすかせたまま、しょんぼりと家に帰りました。次の日、オオカミがキツネにききました。\n「で、コウノトリのところのお昼はどうだった？」\nキツネはひとことだけ答えました。\n「その話はやめよう。」",
+        "このイソップのお話は、パエドルスやラ・フォンテーヌも書いています。人にいたずらをする者は、同じ扱いを受ける覚悟をしなければならない、という教えです。イタリア語には、ぴったりのことわざがあります。「Chi la fa, l’aspetti」（自分のしたことは自分に返ってくる）。"
+      ]
+    }
+  }
+}
