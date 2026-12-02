@@ -255,3 +255,19 @@ La mamma rana gonfia come una palla e, dietro, il bue che pascola. Primo tentati
 ```
 Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, soft morning light, no black outlines. The grassy bank of a small pond with water lilies and reeds in a green Italian meadow. In the foreground, a funny vain green frog sits on a lily pad, puffed up as round as a ball, cheeks full, eyes bulging, trying to look big; next to her four tiny frogs look up at her worried. In the background, a huge massive white Italian Chianina ox, a big muscular male bovine with a broad neck, a large dewlap and short curved horns, seen from the front-side, grazing calmly, completely unaware; no udder, it is clearly a male ox, not a cow. Humorous, gentle atmosphere. Clean composition, a single clear scene. No people, no religious symbols, no text, no words, no letters.
 ```
+
+## 31. `story-ciabattino-banchiere` — «Il ciabattino e il banchiere» (La Fontaine, Francia) — 2026-12-03
+
+Il ciabattino canta nella sua bottega; dalla finestra di fronte il banchiere, che non dorme, lo guarda stanco e invidioso. 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated La Fontaine fables book, soft golden morning light, no black outlines. A narrow cobbled street of an old 17th-century French town. On the left, a tiny cosy cobbler's workshop open to the street, with shoes and leather hanging on the walls and a wooden workbench: a cheerful middle-aged cobbler in a modest long-sleeved linen shirt, leather apron and cap sits on a low stool mending a shoe with a small hammer, singing happily with his mouth open, a tabby cat asleep at his feet. On the right, across the street, at a tall window of an elegant stone townhouse, a wealthy banker in a dark velvet coat, with a tired face and dark circles under his eyes, leans on the window sill and watches the cobbler, sleepless and envious. Humorous, warm atmosphere. Clean composition, a single clear scene. No coins on the ground, no religious symbols, no crosses, no text, no words, no letters.
+```
+
+## 32. `story-caprone-giaguaro` — «Il caprone e il giaguaro» (Brasile) — 2026-12-03
+
+La casa finita sulla riva del fiume; il caprone e il giaguaro si guardano di sbieco, tutti e due un po' spaventati. 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated folk tales book, soft warm late-afternoon light filtering through the trees, no black outlines. A clearing on the bank of a calm river in the lush Brazilian Amazon forest, with tall palms, big tropical leaves and colourful flowers. In the middle, a small finished hut with mud walls, wooden posts, a little wooden door, a window and a thick roof of palm leaves. On the left of the hut, a white and brown billy goat with a beard and big curved horns; on the right, a spotted jaguar sitting upright. The two animals eye each other sideways with comic suspicion and wide nervous eyes, each pretending to be calm, both a bit scared of the other. Humorous, gentle atmosphere, no violence, no blood, mouths closed. Clean composition, a single clear scene. No people, no religious symbols, no text, no words, no letters.
+```

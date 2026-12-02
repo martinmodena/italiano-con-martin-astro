@@ -263,4 +263,6 @@ export const PAGES = [
   { it: 'favole/il-contadino-e-i-suoi-figli.html', pt: 'pt/fabulas/o-lavrador-e-seus-filhos-esopo-em-italiano.html' },
   { it: 'favole/giufa-e-la-porta.html', pt: 'pt/fabulas/giufa-e-a-porta-conto-siciliano-em-italiano.html' },
   { it: 'favole/la-rana-e-il-bue.html', pt: 'pt/fabulas/a-ra-e-o-boi-esopo-em-italiano.html' },
+  { it: 'favole/il-ciabattino-e-il-banchiere.html', pt: 'pt/fabulas/o-sapateiro-e-o-banqueiro-la-fontaine-em-italiano.html' },
+  { it: 'favole/il-caprone-e-il-giaguaro.html', pt: 'pt/fabulas/o-bode-e-a-onca-em-italiano.html' },
 ];

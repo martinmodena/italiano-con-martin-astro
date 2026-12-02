@@ -1,0 +1,666 @@
+{
+  "id": "il-caprone-e-il-giaguaro",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "la foresta",
+      "forme": ["foresta"],
+      "formeEsempi": ["foreste"],
+      "esempi": ["In Brasile c’è la foresta più grande del mondo.", "Abbiamo fatto una passeggiata nella foresta.", "Le foreste sono importanti per il clima."],
+      "traduzioni": { "en": "forest", "es": "bosque, selva", "pt": "floresta, mata", "fr": "forêt", "cs": "les, prales", "pl": "las, puszcza", "tr": "orman", "de": "Wald", "ja": "森" }
+    },
+    {
+      "parola": "il caprone",
+      "forme": ["caprone"],
+      "formeEsempi": ["caproni", "capra"],
+      "esempi": ["Il caprone ha le corna lunghe e la barba.", "In montagna abbiamo visto un caprone.", "La capra è la femmina del caprone."],
+      "traduzioni": { "en": "billy goat", "es": "chivo, macho cabrío", "pt": "bode", "fr": "bouc", "cs": "kozel", "pl": "kozioł", "tr": "teke", "de": "Ziegenbock", "ja": "雄ヤギ" }
+    },
+    {
+      "parola": "costruire",
+      "forme": ["costruisco", "costruito", "costruita", "costruirsi"],
+      "formeEsempi": ["costruire", "costruiscono"],
+      "esempi": ["Mio nonno ha costruito questa casa.", "I bambini costruiscono un castello di sabbia.", "Vorrei costruire una piccola barca."],
+      "traduzioni": { "en": "to build", "es": "construir", "pt": "construir", "fr": "construire", "cs": "stavět, postavit", "pl": "budować, zbudować", "tr": "inşa etmek, yapmak", "de": "bauen", "ja": "建てる" }
+    },
+    {
+      "parola": "il posto",
+      "forme": ["posto"],
+      "formeEsempi": ["posti"],
+      "esempi": ["È un bel posto per una vacanza.", "Scusi, è libero questo posto?", "Rimetti i libri al loro posto!"],
+      "traduzioni": { "en": "place, spot; seat", "es": "sitio, lugar", "pt": "lugar", "fr": "endroit, place", "cs": "místo", "pl": "miejsce", "tr": "yer", "de": "Ort, Platz", "ja": "場所、席" }
+    },
+    {
+      "parola": "il fiume",
+      "forme": ["fiume"],
+      "formeEsempi": ["fiumi"],
+      "esempi": ["Il Tevere è il fiume di Roma.", "D’estate facciamo il bagno nel fiume.", "Una casa sulla riva del fiume."],
+      "traduzioni": { "en": "river", "es": "río", "pt": "rio", "fr": "rivière, fleuve", "cs": "řeka", "pl": "rzeka", "tr": "nehir", "de": "Fluss", "ja": "川" }
+    },
+    {
+      "parola": "tagliare",
+      "forme": ["tagliato"],
+      "formeEsempi": ["taglio", "tagliare", "taglia"],
+      "esempi": ["Ho tagliato il pane.", "Domenica taglio l’erba del giardino.", "Taglia la cipolla sottile, per favore."],
+      "traduzioni": { "en": "to cut", "es": "cortar", "pt": "cortar", "fr": "couper", "cs": "krájet, stříhat, sekat", "pl": "ciąć, kosić", "tr": "kesmek, biçmek", "de": "schneiden, mähen", "ja": "切る、刈る" }
+    },
+    {
+      "parola": "l’erba",
+      "forme": ["erba"],
+      "esempi": ["I bambini giocano sull’erba.", "Le pecore mangiano l’erba.", "Dopo la pioggia l’erba è bagnata."],
+      "traduzioni": { "en": "grass", "es": "hierba", "pt": "grama, capim", "fr": "herbe", "cs": "tráva", "pl": "trawa", "tr": "ot, çimen", "de": "Gras", "ja": "草" }
+    },
+    {
+      "parola": "togliere",
+      "forme": ["tolto"],
+      "formeEsempi": ["tolgo", "togliere", "togli"],
+      "esempi": ["Togli le scarpe, per favore.", "Ho tolto la giacca perché faceva caldo.", "Non riesco a togliere questa macchia."],
+      "traduzioni": { "en": "to take off, to remove", "es": "quitar", "pt": "tirar", "fr": "enlever", "cs": "sundat, odstranit", "pl": "zdjąć, usunąć", "tr": "çıkarmak, kaldırmak", "de": "wegnehmen, ausziehen", "ja": "取り除く、脱ぐ" }
+    },
+    {
+      "parola": "il sasso",
+      "forme": ["sassi"],
+      "formeEsempi": ["sasso"],
+      "esempi": ["Il bambino lancia un sasso nel lago.", "La spiaggia è piena di sassi.", "Ho inciampato in un sasso."],
+      "traduzioni": { "en": "stone, pebble", "es": "piedra", "pt": "pedra", "fr": "caillou, pierre", "cs": "kámen", "pl": "kamień", "tr": "taş", "de": "Stein", "ja": "石" }
+    },
+    {
+      "parola": "la grotta",
+      "forme": ["grotta"],
+      "formeEsempi": ["grotte"],
+      "esempi": ["Abbiamo visitato una grotta sul mare.", "Gli orsi dormono in una grotta.", "Dentro la grotta fa freddo."],
+      "traduzioni": { "en": "cave", "es": "cueva", "pt": "gruta, caverna", "fr": "grotte", "cs": "jeskyně", "pl": "jaskinia", "tr": "mağara", "de": "Höhle", "ja": "洞くつ" }
+    },
+    {
+      "parola": "il giaguaro",
+      "forme": ["giaguaro"],
+      "formeEsempi": ["giaguari"],
+      "esempi": ["Il giaguaro vive nelle foreste dell’America del Sud.", "Il giaguaro ha la pelliccia a macchie.", "Allo zoo abbiamo visto un giaguaro."],
+      "traduzioni": { "en": "jaguar", "es": "jaguar", "pt": "onça-pintada, onça", "fr": "jaguar", "cs": "jaguár", "pl": "jaguar", "tr": "jaguar", "de": "Jaguar", "ja": "ジャガー" }
+    },
+    {
+      "parola": "il terreno",
+      "forme": ["terreno"],
+      "formeEsempi": ["terreni"],
+      "esempi": ["Abbiamo comprato un terreno in campagna.", "Il terreno è bagnato dopo la pioggia.", "Su questo terreno costruiremo la casa."],
+      "traduzioni": { "en": "ground, land, plot", "es": "terreno", "pt": "terreno", "fr": "terrain", "cs": "pozemek, půda", "pl": "teren, działka", "tr": "arazi, arsa, toprak", "de": "Grundstück, Boden", "ja": "土地、地面" }
+    },
+    {
+      "parola": "pulito",
+      "forme": ["pulito"],
+      "formeEsempi": ["pulita", "puliti"],
+      "esempi": ["La cucina è pulita.", "Metti una camicia pulita!", "Ho pulito tutta la casa."],
+      "traduzioni": { "en": "clean; cleared", "es": "limpio", "pt": "limpo", "fr": "propre, nettoyé", "cs": "čistý, vyčištěný", "pl": "czysty, oczyszczony", "tr": "temiz", "de": "sauber", "ja": "きれいな" }
+    },
+    {
+      "parola": "la fortuna",
+      "forme": ["fortuna"],
+      "esempi": ["Che fortuna, il treno è in ritardo!", "Buona fortuna per l’esame!", "Ho avuto fortuna: ho trovato parcheggio subito."],
+      "traduzioni": { "en": "luck", "es": "suerte", "pt": "sorte", "fr": "chance", "cs": "štěstí", "pl": "szczęście", "tr": "şans", "de": "Glück", "ja": "運、幸運" }
+    },
+    {
+      "parola": "il palo",
+      "forme": ["pali"],
+      "formeEsempi": ["palo"],
+      "esempi": ["La bicicletta è legata a un palo.", "Per la tenda servono quattro pali.", "Il pallone ha colpito il palo."],
+      "traduzioni": { "en": "post, pole, stake", "es": "poste, palo", "pt": "estaca, poste", "fr": "poteau, pieu", "cs": "kůl, sloup", "pl": "słup, pal", "tr": "direk, kazık", "de": "Pfosten, Pfahl", "ja": "柱、くい" }
+    },
+    {
+      "parola": "il legno",
+      "forme": ["legno"],
+      "esempi": ["Il tavolo è di legno.", "Mi piace l’odore del legno.", "Abbiamo comprato giocattoli di legno."],
+      "traduzioni": { "en": "wood", "es": "madera", "pt": "madeira", "fr": "bois", "cs": "dřevo", "pl": "drewno", "tr": "tahta, odun", "de": "Holz", "ja": "木（材木）" }
+    },
+    {
+      "parola": "piantare",
+      "forme": ["piantati", "piantato"],
+      "formeEsempi": ["piantare", "piantiamo", "pianta"],
+      "esempi": ["In primavera piantiamo i pomodori.", "Ho piantato un albero in giardino.", "Pianta bene il palo nella terra!"],
+      "traduzioni": { "en": "to plant; to drive in", "es": "plantar; clavar", "pt": "plantar; fincar", "fr": "planter", "cs": "zasadit; zatlouct", "pl": "sadzić; wbić", "tr": "dikmek, çakmak", "de": "pflanzen; einschlagen", "ja": "植える；打ちこむ" }
+    },
+    {
+      "parola": "la parete",
+      "forme": ["pareti"],
+      "formeEsempi": ["parete"],
+      "esempi": ["Ho appeso un quadro alla parete.", "Le pareti della cucina sono gialle.", "Questa parete è troppo sottile: sento tutto!"],
+      "traduzioni": { "en": "wall (of a room or house)", "es": "pared", "pt": "parede", "fr": "mur, paroi", "cs": "stěna", "pl": "ściana", "tr": "duvar", "de": "Wand", "ja": "壁" }
+    },
+    {
+      "parola": "il fango",
+      "forme": ["fango"],
+      "esempi": ["Dopo la pioggia la strada è piena di fango.", "I bambini giocano nel fango.", "Hai le scarpe sporche di fango!"],
+      "traduzioni": { "en": "mud", "es": "barro", "pt": "barro, lama", "fr": "boue", "cs": "bláto", "pl": "błoto", "tr": "çamur", "de": "Schlamm, Lehm", "ja": "泥" }
+    },
+    {
+      "parola": "il ramo",
+      "forme": ["rami"],
+      "formeEsempi": ["ramo"],
+      "esempi": ["Un uccello canta sul ramo.", "Il vento ha rotto molti rami.", "Il gatto è salito sul ramo più alto."],
+      "traduzioni": { "en": "branch", "es": "rama", "pt": "galho", "fr": "branche", "cs": "větev", "pl": "gałąź", "tr": "dal", "de": "Ast, Zweig", "ja": "枝" }
+    },
+    {
+      "parola": "il tetto",
+      "forme": ["tetto"],
+      "formeEsempi": ["tetti"],
+      "esempi": ["Il gatto dorme sul tetto.", "Dal tetto entra l’acqua.", "A Roma ci sono tante terrazze sui tetti."],
+      "traduzioni": { "en": "roof", "es": "techo, tejado", "pt": "telhado, teto", "fr": "toit", "cs": "střecha", "pl": "dach", "tr": "çatı, dam", "de": "Dach", "ja": "屋根" }
+    },
+    {
+      "parola": "la foglia",
+      "forme": ["foglie"],
+      "formeEsempi": ["foglia"],
+      "esempi": ["In autunno le foglie cadono.", "Il bambino ha raccolto una foglia rossa.", "Le foglie del basilico sono profumate."],
+      "traduzioni": { "en": "leaf", "es": "hoja", "pt": "folha", "fr": "feuille", "cs": "list", "pl": "liść", "tr": "yaprak", "de": "Blatt", "ja": "葉" }
+    },
+    {
+      "parola": "la palma",
+      "forme": ["palma"],
+      "formeEsempi": ["palme"],
+      "esempi": ["Sulla spiaggia ci sono tante palme.", "Ci siamo seduti all’ombra di una palma.", "Questa palma è alta dieci metri."],
+      "traduzioni": { "en": "palm tree", "es": "palmera", "pt": "palmeira", "fr": "palmier", "cs": "palma", "pl": "palma", "tr": "palmiye", "de": "Palme", "ja": "ヤシ" }
+    },
+    {
+      "parola": "la finestra",
+      "forme": ["finestre", "finestra"],
+      "esempi": ["Apri la finestra, fa caldo!", "La mia camera ha due finestre.", "Dalla finestra vedo il mare."],
+      "traduzioni": { "en": "window", "es": "ventana", "pt": "janela", "fr": "fenêtre", "cs": "okno", "pl": "okno", "tr": "pencere", "de": "Fenster", "ja": "窓" }
+    },
+    {
+      "parola": "già",
+      "forme": ["già"],
+      "formeEsempi": ["gia"],
+      "esempi": ["Hai già mangiato?", "È già tardi, andiamo!", "Conosco già questa canzone."],
+      "traduzioni": { "en": "already; (in questions) yet", "es": "ya", "pt": "já", "fr": "déjà", "cs": "už", "pl": "już", "tr": "zaten, çoktan", "de": "schon", "ja": "もう、すでに" }
+    },
+    {
+      "parola": "ancora",
+      "forme": ["ancora"],
+      "esempi": ["Non ho ancora finito.", "Sei ancora a casa?", "Ancora un caffè, per favore!"],
+      "traduzioni": { "en": "still; yet (non … ancora = not yet); again", "es": "todavía; (non … ancora) todavía no; otra vez", "pt": "ainda; (non … ancora) ainda não; de novo", "fr": "encore; (non … ancora) pas encore", "cs": "ještě; (non … ancora) ještě ne", "pl": "jeszcze; (non … ancora) jeszcze nie", "tr": "hâlâ; (non … ancora) henüz … değil; yine", "de": "noch; (non … ancora) noch nicht", "ja": "まだ；もう一度" }
+    },
+    {
+      "parola": "appena",
+      "forme": ["appena"],
+      "esempi": ["Sono appena arrivata.", "Ho appena parlato con Marco.", "Il treno è appena partito!"],
+      "traduzioni": { "en": "just (a moment ago)", "es": "acabar de (ho appena finito = acabo de terminar)", "pt": "acabar de (ho appena finito = acabei de terminar)", "fr": "venir de (ho appena finito = je viens de finir)", "cs": "právě", "pl": "właśnie, dopiero co", "tr": "az önce, yeni", "de": "gerade, eben", "ja": "〜たばかり" }
+    },
+    {
+      "parola": "abitare",
+      "forme": ["abitare", "abitarci"],
+      "formeEsempi": ["abito", "abiti", "abita"],
+      "esempi": ["Dove abiti?", "Abito a Milano da tre anni.", "La casa è bella: vorrei abitarci."],
+      "traduzioni": { "en": "to live (somewhere)", "es": "vivir", "pt": "morar", "fr": "habiter", "cs": "bydlet", "pl": "mieszkać", "tr": "oturmak, yaşamak", "de": "wohnen", "ja": "住む" }
+    },
+    {
+      "parola": "avere paura",
+      "forme": ["paura"],
+      "esempi": ["Ho paura dei ragni.", "Non avere paura, il cane è buono!", "Mia sorella ha paura del buio."],
+      "traduzioni": { "en": "to be afraid", "es": "tener miedo", "pt": "ter medo", "fr": "avoir peur", "cs": "bát se, mít strach", "pl": "bać się", "tr": "korkmak", "de": "Angst haben", "ja": "こわがる" }
+    },
+    {
+      "parola": "il dente",
+      "forme": ["denti"],
+      "formeEsempi": ["dente"],
+      "esempi": ["Mi lavo i denti dopo ogni pasto.", "Mi fa male un dente.", "Il bambino ha perso il primo dente."],
+      "traduzioni": { "en": "tooth", "es": "diente", "pt": "dente", "fr": "dent", "cs": "zub", "pl": "ząb", "tr": "diş", "de": "Zahn", "ja": "歯" }
+    },
+    {
+      "parola": "le corna",
+      "forme": ["corna"],
+      "formeEsempi": ["corno"],
+      "esempi": ["Il cervo ha le corna grandi.", "Attenzione alle corna del toro!", "Il caprone ha due corna curve."],
+      "traduzioni": { "en": "horns (singular: il corno)", "es": "los cuernos", "pt": "os chifres", "fr": "les cornes", "cs": "rohy", "pl": "rogi", "tr": "boynuzlar", "de": "die Hörner", "ja": "角" }
+    },
+    {
+      "parola": "starnutire",
+      "forme": ["starnutito"],
+      "formeEsempi": ["starnutisco", "starnutire", "starnutisce", "starnutisci"],
+      "esempi": ["Quando c’è polvere, starnutisco.", "Ha starnutito tre volte di fila.", "Copriti la bocca quando starnutisci!"],
+      "traduzioni": { "en": "to sneeze", "es": "estornudar", "pt": "espirrar", "fr": "éternuer", "cs": "kýchnout", "pl": "kichać, kichnąć", "tr": "hapşırmak", "de": "niesen", "ja": "くしゃみをする" }
+    },
+    {
+      "parola": "lo starnuto",
+      "forme": ["starnuto"],
+      "formeEsempi": ["starnuti"],
+      "esempi": ["Ho fatto uno starnuto fortissimo.", "Che starnuto! Hai il raffreddore?", "In primavera faccio tanti starnuti."],
+      "traduzioni": { "en": "sneeze", "es": "estornudo", "pt": "espirro", "fr": "éternuement", "cs": "kýchnutí", "pl": "kichnięcie", "tr": "hapşırık", "de": "Niesen, Nieser", "ja": "くしゃみ" }
+    },
+    {
+      "parola": "scappare",
+      "forme": ["scappato"],
+      "formeEsempi": ["scappo", "scappare", "scappa"],
+      "esempi": ["Il cane è scappato dal giardino.", "Scusa, devo scappare: ho il treno!", "Il ladro scappa con la borsa."],
+      "traduzioni": { "en": "to run away, to escape; to dash off", "es": "escaparse, huir", "pt": "fugir, escapar", "fr": "s’enfuir, se sauver", "cs": "utéct", "pl": "uciec", "tr": "kaçmak", "de": "weglaufen, fliehen", "ja": "逃げる" }
+    },
+    {
+      "parola": "attaccare",
+      "forme": ["attacca", "attaccato"],
+      "formeEsempi": ["attaccare", "attaccano"],
+      "esempi": ["Il cane non attacca, è buono.", "La squadra attacca nel secondo tempo.", "Il gatto è stato attaccato da un cane."],
+      "traduzioni": { "en": "to attack", "es": "atacar", "pt": "atacar", "fr": "attaquer", "cs": "zaútočit", "pl": "atakować, zaatakować", "tr": "saldırmak", "de": "angreifen", "ja": "襲う、攻撃する" }
+    },
+    {
+      "parola": "mangiare",
+      "forme": ["mangiare", "mangiarmi"],
+      "formeEsempi": ["mangio", "mangi", "mangiato"],
+      "esempi": ["Che cosa mangi a colazione?", "Ho mangiato troppo!", "Il lupo vuole mangiarmi, pensa il coniglio."],
+      "traduzioni": { "en": "to eat", "es": "comer", "pt": "comer", "fr": "manger", "cs": "jíst, sníst", "pl": "jeść, zjeść", "tr": "yemek", "de": "essen, fressen", "ja": "食べる" }
+    },
+    {
+      "parola": "la fiducia",
+      "forme": ["fiducia"],
+      "esempi": ["Ho fiducia in te.", "Senza fiducia non c’è amicizia.", "Ha perso la fiducia dei colleghi."],
+      "traduzioni": { "en": "trust", "es": "confianza", "pt": "confiança", "fr": "confiance", "cs": "důvěra", "pl": "zaufanie", "tr": "güven", "de": "Vertrauen", "ja": "信頼" }
+    },
+    {
+      "parola": "ripulire",
+      "forme": ["ripulirlo"],
+      "formeEsempi": ["ripulire", "ripulito", "ripulisco"],
+      "esempi": ["Dopo la festa dobbiamo ripulire tutto.", "Ho ripulito il giardino dalle foglie.", "Il garage è sporco: domani lo ripulisco."],
+      "traduzioni": { "en": "to clean up, to clear", "es": "limpiar a fondo", "pt": "limpar, faxinar", "fr": "nettoyer, déblayer", "cs": "uklidit, vyčistit", "pl": "posprzątać, oczyścić", "tr": "temizlemek", "de": "säubern, aufräumen", "ja": "きれいに片づける" }
+    },
+    {
+      "parola": "il tramonto",
+      "forme": ["tramonto"],
+      "formeEsempi": ["tramonti"],
+      "esempi": ["Guardiamo il tramonto sul mare.", "Al tramonto il cielo diventa rosso.", "Torniamo a casa prima del tramonto."],
+      "traduzioni": { "en": "sunset", "es": "atardecer, puesta de sol", "pt": "pôr do sol", "fr": "coucher de soleil", "cs": "západ slunce", "pl": "zachód słońca", "tr": "gün batımı", "de": "Sonnenuntergang", "ja": "日の入り、夕焼け" }
+    },
+    {
+      "parola": "soddisfatto",
+      "forme": ["soddisfatto"],
+      "formeEsempi": ["soddisfatta", "soddisfatti"],
+      "esempi": ["Sono soddisfatto del mio lavoro.", "La cliente è uscita soddisfatta.", "Siete soddisfatti dell’albergo?"],
+      "traduzioni": { "en": "satisfied, pleased", "es": "satisfecho", "pt": "satisfeito", "fr": "satisfait", "cs": "spokojený", "pl": "zadowolony", "tr": "memnun", "de": "zufrieden", "ja": "満足した" }
+    },
+    {
+      "parola": "il tronco",
+      "forme": ["tronchi"],
+      "formeEsempi": ["tronco"],
+      "esempi": ["Ci siamo seduti su un tronco.", "Il tronco di questo albero è enorme.", "Il fiume trasporta tronchi e rami."],
+      "traduzioni": { "en": "trunk, log", "es": "tronco", "pt": "tronco", "fr": "tronc", "cs": "kmen, kláda", "pl": "pień, kłoda", "tr": "kütük, gövde", "de": "Stamm, Baumstamm", "ja": "幹、丸太" }
+    },
+    {
+      "parola": "rallegrarsi",
+      "forme": ["rallegrato"],
+      "formeEsempi": ["rallegro", "rallegrarsi", "rallegrano"],
+      "esempi": ["Mi rallegro per la tua promozione!", "Si è rallegrato della bella notizia.", "Tutti si rallegrano quando arriva la primavera."],
+      "traduzioni": { "en": "to be glad, to cheer up", "es": "alegrarse", "pt": "alegrar-se", "fr": "se réjouir", "cs": "zaradovat se", "pl": "ucieszyć się", "tr": "sevinmek", "de": "sich freuen", "ja": "喜ぶ" }
+    },
+    {
+      "parola": "evidentemente",
+      "forme": ["evidentemente"],
+      "esempi": ["Evidentemente non ha sentito il telefono.", "Non risponde: evidentemente dorme.", "Evidentemente ho sbagliato strada."],
+      "traduzioni": { "en": "evidently, obviously", "es": "evidentemente", "pt": "evidentemente, pelo jeito", "fr": "évidemment, visiblement", "cs": "zřejmě", "pl": "najwyraźniej", "tr": "belli ki, görünüşe göre", "de": "offensichtlich", "ja": "どうやら、明らかに" }
+    },
+    {
+      "parola": "voler bene",
+      "forme": ["bene"],
+      "formeEsempi": ["voglio", "vuole"],
+      "esempi": ["Ti voglio bene, mamma.", "Mio nonno mi vuole molto bene.", "I bambini vogliono bene al loro cane."],
+      "traduzioni": { "en": "to love, to care for (family, friends)", "es": "querer", "pt": "gostar muito, amar", "fr": "aimer (beaucoup), tenir à", "cs": "mít rád", "pl": "kochać, lubić", "tr": "sevmek", "de": "lieb haben, gern haben", "ja": "大切に思う、好きだ" }
+    },
+    {
+      "parola": "alzare",
+      "forme": ["alzato"],
+      "formeEsempi": ["alzo", "alzare", "alza"],
+      "esempi": ["Alza la mano se sai la risposta.", "Non alzare la voce!", "Hanno alzato un muro intorno al giardino."],
+      "traduzioni": { "en": "to raise, to put up", "es": "levantar", "pt": "levantar, erguer", "fr": "lever, élever", "cs": "zvednout, postavit", "pl": "podnieść, wznieść", "tr": "kaldırmak, yükseltmek", "de": "heben, hochziehen", "ja": "上げる、建てる" }
+    },
+    {
+      "parola": "andarsene",
+      "forme": ["andato"],
+      "formeEsempi": ["vado", "andare", "andata", "andiamo"],
+      "esempi": ["Me ne vado, ciao!", "Se n’è andato senza salutare.", "Andiamo via, è tardi."],
+      "traduzioni": { "en": "to go away, to leave", "es": "irse, marcharse", "pt": "ir embora", "fr": "s’en aller, partir", "cs": "odejít", "pl": "odejść, pójść sobie", "tr": "gitmek, ayrılmak", "de": "weggehen", "ja": "立ち去る" }
+    },
+    {
+      "parola": "coprire",
+      "forme": ["coperto"],
+      "formeEsempi": ["copro", "coprire", "copri", "coperta"],
+      "esempi": ["Copri la pentola con il coperchio.", "La montagna è coperta di neve.", "Mi copro bene: fa freddo."],
+      "traduzioni": { "en": "to cover", "es": "cubrir, tapar", "pt": "cobrir", "fr": "couvrir", "cs": "zakrýt, pokrýt", "pl": "przykryć, pokryć", "tr": "örtmek, kapatmak", "de": "bedecken, decken", "ja": "おおう" }
+    },
+    {
+      "parola": "finché",
+      "forme": ["finché"],
+      "formeEsempi": ["finche"],
+      "esempi": ["Aspetto finché arrivi.", "Ha studiato finché non ha capito.", "Resta qui finché smette di piovere."],
+      "traduzioni": { "en": "until", "es": "hasta que", "pt": "até que", "fr": "jusqu’à ce que", "cs": "dokud ne, až", "pl": "aż, dopóki nie", "tr": "-ene kadar", "de": "bis", "ja": "〜まで" }
+    },
+    {
+      "parola": "tuttavia",
+      "forme": ["tuttavia"],
+      "esempi": ["Era stanco, tuttavia ha finito il lavoro.", "Il film è lungo; tuttavia è bello.", "Tuttavia, non tutti sono d’accordo."],
+      "traduzioni": { "en": "however, nevertheless", "es": "sin embargo", "pt": "no entanto, contudo", "fr": "toutefois, cependant", "cs": "přesto, nicméně", "pl": "jednak, mimo to", "tr": "yine de, ancak", "de": "trotzdem, jedoch", "ja": "それでも、しかしながら" }
+    },
+    {
+      "parola": "la sorpresa",
+      "forme": ["sorpresa"],
+      "formeEsempi": ["sorprese"],
+      "esempi": ["Che bella sorpresa!", "Gli abbiamo fatto una festa a sorpresa.", "Con sorpresa, ho visto che il negozio era chiuso."],
+      "traduzioni": { "en": "surprise", "es": "sorpresa", "pt": "surpresa", "fr": "surprise", "cs": "překvapení", "pl": "niespodzianka, zaskoczenie", "tr": "sürpriz, şaşkınlık", "de": "Überraschung", "ja": "驚き、サプライズ" }
+    },
+    {
+      "parola": "d’accordo",
+      "forme": ["accordo"],
+      "esempi": ["Ci vediamo alle otto? – D’accordo!", "Sono d’accordo con te.", "Non siamo mai d’accordo sul film."],
+      "traduzioni": { "en": "OK, agreed; to agree (essere d’accordo)", "es": "de acuerdo, vale", "pt": "de acordo, combinado", "fr": "d’accord", "cs": "souhlasím, dobře", "pl": "zgoda, w porządku", "tr": "tamam, anlaştık", "de": "einverstanden", "ja": "わかった、賛成" }
+    },
+    {
+      "parola": "convinto",
+      "forme": ["convinto"],
+      "formeEsempi": ["convinta", "convinti"],
+      "esempi": ["Sei convinta della tua scelta?", "Non sono molto convinto.", "Erano convinti di avere ragione."],
+      "traduzioni": { "en": "convinced, sure", "es": "convencido", "pt": "convencido", "fr": "convaincu", "cs": "přesvědčený", "pl": "przekonany", "tr": "ikna olmuş, emin", "de": "überzeugt", "ja": "確信した、納得した" }
+    },
+    {
+      "parola": "fidarsi",
+      "forme": ["fidava"],
+      "formeEsempi": ["fido", "fidarsi", "fidi", "fidarti"],
+      "esempi": ["Mi fido di te.", "Non fidarti degli sconosciuti!", "Ti fidi di lui?"],
+      "traduzioni": { "en": "to trust", "es": "fiarse, confiar", "pt": "confiar", "fr": "faire confiance", "cs": "důvěřovat", "pl": "ufać", "tr": "güvenmek", "de": "vertrauen", "ja": "信用する" }
+    },
+    {
+      "parola": "l’occhio",
+      "forme": ["occhio"],
+      "formeEsempi": ["occhi"],
+      "esempi": ["Tieni d’occhio la borsa in metropolitana.", "Ha gli occhi azzurri.", "Ho dormito con un occhio aperto."],
+      "traduzioni": { "en": "eye (tenere d’occhio = to keep an eye on)", "es": "ojo (tenere d’occhio = vigilar)", "pt": "olho (tenere d’occhio = ficar de olho)", "fr": "œil (tenere d’occhio = surveiller)", "cs": "oko (tenere d’occhio = hlídat)", "pl": "oko (tenere d’occhio = pilnować)", "tr": "göz (tenere d’occhio = göz kulak olmak)", "de": "Auge (tenere d’occhio = im Auge behalten)", "ja": "目（tenere d’occhio = 目を離さない）" }
+    },
+    {
+      "parola": "le zanne",
+      "forme": ["zanne"],
+      "formeEsempi": ["zanna"],
+      "esempi": ["Il lupo mostra le zanne.", "L’elefante ha due lunghe zanne.", "Le zanne del giaguaro sono fortissime."],
+      "traduzioni": { "en": "fangs; tusks", "es": "colmillos", "pt": "presas", "fr": "crocs; défenses", "cs": "tesáky; kly", "pl": "kły", "tr": "sivri dişler; fildişi", "de": "Reißzähne; Stoßzähne", "ja": "きば" }
+    },
+    {
+      "parola": "perdere di vista",
+      "forme": ["vista"],
+      "esempi": ["Non perdere di vista i bambini!", "Ci siamo persi di vista dopo la scuola.", "Dalla finestra c’è una bella vista."],
+      "traduzioni": { "en": "to lose sight of (vista = view, sight)", "es": "perder de vista", "pt": "perder de vista", "fr": "perdre de vue", "cs": "ztratit z očí", "pl": "stracić z oczu", "tr": "gözden kaybetmek", "de": "aus den Augen verlieren", "ja": "見失う" }
+    },
+    {
+      "parola": "di conseguenza",
+      "forme": ["conseguenza"],
+      "formeEsempi": ["conseguenze"],
+      "esempi": ["Ha piovuto; di conseguenza la partita è stata rinviata.", "Ogni scelta ha le sue conseguenze.", "Ero malato e, di conseguenza, sono rimasto a casa."],
+      "traduzioni": { "en": "as a result, consequently", "es": "por consiguiente, en consecuencia", "pt": "consequentemente, por isso", "fr": "par conséquent", "cs": "v důsledku toho, proto", "pl": "w rezultacie, w konsekwencji", "tr": "sonuç olarak, bu yüzden", "de": "folglich, deshalb", "ja": "その結果" }
+    },
+    {
+      "parola": "stanco",
+      "forme": ["stanco", "stanchi"],
+      "formeEsempi": ["stanca", "stanche"],
+      "esempi": ["Sono stanca, vado a dormire.", "Dopo il viaggio eravamo stanchi.", "Sei stanco? Riposati un po’."],
+      "traduzioni": { "en": "tired", "es": "cansado", "pt": "cansado", "fr": "fatigué", "cs": "unavený", "pl": "zmęczony", "tr": "yorgun", "de": "müde", "ja": "疲れた" }
+    },
+    {
+      "parola": "nervoso",
+      "forme": ["nervosi"],
+      "formeEsempi": ["nervoso", "nervosa"],
+      "esempi": ["Prima di un colloquio sono sempre nervoso.", "Il traffico rende tutti nervosi.", "Perché sei così nervosa?"],
+      "traduzioni": { "en": "nervous, tense, irritable", "es": "nervioso", "pt": "nervoso", "fr": "nerveux", "cs": "nervózní", "pl": "zdenerwowany", "tr": "sinirli, gergin", "de": "nervös, gereizt", "ja": "いらいらした、緊張した" }
+    },
+    {
+      "parola": "tirare vento",
+      "forme": ["tirava"],
+      "formeEsempi": ["tira"],
+      "esempi": ["Oggi tira un vento fortissimo.", "Tirava vento e faceva freddo.", "Chiudi la finestra, tira vento!"],
+      "traduzioni": { "en": "to be windy", "es": "hacer viento", "pt": "ventar", "fr": "y avoir du vent", "cs": "foukat (vítr)", "pl": "wiać (wiatr)", "tr": "rüzgâr esmek", "de": "windig sein", "ja": "風が吹く" }
+    },
+    {
+      "parola": "balzare",
+      "forme": ["balzato"],
+      "formeEsempi": ["balzare", "balza", "balzata"],
+      "esempi": ["Il gatto è balzato sul tavolo.", "Quando ha sentito la notizia, è balzata in piedi.", "Il cane balza fuori dalla macchina."],
+      "traduzioni": { "en": "to leap, to jump", "es": "saltar, brincar", "pt": "pular, saltar", "fr": "bondir", "cs": "skočit, vyskočit", "pl": "skoczyć", "tr": "fırlamak, sıçramak", "de": "springen, hechten", "ja": "飛び出す、跳ぶ" }
+    },
+    {
+      "parola": "nel frattempo",
+      "forme": ["frattempo"],
+      "esempi": ["Preparo la cena; nel frattempo tu apparecchi.", "Nel frattempo è arrivato anche Marco.", "Il treno è in ritardo: nel frattempo prendiamo un caffè."],
+      "traduzioni": { "en": "meanwhile, in the meantime", "es": "mientras tanto", "pt": "enquanto isso", "fr": "entre-temps, pendant ce temps", "cs": "mezitím", "pl": "w międzyczasie, tymczasem", "tr": "bu arada", "de": "inzwischen, unterdessen", "ja": "その間に" }
+    },
+    {
+      "parola": "il salto",
+      "forme": ["salto"],
+      "formeEsempi": ["salti"],
+      "esempi": ["Il gatto ha fatto un salto altissimo.", "Faccio un salto al supermercato.", "I bambini fanno salti di gioia."],
+      "traduzioni": { "en": "jump, leap", "es": "salto", "pt": "pulo, salto", "fr": "saut, bond", "cs": "skok", "pl": "skok", "tr": "sıçrayış, atlayış", "de": "Sprung", "ja": "跳躍、ジャンプ" }
+    },
+    {
+      "parola": "vuoto",
+      "forme": ["vuota"],
+      "formeEsempi": ["vuoto", "vuoti", "vuote"],
+      "esempi": ["Il frigorifero è vuoto.", "La sala era quasi vuota.", "Butta via le bottiglie vuote, per favore."],
+      "traduzioni": { "en": "empty", "es": "vacío", "pt": "vazio", "fr": "vide", "cs": "prázdný", "pl": "pusty", "tr": "boş", "de": "leer", "ja": "空（から）の" }
+    },
+    {
+      "parola": "spaventarsi",
+      "forme": ["spaventarsi"],
+      "formeEsempi": ["spavento", "spaventato", "spaventata", "spaventarti"],
+      "esempi": ["Non spaventarti, sono io!", "Mi sono spaventata per il tuono.", "Il cane si è spaventato ed è scappato."],
+      "traduzioni": { "en": "to get frightened", "es": "asustarse", "pt": "assustar-se", "fr": "avoir peur, s’effrayer", "cs": "leknout se", "pl": "przestraszyć się", "tr": "korkmak, ürkmek", "de": "erschrecken", "ja": "おびえる、びっくりする" }
+    },
+    {
+      "parola": "a vicenda",
+      "forme": ["vicenda"],
+      "esempi": ["I due fratelli si aiutano a vicenda.", "Ci siamo scritti a vicenda per anni.", "Si sono accusati a vicenda."],
+      "traduzioni": { "en": "each other, one another", "es": "mutuamente, el uno al otro", "pt": "um ao outro, mutuamente", "fr": "l’un l’autre, mutuellement", "cs": "navzájem", "pl": "nawzajem, wzajemnie", "tr": "birbirini, karşılıklı", "de": "gegenseitig", "ja": "おたがいに" }
+    },
+    {
+      "parola": "siccome",
+      "forme": ["siccome"],
+      "esempi": ["Siccome pioveva, siamo rimasti a casa.", "Siccome sei qui, mi aiuti?", "Siccome non avevo fame, non ho cenato."],
+      "traduzioni": { "en": "since, as (at the start of a sentence)", "es": "como, ya que", "pt": "como, já que", "fr": "comme, vu que", "cs": "jelikož, protože", "pl": "ponieważ, skoro", "tr": "-dığı için, madem", "de": "da, weil", "ja": "〜ので" }
+    },
+    {
+      "parola": "quindi",
+      "forme": ["quindi"],
+      "esempi": ["È tardi, quindi vado a casa.", "Non ho la macchina, quindi prendo l’autobus.", "Quindi, che cosa facciamo stasera?"],
+      "traduzioni": { "en": "so, therefore", "es": "así que, por lo tanto", "pt": "então, portanto", "fr": "donc", "cs": "takže, tudíž", "pl": "więc, zatem", "tr": "bu yüzden, o halde", "de": "also, deshalb", "ja": "だから、それで" }
+    },
+    {
+      "parola": "perciò",
+      "forme": ["perciò"],
+      "formeEsempi": ["percio"],
+      "esempi": ["Ero stanco, perciò sono andato a letto presto.", "Domani c’è sciopero, perciò andiamo a piedi.", "Ha studiato molto, perciò ha passato l’esame."],
+      "traduzioni": { "en": "so, that’s why", "es": "por eso", "pt": "por isso", "fr": "c’est pourquoi, donc", "cs": "proto", "pl": "dlatego", "tr": "bu nedenle", "de": "deshalb, darum", "ja": "そのため" }
+    },
+    {
+      "parola": "invece",
+      "forme": ["invece"],
+      "esempi": ["Io bevo il caffè, tu invece il tè.", "Volevo uscire, invece sono rimasto a casa.", "Invece di guardare la tv, leggi un libro!"],
+      "traduzioni": { "en": "instead; on the other hand", "es": "en cambio, en vez de", "pt": "já, por outro lado, em vez de", "fr": "au contraire, en revanche, au lieu de", "cs": "naopak, místo toho", "pl": "natomiast, zamiast", "tr": "ise, oysa, yerine", "de": "dagegen, stattdessen", "ja": "一方、その代わりに" }
+    },
+    {
+      "parola": "insomma",
+      "forme": ["insomma"],
+      "esempi": ["Insomma, vieni o no?", "Il film è lungo, noioso… insomma, non mi è piaciuto.", "Come stai? – Insomma, così così."],
+      "traduzioni": { "en": "in short, so; well…", "es": "en resumen, en fin", "pt": "enfim, resumindo", "fr": "bref, en somme", "cs": "zkrátka, prostě", "pl": "krótko mówiąc, słowem", "tr": "kısacası", "de": "kurz gesagt, also", "ja": "要するに、つまり" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "Once upon a time, in a forest in Brazil, there was a billy goat who wanted a house all of his own. One day he found a nice spot near the river and decided: “I’ll build it here!” He cut the grass, removed the stones and in the evening went back to sleep in his cave.",
+        "The next morning a jaguar arrived. He too was looking for a place for a house. He saw the cleared ground and thought: “What luck! Someone has already prepared the ground for me!” So he brought some wooden posts and drove them into the earth.",
+        "The next day the goat came back. “The posts are already here! Someone is helping me!” he thought, pleased. He built the walls with mud and branches. The roof, however, wasn’t there yet.",
+        "Then the jaguar came back and made the roof with palm leaves. The goat made the door, the jaguar the windows. And so, one day one of them and one day the other, the house became beautiful. But the goat and the jaguar had never seen each other yet!",
+        "One evening they both arrived at the house together.\n– This house is mine! – said the goat. – I’ve just finished the door!\n– No, it’s mine! – said the jaguar. – I made the roof!\nIn the end they understood everything and decided to live together.",
+        "But it wasn’t easy. The goat was afraid of the jaguar’s teeth, and the jaguar was afraid of the goat’s horns. At night nobody slept. One night the goat sneezed: ATCHOO! The jaguar thought: “He’s attacking me!”, and ran away through the window. The goat thought: “He wants to eat me!”, and ran away through the door. And they still haven’t come back.",
+        "This is the moral of the fable: a house without trust is not a home. It is a folk tale from Brazil that children have been listening to for a long time."
+      ],
+      "b1": [
+        "In the Amazon rainforest, on the bank of a river, a billy goat had decided to build himself a house. Since the place was full of tall grass and stones, he spent the whole day clearing it. At sunset, tired but satisfied, he went back to sleep in his cave.",
+        "The next morning, however, a jaguar passed by who was also looking for a place to live. When he saw the ground so clean, he thought: “Someone wants to help me, so I won’t waste any time!” So he cut some logs and drove in the posts of the house.",
+        "The following day the goat found the posts in place. Instead of worrying, he was delighted: “Clearly someone cares about me.” He put up the walls of mud and branches and went away. The jaguar, in his turn, covered the roof with palm leaves. And so on, one day one and one day the other, until the house was ready.",
+        "One evening, however, they both arrived at the same moment. After a moment of surprise, they understood what had happened.\n– Since we built it together – said the goat – we can live in it together.\n– All right – answered the jaguar, even though he wasn’t very convinced.",
+        "The problem was that neither of them trusted the other. The goat kept an eye on the jaguar’s fangs; the jaguar, on the other hand, never lost sight of the goat’s horns. As a result they slept with one eye open, and in the morning they were more and more tired and tense.",
+        "One night, while the wind was blowing outside, the goat let out a tremendous sneeze. The jaguar, convinced he was being attacked, leapt out of the window. Meanwhile the goat, hearing that jump, thought: “He wants to eat me!”, so he ran out of the door. Since then neither of them has ever come back, and the house has stayed empty.",
+        "This Brazilian folk tale, “O bode e a onça” (The Goat and the Jaguar), is told in many versions. In some of them the two try to frighten each other, but the ending is always the same: the house stays empty. The moral, in short, is clear: without trust, even the most beautiful house is useless."
+      ]
+    },
+    "es": {
+      "a2": [
+        "Érase una vez, en una selva de Brasil, un chivo que quería una casa solo para él. Un día encontró un buen sitio cerca del río y decidió: «¡La construyo aquí!». Cortó la hierba, quitó las piedras y por la noche volvió a dormir a su cueva.",
+        "A la mañana siguiente llegó un jaguar. También él buscaba un sitio para una casa. Vio el terreno limpio y pensó: «¡Qué suerte! ¡Alguien ya ha preparado el terreno para mí!». Entonces trajo unos postes de madera y los clavó en la tierra.",
+        "Al día siguiente volvió el chivo. «¡Los postes ya están! ¡Alguien me ayuda!», pensó, contento. Construyó las paredes con barro y ramas. El techo, sin embargo, todavía no estaba.",
+        "Luego volvió el jaguar e hizo el techo con hojas de palma. El chivo hizo la puerta, el jaguar las ventanas. Así, un día uno y un día el otro, la casa quedó preciosa. ¡Pero el chivo y el jaguar todavía no se habían visto nunca!",
+        "Una tarde llegaron los dos juntos a la casa.\n– ¡Esta casa es mía! – dijo el chivo. – ¡Acabo de terminar la puerta!\n– ¡No, es mía! – dijo el jaguar. – ¡El techo lo hice yo!\nAl final lo entendieron todo y decidieron vivir juntos.",
+        "Pero no era fácil. El chivo tenía miedo de los dientes del jaguar, y el jaguar tenía miedo de los cuernos del chivo. Por la noche nadie dormía. Una noche el chivo estornudó: ¡ACHÍS! El jaguar pensó: «¡Me ataca!», y se escapó por la ventana. El chivo pensó: «¡Me quiere comer!», y se escapó por la puerta. Y todavía no han vuelto.",
+        "Es la moraleja de la fábula: una casa sin confianza no es un hogar. Es un cuento popular de Brasil que los niños escuchan desde hace mucho tiempo."
+      ],
+      "b1": [
+        "En la selva amazónica, a la orilla de un río, un chivo había decidido construirse una casa. Como el sitio estaba lleno de hierba alta y de piedras, pasó todo el día limpiándolo. Al atardecer, cansado pero satisfecho, volvió a dormir a su cueva.",
+        "A la mañana siguiente, sin embargo, pasó por allí un jaguar que también buscaba un sitio donde vivir. Cuando vio el terreno tan limpio, pensó: «Alguien me quiere ayudar, ¡así que no pierdo tiempo!». Por eso cortó unos troncos y clavó los postes de la casa.",
+        "Al día siguiente el chivo encontró los postes en su sitio. En vez de preocuparse, se alegró: «Está claro que alguien me quiere». Levantó las paredes de barro y ramas y se fue. El jaguar, a su vez, cubrió el techo con hojas de palma. Y así sucesivamente, un día uno y un día el otro, hasta que la casa estuvo lista.",
+        "Una tarde, sin embargo, llegaron los dos en el mismo momento. Tras un instante de sorpresa, entendieron lo que había pasado.\n– Ya que la hemos construido juntos – dijo el chivo – podemos vivir en ella juntos.\n– De acuerdo – respondió el jaguar, aunque no estaba muy convencido.",
+        "El problema era que ninguno de los dos se fiaba del otro. El chivo vigilaba los colmillos del jaguar; el jaguar, en cambio, no perdía de vista los cuernos del chivo. En consecuencia dormían con un ojo abierto, y por la mañana estaban cada vez más cansados y nerviosos.",
+        "Una noche, mientras fuera soplaba el viento, el chivo soltó un estornudo tremendo. El jaguar, convencido de que lo atacaban, saltó por la ventana. Mientras tanto el chivo, al oír aquel salto, pensó: «¡Me quiere comer!», así que se escapó por la puerta. Desde entonces ninguno de los dos ha vuelto, y la casa se ha quedado vacía.",
+        "Este cuento popular brasileño, «O bode e a onça» (El chivo y el jaguar), se cuenta en muchas versiones. En algunas los dos intentan asustarse mutuamente, pero el final es siempre el mismo: la casa se queda vacía. La moraleja, en resumen, está clara: sin confianza, ni la casa más bonita sirve de nada."
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Era uma vez, numa floresta do Brasil, um bode que queria uma casa só dele. Um dia encontrou um lugar bonito perto do rio e decidiu: «Vou construir aqui!». Cortou o capim, tirou as pedras e de noite voltou para dormir na sua gruta.",
+        "Na manhã seguinte chegou uma onça. Ela também procurava um lugar para uma casa. Viu o terreno limpo e pensou: «Que sorte! Alguém já preparou o terreno para mim!». Então trouxe umas estacas de madeira e fincou na terra.",
+        "No dia seguinte o bode voltou. «As estacas já estão aqui! Alguém está me ajudando!», pensou, contente. Construiu as paredes com barro e galhos. O telhado, porém, ainda não estava lá.",
+        "Depois a onça voltou e fez o telhado com folhas de palmeira. O bode fez a porta, a onça as janelas. Assim, um dia um e um dia o outro, a casa ficou lindíssima. Mas o bode e a onça ainda não tinham se visto nenhuma vez!",
+        "Uma noite os dois chegaram juntos à casa.\n– Esta casa é minha! – disse o bode. – Acabei de terminar a porta!\n– Não, é minha! – disse a onça. – Fui eu que fiz o telhado!\nNo fim entenderam tudo e decidiram morar juntos.",
+        "Mas não era fácil. O bode tinha medo dos dentes da onça, e a onça tinha medo dos chifres do bode. De noite ninguém dormia. Uma noite o bode espirrou: ATCHIM! A onça pensou: «Ele vai me atacar!», e fugiu pela janela. O bode pensou: «Ela quer me comer!», e fugiu pela porta. E até hoje não voltaram.",
+        "É a moral da fábula: uma casa sem confiança não é um lar. É um conto popular do Brasil que as crianças ouvem há muito tempo."
+      ],
+      "b1": [
+        "Na floresta amazônica, na beira de um rio, um bode tinha decidido construir uma casa para si. Como o lugar estava cheio de capim alto e de pedras, passou o dia inteiro limpando. Ao pôr do sol, cansado mas satisfeito, voltou para dormir na sua gruta.",
+        "Na manhã seguinte, porém, passou por ali uma onça que também procurava um lugar para morar. Quando viu o terreno tão limpo, pensou: «Alguém quer me ajudar, então não vou perder tempo!». Por isso cortou uns troncos e fincou as estacas da casa.",
+        "No dia seguinte o bode encontrou as estacas no lugar. Em vez de se preocupar, ficou todo contente: «Pelo jeito alguém gosta muito de mim». Ergueu as paredes de barro e galhos e foi embora. A onça, por sua vez, cobriu o telhado com folhas de palmeira. E assim por diante, um dia um e um dia o outro, até que a casa ficou pronta.",
+        "Uma noite, no entanto, os dois chegaram no mesmo momento. Depois de um instante de surpresa, entenderam como as coisas tinham acontecido.\n– Já que construímos a casa juntos – disse o bode – podemos morar nela juntos.\n– Combinado – respondeu a onça, mesmo não estando muito convencida.",
+        "O problema era que nenhum dos dois confiava no outro. O bode ficava de olho nas presas da onça; já a onça não perdia de vista os chifres do bode. Por isso dormiam com um olho aberto, e de manhã estavam cada vez mais cansados e nervosos.",
+        "Uma noite, enquanto ventava lá fora, o bode deu um espirro fortíssimo. A onça, convencida de que estava sendo atacada, pulou pela janela. Enquanto isso o bode, ouvindo aquele pulo, pensou: «Ela quer me comer!», então fugiu pela porta. Desde então nenhum dos dois voltou, e a casa ficou vazia.",
+        "Este conto popular brasileiro, «O bode e a onça», é contado em muitas versões. Em algumas os dois tentam assustar um ao outro, mas o final é sempre o mesmo: a casa fica vazia. A moral, enfim, é clara: sem confiança, nem a casa mais bonita serve para alguma coisa."
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Il était une fois, dans une forêt du Brésil, un bouc qui voulait une maison rien qu’à lui. Un jour il a trouvé un bel endroit près de la rivière et il a décidé : « Je la construis ici ! » Il a coupé l’herbe, enlevé les cailloux et le soir il est rentré dormir dans sa grotte.",
+        "Le lendemain matin, un jaguar est arrivé. Lui aussi cherchait un endroit pour une maison. Il a vu le terrain propre et il a pensé : « Quelle chance ! Quelqu’un a déjà préparé le terrain pour moi ! » Alors il a apporté des poteaux en bois et il les a plantés dans la terre.",
+        "Le jour suivant, le bouc est revenu. « Les poteaux sont déjà là ! Quelqu’un m’aide ! » a-t-il pensé, content. Il a construit les murs avec de la boue et des branches. Le toit, par contre, n’était pas encore là.",
+        "Puis le jaguar est revenu et il a fait le toit avec des feuilles de palmier. Le bouc a fait la porte, le jaguar les fenêtres. Ainsi, un jour l’un et un jour l’autre, la maison est devenue magnifique. Mais le bouc et le jaguar ne s’étaient encore jamais vus !",
+        "Un soir, ils sont arrivés tous les deux ensemble à la maison.\n– Cette maison est à moi ! – a dit le bouc. – Je viens de finir la porte !\n– Non, elle est à moi ! – a dit le jaguar. – C’est moi qui ai fait le toit !\nFinalement ils ont tout compris et ils ont décidé d’habiter ensemble.",
+        "Mais ce n’était pas facile. Le bouc avait peur des dents du jaguar, et le jaguar avait peur des cornes du bouc. La nuit, personne ne dormait. Une nuit, le bouc a éternué : ATCHOUM ! Le jaguar a pensé : « Il m’attaque ! », et il s’est enfui par la fenêtre. Le bouc a pensé : « Il veut me manger ! », et il s’est enfui par la porte. Et ils ne sont pas encore revenus.",
+        "C’est la morale de la fable : une maison sans confiance n’est pas un foyer. C’est un conte populaire du Brésil, que les enfants écoutent depuis longtemps."
+      ],
+      "b1": [
+        "Dans la forêt amazonienne, au bord d’une rivière, un bouc avait décidé de se construire une maison. Comme l’endroit était plein de hautes herbes et de cailloux, il a passé toute la journée à le nettoyer. Au coucher du soleil, fatigué mais satisfait, il est rentré dormir dans sa grotte.",
+        "Le lendemain matin, pourtant, un jaguar est passé par là ; lui aussi cherchait un endroit où vivre. Quand il a vu le terrain si propre, il a pensé : « Quelqu’un veut m’aider, donc je ne perds pas de temps ! » C’est pourquoi il a coupé des troncs et planté les poteaux de la maison.",
+        "Le jour suivant, le bouc a trouvé les poteaux en place. Au lieu de s’inquiéter, il s’est réjoui : « Visiblement, quelqu’un m’aime bien. » Il a élevé les murs de boue et de branches, puis il s’en est allé. Le jaguar, à son tour, a couvert le toit de feuilles de palmier. Et ainsi de suite, un jour l’un et un jour l’autre, jusqu’à ce que la maison soit prête.",
+        "Un soir, toutefois, ils sont arrivés tous les deux au même moment. Après un instant de surprise, ils ont compris comment les choses s’étaient passées.\n– Vu que nous l’avons construite ensemble – a dit le bouc – nous pouvons y habiter ensemble.\n– D’accord – a répondu le jaguar, même s’il n’en était pas très convaincu.",
+        "Le problème, c’est qu’aucun des deux ne faisait confiance à l’autre. Le bouc surveillait les crocs du jaguar ; le jaguar, en revanche, ne perdait pas de vue les cornes du bouc. Par conséquent ils dormaient d’un œil, et le matin ils étaient de plus en plus fatigués et nerveux.",
+        "Une nuit, pendant que le vent soufflait dehors, le bouc a lâché un éternuement terrible. Le jaguar, convaincu d’être attaqué, a bondi par la fenêtre. Entre-temps le bouc, en entendant ce bond, a pensé : « Il veut me manger ! », donc il s’est enfui par la porte. Depuis, aucun des deux n’est jamais revenu, et la maison est restée vide.",
+        "Ce conte populaire brésilien, « O bode e a onça » (Le bouc et le jaguar), se raconte en de nombreuses versions. Dans certaines, les deux essaient de se faire peur l’un à l’autre, mais la fin est toujours la même : la maison reste vide. Bref, la morale est claire : sans confiance, même la plus belle maison ne sert à rien."
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Byl jednou v brazilském pralese kozel, který chtěl dům jen pro sebe. Jednoho dne našel pěkné místo u řeky a rozhodl se: „Tady ho postavím!“ Posekal trávu, odklidil kameny a večer se vrátil spát do své jeskyně.",
+        "Druhý den ráno přišel jaguár. I on hledal místo pro dům. Uviděl vyčištěný pozemek a pomyslel si: „To je štěstí! Někdo mi už připravil pozemek!“ Přinesl tedy dřevěné kůly a zatloukl je do země.",
+        "Další den se vrátil kozel. „Kůly už tu jsou! Někdo mi pomáhá!“ pomyslel si spokojeně. Postavil stěny z bláta a větví. Střecha tam ale ještě nebyla.",
+        "Pak se vrátil jaguár a udělal střechu z palmových listů. Kozel udělal dveře, jaguár okna. A tak, jeden den jeden a druhý den druhý, byl dům čím dál krásnější. Ale kozel a jaguár se ještě nikdy neviděli!",
+        "Jednoho večera přišli k domu oba zároveň.\n– Tenhle dům je můj! – řekl kozel. – Právě jsem dodělal dveře!\n– Ne, je můj! – řekl jaguár. – Střechu jsem udělal já!\nNakonec všechno pochopili a rozhodli se bydlet spolu.",
+        "Ale nebylo to snadné. Kozel se bál jaguárových zubů a jaguár se bál kozlových rohů. V noci nikdo nespal. Jednou v noci kozel kýchl: HAPČÍ! Jaguár si pomyslel: „Útočí na mě!“ a utekl oknem. Kozel si pomyslel: „Chce mě sežrat!“ a utekl dveřmi. A ještě se nevrátili.",
+        "To je ponaučení z pohádky: dům bez důvěry není domov. Je to brazilská lidová pohádka, kterou děti poslouchají už velmi dlouho."
+      ],
+      "b1": [
+        "V amazonském pralese na břehu řeky se jeden kozel rozhodl postavit si dům. Jelikož bylo místo plné vysoké trávy a kamení, strávil celý den tím, že ho vyčistil. Při západu slunce se unavený, ale spokojený vrátil spát do své jeskyně.",
+        "Druhý den ráno však tudy šel jaguár, který také hledal místo k životu. Když uviděl tak čistý pozemek, pomyslel si: „Někdo mi chce pomoct, takže nebudu ztrácet čas!“ Proto nasekal kmeny a zatloukl kůly domu.",
+        "Následující den kozel našel kůly na svém místě. Místo aby se znepokojil, zaradoval se: „Zřejmě mě má někdo rád.“ Postavil stěny z bláta a větví a odešel. Jaguár zase pokryl střechu palmovými listy. A tak dále, jeden den jeden a druhý den druhý, dokud nebyl dům hotový.",
+        "Jednoho večera však přišli oba ve stejnou chvíli. Po chvilce překvapení pochopili, jak se věci seběhly.\n– Když jsme ho postavili spolu – řekl kozel – můžeme v něm spolu i bydlet.\n– Dobře – odpověděl jaguár, i když o tom nebyl moc přesvědčený.",
+        "Problém byl v tom, že ani jeden nedůvěřoval tomu druhému. Kozel hlídal jaguárovy tesáky; jaguár naopak nespouštěl z očí kozlovy rohy. V důsledku toho spali s jedním okem otevřeným a ráno byli čím dál unavenější a nervóznější.",
+        "Jedné noci, zatímco venku foukal vítr, kozel hlasitě kýchl. Jaguár, přesvědčený, že na něj někdo útočí, vyskočil oknem. Mezitím kozel, když uslyšel ten skok, si pomyslel: „Chce mě sežrat!“, a tak utekl dveřmi. Od té doby se ani jeden nevrátil a dům zůstal prázdný.",
+        "Tato brazilská lidová pohádka, „O bode e a onça“ (Kozel a jaguár), se vypráví v mnoha verzích. V některých se ti dva snaží navzájem vystrašit, ale konec je vždycky stejný: dům zůstane prázdný. Ponaučení je zkrátka jasné: bez důvěry je i ten nejkrásnější dům k ničemu."
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Dawno temu, w brazylijskiej puszczy, żył kozioł, który chciał mieć własny dom. Pewnego dnia znalazł ładne miejsce nad rzeką i postanowił: „Tu go zbuduję!”. Skosił trawę, usunął kamienie i wieczorem wrócił spać do swojej jaskini.",
+        "Następnego ranka przyszedł jaguar. On też szukał miejsca na dom. Zobaczył oczyszczony teren i pomyślał: „Co za szczęście! Ktoś już przygotował dla mnie teren!”. Przyniósł więc drewniane słupy i wbił je w ziemię.",
+        "Następnego dnia wrócił kozioł. „Słupy już są! Ktoś mi pomaga!” – pomyślał zadowolony. Zbudował ściany z błota i gałęzi. Dachu jednak jeszcze nie było.",
+        "Potem wrócił jaguar i zrobił dach z liści palmowych. Kozioł zrobił drzwi, jaguar okna. I tak, jednego dnia jeden, a drugiego dnia drugi, dom zrobił się przepiękny. Ale kozioł i jaguar jeszcze nigdy się nie widzieli!",
+        "Pewnego wieczoru obaj przyszli do domu w tej samej chwili.\n– Ten dom jest mój! – powiedział kozioł. – Właśnie skończyłem drzwi!\n– Nie, jest mój! – powiedział jaguar. – To ja zrobiłem dach!\nW końcu wszystko zrozumieli i postanowili mieszkać razem.",
+        "Ale to nie było łatwe. Kozioł bał się zębów jaguara, a jaguar bał się rogów kozła. W nocy nikt nie spał. Pewnej nocy kozioł kichnął: A-PSIK! Jaguar pomyślał: „Atakuje mnie!” i uciekł przez okno. Kozioł pomyślał: „Chce mnie zjeść!” i uciekł przez drzwi. I jeszcze nie wrócili.",
+        "Taki jest morał bajki: dom bez zaufania to nie dom. To brazylijska baśń ludowa, której dzieci słuchają od bardzo dawna."
+      ],
+      "b1": [
+        "W amazońskiej puszczy, nad brzegiem rzeki, pewien kozioł postanowił zbudować sobie dom. Ponieważ miejsce było pełne wysokiej trawy i kamieni, spędził cały dzień na oczyszczaniu go. O zachodzie słońca, zmęczony, ale zadowolony, wrócił spać do swojej jaskini.",
+        "Następnego ranka jednak przechodził tamtędy jaguar, który też szukał miejsca do życia. Kiedy zobaczył tak czysty teren, pomyślał: „Ktoś chce mi pomóc, więc nie tracę czasu!”. Dlatego naciął pni i wbił słupy domu.",
+        "Następnego dnia kozioł zastał słupy na swoim miejscu. Zamiast się zaniepokoić, ucieszył się: „Najwyraźniej ktoś mnie lubi”. Wzniósł ściany z błota i gałęzi i poszedł sobie. Jaguar z kolei pokrył dach liśćmi palmowymi. I tak dalej, jednego dnia jeden, a drugiego dnia drugi, aż dom był gotowy.",
+        "Pewnego wieczoru jednak obaj przyszli w tej samej chwili. Po chwili zaskoczenia zrozumieli, jak to wszystko się stało.\n– Skoro zbudowaliśmy go razem – powiedział kozioł – możemy w nim razem mieszkać.\n– Zgoda – odpowiedział jaguar, chociaż nie był do tego zbytnio przekonany.",
+        "Problem polegał na tym, że żaden z nich nie ufał drugiemu. Kozioł pilnował kłów jaguara; jaguar natomiast nie spuszczał z oczu rogów kozła. W rezultacie spali z jednym okiem otwartym, a rano byli coraz bardziej zmęczeni i zdenerwowani.",
+        "Pewnej nocy, kiedy na dworze wiał wiatr, kozioł kichnął z całej siły. Jaguar, przekonany, że ktoś go atakuje, wyskoczył przez okno. W międzyczasie kozioł, słysząc ten skok, pomyślał: „Chce mnie zjeść!”, więc uciekł przez drzwi. Od tamtej pory żaden z nich nie wrócił, a dom został pusty.",
+        "Ta brazylijska baśń ludowa, „O bode e a onça” (Kozioł i jaguar), jest opowiadana w wielu wersjach. W niektórych obaj próbują nawzajem się przestraszyć, ale zakończenie jest zawsze takie samo: dom zostaje pusty. Krótko mówiąc, morał jest jasny: bez zaufania nawet najpiękniejszy dom na nic się nie zda."
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Bir zamanlar Brezilya’da bir ormanda, kendine ait bir ev isteyen bir teke varmış. Bir gün nehrin yakınında güzel bir yer bulmuş ve karar vermiş: “Evimi buraya yapacağım!” Otları biçmiş, taşları kaldırmış ve akşam mağarasına uyumaya dönmüş.",
+        "Ertesi sabah bir jaguar gelmiş. O da ev yapacak bir yer arıyormuş. Temizlenmiş araziyi görmüş ve düşünmüş: “Ne şans! Biri araziyi benim için çoktan hazırlamış!” Bunun üzerine tahta direkler getirmiş ve onları toprağa dikmiş.",
+        "Ertesi gün teke geri gelmiş. “Direkler zaten burada! Biri bana yardım ediyor!” diye sevinmiş. Çamur ve dallarla duvarları yapmış. Ama çatı henüz yokmuş.",
+        "Sonra jaguar geri gelmiş ve palmiye yapraklarıyla çatıyı yapmış. Teke kapıyı, jaguar pencereleri yapmış. Böylece bir gün biri, bir gün öbürü çalışmış ve ev çok güzel olmuş. Ama teke ile jaguar henüz birbirini hiç görmemiş!",
+        "Bir akşam ikisi de aynı anda eve gelmiş.\n– Bu ev benim! – demiş teke. – Kapıyı daha yeni bitirdim!\n– Hayır, benim! – demiş jaguar. – Çatıyı ben yaptım!\nSonunda her şeyi anlamışlar ve birlikte oturmaya karar vermişler.",
+        "Ama kolay değilmiş. Teke jaguarın dişlerinden korkuyormuş, jaguar da tekenin boynuzlarından. Gece kimse uyumuyormuş. Bir gece teke hapşırmış: HAPŞU! Jaguar “Bana saldırıyor!” diye düşünmüş ve pencereden kaçmış. Teke “Beni yemek istiyor!” diye düşünmüş ve kapıdan kaçmış. Ve henüz geri dönmemişler.",
+        "Masalın dersi şu: güven olmayan bir ev, yuva değildir. Bu, çocukların uzun zamandır dinlediği bir Brezilya halk masalıdır."
+      ],
+      "b1": [
+        "Amazon ormanında, bir nehrin kıyısında, bir teke kendine bir ev yapmaya karar vermişti. Yer uzun otlar ve taşlarla dolu olduğu için bütün gününü orayı temizlemekle geçirdi. Gün batımında, yorgun ama memnun, uyumak için mağarasına döndü.",
+        "Ne var ki ertesi sabah oradan, o da yaşayacak bir yer arayan bir jaguar geçti. Araziyi o kadar temiz görünce düşündü: “Biri bana yardım etmek istiyor, o halde hiç vakit kaybetmeyeyim!” Bu nedenle birkaç kütük kesti ve evin direklerini dikti.",
+        "Ertesi gün teke direkleri yerinde buldu. Endişelenmek yerine sevindi: “Belli ki biri beni seviyor.” Çamurdan ve dallardan duvarları yükseltti ve gitti. Jaguar da kendi sırasında çatıyı palmiye yapraklarıyla örttü. Ve böyle devam etti, bir gün biri, bir gün öbürü, ta ki ev hazır olana kadar.",
+        "Ancak bir akşam ikisi de aynı anda geldi. Kısa bir şaşkınlıktan sonra işlerin nasıl geliştiğini anladılar.\n– Evi birlikte yaptığımıza göre – dedi teke – birlikte de oturabiliriz.\n– Tamam – diye cevap verdi jaguar, pek ikna olmamış olsa da.",
+        "Sorun, ikisinin de birbirine güvenmemesiydi. Teke jaguarın sivri dişlerine göz kulak oluyordu; jaguar ise tekenin boynuzlarını gözünden kaçırmıyordu. Bu yüzden tek gözleri açık uyuyorlardı ve sabahları gitgide daha yorgun ve gergin oluyorlardı.",
+        "Bir gece, dışarıda rüzgâr eserken, teke çok güçlü bir hapşırdı. Saldırıya uğradığına inanan jaguar pencereden fırladı. Bu arada teke, o sıçrayışı duyunca “Beni yemek istiyor!” diye düşündü ve bu yüzden kapıdan kaçtı. O zamandan beri ikisi de geri dönmedi ve ev boş kaldı.",
+        "“O bode e a onça” (Teke ile Jaguar) adlı bu Brezilya halk masalı pek çok farklı şekilde anlatılır. Bazılarında ikisi birbirini korkutmaya çalışır, ama son hep aynıdır: ev boş kalır. Kısacası ders açık: güven olmadan en güzel ev bile hiçbir işe yaramaz."
+      ]
+    },
+    "de": {
+      "a2": [
+        "Es war einmal in einem Wald in Brasilien ein Ziegenbock, der ein Haus ganz für sich allein wollte. Eines Tages fand er einen schönen Platz am Fluss und beschloss: „Hier baue ich es!“ Er schnitt das Gras, räumte die Steine weg und ging am Abend zurück in seine Höhle zum Schlafen.",
+        "Am nächsten Morgen kam ein Jaguar. Auch er suchte einen Platz für ein Haus. Er sah den freigeräumten Boden und dachte: „Was für ein Glück! Jemand hat den Platz schon für mich vorbereitet!“ Also brachte er Holzpfosten und rammte sie in die Erde.",
+        "Am nächsten Tag kam der Ziegenbock zurück. „Die Pfosten sind schon da! Jemand hilft mir!“, dachte er zufrieden. Er baute die Wände aus Lehm und Ästen. Das Dach aber war noch nicht da.",
+        "Dann kam der Jaguar zurück und machte das Dach aus Palmblättern. Der Ziegenbock machte die Tür, der Jaguar die Fenster. So wurde das Haus, einen Tag der eine und einen Tag der andere, wunderschön. Aber der Ziegenbock und der Jaguar hatten sich noch nie gesehen!",
+        "Eines Abends kamen beide gleichzeitig zum Haus.\n– Dieses Haus gehört mir! – sagte der Ziegenbock. – Ich habe gerade die Tür fertig gemacht!\n– Nein, es gehört mir! – sagte der Jaguar. – Ich habe das Dach gemacht!\nAm Ende verstanden sie alles und beschlossen, zusammen zu wohnen.",
+        "Aber es war nicht leicht. Der Ziegenbock hatte Angst vor den Zähnen des Jaguars, und der Jaguar hatte Angst vor den Hörnern des Ziegenbocks. Nachts schlief keiner. Eines Nachts nieste der Ziegenbock: HATSCHI! Der Jaguar dachte: „Er greift mich an!“, und lief durchs Fenster weg. Der Ziegenbock dachte: „Er will mich fressen!“, und lief durch die Tür weg. Und sie sind noch nicht zurückgekommen.",
+        "Das ist die Moral der Fabel: Ein Haus ohne Vertrauen ist kein Zuhause. Es ist ein Volksmärchen aus Brasilien, das Kinder schon lange hören."
+      ],
+      "b1": [
+        "Im Amazonaswald, am Ufer eines Flusses, hatte ein Ziegenbock beschlossen, sich ein Haus zu bauen. Da der Platz voller hohem Gras und Steinen war, verbrachte er den ganzen Tag damit, ihn freizuräumen. Bei Sonnenuntergang ging er müde, aber zufrieden zurück in seine Höhle zum Schlafen.",
+        "Am nächsten Morgen kam jedoch ein Jaguar vorbei, der ebenfalls einen Ort zum Leben suchte. Als er den Boden so sauber sah, dachte er: „Jemand will mir helfen, also verliere ich keine Zeit!“ Deshalb schlug er ein paar Baumstämme und rammte die Pfosten des Hauses ein.",
+        "Am folgenden Tag fand der Ziegenbock die Pfosten an ihrem Platz. Statt sich Sorgen zu machen, freute er sich: „Offensichtlich hat mich jemand gern.“ Er zog die Wände aus Lehm und Ästen hoch und ging wieder. Der Jaguar seinerseits deckte das Dach mit Palmblättern. Und so weiter, einen Tag der eine und einen Tag der andere, bis das Haus fertig war.",
+        "Eines Abends kamen jedoch beide im selben Moment an. Nach einem Augenblick der Überraschung verstanden sie, wie alles gekommen war.\n– Da wir es zusammen gebaut haben – sagte der Ziegenbock –, können wir auch zusammen darin wohnen.\n– Einverstanden – antwortete der Jaguar, auch wenn er nicht sehr überzeugt war.",
+        "Das Problem war, dass keiner dem anderen vertraute. Der Ziegenbock behielt die Reißzähne des Jaguars im Auge; der Jaguar dagegen verlor die Hörner des Ziegenbocks nie aus den Augen. Folglich schliefen sie mit einem offenen Auge, und morgens waren sie immer müder und gereizter.",
+        "Eines Nachts, während draußen der Wind wehte, nieste der Ziegenbock ganz gewaltig. Der Jaguar, überzeugt, dass er angegriffen wurde, sprang aus dem Fenster. Inzwischen dachte der Ziegenbock, als er den Sprung hörte: „Er will mich fressen!“, also lief er zur Tür hinaus. Seitdem ist keiner der beiden zurückgekommen, und das Haus ist leer geblieben.",
+        "Dieses brasilianische Volksmärchen, „O bode e a onça“ (Der Ziegenbock und der Jaguar), wird in vielen Fassungen erzählt. In manchen versuchen die beiden, sich gegenseitig zu erschrecken, aber das Ende ist immer gleich: Das Haus bleibt leer. Die Moral ist also, kurz gesagt, klar: Ohne Vertrauen nützt auch das schönste Haus nichts."
+      ]
+    },
+    "ja": {
+      "a2": [
+        "むかしむかし、ブラジルの森に、自分だけの家がほしい雄ヤギがいました。ある日、川の近くにいい場所を見つけて、決めました。「ここに建てよう！」草を刈り、石を取りのぞいて、夜は自分のほら穴にもどって眠りました。",
+        "次の朝、ジャガーがやって来ました。ジャガーも家を建てる場所をさがしていました。きれいになった土地を見て、思いました。「ついてるぞ！だれかがもう、ぼくのために土地を準備してくれた！」そこで木の柱を持ってきて、地面に打ちこみました。",
+        "次の日、雄ヤギがもどって来ました。「柱がもう立っている！だれかが手伝ってくれているんだ！」と、うれしくなりました。泥と枝で壁を作りました。でも、屋根はまだありませんでした。",
+        "それからジャガーがもどって来て、ヤシの葉で屋根を作りました。雄ヤギはドアを、ジャガーは窓を作りました。こうして、ある日は一方が、次の日はもう一方が働いて、家はとてもすてきになりました。でも、雄ヤギとジャガーは、まだ一度も顔を合わせたことがなかったのです！",
+        "ある晩、2匹はいっしょに家に着きました。\n「この家はぼくのだ！」と雄ヤギ。「ドアを作り終えたばかりなんだ！」\n「ちがう、ぼくのだ！」とジャガー。「屋根はぼくが作ったんだ！」\n最後には全部わかって、いっしょに住むことにしました。",
+        "でも、それはかんたんではありませんでした。雄ヤギはジャガーの歯がこわく、ジャガーは雄ヤギの角がこわかったのです。夜はだれも眠れませんでした。ある夜、雄ヤギがくしゃみをしました。「ハックション！」ジャガーは「おそってくる！」と思って、窓から逃げました。雄ヤギは「食べられる！」と思って、ドアから逃げました。そして2匹はまだもどって来ていません。",
+        "この寓話の教訓：信頼のない家は、家庭ではありません。これは、子どもたちが昔から聞いてきたブラジルの民話です。"
+      ],
+      "b1": [
+        "アマゾンの森の川岸で、1匹の雄ヤギが家を建てようと決めていました。その場所は背の高い草や石でいっぱいだったので、雄ヤギは1日じゅうかけて、そこをきれいにしました。日が沈むころ、疲れたけれど満足して、ほら穴へ眠りにもどりました。",
+        "ところが次の朝、同じように住む場所をさがしていたジャガーが通りかかりました。土地がとてもきれいになっているのを見て、ジャガーは思いました。「だれかが手伝ってくれようとしている。だから、ぐずぐずしていられないぞ！」そこで丸太を何本か切って、家の柱を打ちこみました。",
+        "その次の日、雄ヤギは柱がちゃんと立っているのを見つけました。心配するどころか、喜びました。「どうやら、だれかがぼくを大切に思ってくれているらしい。」泥と枝で壁を立てて、帰っていきました。今度はジャガーが、ヤシの葉で屋根をふきました。こうして、ある日は一方、次の日はもう一方と、家ができあがるまで続きました。",
+        "ところがある晩、2匹は同じときに着きました。少しおどろいたあと、どういうことだったのか、2匹はわかりました。\n「いっしょに建てたのだから」と雄ヤギは言いました。「いっしょに住めばいい。」\n「いいよ」とジャガーは答えましたが、あまり納得していませんでした。",
+        "問題は、どちらも相手を信用していないことでした。雄ヤギはジャガーのきばから目を離さず、一方ジャガーは雄ヤギの角をずっと見張っていました。その結果、2匹とも片目を開けたまま眠り、朝になるたびに、ますます疲れて、いらいらしていきました。",
+        "ある夜、外で風が吹いているあいだに、雄ヤギがものすごいくしゃみをしました。ジャガーはおそわれたと思いこんで、窓から飛び出しました。その間に雄ヤギは、その跳ぶ音を聞いて「食べられる！」と思い、だからドアから逃げ出しました。それ以来、2匹ともけっしてもどらず、家は空っぽのままです。",
+        "このブラジルの民話「O bode e a onça」（雄ヤギとジャガー）には、いろいろな語り方があります。2匹がおたがいをこわがらせようとする話もありますが、終わりはいつも同じで、家は空っぽになります。要するに、教訓ははっきりしています。信頼がなければ、どんなにすてきな家も役に立たないのです。"
+      ]
+    }
+  }
+}

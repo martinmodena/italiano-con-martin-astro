@@ -1,0 +1,616 @@
+{
+  "id": "il-ciabattino-e-il-banchiere",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "la città",
+      "forme": ["città"],
+      "formeEsempi": ["citta"],
+      "esempi": ["Roma è una città molto bella.", "Abito in città da dieci anni.", "Le città italiane sono piene di turisti."],
+      "traduzioni": { "en": "town, city", "es": "ciudad", "pt": "cidade", "fr": "ville", "cs": "město", "pl": "miasto", "tr": "şehir", "de": "Stadt", "ja": "町、都市" }
+    },
+    {
+      "parola": "il ciabattino",
+      "forme": ["ciabattino"],
+      "formeEsempi": ["ciabattini"],
+      "esempi": ["Il ciabattino ripara le mie scarpe.", "Nel mio quartiere c’è ancora un ciabattino.", "I ciabattini lavorano con il cuoio e i chiodi."],
+      "traduzioni": { "en": "cobbler, shoe repairer", "es": "zapatero (remendón)", "pt": "sapateiro", "fr": "cordonnier, savetier", "cs": "švec, obuvník", "pl": "szewc", "tr": "kunduracı, ayakkabı tamircisi", "de": "Schuster, Schuhmacher", "ja": "靴直し、靴職人" }
+    },
+    {
+      "parola": "chiamare, chiamarsi",
+      "forme": ["chiama", "chiamare"],
+      "formeEsempi": ["chiamo", "chiami", "chiamato"],
+      "esempi": ["Mi chiamo Anna, e tu come ti chiami?", "Ti chiamo stasera, va bene?", "Il direttore ha chiamato tutti nel suo ufficio."],
+      "traduzioni": { "en": "to call; to be called (si chiama = his name is)", "es": "llamar; llamarse", "pt": "chamar; chamar-se", "fr": "appeler; s’appeler", "cs": "volat; jmenovat se", "pl": "wołać, dzwonić; nazywać się", "tr": "çağırmak; adı … olmak", "de": "rufen; heißen", "ja": "呼ぶ；〜という名前だ" }
+    },
+    {
+      "parola": "la bottega",
+      "forme": ["bottega"],
+      "formeEsempi": ["botteghe"],
+      "esempi": ["La bottega del falegname è in fondo alla strada.", "Mio nonno aveva una bottega di biciclette.", "Nel centro ci sono ancora molte botteghe artigiane."],
+      "traduzioni": { "en": "workshop, small shop", "es": "taller, tienda", "pt": "oficina, lojinha", "fr": "échoppe, atelier, boutique", "cs": "dílna, krámek", "pl": "warsztat, sklepik", "tr": "dükkân, atölye", "de": "Werkstatt, Laden", "ja": "仕事場、小さな店" }
+    },
+    {
+      "parola": "riparare",
+      "forme": ["ripara"],
+      "formeEsempi": ["riparo", "riparare", "riparato"],
+      "esempi": ["Mio padre ripara la bicicletta.", "Chi può riparare il computer?", "Ho riparato la sedia con un po’ di colla."],
+      "traduzioni": { "en": "to repair, to mend", "es": "arreglar, reparar", "pt": "consertar", "fr": "réparer", "cs": "opravit, spravit", "pl": "naprawiać", "tr": "tamir etmek", "de": "reparieren", "ja": "直す、修理する" }
+    },
+    {
+      "parola": "la scarpa",
+      "forme": ["scarpe", "scarpa"],
+      "esempi": ["Queste scarpe sono troppo strette.", "Ho perso una scarpa sulla spiaggia.", "Compro le scarpe nuove per l’inverno."],
+      "traduzioni": { "en": "shoe", "es": "zapato", "pt": "sapato", "fr": "chaussure", "cs": "bota", "pl": "but", "tr": "ayakkabı", "de": "Schuh", "ja": "靴" }
+    },
+    {
+      "parola": "cantare",
+      "forme": ["canta", "cantava", "cantato", "cantare"],
+      "formeEsempi": ["canto", "cantiamo", "cantavo"],
+      "esempi": ["Mia sorella canta nel coro.", "Quando sono felice, canto sotto la doccia.", "Da bambino cantavo sempre in macchina."],
+      "traduzioni": { "en": "to sing", "es": "cantar", "pt": "cantar", "fr": "chanter", "cs": "zpívat", "pl": "śpiewać", "tr": "şarkı söylemek", "de": "singen", "ja": "歌う" }
+    },
+    {
+      "parola": "il palazzo",
+      "forme": ["palazzo"],
+      "formeEsempi": ["palazzi"],
+      "esempi": ["Abitiamo al terzo piano di un vecchio palazzo.", "Il palazzo di fronte ha un bel giardino.", "A Venezia ci sono palazzi bellissimi."],
+      "traduzioni": { "en": "building, block of flats; mansion", "es": "edificio; palacio", "pt": "prédio; palácio", "fr": "immeuble; hôtel particulier", "cs": "budova, činžák; palác", "pl": "kamienica, budynek; pałac", "tr": "bina, apartman; konak", "de": "Gebäude, Wohnhaus; Palast", "ja": "建物、マンション；屋敷" }
+    },
+    {
+      "parola": "il banchiere",
+      "forme": ["banchiere"],
+      "formeEsempi": ["banchieri"],
+      "esempi": ["Il banchiere lavora in una grande banca.", "Suo padre era un banchiere famoso.", "I banchieri parlano sempre di soldi."],
+      "traduzioni": { "en": "banker", "es": "banquero", "pt": "banqueiro", "fr": "banquier", "cs": "bankéř", "pl": "bankier", "tr": "bankacı, banker", "de": "Bankier", "ja": "銀行家" }
+    },
+    {
+      "parola": "ricco",
+      "forme": ["ricco", "ricchissimo"],
+      "formeEsempi": ["ricca", "ricchi"],
+      "esempi": ["Non sono ricco, ma sono felice.", "È una città ricca di storia.", "I suoi nonni erano ricchi."],
+      "traduzioni": { "en": "rich", "es": "rico", "pt": "rico", "fr": "riche", "cs": "bohatý", "pl": "bogaty", "tr": "zengin", "de": "reich", "ja": "金持ちの、豊かな" }
+    },
+    {
+      "parola": "il cavallo",
+      "forme": ["cavalli"],
+      "formeEsempi": ["cavallo"],
+      "esempi": ["Da piccola andavo a cavallo.", "Nel prato ci sono tre cavalli.", "Il cavallo bianco è il più veloce."],
+      "traduzioni": { "en": "horse", "es": "caballo", "pt": "cavalo", "fr": "cheval", "cs": "kůň", "pl": "koń", "tr": "at", "de": "Pferd", "ja": "馬" }
+    },
+    {
+      "parola": "la moneta",
+      "forme": ["monete", "moneta"],
+      "esempi": ["Hai una moneta da un euro?", "Nel portafoglio ho solo monete.", "Mio figlio colleziona monete antiche."],
+      "traduzioni": { "en": "coin", "es": "moneda", "pt": "moeda", "fr": "pièce (de monnaie)", "cs": "mince", "pl": "moneta", "tr": "madeni para, sikke", "de": "Münze", "ja": "硬貨" }
+    },
+    {
+      "parola": "d’oro",
+      "forme": ["oro"],
+      "esempi": ["Mia nonna ha un anello d’oro.", "Il silenzio è d’oro.", "Ha un cuore d’oro: aiuta sempre tutti."],
+      "traduzioni": { "en": "golden, (made) of gold", "es": "de oro", "pt": "de ouro", "fr": "en or, d’or", "cs": "zlatý", "pl": "złoty", "tr": "altın", "de": "golden, aus Gold", "ja": "金の" }
+    },
+    {
+      "parola": "felice",
+      "forme": ["felice", "felicissimo"],
+      "formeEsempi": ["felici"],
+      "esempi": ["Sono felice di vederti!", "I bambini sono felici al mare.", "Era felicissimo per il nuovo lavoro."],
+      "traduzioni": { "en": "happy", "es": "feliz", "pt": "feliz", "fr": "heureux", "cs": "šťastný", "pl": "szczęśliwy", "tr": "mutlu", "de": "glücklich", "ja": "幸せな、うれしい" }
+    },
+    {
+      "parola": "dormire",
+      "forme": ["dorme", "dormiva"],
+      "formeEsempi": ["dormo", "dormire", "dormito"],
+      "esempi": ["Stanotte ho dormito male.", "Il bambino dorme già.", "Mi piace dormire fino a tardi la domenica."],
+      "traduzioni": { "en": "to sleep", "es": "dormir", "pt": "dormir", "fr": "dormir", "cs": "spát", "pl": "spać", "tr": "uyumak", "de": "schlafen", "ja": "眠る" }
+    },
+    {
+      "parola": "i soldi",
+      "forme": ["soldi"],
+      "esempi": ["Non ho abbastanza soldi per la macchina.", "Metto da parte un po’ di soldi ogni mese.", "I soldi non fanno la felicità."],
+      "traduzioni": { "en": "money", "es": "dinero", "pt": "dinheiro, grana", "fr": "argent, sous", "cs": "peníze", "pl": "pieniądze", "tr": "para", "de": "Geld", "ja": "お金" }
+    },
+    {
+      "parola": "guadagnare",
+      "forme": ["guadagni", "guadagno"],
+      "formeEsempi": ["guadagnare", "guadagnato", "guadagna"],
+      "esempi": ["Quanto guadagni al mese?", "Mia madre guadagna bene.", "Con questo lavoro guadagno poco."],
+      "traduzioni": { "en": "to earn", "es": "ganar", "pt": "ganhar", "fr": "gagner", "cs": "vydělávat", "pl": "zarabiać", "tr": "kazanmak", "de": "verdienen", "ja": "稼ぐ" }
+    },
+    {
+      "parola": "dipende",
+      "forme": ["dipende"],
+      "formeEsempi": ["dipendere"],
+      "esempi": ["Vieni domani? – Dipende dal tempo.", "Il prezzo dipende dalla stagione.", "Non dipende da me."],
+      "traduzioni": { "en": "it depends", "es": "depende", "pt": "depende", "fr": "ça dépend", "cs": "záleží na tom", "pl": "to zależy", "tr": "duruma bağlı", "de": "das kommt darauf an", "ja": "場合による" }
+    },
+    {
+      "parola": "contare",
+      "forme": ["conto", "conta", "contate"],
+      "formeEsempi": ["contare", "contato", "contiamo"],
+      "esempi": ["Il bambino sa contare fino a cento.", "Conta i soldi prima di pagare!", "Ho contato le sedie: sono dodici."],
+      "traduzioni": { "en": "to count", "es": "contar", "pt": "contar", "fr": "compter", "cs": "počítat", "pl": "liczyć", "tr": "saymak", "de": "zählen", "ja": "数える" }
+    },
+    {
+      "parola": "il sacchetto",
+      "forme": ["sacchetto"],
+      "formeEsempi": ["sacchetti"],
+      "esempi": ["Mi dà un sacchetto, per favore?", "Ho messo le mele in un sacchetto di carta.", "Al supermercato porto i miei sacchetti."],
+      "traduzioni": { "en": "small bag, pouch", "es": "bolsita, saquito", "pt": "saquinho, saquinha", "fr": "petit sac, bourse", "cs": "sáček, váček", "pl": "woreczek, torebka", "tr": "kese, torba", "de": "Beutel, Säckchen", "ja": "小袋" }
+    },
+    {
+      "parola": "nascondere",
+      "forme": ["nasconde", "nascosto"],
+      "formeEsempi": ["nascondo", "nascondere"],
+      "esempi": ["Il gatto si nasconde sotto il letto.", "Dove hai nascosto il regalo?", "Non nascondere la verità!"],
+      "traduzioni": { "en": "to hide", "es": "esconder", "pt": "esconder", "fr": "cacher", "cs": "schovat", "pl": "chować, ukrywać", "tr": "saklamak", "de": "verstecken", "ja": "隠す" }
+    },
+    {
+      "parola": "la cantina",
+      "forme": ["cantina"],
+      "formeEsempi": ["cantine"],
+      "esempi": ["Le biciclette sono in cantina.", "La nostra cantina è fredda e umida.", "Scendo in cantina a prendere le patate."],
+      "traduzioni": { "en": "cellar, basement", "es": "sótano", "pt": "porão", "fr": "cave", "cs": "sklep", "pl": "piwnica", "tr": "kiler, bodrum", "de": "Keller", "ja": "地下室、地下の物置" }
+    },
+    {
+      "parola": "il rumore",
+      "forme": ["rumore"],
+      "formeEsempi": ["rumori"],
+      "esempi": ["Hai sentito quel rumore?", "In questa strada c’è troppo rumore.", "Di notte la casa fa strani rumori."],
+      "traduzioni": { "en": "noise", "es": "ruido", "pt": "barulho", "fr": "bruit", "cs": "hluk, zvuk", "pl": "hałas, odgłos", "tr": "ses, gürültü", "de": "Geräusch, Lärm", "ja": "物音、騒音" }
+    },
+    {
+      "parola": "il ladro",
+      "forme": ["ladro"],
+      "formeEsempi": ["ladri", "ladra"],
+      "esempi": ["Il ladro è entrato dalla finestra.", "La polizia ha preso i ladri.", "Attenzione ai ladri in metropolitana!"],
+      "traduzioni": { "en": "thief, burglar", "es": "ladrón", "pt": "ladrão", "fr": "voleur", "cs": "zloděj", "pl": "złodziej", "tr": "hırsız", "de": "Dieb", "ja": "泥棒" }
+    },
+    {
+      "parola": "il gatto",
+      "forme": ["gatto"],
+      "formeEsempi": ["gatti", "gatta"],
+      "esempi": ["Il mio gatto dorme sul divano.", "Hai un cane o un gatto?", "I gatti amano il sole."],
+      "traduzioni": { "en": "cat", "es": "gato", "pt": "gato", "fr": "chat", "cs": "kočka", "pl": "kot", "tr": "kedi", "de": "Katze", "ja": "猫" }
+    },
+    {
+      "parola": "il sonno",
+      "forme": ["sonno"],
+      "esempi": ["Ho sonno: vado a letto.", "Il sonno è importante per la salute.", "Dopo pranzo mi viene sempre sonno."],
+      "traduzioni": { "en": "sleep; sleepiness (ho sonno = I’m sleepy)", "es": "sueño (ho sonno = tengo sueño)", "pt": "sono (ho sonno = estou com sono)", "fr": "sommeil (ho sonno = j’ai sommeil)", "cs": "spánek (ho sonno = chce se mi spát)", "pl": "sen (ho sonno = chce mi się spać)", "tr": "uyku (ho sonno = uykum var)", "de": "Schlaf (ho sonno = ich bin müde)", "ja": "眠り、眠気（ho sonno = 眠い）" }
+    },
+    {
+      "parola": "la canzone",
+      "forme": ["canzoni"],
+      "formeEsempi": ["canzone"],
+      "esempi": ["Questa canzone mi piace moltissimo.", "Conosci qualche canzone italiana?", "In macchina ascoltiamo sempre le stesse canzoni."],
+      "traduzioni": { "en": "song", "es": "canción", "pt": "canção, música", "fr": "chanson", "cs": "píseň, písnička", "pl": "piosenka", "tr": "şarkı", "de": "Lied", "ja": "歌" }
+    },
+    {
+      "parola": "valere",
+      "forme": ["valgono", "vale"],
+      "formeEsempi": ["valere", "valeva"],
+      "esempi": ["Quanto vale questa casa?", "Questo film vale la pena di vederlo.", "Le parole valgono meno dei fatti."],
+      "traduzioni": { "en": "to be worth", "es": "valer", "pt": "valer", "fr": "valoir", "cs": "mít cenu, stát za", "pl": "być wartym", "tr": "değmek, değerinde olmak", "de": "wert sein", "ja": "価値がある" }
+    },
+    {
+      "parola": "tranquillo",
+      "forme": ["tranquilla", "tranquillo"],
+      "formeEsempi": ["tranquilli"],
+      "esempi": ["Stai tranquillo, va tutto bene.", "Abito in una zona tranquilla.", "Dopo le vacanze siamo tutti più tranquilli."],
+      "traduzioni": { "en": "calm, quiet, peaceful", "es": "tranquilo", "pt": "tranquilo", "fr": "tranquille, calme", "cs": "klidný", "pl": "spokojny", "tr": "sakin, rahat", "de": "ruhig", "ja": "穏やかな、落ち着いた" }
+    },
+    {
+      "parola": "buio",
+      "forme": ["buia"],
+      "formeEsempi": ["buio", "buie"],
+      "esempi": ["D’inverno alle cinque è già buio.", "Questa stanza è troppo buia.", "Ho paura del buio."],
+      "traduzioni": { "en": "dark", "es": "oscuro", "pt": "escuro", "fr": "sombre", "cs": "tmavý", "pl": "ciemny", "tr": "karanlık", "de": "dunkel", "ja": "暗い" }
+    },
+    {
+      "parola": "battere",
+      "forme": ["batteva"],
+      "formeEsempi": ["batto", "battere"],
+      "esempi": ["Il cuore mi batteva fortissimo.", "Batto i chiodi con il martello.", "La pioggia batteva sui vetri."],
+      "traduzioni": { "en": "to beat, to hammer", "es": "golpear, clavar", "pt": "bater", "fr": "battre, taper", "cs": "tlouct, zatloukat", "pl": "bić, wbijać", "tr": "çakmak, vurmak", "de": "schlagen, hämmern", "ja": "打つ、たたく" }
+    },
+    {
+      "parola": "il chiodo",
+      "forme": ["chiodi"],
+      "formeEsempi": ["chiodo"],
+      "esempi": ["Mi serve un chiodo per il quadro.", "Attenzione, ci sono chiodi per terra!", "Ho appeso il cappotto a un chiodo."],
+      "traduzioni": { "en": "nail", "es": "clavo", "pt": "prego", "fr": "clou", "cs": "hřebík", "pl": "gwóźdź", "tr": "çivi", "de": "Nagel", "ja": "釘" }
+    },
+    {
+      "parola": "cucire",
+      "forme": ["cuciva"],
+      "formeEsempi": ["cucire", "cucio", "cucito"],
+      "esempi": ["Mia nonna sa cucire benissimo.", "Ho cucito un bottone sulla camicia.", "Da giovane cuciva i vestiti per tutta la famiglia."],
+      "traduzioni": { "en": "to sew, to stitch", "es": "coser", "pt": "costurar", "fr": "coudre", "cs": "šít", "pl": "szyć", "tr": "dikmek", "de": "nähen", "ja": "縫う" }
+    },
+    {
+      "parola": "la suola",
+      "forme": ["suole"],
+      "formeEsempi": ["suola"],
+      "esempi": ["La suola di queste scarpe è rotta.", "Le suole di gomma non scivolano.", "Ho fatto cambiare la suola dal ciabattino."],
+      "traduzioni": { "en": "sole (of a shoe)", "es": "suela", "pt": "sola", "fr": "semelle", "cs": "podrážka", "pl": "podeszwa", "tr": "pençe, taban", "de": "Sohle", "ja": "靴底" }
+    },
+    {
+      "parola": "fermarsi",
+      "forme": ["fermava"],
+      "formeEsempi": ["fermo", "fermarsi", "fermato", "ferma", "fermati"],
+      "esempi": ["Il treno si ferma a Firenze.", "Fermati un attimo, sono stanca!", "Ci siamo fermati a bere un caffè."],
+      "traduzioni": { "en": "to stop", "es": "pararse, detenerse", "pt": "parar", "fr": "s’arrêter", "cs": "zastavit se", "pl": "zatrzymać się", "tr": "durmak", "de": "stehen bleiben, anhalten", "ja": "止まる、立ち止まる" }
+    },
+    {
+      "parola": "di fronte",
+      "forme": ["fronte"],
+      "esempi": ["La farmacia è di fronte alla stazione.", "Di fronte a casa mia c’è un parco.", "Si è seduta di fronte a me."],
+      "traduzioni": { "en": "opposite, across the street", "es": "enfrente", "pt": "em frente", "fr": "en face", "cs": "naproti", "pl": "naprzeciwko", "tr": "karşısında", "de": "gegenüber", "ja": "向かいに" }
+    },
+    {
+      "parola": "addormentarsi",
+      "forme": ["addormentava"],
+      "formeEsempi": ["addormento", "addormentarsi", "addormentato", "addormentarmi"],
+      "esempi": ["La sera mi addormento subito.", "Il bambino si è addormentato in macchina.", "Non riesco ad addormentarmi con la luce."],
+      "traduzioni": { "en": "to fall asleep", "es": "dormirse", "pt": "adormecer", "fr": "s’endormir", "cs": "usnout", "pl": "zasnąć", "tr": "uykuya dalmak", "de": "einschlafen", "ja": "寝つく、眠りにつく" }
+    },
+    {
+      "parola": "il pensiero",
+      "forme": ["pensieri"],
+      "formeEsempi": ["pensiero"],
+      "esempi": ["Ho troppi pensieri in testa.", "Grazie del pensiero, sei gentile!", "Era perso nei suoi pensieri."],
+      "traduzioni": { "en": "thought; worry", "es": "pensamiento; preocupación", "pt": "pensamento; preocupação", "fr": "pensée; souci", "cs": "myšlenka; starost", "pl": "myśl; zmartwienie", "tr": "düşünce; dert", "de": "Gedanke; Sorge", "ja": "考え、心配ごと" }
+    },
+    {
+      "parola": "l’alba",
+      "forme": ["alba"],
+      "esempi": ["Ci siamo svegliati all’alba.", "L’alba sul mare è bellissima.", "Partiamo domani all’alba."],
+      "traduzioni": { "en": "dawn", "es": "amanecer, alba", "pt": "amanhecer, alvorada", "fr": "aube", "cs": "úsvit, svítání", "pl": "świt", "tr": "şafak", "de": "Morgengrauen", "ja": "夜明け" }
+    },
+    {
+      "parola": "svegliare",
+      "forme": ["svegliava", "svegliarlo"],
+      "formeEsempi": ["sveglio", "svegliare", "svegliato", "svegli"],
+      "esempi": ["Mi svegli alle sette, per favore?", "Il rumore del traffico mi ha svegliato.", "Non svegliare il bambino!"],
+      "traduzioni": { "en": "to wake (someone) up", "es": "despertar", "pt": "acordar", "fr": "réveiller", "cs": "vzbudit", "pl": "budzić", "tr": "uyandırmak", "de": "wecken", "ja": "起こす" }
+    },
+    {
+      "parola": "allegro",
+      "forme": ["allegro"],
+      "formeEsempi": ["allegra", "allegri"],
+      "esempi": ["Marco è sempre allegro.", "È una canzone allegra.", "Oggi siete tutti molto allegri!"],
+      "traduzioni": { "en": "cheerful, merry", "es": "alegre", "pt": "alegre", "fr": "joyeux, gai", "cs": "veselý", "pl": "wesoły", "tr": "neşeli", "de": "fröhlich", "ja": "陽気な、明るい" }
+    },
+    {
+      "parola": "la lotteria",
+      "forme": ["lotteria"],
+      "esempi": ["Ho comprato un biglietto della lotteria.", "Se vinco alla lotteria, viaggio per il mondo.", "Nessuno vince mai alla lotteria!"],
+      "traduzioni": { "en": "lottery", "es": "lotería", "pt": "loteria", "fr": "loterie, loto", "cs": "loterie", "pl": "loteria", "tr": "piyango", "de": "Lotterie, Lotto", "ja": "宝くじ" }
+    },
+    {
+      "parola": "fare i conti",
+      "forme": ["conti"],
+      "esempi": ["Alla fine del mese faccio i conti.", "Facciamo i conti: quanto ti devo?", "Non so fare bene i conti a mente."],
+      "traduzioni": { "en": "to do the sums, to work out the accounts", "es": "hacer cuentas", "pt": "fazer as contas", "fr": "faire les comptes", "cs": "počítat, dělat účty", "pl": "robić rachunki", "tr": "hesap yapmak", "de": "rechnen, abrechnen", "ja": "計算する、勘定する" }
+    },
+    {
+      "parola": "mettere insieme",
+      "forme": ["insieme"],
+      "esempi": ["Con tanti sacrifici ha messo insieme un po’ di soldi.", "Mettiamo insieme le idee di tutti.", "Abbiamo messo insieme una piccola biblioteca."],
+      "traduzioni": { "en": "to put together, to scrape together", "es": "reunir, juntar", "pt": "juntar", "fr": "réunir, mettre de côté", "cs": "dát dohromady, našetřit", "pl": "zebrać, uzbierać", "tr": "bir araya getirmek, biriktirmek", "de": "zusammenbringen, zusammensparen", "ja": "寄せ集める、ためる" }
+    },
+    {
+      "parola": "il pane",
+      "forme": ["pane"],
+      "esempi": ["Compro il pane ogni mattina.", "Mi passi il pane, per favore?", "Lavora tanto per guadagnarsi il pane."],
+      "traduzioni": { "en": "bread", "es": "pan", "pt": "pão", "fr": "pain", "cs": "chleba", "pl": "chleb", "tr": "ekmek", "de": "Brot", "ja": "パン" }
+    },
+    {
+      "parola": "servire",
+      "forme": ["serviranno"],
+      "formeEsempi": ["serve", "servire", "servono"],
+      "esempi": ["Ti serve una mano?", "Questi soldi mi servono per l’affitto.", "A che cosa serve questa chiave?"],
+      "traduzioni": { "en": "to be useful, to be needed (mi serve = I need)", "es": "servir, hacer falta", "pt": "servir, precisar", "fr": "servir, avoir besoin", "cs": "hodit se, být potřeba", "pl": "przydać się, być potrzebnym", "tr": "işe yaramak, lazım olmak", "de": "nützen, brauchen", "ja": "役に立つ、必要だ" }
+    },
+    {
+      "parola": "vecchio",
+      "forme": ["vecchio"],
+      "formeEsempi": ["vecchia", "vecchi"],
+      "esempi": ["Abito in una casa vecchia.", "Quando sarò vecchio, vivrò al mare.", "Questi sono i miei vecchi amici di scuola."],
+      "traduzioni": { "en": "old", "es": "viejo", "pt": "velho", "fr": "vieux", "cs": "starý", "pl": "stary", "tr": "yaşlı, eski", "de": "alt", "ja": "年をとった、古い" }
+    },
+    {
+      "parola": "il mattone",
+      "forme": ["mattone"],
+      "formeEsempi": ["mattoni"],
+      "esempi": ["La casa è fatta di mattoni rossi.", "Sotto un mattone ho trovato una chiave.", "Questo libro è un mattone: settecento pagine!"],
+      "traduzioni": { "en": "brick", "es": "ladrillo", "pt": "tijolo", "fr": "brique", "cs": "cihla", "pl": "cegła", "tr": "tuğla", "de": "Ziegelstein", "ja": "れんが" }
+    },
+    {
+      "parola": "sicuro",
+      "forme": ["sicuro"],
+      "formeEsempi": ["sicura", "sicuri"],
+      "esempi": ["Questo quartiere è sicuro.", "Sei sicura?", "Tieni il passaporto in un posto sicuro."],
+      "traduzioni": { "en": "safe; sure", "es": "seguro", "pt": "seguro", "fr": "sûr", "cs": "bezpečný; jistý", "pl": "bezpieczny; pewny", "tr": "güvenli; emin", "de": "sicher", "ja": "安全な、確かな" }
+    },
+    {
+      "parola": "spostare",
+      "forme": ["spostava"],
+      "formeEsempi": ["sposto", "spostare", "spostato", "sposta"],
+      "esempi": ["Mi aiuti a spostare il divano?", "Abbiamo spostato la riunione a venerdì.", "Sposta la macchina, per favore!"],
+      "traduzioni": { "en": "to move, to shift", "es": "mover, cambiar de sitio", "pt": "mudar de lugar, mover", "fr": "déplacer", "cs": "přesunout, přestěhovat", "pl": "przesuwać, przenosić", "tr": "yerini değiştirmek", "de": "verschieben, umstellen", "ja": "動かす、移す" }
+    },
+    {
+      "parola": "il materasso",
+      "forme": ["materasso"],
+      "formeEsempi": ["materassi"],
+      "esempi": ["Questo materasso è troppo duro.", "Abbiamo comprato un materasso nuovo.", "I soldi sotto il materasso non sono al sicuro."],
+      "traduzioni": { "en": "mattress", "es": "colchón", "pt": "colchão", "fr": "matelas", "cs": "matrace", "pl": "materac", "tr": "şilte, yatak", "de": "Matratze", "ja": "マットレス" }
+    },
+    {
+      "parola": "il camino",
+      "forme": ["camino"],
+      "formeEsempi": ["camini"],
+      "esempi": ["D’inverno accendiamo il camino.", "Ci sediamo davanti al camino a leggere.", "La vecchia casa ha un grande camino di pietra."],
+      "traduzioni": { "en": "fireplace", "es": "chimenea", "pt": "lareira", "fr": "cheminée", "cs": "krb", "pl": "kominek", "tr": "şömine", "de": "Kamin", "ja": "暖炉" }
+    },
+    {
+      "parola": "bastare",
+      "forme": ["bastava"],
+      "formeEsempi": ["basta", "bastare"],
+      "esempi": ["Basta, sono stanco!", "Mi basta un caffè per svegliarmi.", "Bastava chiedere!"],
+      "traduzioni": { "en": "to be enough", "es": "bastar", "pt": "bastar", "fr": "suffire", "cs": "stačit", "pl": "wystarczyć", "tr": "yetmek", "de": "genügen, reichen", "ja": "足りる、十分だ" }
+    },
+    {
+      "parola": "nervoso",
+      "forme": ["nervoso"],
+      "formeEsempi": ["nervosa", "nervosi"],
+      "esempi": ["Prima dell’esame sono sempre nervosa.", "Perché sei così nervoso oggi?", "Il traffico rende tutti nervosi."],
+      "traduzioni": { "en": "nervous, tense, irritable", "es": "nervioso", "pt": "nervoso", "fr": "nerveux, énervé", "cs": "nervózní", "pl": "zdenerwowany", "tr": "sinirli, gergin", "de": "nervös, gereizt", "ja": "いらいらした、緊張した" }
+    },
+    {
+      "parola": "il sospetto",
+      "forme": ["sospetto"],
+      "formeEsempi": ["sospetti"],
+      "esempi": ["Guardava tutti con sospetto.", "Ho il sospetto che mi stai mentendo.", "La polizia ha dei sospetti."],
+      "traduzioni": { "en": "suspicion", "es": "sospecha", "pt": "suspeita, desconfiança", "fr": "soupçon, méfiance", "cs": "podezření", "pl": "podejrzenie, podejrzliwość", "tr": "şüphe", "de": "Verdacht, Misstrauen", "ja": "疑い" }
+    },
+    {
+      "parola": "riprendere, riprendersi",
+      "forme": ["riprenda"],
+      "formeEsempi": ["riprendo", "riprendere", "ripreso"],
+      "esempi": ["Si riprenda il libro, signora: l’ho finito.", "Domani riprendo a lavorare.", "Ho ripreso le chiavi dal vicino."],
+      "traduzioni": { "en": "to take back; to resume", "es": "recuperar, volver a tomar; reanudar", "pt": "pegar de volta; retomar", "fr": "reprendre", "cs": "vzít si zpět; znovu začít", "pl": "zabrać z powrotem; wznowić", "tr": "geri almak; yeniden başlamak", "de": "zurücknehmen; wieder aufnehmen", "ja": "取り戻す；再開する" }
+    },
+    {
+      "parola": "la serenità",
+      "forme": ["serenità"],
+      "esempi": ["In montagna ho ritrovato la serenità.", "Ti auguro tanta serenità.", "Affronta i problemi con serenità."],
+      "traduzioni": { "en": "peace of mind, serenity", "es": "serenidad", "pt": "serenidade, tranquilidade", "fr": "sérénité", "cs": "klid, vyrovnanost", "pl": "spokój ducha", "tr": "huzur, iç huzuru", "de": "Gelassenheit, Seelenruhe", "ja": "心の平穏" }
+    },
+    {
+      "parola": "sembrare",
+      "forme": ["sembrerà"],
+      "formeEsempi": ["sembra", "sembrare", "sembrava"],
+      "esempi": ["Sembra facile, ma non lo è.", "Mi sembra una buona idea.", "Domani ti sembrerà tutto più semplice."],
+      "traduzioni": { "en": "to seem", "es": "parecer", "pt": "parecer", "fr": "sembler", "cs": "zdát se", "pl": "wydawać się", "tr": "gibi görünmek", "de": "scheinen", "ja": "〜のように見える、思える" }
+    },
+    {
+      "parola": "dimenticare",
+      "forme": ["dimenticato"],
+      "formeEsempi": ["dimentico", "dimenticare", "dimentichi"],
+      "esempi": ["Ho dimenticato l’ombrello a casa.", "Non dimenticare il passaporto!", "Dimentico sempre il suo nome."],
+      "traduzioni": { "en": "to forget", "es": "olvidar", "pt": "esquecer", "fr": "oublier", "cs": "zapomenout", "pl": "zapomnieć", "tr": "unutmak", "de": "vergessen", "ja": "忘れる" }
+    },
+    {
+      "parola": "la via",
+      "forme": ["via"],
+      "formeEsempi": ["vie"],
+      "esempi": ["Abito in via Garibaldi.", "In questa via ci sono molti negozi.", "Le vie del centro sono strette."],
+      "traduzioni": { "en": "street, road", "es": "calle", "pt": "rua", "fr": "rue", "cs": "ulice", "pl": "ulica", "tr": "sokak, cadde", "de": "Straße", "ja": "通り" }
+    },
+    {
+      "parola": "comprare",
+      "forme": ["comprano"],
+      "formeEsempi": ["compro", "comprare", "comprato", "compri"],
+      "esempi": ["Dove compri la frutta?", "Ho comprato un vestito nuovo.", "I soldi non comprano la felicità."],
+      "traduzioni": { "en": "to buy", "es": "comprar", "pt": "comprar", "fr": "acheter", "cs": "koupit", "pl": "kupić", "tr": "satın almak", "de": "kaufen", "ja": "買う" }
+    },
+    {
+      "parola": "cento",
+      "forme": ["cento"],
+      "esempi": ["Il biglietto costa cento euro.", "Mio nonno ha quasi cento anni.", "Te l’ho detto cento volte!"],
+      "traduzioni": { "en": "a hundred", "es": "cien, ciento", "pt": "cem, cento", "fr": "cent", "cs": "sto", "pl": "sto", "tr": "yüz", "de": "hundert", "ja": "百" }
+    },
+    {
+      "parola": "mille",
+      "forme": ["mille"],
+      "formeEsempi": ["mila", "duemila"],
+      "esempi": ["Questa città ha mille anni.", "Ho mille cose da fare!", "Il telefono costa duemila euro? Troppo!"],
+      "traduzioni": { "en": "a thousand (plural: mila)", "es": "mil", "pt": "mil", "fr": "mille", "cs": "tisíc", "pl": "tysiąc", "tr": "bin", "de": "tausend", "ja": "千" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "In a town in France there is a cobbler. His name is Gregorio and he is forty-five years old. He has a small workshop and he repairs shoes from eight in the morning to seven in the evening. And while he works, he sings. He always sings!",
+        "In front of the workshop there is a big building. A banker lives there. He is very rich: he has three houses, ten horses and a thousand gold coins. But the banker is not happy. At night he doesn’t sleep: he always thinks about his money.",
+        "One morning the banker calls Gregorio.\n– Gregorio, how much do you earn in a day?\n– Well, two coins, three coins… It depends, sir.\n– And in a year?\n– In a year? I don’t know. I never count!",
+        "The banker smiles and gives him a little bag.\n– Here are a hundred gold coins. They are for you.\nGregorio goes home very happy. He opens the bag and counts: one, two, three… ten, twenty… fifty… a hundred! A hundred coins!",
+        "But now Gregorio has a problem: where can he put the coins? He hides them under the bed. Then in the cellar. At night he hears a noise: is it a thief? No, it’s the cat. Gregorio doesn’t sleep any more. And in the daytime he doesn’t sing any more.",
+        "After seven days Gregorio goes to the banker and gives him the bag.\n– Sir, here are your hundred coins. I want my songs and my sleep!\nThen he goes back to his workshop, picks up a shoe and starts to sing.",
+        "This is the moral of the fable: a hundred gold coins are worth less than a peaceful night."
+      ],
+      "b1": [
+        "A long time ago, in a town in France, there lived a cobbler called Gregorio. His workshop was small and dark, but he sang from morning to night while he hammered nails and stitched soles. People passing in the street would stop to listen to him.",
+        "Right opposite lived a very rich banker, who slept very badly. He fell asleep late, full of worries, and at dawn Gregorio’s voice woke him up.\n– How can he be so cheerful? – he wondered. – He must have won the lottery, or else he’s never had a problem in his life.",
+        "One day he sent for him.\n– Tell me, Gregorio, how much do you earn in a year?\n– In a year? Sir, I never do the sums like that. One day I earn something, one day I don’t; but by the end of the month I’ll always have scraped together bread for me and my children.\nThe banker laughed and gave him a bag with a hundred gold coins.\n– Keep them. You’ll need them when you are old.",
+        "Gregorio ran home and hid the coins in the cellar, under a brick. “As soon as I’ve found a safer place, I’ll be at peace,” he thought. But that place never came. Every evening he moved the bag: from the brick to the mattress, from the mattress to the fireplace.",
+        "From that day on he didn’t sing any more. At night one noise was enough to wake him: “Who could that have been? Someone must have seen the coins! A thief must have come in through the window!” It was only the cat, which had knocked over a shoe. During the day Gregorio worked in silence, tired and tense, and looked at everyone with suspicion.",
+        "After a month he went back to the banker and put the bag on his table.\n– Sir, take back your hundred coins: I’ve counted them, they’re all there. As soon as I’m back in my workshop, I’ll start singing again.\nThat very evening his voice was heard in the street again. And the banker, at his window, understood that some things can’t be bought.",
+        "This is a fable by Jean de La Fontaine, “Le Savetier et le Financier”, written in 1678. Its moral is still true today: money buys many things, but not peace of mind. And if one day you feel you have too many worries, maybe you’ve just forgotten to sing."
+      ]
+    },
+    "es": {
+      "a1": [
+        "En una ciudad de Francia hay un zapatero. Se llama Gregorio y tiene cuarenta y cinco años. Tiene un pequeño taller y arregla zapatos de las ocho de la mañana a las siete de la tarde. Y mientras trabaja, canta. ¡Canta siempre!",
+        "Delante del taller hay un gran edificio. Allí vive un banquero. Es muy rico: tiene tres casas, diez caballos y mil monedas de oro. Pero el banquero no es feliz. Por la noche no duerme: siempre piensa en su dinero.",
+        "Una mañana el banquero llama a Gregorio.\n– Gregorio, ¿cuánto ganas en un día?\n– Pues, dos monedas, tres monedas… Depende, señor.\n– ¿Y en un año?\n– ¿En un año? No lo sé. ¡Yo nunca cuento!",
+        "El banquero sonríe y le da una bolsita.\n– Aquí tienes cien monedas de oro. Son para ti.\nGregorio vuelve a casa felicísimo. Abre la bolsita y cuenta: uno, dos, tres… diez, veinte… cincuenta… ¡cien! ¡Cien monedas!",
+        "Pero ahora Gregorio tiene un problema: ¿dónde pone las monedas? Las esconde debajo de la cama. Luego en el sótano. Por la noche oye un ruido: ¿es un ladrón? No, es el gato. Gregorio ya no duerme. Y de día ya no canta.",
+        "Después de siete días Gregorio va a ver al banquero y le da la bolsita.\n– Señor, aquí tiene sus cien monedas. ¡Yo quiero mis canciones y mi sueño!\nLuego vuelve al taller, coge un zapato y empieza a cantar.",
+        "Es la moraleja de la fábula: cien monedas de oro valen menos que una noche tranquila."
+      ],
+      "b1": [
+        "Hace mucho tiempo, en una ciudad de Francia, vivía un zapatero llamado Gregorio. Su taller era pequeño y oscuro, pero él cantaba de la mañana a la noche, mientras clavaba clavos y cosía suelas. Quien pasaba por la calle se paraba a escucharlo.",
+        "Justo enfrente vivía un banquero riquísimo, que dormía fatal. Se dormía tarde, lleno de preocupaciones, y al amanecer la voz de Gregorio lo despertaba.\n– Pero ¿cómo puede estar tan alegre? – se preguntaba. – Habrá ganado la lotería, o nunca habrá tenido un problema en su vida.",
+        "Un día lo mandó llamar.\n– Dime, Gregorio, ¿cuánto ganas en un año?\n– ¿En un año? Señor, yo nunca hago las cuentas así. Un día gano, otro día no; pero a fin de mes siempre habré reunido el pan para mí y para mis hijos.\nEl banquero se rió y le dio una bolsita con cien monedas de oro.\n– Quédatelas. Te servirán cuando seas viejo.",
+        "Gregorio corrió a casa y escondió las monedas en el sótano, debajo de un ladrillo. «En cuanto haya encontrado un sitio más seguro, estaré tranquilo», pensaba. Pero ese sitio no llegaba nunca. Cada noche cambiaba la bolsita de sitio: del ladrillo al colchón, del colchón a la chimenea.",
+        "Desde aquel día ya no cantó. Por la noche bastaba un ruido para despertarlo: «¿Quién habrá sido? ¡Alguien habrá visto las monedas! ¡Un ladrón habrá entrado por la ventana!». Era solo el gato, que había tirado un zapato. De día Gregorio trabajaba en silencio, cansado y nervioso, y miraba a todos con sospecha.",
+        "Al cabo de un mes volvió a ver al banquero y le puso la bolsita sobre la mesa.\n– Señor, recupere sus cien monedas: las he contado, están todas. En cuanto haya vuelto a mi taller, volveré a cantar.\nEsa misma noche, en la calle, se oyó otra vez su voz. Y el banquero, en la ventana, entendió que algunas cosas no se compran.",
+        "Es una fábula de Jean de La Fontaine, «Le Savetier et le Financier», escrita en 1678. Su moraleja sigue valiendo hoy: el dinero compra muchas cosas, pero no la serenidad. Y si un día os parece que tenéis demasiadas preocupaciones, quizá solo os habréis olvidado de cantar."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "Numa cidade da França tem um sapateiro. Ele se chama Gregorio e tem quarenta e cinco anos. Tem uma pequena oficina e conserta sapatos das oito da manhã às sete da noite. E enquanto trabalha, canta. Canta sempre!",
+        "Em frente à oficina tem um prédio grande. Lá mora um banqueiro. Ele é muito rico: tem três casas, dez cavalos e mil moedas de ouro. Mas o banqueiro não é feliz. À noite não dorme: pensa sempre no dinheiro dele.",
+        "Uma manhã o banqueiro chama Gregorio.\n– Gregorio, quanto você ganha por dia?\n– Ah, duas moedas, três moedas… Depende, senhor.\n– E num ano?\n– Num ano? Não sei. Eu nunca conto!",
+        "O banqueiro sorri e lhe dá um saquinho.\n– Aqui estão cem moedas de ouro. São para você.\nGregorio volta para casa felicíssimo. Abre o saquinho e conta: um, dois, três… dez, vinte… cinquenta… cem! Cem moedas!",
+        "Mas agora Gregorio tem um problema: onde coloca as moedas? Esconde debaixo da cama. Depois no porão. À noite ouve um barulho: é um ladrão? Não, é o gato. Gregorio não dorme mais. E de dia não canta mais.",
+        "Depois de sete dias Gregorio vai até o banqueiro e lhe dá o saquinho.\n– Senhor, aqui estão as suas cem moedas. Eu quero as minhas canções e o meu sono!\nDepois volta para a oficina, pega um sapato e começa a cantar.",
+        "É a moral da fábula: cem moedas de ouro valem menos que uma noite tranquila."
+      ],
+      "b1": [
+        "Muito tempo atrás, numa cidade da França, vivia um sapateiro chamado Gregorio. A oficina dele era pequena e escura, mas ele cantava de manhã até a noite, enquanto batia pregos e costurava solas. Quem passava pela rua parava para ouvir.",
+        "Bem em frente morava um banqueiro riquíssimo, que dormia muito mal. Pegava no sono tarde, cheio de preocupações, e ao amanhecer a voz de Gregorio o acordava.\n– Como ele consegue ser tão alegre? – se perguntava. – Deve ter ganhado na loteria, ou nunca deve ter tido um problema na vida.",
+        "Um dia mandou chamá-lo.\n– Me diga, Gregorio, quanto você ganha num ano?\n– Num ano? Senhor, eu nunca faço as contas assim. Um dia ganho, outro dia não; mas no fim do mês sempre terei juntado o pão para mim e para os meus filhos.\nO banqueiro riu e lhe deu um saquinho com cem moedas de ouro.\n– Fique com elas. Vão ser úteis quando você for velho.",
+        "Gregorio correu para casa e escondeu as moedas no porão, debaixo de um tijolo. «Assim que eu tiver encontrado um lugar mais seguro, vou ficar tranquilo», pensava. Mas esse lugar nunca chegava. Toda noite mudava o saquinho de lugar: do tijolo para o colchão, do colchão para a lareira.",
+        "Daquele dia em diante não cantou mais. À noite bastava um barulho para acordá-lo: «Quem será que foi? Alguém deve ter visto as moedas! Um ladrão deve ter entrado pela janela!». Era só o gato, que tinha derrubado um sapato. De dia Gregorio trabalhava em silêncio, cansado e nervoso, e olhava para todos com desconfiança.",
+        "Depois de um mês voltou ao banqueiro e pôs o saquinho na mesa dele.\n– Senhor, pegue de volta as suas cem moedas: eu contei, estão todas aí. Assim que eu tiver voltado para a minha oficina, vou cantar de novo.\nNaquela mesma noite, na rua, se ouviu de novo a voz dele. E o banqueiro, na janela, entendeu que certas coisas não se compram.",
+        "É uma fábula de Jean de La Fontaine, «Le Savetier et le Financier», escrita em 1678. A moral continua valendo hoje: o dinheiro compra muitas coisas, mas não a serenidade. E se um dia vocês acharem que têm preocupações demais, talvez só tenham esquecido de cantar."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Dans une ville de France, il y a un savetier. Il s’appelle Gregorio et il a quarante-cinq ans. Il a une petite échoppe et il répare les chaussures de huit heures du matin à sept heures du soir. Et pendant qu’il travaille, il chante. Il chante toujours !",
+        "En face de l’échoppe, il y a un grand hôtel particulier. Là habite un banquier. Il est très riche : il a trois maisons, dix chevaux et mille pièces d’or. Mais le banquier n’est pas heureux. La nuit, il ne dort pas : il pense toujours à son argent.",
+        "Un matin, le banquier appelle Gregorio.\n– Gregorio, combien gagnes-tu en un jour ?\n– Bof, deux pièces, trois pièces… Ça dépend, monsieur.\n– Et en un an ?\n– En un an ? Je ne sais pas. Moi, je ne compte jamais !",
+        "Le banquier sourit et lui donne une petite bourse.\n– Voici cent pièces d’or. Elles sont pour toi.\nGregorio rentre chez lui, très heureux. Il ouvre la bourse et compte : un, deux, trois… dix, vingt… cinquante… cent ! Cent pièces !",
+        "Mais maintenant Gregorio a un problème : où mettre les pièces ? Il les cache sous le lit. Puis à la cave. La nuit, il entend un bruit : c’est un voleur ? Non, c’est le chat. Gregorio ne dort plus. Et le jour, il ne chante plus.",
+        "Au bout de sept jours, Gregorio va chez le banquier et lui donne la bourse.\n– Monsieur, voici vos cent pièces. Moi, je veux mes chansons et mon sommeil !\nPuis il retourne à son échoppe, prend une chaussure et commence à chanter.",
+        "C’est la morale de la fable : cent pièces d’or valent moins qu’une nuit tranquille."
+      ],
+      "b1": [
+        "Il y a bien longtemps, dans une ville de France, vivait un savetier nommé Gregorio. Son échoppe était petite et sombre, mais il chantait du matin au soir, en tapant sur les clous et en cousant les semelles. Les passants s’arrêtaient pour l’écouter.",
+        "Juste en face habitait un banquier très riche, qui dormait très mal. Il s’endormait tard, plein de soucis, et à l’aube la voix de Gregorio le réveillait.\n– Mais comment fait-il pour être si gai ? – se demandait-il. – Il aura gagné au loto, ou bien il n’aura jamais eu un seul problème de sa vie.",
+        "Un jour, il l’a fait appeler.\n– Dis-moi, Gregorio, combien gagnes-tu par an ?\n– Par an ? Monsieur, je ne fais jamais mes comptes comme ça. Un jour je gagne, un jour non ; mais à la fin du mois j’aurai toujours réuni de quoi acheter du pain pour moi et pour mes enfants.\nLe banquier a ri et lui a donné une bourse de cent pièces d’or.\n– Garde-les. Elles te serviront quand tu seras vieux.",
+        "Gregorio a couru chez lui et a caché les pièces à la cave, sous une brique. « Dès que j’aurai trouvé une cachette plus sûre, je serai tranquille », pensait-il. Mais cette cachette n’arrivait jamais. Chaque soir il déplaçait la bourse : de la brique au matelas, du matelas à la cheminée.",
+        "À partir de ce jour-là, il n’a plus chanté. La nuit, un bruit suffisait à le réveiller : « Qui ça aura été ? Quelqu’un aura vu les pièces ! Un voleur sera entré par la fenêtre ! » Ce n’était que le chat, qui avait fait tomber une chaussure. Le jour, Gregorio travaillait en silence, fatigué et nerveux, et regardait tout le monde avec méfiance.",
+        "Au bout d’un mois, il est retourné chez le banquier et a posé la bourse sur sa table.\n– Monsieur, reprenez vos cent pièces : je les ai comptées, elles y sont toutes. Dès que je serai rentré dans mon échoppe, je recommencerai à chanter.\nLe soir même, dans la rue, on a de nouveau entendu sa voix. Et le banquier, à sa fenêtre, a compris que certaines choses ne s’achètent pas.",
+        "C’est une fable de Jean de La Fontaine, « Le Savetier et le Financier », écrite en 1678. Sa morale est toujours vraie : l’argent achète beaucoup de choses, mais pas la sérénité. Et si un jour vous avez l’impression d’avoir trop de soucis, peut-être aurez-vous simplement oublié de chanter."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "V jednom francouzském městě žije švec. Jmenuje se Gregorio a je mu čtyřicet pět let. Má malou dílnu a spravuje boty od osmi ráno do sedmi večer. A při práci zpívá. Zpívá pořád!",
+        "Naproti dílně stojí velký dům. Bydlí v něm bankéř. Je velmi bohatý: má tři domy, deset koní a tisíc zlatých mincí. Ale bankéř není šťastný. V noci nespí: pořád myslí na své peníze.",
+        "Jednoho rána bankéř zavolá Gregoria.\n– Gregorio, kolik vyděláš za den?\n– No, dvě mince, tři mince… Záleží na tom, pane.\n– A za rok?\n– Za rok? Nevím. Já nikdy nepočítám!",
+        "Bankéř se usměje a dá mu váček.\n– Tady je sto zlatých mincí. Jsou pro tebe.\nGregorio jde domů moc šťastný. Otevře váček a počítá: jedna, dvě, tři… deset, dvacet… padesát… sto! Sto mincí!",
+        "Ale teď má Gregorio problém: kam dá mince? Schová je pod postel. Potom do sklepa. V noci uslyší zvuk: je to zloděj? Ne, je to kočka. Gregorio už nespí. A ve dne už nezpívá.",
+        "Po sedmi dnech jde Gregorio k bankéři a dá mu váček.\n– Pane, tady jsou vašich sto mincí. Já chci své písničky a svůj spánek!\nPak se vrátí do dílny, vezme botu a začne zpívat.",
+        "To je ponaučení z bajky: sto zlatých mincí má menší cenu než klidná noc."
+      ],
+      "b1": [
+        "Kdysi dávno žil v jednom francouzském městě švec jménem Gregorio. Jeho dílna byla malá a tmavá, ale on zpíval od rána do večera, když zatloukal hřebíky a šil podrážky. Kdo šel po ulici, zastavil se a poslouchal ho.",
+        "Přímo naproti bydlel velmi bohatý bankéř, který spal velmi špatně. Usínal pozdě, plný starostí, a za úsvitu ho budil Gregoriův hlas.\n– Jak to, že je tak veselý? – ptal se sám sebe. – Asi vyhrál v loterii, nebo snad nikdy v životě neměl žádný problém.",
+        "Jednoho dne si ho dal zavolat.\n– Řekni mi, Gregorio, kolik vyděláš za rok?\n– Za rok? Pane, já si nikdy takhle nepočítám. Jeden den vydělám, druhý ne; ale na konci měsíce budu mít vždycky dohromady na chleba pro sebe a pro své děti.\nBankéř se zasmál a dal mu váček se sto zlatými mincemi.\n– Nech si je. Budou se ti hodit, až budeš starý.",
+        "Gregorio běžel domů a schoval mince do sklepa, pod cihlu. „Jakmile najdu bezpečnější místo, budu mít klid,“ myslel si. Jenže to místo nikdy nepřišlo. Každý večer váček přendával: od cihly do matrace, od matrace ke krbu.",
+        "Od toho dne už nezpíval. V noci stačil jeden zvuk, aby se vzbudil: „Kdo to asi byl? Někdo určitě viděl ty mince! Oknem asi vlezl zloděj!“ Byla to jen kočka, která shodila botu. Ve dne Gregorio pracoval mlčky, unavený a nervózní, a na všechny se díval s podezřením.",
+        "Po měsíci se vrátil k bankéři a položil mu váček na stůl.\n– Pane, vezměte si zpátky svých sto mincí: spočítal jsem je, jsou tam všechny. Jakmile se vrátím do své dílny, začnu zase zpívat.\nJeště ten večer bylo na ulici znovu slyšet jeho hlas. A bankéř u okna pochopil, že některé věci se koupit nedají.",
+        "Je to bajka Jeana de La Fontaine „Le Savetier et le Financier“ z roku 1678. Její ponaučení platí i dnes: peníze koupí mnoho věcí, ale ne vnitřní klid. A jestli se vám jednou bude zdát, že máte příliš mnoho starostí, možná jste jen zapomněli zpívat."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "W pewnym francuskim mieście mieszka szewc. Nazywa się Gregorio i ma czterdzieści pięć lat. Ma mały warsztat i naprawia buty od ósmej rano do siódmej wieczorem. A kiedy pracuje, śpiewa. Śpiewa zawsze!",
+        "Naprzeciwko warsztatu stoi duża kamienica. Mieszka tam bankier. Jest bardzo bogaty: ma trzy domy, dziesięć koni i tysiąc złotych monet. Ale bankier nie jest szczęśliwy. W nocy nie śpi: ciągle myśli o swoich pieniądzach.",
+        "Pewnego ranka bankier woła Gregoria.\n– Gregorio, ile zarabiasz dziennie?\n– No, dwie monety, trzy monety… To zależy, proszę pana.\n– A w ciągu roku?\n– W ciągu roku? Nie wiem. Ja nigdy nie liczę!",
+        "Bankier się uśmiecha i daje mu woreczek.\n– Masz tu sto złotych monet. Są dla ciebie.\nGregorio wraca do domu bardzo szczęśliwy. Otwiera woreczek i liczy: jeden, dwa, trzy… dziesięć, dwadzieścia… pięćdziesiąt… sto! Sto monet!",
+        "Ale teraz Gregorio ma problem: gdzie schować monety? Chowa je pod łóżkiem. Potem w piwnicy. W nocy słyszy hałas: to złodziej? Nie, to kot. Gregorio już nie śpi. A w dzień już nie śpiewa.",
+        "Po siedmiu dniach Gregorio idzie do bankiera i daje mu woreczek.\n– Proszę pana, oto pana sto monet. Ja chcę moje piosenki i mój sen!\nPotem wraca do warsztatu, bierze but i zaczyna śpiewać.",
+        "Taki jest morał bajki: sto złotych monet jest wartych mniej niż spokojna noc."
+      ],
+      "b1": [
+        "Dawno temu w pewnym francuskim mieście żył szewc imieniem Gregorio. Jego warsztat był mały i ciemny, ale on śpiewał od rana do wieczora, kiedy wbijał gwoździe i szył podeszwy. Kto przechodził ulicą, zatrzymywał się, żeby go posłuchać.",
+        "Dokładnie naprzeciwko mieszkał bardzo bogaty bankier, który bardzo źle sypiał. Zasypiał późno, pełen zmartwień, a o świcie budził go głos Gregoria.\n– Jak on może być taki wesoły? – zastanawiał się. – Pewnie wygrał na loterii albo nigdy w życiu nie miał żadnego problemu.",
+        "Pewnego dnia kazał go zawołać.\n– Powiedz mi, Gregorio, ile zarabiasz w ciągu roku?\n– W ciągu roku? Proszę pana, ja nigdy tak nie liczę. Jednego dnia zarobię, drugiego nie; ale na koniec miesiąca zawsze uzbieram na chleb dla siebie i dla moich dzieci.\nBankier się roześmiał i dał mu woreczek ze stoma złotymi monetami.\n– Zatrzymaj je. Przydadzą ci się, kiedy będziesz stary.",
+        "Gregorio pobiegł do domu i schował monety w piwnicy, pod cegłą. „Jak tylko znajdę bezpieczniejsze miejsce, będę spokojny” – myślał. Ale to miejsce nigdy się nie znajdowało. Co wieczór przekładał woreczek: spod cegły do materaca, z materaca do kominka.",
+        "Od tego dnia już nie śpiewał. W nocy wystarczył jeden hałas, żeby go obudzić: „Kto to mógł być? Ktoś pewnie zobaczył monety! Pewnie złodziej wszedł przez okno!”. To był tylko kot, który strącił but. W dzień Gregorio pracował w milczeniu, zmęczony i zdenerwowany, i na wszystkich patrzył podejrzliwie.",
+        "Po miesiącu wrócił do bankiera i położył mu woreczek na stole.\n– Proszę pana, niech pan weźmie z powrotem swoje sto monet: policzyłem je, są wszystkie. Jak tylko wrócę do mojego warsztatu, znowu zacznę śpiewać.\nJeszcze tego samego wieczoru na ulicy znów było słychać jego głos. A bankier w oknie zrozumiał, że niektórych rzeczy nie da się kupić.",
+        "To bajka Jeana de La Fontaine’a „Le Savetier et le Financier”, napisana w 1678 roku. Jej morał jest wciąż aktualny: pieniądze kupią wiele rzeczy, ale nie spokój ducha. A jeśli kiedyś wyda wam się, że macie za dużo zmartwień, może po prostu zapomnieliście śpiewać."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Fransa’da bir şehirde bir kunduracı var. Adı Gregorio ve kırk beş yaşında. Küçük bir dükkânı var ve sabah sekizden akşam yediye kadar ayakkabı tamir ediyor. Çalışırken de şarkı söylüyor. Hep şarkı söylüyor!",
+        "Dükkânın karşısında büyük bir bina var. Orada bir bankacı oturuyor. Çok zengin: üç evi, on atı ve bin altını var. Ama bankacı mutlu değil. Gece uyumuyor: hep parasını düşünüyor.",
+        "Bir sabah bankacı Gregorio’yu çağırıyor.\n– Gregorio, günde ne kadar kazanıyorsun?\n– Eh, iki para, üç para… Duruma bağlı, efendim.\n– Peki bir yılda?\n– Bir yılda mı? Bilmiyorum. Ben hiç saymam!",
+        "Bankacı gülümsüyor ve ona küçük bir kese veriyor.\n– Al, yüz altın. Bunlar senin.\nGregorio çok mutlu bir şekilde eve dönüyor. Keseyi açıyor ve sayıyor: bir, iki, üç… on, yirmi… elli… yüz! Yüz altın!",
+        "Ama şimdi Gregorio’nun bir sorunu var: altınları nereye koyacak? Onları yatağın altına saklıyor. Sonra kilere. Gece bir ses duyuyor: hırsız mı? Hayır, kedi. Gregorio artık uyumuyor. Gündüz de artık şarkı söylemiyor.",
+        "Yedi gün sonra Gregorio bankacıya gidiyor ve keseyi ona veriyor.\n– Efendim, işte yüz altınınız. Ben şarkılarımı ve uykumu istiyorum!\nSonra dükkânına dönüyor, bir ayakkabı alıyor ve şarkı söylemeye başlıyor.",
+        "Masalın dersi şu: yüz altın, huzurlu bir geceden daha az değerlidir."
+      ],
+      "b1": [
+        "Çok eskiden, Fransa’da bir şehirde, Gregorio adında bir kunduracı yaşardı. Dükkânı küçük ve karanlıktı, ama o çivi çakarken ve taban dikerken sabahtan akşama kadar şarkı söylerdi. Sokaktan geçenler durup onu dinlerdi.",
+        "Tam karşısında çok zengin bir bankacı otururdu ve çok kötü uyurdu. Kafası dertlerle dolu, geç uyurdu; şafakta da Gregorio’nun sesi onu uyandırırdı.\n– Bu adam nasıl bu kadar neşeli olabiliyor? – diye sorardı kendine. – Piyango kazanmıştır, ya da hayatında hiç derdi olmamıştır.",
+        "Bir gün onu çağırttı.\n– Söyle bakalım Gregorio, yılda ne kadar kazanıyorsun?\n– Yılda mı? Efendim, ben hiç böyle hesap yapmam. Bir gün kazanırım, bir gün kazanmam; ama ay sonunda kendime ve çocuklarıma ekmek parasını hep biriktirmiş olurum.\nBankacı güldü ve ona içinde yüz altın olan bir kese verdi.\n– Al bunları. Yaşlanınca işine yarar.",
+        "Gregorio koşarak eve gitti ve altınları kilere, bir tuğlanın altına sakladı. “Daha güvenli bir yer bulur bulmaz rahatlayacağım,” diye düşünüyordu. Ama o yer bir türlü bulunmuyordu. Her akşam keseyi başka yere koyuyordu: tuğladan şilteye, şilteden şömineye.",
+        "O günden sonra hiç şarkı söylemedi. Gece onu uyandırmak için bir ses yetiyordu: “Kim olmuştur acaba? Biri altınları görmüştür! Bir hırsız pencereden girmiştir!” Oysa yalnızca bir ayakkabıyı deviren kediydi. Gündüz Gregorio yorgun ve gergin, sessizce çalışıyor, herkese şüpheyle bakıyordu.",
+        "Bir ay sonra bankacıya geri döndü ve keseyi masasına koydu.\n– Efendim, yüz altınınızı geri alın: saydım, hepsi burada. Dükkânıma döner dönmez yeniden şarkı söylemeye başlayacağım.\nAynı akşam sokakta yine onun sesi duyuldu. Bankacı da penceresinden, bazı şeylerin satın alınamayacağını anladı.",
+        "Bu, Jean de La Fontaine’in 1678’de yazdığı “Le Savetier et le Financier” masalıdır. Dersi bugün de geçerli: para pek çok şey satın alır, ama huzuru değil. Bir gün çok fazla derdiniz olduğunu düşünürseniz, belki de sadece şarkı söylemeyi unutmuşsunuzdur."
+      ]
+    },
+    "de": {
+      "a1": [
+        "In einer Stadt in Frankreich gibt es einen Schuster. Er heißt Gregorio und ist fünfundvierzig Jahre alt. Er hat eine kleine Werkstatt und repariert Schuhe von acht Uhr morgens bis sieben Uhr abends. Und während er arbeitet, singt er. Er singt immer!",
+        "Vor der Werkstatt steht ein großes Haus. Dort wohnt ein Bankier. Er ist sehr reich: Er hat drei Häuser, zehn Pferde und tausend Goldmünzen. Aber der Bankier ist nicht glücklich. Nachts schläft er nicht: Er denkt immer an sein Geld.",
+        "Eines Morgens ruft der Bankier Gregorio.\n– Gregorio, wie viel verdienst du an einem Tag?\n– Na ja, zwei Münzen, drei Münzen… Das kommt darauf an, mein Herr.\n– Und in einem Jahr?\n– In einem Jahr? Das weiß ich nicht. Ich zähle nie!",
+        "Der Bankier lächelt und gibt ihm einen kleinen Beutel.\n– Hier sind hundert Goldmünzen. Die sind für dich.\nGregorio geht überglücklich nach Hause. Er öffnet den Beutel und zählt: eins, zwei, drei… zehn, zwanzig… fünfzig… hundert! Hundert Münzen!",
+        "Aber jetzt hat Gregorio ein Problem: Wohin mit den Münzen? Er versteckt sie unter dem Bett. Dann im Keller. Nachts hört er ein Geräusch: Ist das ein Dieb? Nein, es ist die Katze. Gregorio schläft nicht mehr. Und am Tag singt er nicht mehr.",
+        "Nach sieben Tagen geht Gregorio zum Bankier und gibt ihm den Beutel.\n– Mein Herr, hier sind Ihre hundert Münzen. Ich will meine Lieder und meinen Schlaf!\nDann geht er zurück in die Werkstatt, nimmt einen Schuh und fängt an zu singen.",
+        "Das ist die Moral der Fabel: Hundert Goldmünzen sind weniger wert als eine ruhige Nacht."
+      ],
+      "b1": [
+        "Vor langer Zeit lebte in einer Stadt in Frankreich ein Schuster namens Gregorio. Seine Werkstatt war klein und dunkel, aber er sang von morgens bis abends, während er Nägel einschlug und Sohlen nähte. Wer auf der Straße vorbeiging, blieb stehen, um ihm zuzuhören.",
+        "Genau gegenüber wohnte ein steinreicher Bankier, der sehr schlecht schlief. Er schlief spät ein, voller Sorgen, und im Morgengrauen weckte ihn Gregorios Stimme.\n– Wie kann man nur so fröhlich sein? – fragte er sich. – Er wird wohl im Lotto gewonnen haben, oder er wird in seinem Leben nie ein Problem gehabt haben.",
+        "Eines Tages ließ er ihn rufen.\n– Sag mal, Gregorio, wie viel verdienst du in einem Jahr?\n– In einem Jahr? Mein Herr, so rechne ich nie. An einem Tag verdiene ich etwas, an einem anderen nicht; aber am Monatsende werde ich immer das Brot für mich und meine Kinder zusammengebracht haben.\nDer Bankier lachte und gab ihm einen Beutel mit hundert Goldmünzen.\n– Behalte sie. Du wirst sie brauchen, wenn du alt bist.",
+        "Gregorio rannte nach Hause und versteckte die Münzen im Keller, unter einem Ziegelstein. „Sobald ich ein sichereres Versteck gefunden habe, bin ich beruhigt“, dachte er. Aber dieses Versteck kam nie. Jeden Abend legte er den Beutel woandershin: vom Ziegelstein in die Matratze, von der Matratze in den Kamin.",
+        "Von diesem Tag an sang er nicht mehr. Nachts genügte ein Geräusch, um ihn zu wecken: „Wer wird das gewesen sein? Jemand wird die Münzen gesehen haben! Ein Dieb wird durchs Fenster gekommen sein!“ Es war nur die Katze, die einen Schuh umgeworfen hatte. Tagsüber arbeitete Gregorio schweigend, müde und gereizt, und sah alle misstrauisch an.",
+        "Nach einem Monat ging er zurück zum Bankier und legte ihm den Beutel auf den Tisch.\n– Mein Herr, nehmen Sie Ihre hundert Münzen zurück: Ich habe sie gezählt, sie sind alle da. Sobald ich wieder in meiner Werkstatt bin, fange ich wieder an zu singen.\nNoch am selben Abend hörte man in der Straße wieder seine Stimme. Und der Bankier am Fenster verstand, dass man manche Dinge nicht kaufen kann.",
+        "Das ist eine Fabel von Jean de La Fontaine, „Le Savetier et le Financier“, geschrieben 1678. Ihre Moral gilt noch heute: Geld kauft viele Dinge, aber keine Seelenruhe. Und wenn ihr eines Tages das Gefühl habt, zu viele Sorgen zu haben, habt ihr vielleicht nur vergessen zu singen."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "フランスのある町に、靴直しがいます。名前はグレゴリオで、45歳です。小さな仕事場を持っていて、朝8時から夜7時まで靴を直しています。そして、仕事をしながら歌います。いつも歌っています！",
+        "仕事場の前には大きな建物があります。そこに銀行家が住んでいます。とてもお金持ちで、家を3軒、馬を10頭、金貨を1000枚持っています。でも、銀行家は幸せではありません。夜は眠れません。いつもお金のことを考えています。",
+        "ある朝、銀行家はグレゴリオを呼びます。\n「グレゴリオ、1日にいくら稼ぐのかね。」\n「ええと、金貨2枚、3枚…。日によります、だんなさま。」\n「では、1年では？」\n「1年ですか？わかりません。わたしは一度も数えたことがないんです！」",
+        "銀行家はほほえんで、小さな袋をわたします。\n「ほら、金貨100枚だ。おまえにあげよう。」\nグレゴリオは大喜びで家に帰ります。袋を開けて数えます。1、2、3…10、20…50…100！金貨100枚！",
+        "でも、今度はグレゴリオに問題ができました。金貨をどこに置けばいいのでしょう。ベッドの下に隠します。それから地下室に。夜、物音が聞こえます。泥棒？いいえ、猫です。グレゴリオはもう眠れません。そして、昼間はもう歌いません。",
+        "7日後、グレゴリオは銀行家のところへ行って、袋を返します。\n「だんなさま、金貨100枚をお返しします。わたしは歌と眠りがほしいんです！」\nそれから仕事場にもどり、靴を手に取って、歌いはじめます。",
+        "この寓話の教訓：金貨100枚は、穏やかな一晩ほどの価値もありません。"
+      ],
+      "b1": [
+        "むかしむかし、フランスのある町に、グレゴリオという靴直しが住んでいました。仕事場は小さくて暗かったけれど、彼は釘を打ち、靴底を縫いながら、朝から晩まで歌っていました。通りを歩く人たちは、足を止めて聞きほれました。",
+        "ちょうど向かいには大金持ちの銀行家が住んでいましたが、ひどく眠りの浅い人でした。心配ごとで頭がいっぱいで、夜おそくにやっと寝つくと、夜明けにはグレゴリオの声で起こされるのです。\n「どうしてあんなに陽気でいられるんだろう」と彼は思いました。「宝くじに当たったにちがいない。それとも、生まれてから一度も悩んだことがないんだろう。」",
+        "ある日、銀行家はグレゴリオを呼びにやりました。\n「グレゴリオ、1年でいくら稼ぐのかね。」\n「1年ですか？だんなさま、わたしはそんなふうに勘定したことがありません。稼げる日もあれば、稼げない日もあります。でも月末には、いつも自分と子どもたちのパン代くらいはためているでしょう。」\n銀行家は笑って、金貨100枚の入った袋をわたしました。\n「とっておきなさい。年をとったら役に立つだろう。」",
+        "グレゴリオは走って家に帰り、金貨を地下室のれんがの下に隠しました。「もっと安全な場所を見つけたらすぐ、安心できるはずだ」と思いました。でも、そんな場所はいつまでも見つかりません。毎晩、袋を動かしました。れんがの下からマットレスへ、マットレスから暖炉へ。",
+        "その日から、彼はもう歌いませんでした。夜は小さな物音ひとつで目がさめます。「だれだったんだろう？だれかが金貨を見たにちがいない！泥棒が窓から入ったんだろう！」でも、それは靴を落とした猫でした。昼間のグレゴリオは、疲れていらいらしながら黙って働き、だれのことも疑いの目で見るようになりました。",
+        "1か月後、彼は銀行家のところへもどり、テーブルの上に袋を置きました。\n「だんなさま、金貨100枚をお返しします。数えましたが、全部あります。仕事場にもどったらすぐ、また歌いはじめますよ。」\nその晩、通りにはまた彼の歌声が聞こえました。そして窓辺の銀行家は、お金では買えないものがあると気づいたのです。",
+        "これはジャン・ド・ラ・フォンテーヌが1678年に書いた寓話「靴直しと銀行家」（Le Savetier et le Financier）です。その教訓は今も変わりません。お金でたくさんのものが買えても、心の平穏は買えないのです。いつか、心配ごとが多すぎると感じたら、もしかすると歌うのを忘れているだけかもしれません。"
+      ]
+    }
+  }
+}
