@@ -45,10 +45,16 @@ function addStories(exact, keys) {
     const E = STORIE_I18N[r.key].es;
     for (const k of ['title', 'seoTitle', 'seoDesc', 'lead', 'hook', 'alt']) set(E[k], P[k]);
     const levels = r.levels.map((l) => l.id.toUpperCase()).join(' · ');
-    const [from, to] = [ORIGINI.es[r.origin], ORIGINI.pt[r.origin]];
-    set(`${from} · ${levels}`, `${to} · ${levels}`);
-    set(`Cuento · ${from} · ${levels}`, `Conto · ${to} · ${levels}`);
-    for (const l of r.levels) set(`Cuento · ${from} · ${l.id.toUpperCase()}`, `Conto · ${to} · ${l.id.toUpperCase()}`);
+    if (r.origin) {
+      const [from, to] = [ORIGINI.es[r.origin], ORIGINI.pt[r.origin]];
+      set(`${from} · ${levels}`, `${to} · ${levels}`);
+      set(`Cuento · ${from} · ${levels}`, `Conto · ${to} · ${levels}`);
+      for (const l of r.levels) set(`Cuento · ${from} · ${l.id.toUpperCase()}`, `Conto · ${to} · ${l.id.toUpperCase()}`);
+    } else {
+      // Favole senza Paese d'origine (Esopo, 2026-12-02): solo «Cuento · A1 · B1».
+      set(`Cuento · ${levels}`, `Conto · ${levels}`);
+      for (const l of r.levels) set(`Cuento · ${l.id.toUpperCase()}`, `Conto · ${l.id.toUpperCase()}`);
+    }
     for (const lv of r.levels) {
       const [e, p] = [E[lv.id], P[lv.id]];
       set(it(e.focus), it(p.focus));

@@ -215,3 +215,27 @@ Il viaggiatore mescola la pentola nella piazza imbiancata a calce; i paesani por
 ```
 Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Portuguese folk tale book, golden autumn evening light, no black outlines. The small cobbled square of a whitewashed Portuguese village in the Ribatejo, with blue-painted door frames, terracotta roofs and an old olive tree. In the centre, a cheerful lean traveller with a short beard, a wide-brimmed hat, a long brown coat and a walking stick leaning nearby stirs a big black iron pot over a small wood fire with a long wooden spoon. Around him curious villagers in simple modest long-sleeved clothes bring vegetables: a woman holds a basket of potatoes, a boy carries a green cabbage, a girl holds a bunch of carrots, an old man brings a small jug of olive oil. A few children peek from a doorway. Warm, friendly, humorous atmosphere. Clean composition, a single clear scene. No meat, no sausages, no religious symbols, no churches, no crosses, no text, no words, no letters.
 ```
+
+## 26. `story-vento-sole` — «Il vento e il sole» (Esopo) — 2026-12-02
+
+Terzo giro: favole classiche che mancavano (Martin: «Favole: le prime 3»). Il momento finale: il sole scalda e il viaggiatore si toglie il mantello, mentre il vento, stanco, guarda.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, no black outlines. A country road winding through green Mediterranean hills with olive trees and a low stone wall. In the sky on the right, a big friendly smiling sun with a warm round face shines golden light. On the left, among grey clouds, the North Wind is drawn as a puffy cloud with a tired, sulky face and puffed cheeks. On the road, a traveller with a short beard, a hat and a walking stick, in a simple long-sleeved shirt and trousers, is taking off his heavy brown cloak with relief and wiping his forehead, warm in the sunshine. Gentle, humorous atmosphere. Clean composition, a single clear scene. No religious symbols, no text, no words, no letters.
+```
+
+## 27. `story-volpe-cicogna` — «La volpe e la cicogna» (Esopo) — 2026-12-02
+
+Il secondo pranzo: la cicogna mangia dal vaso alto e stretto, la volpe guarda a bocca asciutta. Dentro solo verdure (niente carne né pesce).
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, soft warm evening light, no black outlines. A cosy garden terrace by a pond with reeds, a small wooden table with a checked tablecloth. On the right, an elegant white stork with a long red beak dips her beak happily into a tall, narrow-necked terracotta jar. On the left, a red fox sits at the table and looks at an identical tall narrow jar in front of her with a frustrated, embarrassed face: her snout cannot get inside. A few green peas and vegetables visible at the top of the stork's jar. Humorous, gentle atmosphere. Clean composition, a single clear scene. No meat, no fish, no text, no words, no letters.
+```
+
+## 28. `story-contadino-figli` — «Il contadino e i suoi figli» (Esopo) — 2026-12-02
+
+La vendemmia: i tre figli, dopo aver zappato tutta la vigna cercando il tesoro, raccolgono più uva che mai.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Aesop fables book, golden late-summer light, no black outlines. A sunny hillside vineyard in the Italian countryside with rows of vines heavy with ripe purple grapes, freshly dug dark soil between the rows, a farmhouse with a terracotta roof in the background. Three young brothers in simple modest long-sleeved work shirts and trousers smile with amazement as they fill big wicker baskets with bunches of grapes; two spades lean against a wooden post. The youngest holds up a huge bunch of grapes. Warm, joyful atmosphere. Clean composition, a single clear scene. No wine bottles, no religious symbols, no crosses, no text, no words, no letters.
+```

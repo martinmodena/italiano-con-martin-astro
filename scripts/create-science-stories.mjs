@@ -187,6 +187,12 @@ function page(r, lang) {
 
   // Meta: si parte da quella di «Al bar in Italia» nella stessa lingua (stessa cartella).
   const meta = readMeta(astroOf((isFable(r) ? emperorUrl : caffeUrl)[lang]));
+  // Dal modello non si copiano le cose sue (2026-12-02): il glossario lo rimette attach-glossary.mjs
+  // solo dove c'è, e l'immagine da precaricare è quella di questa storia, non dell'imperatore.
+  meta.extraHead = (meta.extraHead || [])
+    .filter((l) => !/assets\/glossario\./.test(l))
+    .map((l) => l.replace(/(rel="preload" as="image" href="[^"]*assets\/)[^"/]+\.webp/, `$1${r.image}.webp`));
+  meta.bodyScripts = (meta.bodyScripts || []).filter((l) => !/assets\/glossario\./.test(l));
   const urls = urlsOf(r);
   const image = `${SITE}/assets/${r.image}.webp`;
   Object.assign(meta, {

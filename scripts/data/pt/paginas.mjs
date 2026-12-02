@@ -258,4 +258,7 @@ export const PAGES = [
   { it: 'favole/le-caprette-di-poznan.html', pt: 'pt/fabulas/as-cabritas-de-poznan-lenda-polonesa-em-italiano.html' },
   { it: 'favole/il-sale-vale-piu-dell-oro.html', pt: 'pt/fabulas/o-sal-vale-mais-que-o-ouro-conto-tcheco-em-italiano.html' },
   { it: 'favole/la-zuppa-di-sasso.html', pt: 'pt/fabulas/sopa-de-pedra-em-italiano.html' },
+  { it: 'favole/il-vento-e-il-sole.html', pt: 'pt/fabulas/o-vento-e-o-sol-esopo-em-italiano.html' },
+  { it: 'favole/la-volpe-e-la-cicogna.html', pt: 'pt/fabulas/a-raposa-e-a-cegonha-esopo-em-italiano.html' },
+  { it: 'favole/il-contadino-e-i-suoi-figli.html', pt: 'pt/fabulas/o-lavrador-e-seus-filhos-esopo-em-italiano.html' },
 ];
