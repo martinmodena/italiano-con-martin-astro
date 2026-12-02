@@ -1,0 +1,564 @@
+{
+  "id": "il-contadino-e-i-suoi-figli",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "il contadino",
+      "forme": ["contadino"],
+      "formeEsempi": ["contadini"],
+      "esempi": ["Il contadino lavora nei campi.", "I contadini si alzano presto.", "Compro le uova da un contadino."],
+      "traduzioni": { "en": "farmer", "es": "campesino, labrador", "pt": "lavrador, camponês", "fr": "paysan, laboureur", "cs": "sedlák, rolník", "pl": "rolnik", "tr": "çiftçi", "de": "Bauer", "ja": "農夫" }
+    },
+    {
+      "parola": "la vigna",
+      "forme": ["vigna"],
+      "formeEsempi": ["vigne"],
+      "esempi": ["Il nonno ha una piccola vigna.", "In Toscana ci sono tante vigne.", "Lavoriamo nella vigna tutto il giorno."],
+      "traduzioni": { "en": "vineyard", "es": "viña", "pt": "vinha, vinhedo", "fr": "vigne", "cs": "vinice", "pl": "winnica", "tr": "bağ", "de": "Weinberg", "ja": "ぶどう畑" }
+    },
+    {
+      "parola": "il figlio",
+      "forme": ["figli", "figlio"],
+      "formeEsempi": ["figlia"],
+      "esempi": ["Ho due figli.", "Mio figlio va a scuola.", "Mia figlia studia medicina."],
+      "traduzioni": { "en": "son, child", "es": "hijo", "pt": "filho", "fr": "fils, enfant", "cs": "syn, dítě", "pl": "syn, dziecko", "tr": "oğul, çocuk", "de": "Sohn, Kind", "ja": "息子、子ども" }
+    },
+    {
+      "parola": "pigro",
+      "forme": ["pigri"],
+      "formeEsempi": ["pigro", "pigra"],
+      "esempi": ["La domenica sono un po’ pigro.", "Il gatto è pigro e dorme sempre.", "Non essere pigra, alzati!"],
+      "traduzioni": { "en": "lazy", "es": "perezoso, vago", "pt": "preguiçoso", "fr": "paresseux", "cs": "líný", "pl": "leniwy", "tr": "tembel", "de": "faul", "ja": "怠け者の" }
+    },
+    {
+      "parola": "preferire",
+      "forme": ["preferivano"],
+      "formeEsempi": ["preferisco", "preferisci"],
+      "esempi": ["Preferisco il tè al caffè.", "Che cosa preferisci, mare o montagna?", "Da bambini preferivano giocare fuori."],
+      "traduzioni": { "en": "to prefer", "es": "preferir", "pt": "preferir", "fr": "préférer", "cs": "dávat přednost", "pl": "woleć", "tr": "tercih etmek", "de": "lieber mögen, vorziehen", "ja": "〜のほうを好む" }
+    },
+    {
+      "parola": "ammalarsi",
+      "forme": ["ammalato"],
+      "formeEsempi": ["ammalo", "ammalata"],
+      "esempi": ["D’inverno mi ammalo spesso.", "Mia madre si è ammalata.", "Il bambino si è ammalato a scuola."],
+      "traduzioni": { "en": "to fall ill", "es": "enfermar(se)", "pt": "adoecer, ficar doente", "fr": "tomber malade", "cs": "onemocnět", "pl": "zachorować", "tr": "hastalanmak", "de": "krank werden", "ja": "病気になる" }
+    },
+    {
+      "parola": "il letto",
+      "forme": ["letto"],
+      "esempi": ["Vado a letto alle undici.", "Il bambino è a letto con la febbre.", "Rifaccio il letto ogni mattina."],
+      "traduzioni": { "en": "bed", "es": "cama", "pt": "cama", "fr": "lit", "cs": "postel", "pl": "łóżko", "tr": "yatak", "de": "Bett", "ja": "ベッド" }
+    },
+    {
+      "parola": "il tesoro",
+      "forme": ["tesoro"],
+      "esempi": ["I pirati cercano il tesoro.", "Questa foto è il mio tesoro.", "Hanno trovato un tesoro sotto terra."],
+      "traduzioni": { "en": "treasure", "es": "tesoro", "pt": "tesouro", "fr": "trésor", "cs": "poklad", "pl": "skarb", "tr": "hazine", "de": "Schatz", "ja": "宝物" }
+    },
+    {
+      "parola": "cercare",
+      "forme": ["cercherete"],
+      "formeEsempi": ["cerco", "cerchi", "cerca"],
+      "esempi": ["Cerco le chiavi da un’ora.", "Che cosa cerchi?", "Mia sorella cerca lavoro."],
+      "traduzioni": { "en": "to look for", "es": "buscar", "pt": "procurar", "fr": "chercher", "cs": "hledat", "pl": "szukać", "tr": "aramak", "de": "suchen", "ja": "探す" }
+    },
+    {
+      "parola": "trovare",
+      "forme": ["troverete", "trovato"],
+      "formeEsempi": ["trovo", "trova"],
+      "esempi": ["Non trovo il telefono!", "Ho trovato un bel regalo per te.", "Dove trova il tempo per leggere?"],
+      "traduzioni": { "en": "to find", "es": "encontrar", "pt": "encontrar, achar", "fr": "trouver", "cs": "najít", "pl": "znaleźć", "tr": "bulmak", "de": "finden", "ja": "見つける" }
+    },
+    {
+      "parola": "morire",
+      "forme": ["morto"],
+      "formeEsempi": ["muore", "morta"],
+      "esempi": ["Il nonno è morto l’anno scorso.", "Senza acqua la pianta muore.", "La scrittrice è morta a novant’anni."],
+      "traduzioni": { "en": "to die", "es": "morir", "pt": "morrer", "fr": "mourir", "cs": "zemřít", "pl": "umrzeć", "tr": "ölmek", "de": "sterben", "ja": "死ぬ" }
+    },
+    {
+      "parola": "scavare",
+      "forme": ["scaveremo", "scavare"],
+      "formeEsempi": ["scava", "scavano", "scavo"],
+      "esempi": ["Il cane scava una buca in giardino.", "I bambini scavano nella sabbia.", "Scavo la terra per piantare un albero."],
+      "traduzioni": { "en": "to dig", "es": "cavar, excavar", "pt": "cavar", "fr": "creuser", "cs": "kopat", "pl": "kopać", "tr": "kazmak", "de": "graben", "ja": "掘る" }
+    },
+    {
+      "parola": "dappertutto",
+      "forme": ["dappertutto"],
+      "esempi": ["Ho cercato dappertutto, ma niente.", "In primavera ci sono fiori dappertutto.", "Il bambino lascia i giochi dappertutto."],
+      "traduzioni": { "en": "everywhere", "es": "por todas partes", "pt": "por toda parte", "fr": "partout", "cs": "všude", "pl": "wszędzie", "tr": "her yerde", "de": "überall", "ja": "どこでも、そこらじゅう" }
+    },
+    {
+      "parola": "ricco",
+      "forme": ["ricchi"],
+      "formeEsempi": ["ricco", "ricca"],
+      "esempi": ["Il signore è molto ricco.", "Un giorno saremo ricchi!", "Non è ricca, ma è felice."],
+      "traduzioni": { "en": "rich", "es": "rico", "pt": "rico", "fr": "riche", "cs": "bohatý", "pl": "bogaty", "tr": "zengin", "de": "reich", "ja": "お金持ちの" }
+    },
+    {
+      "parola": "la zappa",
+      "forme": ["zappe", "zappa"],
+      "esempi": ["Il nonno lavora l’orto con la zappa.", "Prendi la zappa e vieni in giardino.", "Le zappe sono nel garage."],
+      "traduzioni": { "en": "hoe", "es": "azada", "pt": "enxada", "fr": "houe, binette", "cs": "motyka", "pl": "motyka", "tr": "çapa", "de": "Hacke", "ja": "くわ" }
+    },
+    {
+      "parola": "zappare",
+      "forme": ["zappato", "zappata"],
+      "formeEsempi": ["zappo", "zappiamo"],
+      "esempi": ["Ho zappato tutta la mattina.", "Zappo la terra prima di seminare.", "Domani zappiamo l’orto insieme."],
+      "traduzioni": { "en": "to hoe, to dig", "es": "cavar con la azada", "pt": "capinar, cavar com a enxada", "fr": "biner, retourner la terre", "cs": "okopávat", "pl": "kopać motyką", "tr": "çapalamak", "de": "hacken, umgraben", "ja": "くわで耕す" }
+    },
+    {
+      "parola": "la fila",
+      "forme": ["fila"],
+      "formeEsempi": ["file"],
+      "esempi": ["Al cinema siamo in prima fila.", "Le piante sono in file ordinate.", "Fai la fila come tutti!"],
+      "traduzioni": { "en": "row", "es": "hilera, fila", "pt": "fileira", "fr": "rang", "cs": "řada, řádek", "pl": "rząd", "tr": "sıra", "de": "Reihe", "ja": "列" }
+    },
+    {
+      "parola": "la radice",
+      "forme": ["radici"],
+      "formeEsempi": ["radice"],
+      "esempi": ["L’albero ha radici profonde.", "La radice della pianta è nella terra.", "Le carote sono radici."],
+      "traduzioni": { "en": "root", "es": "raíz", "pt": "raiz", "fr": "racine", "cs": "kořen", "pl": "korzeń", "tr": "kök", "de": "Wurzel", "ja": "根" }
+    },
+    {
+      "parola": "il verme",
+      "forme": ["vermi"],
+      "formeEsempi": ["verme"],
+      "esempi": ["Dopo la pioggia escono i vermi.", "Il pesce mangia un verme.", "Nella mela c’è un verme!"],
+      "traduzioni": { "en": "worm", "es": "gusano, lombriz", "pt": "minhoca", "fr": "ver", "cs": "červ", "pl": "robak, dżdżownica", "tr": "solucan", "de": "Wurm", "ja": "ミミズ" }
+    },
+    {
+      "parola": "deluso",
+      "forme": ["delusi"],
+      "formeEsempi": ["deluso", "delusa"],
+      "esempi": ["Sono deluso dal film.", "La squadra ha perso e i tifosi sono delusi.", "Mia sorella è delusa del voto."],
+      "traduzioni": { "en": "disappointed", "es": "decepcionado", "pt": "decepcionado", "fr": "déçu", "cs": "zklamaný", "pl": "rozczarowany", "tr": "hayal kırıklığına uğramış", "de": "enttäuscht", "ja": "がっかりした" }
+    },
+    {
+      "parola": "morbido",
+      "forme": ["morbida"],
+      "formeEsempi": ["morbido"],
+      "esempi": ["Questo cuscino è morbido.", "Dopo la pioggia la terra è morbida.", "Il pane fresco è morbido."],
+      "traduzioni": { "en": "soft", "es": "blando, suelto", "pt": "macio, fofo", "fr": "meuble, souple", "cs": "kyprý, měkký", "pl": "miękki, pulchny", "tr": "yumuşak", "de": "weich, locker", "ja": "やわらかい" }
+    },
+    {
+      "parola": "l’uva",
+      "forme": ["uva"],
+      "esempi": ["A settembre si raccoglie l’uva.", "Mi piace l’uva bianca.", "Compro un chilo d’uva."],
+      "traduzioni": { "en": "grapes", "es": "uva", "pt": "uva", "fr": "raisin", "cs": "hrozny", "pl": "winogrona", "tr": "üzüm", "de": "Trauben", "ja": "ぶどう" }
+    },
+    {
+      "parola": "il grappolo",
+      "forme": ["grappoli"],
+      "formeEsempi": ["grappolo"],
+      "esempi": ["Prendo un grappolo d’uva.", "Sulla vite ci sono molti grappoli.", "Questo grappolo è dolcissimo."],
+      "traduzioni": { "en": "bunch (of grapes)", "es": "racimo", "pt": "cacho", "fr": "grappe", "cs": "hrozen", "pl": "kiść", "tr": "salkım", "de": "Traube", "ja": "房" }
+    },
+    {
+      "parola": "vendere",
+      "forme": ["venduto"],
+      "formeEsempi": ["vendo", "vende"],
+      "esempi": ["Vendo la mia vecchia bici.", "Il fornaio vende pane e dolci.", "Ho venduto la macchina."],
+      "traduzioni": { "en": "to sell", "es": "vender", "pt": "vender", "fr": "vendre", "cs": "prodat", "pl": "sprzedać", "tr": "satmak", "de": "verkaufen", "ja": "売る" }
+    },
+    {
+      "parola": "il mercato",
+      "forme": ["mercato"],
+      "esempi": ["Il sabato vado al mercato.", "Al mercato la frutta costa poco.", "Il mercato apre alle otto."],
+      "traduzioni": { "en": "market", "es": "mercado", "pt": "feira, mercado", "fr": "marché", "cs": "trh", "pl": "targ, rynek", "tr": "pazar", "de": "Markt", "ja": "市場" }
+    },
+    {
+      "parola": "guadagnare",
+      "forme": ["guadagnato"],
+      "formeEsempi": ["guadagni", "guadagna"],
+      "esempi": ["Quanto guadagni al mese?", "Mio padre guadagna bene.", "Ho guadagnato un po’ di soldi d’estate."],
+      "traduzioni": { "en": "to earn", "es": "ganar", "pt": "ganhar", "fr": "gagner", "cs": "vydělat", "pl": "zarobić", "tr": "kazanmak", "de": "verdienen", "ja": "稼ぐ" }
+    },
+    {
+      "parola": "la morale",
+      "forme": ["morale"],
+      "esempi": ["Qual è la morale della storia?", "La morale è semplice.", "Ogni favola ha una morale."],
+      "traduzioni": { "en": "moral (of a story)", "es": "moraleja", "pt": "moral", "fr": "morale", "cs": "ponaučení", "pl": "morał", "tr": "ana fikir, kıssadan hisse", "de": "Moral, Lehre", "ja": "教訓" }
+    },
+    {
+      "parola": "la collina",
+      "forme": ["colline"],
+      "formeEsempi": ["collina"],
+      "esempi": ["La casa è sulla collina.", "Le colline toscane sono bellissime.", "Camminiamo in collina."],
+      "traduzioni": { "en": "hill", "es": "colina", "pt": "colina, morro", "fr": "colline", "cs": "kopec", "pl": "wzgórze", "tr": "tepe", "de": "Hügel", "ja": "丘" }
+    },
+    {
+      "parola": "crescere",
+      "forme": ["cresciuto"],
+      "formeEsempi": ["cresce", "cresco"],
+      "esempi": ["Ho cresciuto due figli da sola.", "Il bambino cresce in fretta.", "Sono cresciuto in campagna."],
+      "traduzioni": { "en": "to bring up, to raise; to grow", "es": "criar; crecer", "pt": "criar; crescer", "fr": "élever; grandir", "cs": "vychovat; vyrůst", "pl": "wychować; rosnąć", "tr": "büyütmek; büyümek", "de": "großziehen; wachsen", "ja": "育てる、育つ" }
+    },
+    {
+      "parola": "mettere da parte",
+      "forme": ["parte"],
+      "contesto": "risparmio",
+      "esempi": ["Metto da parte un po’ di soldi ogni mese.", "Ho messo da parte una fetta di torta per te.", "Mettiamo da parte qualcosa per le vacanze."],
+      "traduzioni": { "en": "to put aside, to save", "es": "ahorrar, guardar", "pt": "guardar, economizar", "fr": "mettre de côté", "cs": "odložit stranou, ušetřit", "pl": "odłożyć, zaoszczędzić", "tr": "kenara koymak, biriktirmek", "de": "beiseitelegen, sparen", "ja": "たくわえる、取っておく" }
+    },
+    {
+      "parola": "il risparmio",
+      "forme": ["risparmio"],
+      "formeEsempi": ["risparmi"],
+      "esempi": ["Ho usato i miei risparmi per il viaggio.", "Il nonno ha qualche risparmio in banca.", "Con i risparmi compriamo una macchina."],
+      "traduzioni": { "en": "savings", "es": "ahorros", "pt": "economias, poupança", "fr": "économies", "cs": "úspory", "pl": "oszczędności", "tr": "birikim", "de": "Ersparnisse", "ja": "貯金" }
+    },
+    {
+      "parola": "preoccupato",
+      "forme": ["preoccupato"],
+      "formeEsempi": ["preoccupata", "preoccupati"],
+      "esempi": ["Sei preoccupato per l’esame?", "La mamma è preoccupata: è tardi.", "I genitori sono preoccupati."],
+      "traduzioni": { "en": "worried", "es": "preocupado", "pt": "preocupado", "fr": "inquiet, préoccupé", "cs": "ustaraný", "pl": "zmartwiony", "tr": "endişeli", "de": "besorgt", "ja": "心配した" }
+    },
+    {
+      "parola": "restare",
+      "forme": ["restava"],
+      "formeEsempi": ["resta", "resto", "restano"],
+      "esempi": ["Resto a casa stasera.", "Quanto latte resta?", "Mi restano solo dieci euro."],
+      "traduzioni": { "en": "to remain, to be left", "es": "quedar", "pt": "restar, ficar", "fr": "rester", "cs": "zbývat, zůstat", "pl": "zostać, pozostawać", "tr": "kalmak", "de": "bleiben, übrig sein", "ja": "残る" }
+    },
+    {
+      "parola": "un filo di voce",
+      "forme": ["filo"],
+      "esempi": ["Ho mal di gola e parlo con un filo di voce.", "Mi ha detto «grazie» con un filo di voce.", "Dopo il concerto aveva solo un filo di voce."],
+      "traduzioni": { "en": "a faint voice, a whisper", "es": "un hilo de voz", "pt": "um fio de voz", "fr": "un filet de voix", "cs": "slabým hlasem", "pl": "ledwie słyszalnym głosem", "tr": "cılız bir sesle", "de": "mit schwacher Stimme", "ja": "かすれた声" }
+    },
+    {
+      "parola": "aggiungere",
+      "forme": ["aggiungere"],
+      "formeEsempi": ["aggiungo", "aggiungi"],
+      "esempi": ["Aggiungo un po’ di sale.", "Vuoi aggiungere qualcosa?", "Aggiungi lo zucchero, per favore."],
+      "traduzioni": { "en": "to add", "es": "añadir", "pt": "acrescentar", "fr": "ajouter", "cs": "dodat", "pl": "dodać", "tr": "eklemek", "de": "hinzufügen", "ja": "付け加える" }
+    },
+    {
+      "parola": "il dolore",
+      "forme": ["dolore"],
+      "esempi": ["Ho un dolore alla schiena.", "Il dolore per la morte del nonno è grande.", "Questa medicina toglie il dolore."],
+      "traduzioni": { "en": "pain, grief", "es": "dolor", "pt": "dor", "fr": "douleur, chagrin", "cs": "bolest, žal", "pl": "ból, żal", "tr": "acı, keder", "de": "Schmerz, Trauer", "ja": "痛み、悲しみ" }
+    },
+    {
+      "parola": "ricordarsi",
+      "forme": ["ricordati"],
+      "formeEsempi": ["ricordo", "ricordi"],
+      "esempi": ["Mi ricordo di te!", "Ti ricordi il mio nome?", "Si sono ricordati del mio compleanno."],
+      "traduzioni": { "en": "to remember", "es": "acordarse", "pt": "lembrar-se", "fr": "se souvenir", "cs": "vzpomenout si", "pl": "przypomnieć sobie", "tr": "hatırlamak", "de": "sich erinnern", "ja": "思い出す" }
+    },
+    {
+      "parola": "la bugia",
+      "forme": ["bugie"],
+      "formeEsempi": ["bugia"],
+      "esempi": ["Non dire bugie!", "Il bambino ha detto una bugia.", "Le bugie hanno le gambe corte."],
+      "traduzioni": { "en": "lie", "es": "mentira", "pt": "mentira", "fr": "mensonge", "cs": "lež", "pl": "kłamstwo", "tr": "yalan", "de": "Lüge", "ja": "うそ" }
+    },
+    {
+      "parola": "rivoltare",
+      "forme": ["rivoltato"],
+      "formeEsempi": ["rivolto", "rivolta"],
+      "esempi": ["In autunno rivolto la terra dell’orto.", "Il nonno ha rivoltato tutto il campo.", "Rivolta la frittata!"],
+      "traduzioni": { "en": "to turn over", "es": "revolver, remover", "pt": "revirar", "fr": "retourner", "cs": "obrátit, překopat", "pl": "przekopać, odwrócić", "tr": "altüst etmek, çevirmek", "de": "umgraben, wenden", "ja": "ひっくり返す、掘り返す" }
+    },
+    {
+      "parola": "la vite",
+      "forme": ["vite", "viti"],
+      "esempi": ["La vite ha foglie larghe.", "In giardino abbiamo due viti.", "Sulla vite ci sono i grappoli."],
+      "traduzioni": { "en": "vine", "es": "vid, cepa", "pt": "videira", "fr": "vigne, cep", "cs": "vinná réva", "pl": "winorośl", "tr": "asma", "de": "Rebstock, Weinrebe", "ja": "ぶどうの木" }
+    },
+    {
+      "parola": "l’alba",
+      "forme": ["alba"],
+      "esempi": ["Mi sveglio all’alba.", "All’alba il mare è calmo.", "Siamo partiti all’alba."],
+      "traduzioni": { "en": "dawn", "es": "alba, amanecer", "pt": "amanhecer, alvorada", "fr": "aube", "cs": "svítání", "pl": "świt", "tr": "şafak", "de": "Morgengrauen", "ja": "夜明け" }
+    },
+    {
+      "parola": "il tramonto",
+      "forme": ["tramonto"],
+      "esempi": ["Guardiamo il tramonto sul mare.", "Al tramonto il cielo è rosso.", "Torniamo a casa prima del tramonto."],
+      "traduzioni": { "en": "sunset", "es": "atardecer, puesta de sol", "pt": "pôr do sol", "fr": "coucher du soleil", "cs": "západ slunce", "pl": "zachód słońca", "tr": "gün batımı", "de": "Sonnenuntergang", "ja": "日没" }
+    },
+    {
+      "parola": "la sicurezza",
+      "forme": ["sicurezza"],
+      "esempi": ["Per sicurezza chiudo la porta a chiave.", "Controllo due volte, per sicurezza.", "La sicurezza dei bambini è importante."],
+      "traduzioni": { "en": "safety («per sicurezza» = just to be sure)", "es": "seguridad («per sicurezza» = por si acaso)", "pt": "segurança («per sicurezza» = por via das dúvidas)", "fr": "sécurité («per sicurezza» = par précaution)", "cs": "bezpečnost («per sicurezza» = pro jistotu)", "pl": "bezpieczeństwo («per sicurezza» = na wszelki wypadek)", "tr": "güvenlik («per sicurezza» = ne olur ne olmaz)", "de": "Sicherheit («per sicurezza» = sicherheitshalber)", "ja": "安全（«per sicurezza» = 念のため）" }
+    },
+    {
+      "parola": "il ferro di cavallo",
+      "forme": ["ferro"],
+      "esempi": ["Un ferro di cavallo porta fortuna.", "Il fabbro fa un ferro di cavallo.", "Ho trovato un vecchio ferro di cavallo."],
+      "traduzioni": { "en": "horseshoe", "es": "herradura", "pt": "ferradura", "fr": "fer à cheval", "cs": "podkova", "pl": "podkowa", "tr": "at nalı", "de": "Hufeisen", "ja": "蹄鉄" }
+    },
+    {
+      "parola": "arrugginito",
+      "forme": ["arrugginita"],
+      "formeEsempi": ["arrugginito"],
+      "esempi": ["La bici è vecchia e arrugginita.", "Ho trovato un chiodo arrugginito.", "Il cancello è arrugginito."],
+      "traduzioni": { "en": "rusty", "es": "oxidado", "pt": "enferrujado", "fr": "rouillé", "cs": "zrezivělý", "pl": "zardzewiały", "tr": "paslı", "de": "rostig", "ja": "さびた" }
+    },
+    {
+      "parola": "la vendemmia",
+      "forme": ["vendemmia"],
+      "esempi": ["La vendemmia è a settembre.", "Tutta la famiglia aiuta per la vendemmia.", "Dopo la vendemmia si fa il vino."],
+      "traduzioni": { "en": "grape harvest", "es": "vendimia", "pt": "vindima", "fr": "vendanges", "cs": "vinobraní", "pl": "winobranie", "tr": "bağ bozumu", "de": "Weinlese", "ja": "ぶどうの収穫" }
+    },
+    {
+      "parola": "curare",
+      "forme": ["curato"],
+      "formeEsempi": ["curo", "cura"],
+      "esempi": ["Il nonno cura il suo orto con amore.", "Chi cura le piante quando sei in vacanza?", "Ha curato il giardino per anni."],
+      "traduzioni": { "en": "to look after, to tend", "es": "cuidar", "pt": "cuidar", "fr": "soigner, entretenir", "cs": "pečovat", "pl": "dbać, pielęgnować", "tr": "bakmak, ilgilenmek", "de": "pflegen", "ja": "手入れをする、世話をする" }
+    },
+    {
+      "parola": "carico",
+      "forme": ["cariche"],
+      "formeEsempi": ["carico", "carica"],
+      "esempi": ["L’albero è carico di mele.", "La macchina è carica di valigie.", "Torno a casa carico di spesa."],
+      "traduzioni": { "en": "laden, loaded", "es": "cargado", "pt": "carregado", "fr": "chargé", "cs": "obtěžkaný, plný", "pl": "obładowany, pełen", "tr": "yüklü, dolu", "de": "beladen, voll", "ja": "どっさりついた" }
+    },
+    {
+      "parola": "enorme",
+      "forme": ["enormi"],
+      "formeEsempi": ["enorme"],
+      "esempi": ["Abbiamo una casa enorme.", "Il cane mangia porzioni enormi.", "È un problema enorme."],
+      "traduzioni": { "en": "huge", "es": "enorme", "pt": "enorme", "fr": "énorme", "cs": "obrovský", "pl": "ogromny", "tr": "kocaman", "de": "riesig", "ja": "巨大な" }
+    },
+    {
+      "parola": "il vicino",
+      "forme": ["vicino"],
+      "formeEsempi": ["vicina", "vicini"],
+      "contesto": "cinquant",
+      "esempi": ["Il mio vicino ha un cane.", "La vicina mi saluta ogni mattina.", "I vicini fanno una festa."],
+      "traduzioni": { "en": "neighbour", "es": "vecino", "pt": "vizinho", "fr": "voisin", "cs": "soused", "pl": "sąsiad", "tr": "komşu", "de": "Nachbar", "ja": "隣人、近所の人" }
+    },
+    {
+      "parola": "accorgersi",
+      "forme": ["accorti"],
+      "formeEsempi": ["accorgo", "accorgi", "accorto"],
+      "esempi": ["Non mi accorgo dell’ora.", "Ti accorgi che piove?", "Si è accorto troppo tardi dell’errore."],
+      "traduzioni": { "en": "to notice, to realise", "es": "darse cuenta", "pt": "perceber, dar-se conta", "fr": "s’apercevoir", "cs": "všimnout si, uvědomit si", "pl": "zauważyć, zorientować się", "tr": "fark etmek", "de": "bemerken, merken", "ja": "気づく" }
+    },
+    {
+      "parola": "nascondere",
+      "forme": ["nascosto"],
+      "formeEsempi": ["nascondo", "nasconde"],
+      "esempi": ["Il gatto si nasconde sotto il letto.", "Dove hai nascosto il regalo?", "Nascondo la cioccolata ai bambini."],
+      "traduzioni": { "en": "to hide", "es": "esconder", "pt": "esconder", "fr": "cacher", "cs": "schovat, ukrýt", "pl": "ukryć, schować", "tr": "saklamak", "de": "verstecken", "ja": "かくす" }
+    },
+    {
+      "parola": "finalmente",
+      "forme": ["finalmente"],
+      "esempi": ["Finalmente è arrivata l’estate!", "Finalmente ho trovato lavoro.", "Sei finalmente a casa!"],
+      "traduzioni": { "en": "at last, finally", "es": "por fin", "pt": "finalmente, enfim", "fr": "enfin", "cs": "konečně", "pl": "wreszcie, nareszcie", "tr": "sonunda, nihayet", "de": "endlich", "ja": "やっと、ついに" }
+    },
+    {
+      "parola": "la fatica",
+      "forme": ["fatica"],
+      "esempi": ["Studiare l’italiano è una fatica, ma vale la pena.", "Ho fatto fatica a trovare parcheggio.", "Senza fatica non si ottiene niente."],
+      "traduzioni": { "en": "hard work, effort", "es": "esfuerzo, trabajo", "pt": "esforço, trabalho", "fr": "effort, peine", "cs": "námaha, dřina", "pl": "trud, wysiłek", "tr": "emek, zahmet", "de": "Mühe, harte Arbeit", "ja": "苦労、骨折り" }
+    },
+    {
+      "parola": "la predica",
+      "forme": ["predica"],
+      "formeEsempi": ["prediche"],
+      "esempi": ["Mio padre mi fa sempre la predica.", "Non voglio una predica, voglio un consiglio.", "Basta con le prediche!"],
+      "traduzioni": { "en": "lecture, sermon", "es": "sermón", "pt": "sermão", "fr": "sermon, leçon de morale", "cs": "kázání", "pl": "kazanie", "tr": "nasihat, vaaz", "de": "Predigt, Moralpredigt", "ja": "お説教" }
+    },
+    {
+      "parola": "il mistero",
+      "forme": ["mistero"],
+      "formeEsempi": ["misteri"],
+      "esempi": ["Dov’è il gatto? È un mistero!", "Questo libro è pieno di misteri.", "Il mistero è finalmente risolto."],
+      "traduzioni": { "en": "mystery", "es": "misterio", "pt": "mistério", "fr": "mystère", "cs": "záhada", "pl": "tajemnica", "tr": "gizem", "de": "Rätsel, Geheimnis", "ja": "なぞ" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "Once upon a time there was an old farmer. He had a beautiful vineyard and three sons. The sons were good boys, but a bit lazy: they preferred sleeping or playing to working.",
+        "One day the farmer fell ill. He knew he didn’t have much time left, so he called his sons to his bed.\n– My sons, soon I won’t be here any more. Listen carefully: there’s a treasure in the vineyard. I don’t know where, but if you look carefully, you’ll find it.",
+        "A short time later the father died. The sons were sad, but they were also thinking about the treasure.\n– Tomorrow we’ll go to the vineyard – said the eldest. – We’ll dig everywhere.\n– And with the treasure we’ll be rich! – said the youngest. – We’ll buy a house in town.",
+        "They took their hoes and started working. They hoed the soil under every plant, row after row, for weeks. They found stones, roots and worms, but no treasure.\n– Tomorrow we’ll finish the last row – the second son kept saying. – The treasure will be there, you’ll see.",
+        "But the treasure wasn’t even in the last row. The sons were disappointed. Then autumn came. The soil, hoed so well, was soft, and the plants were full of grapes: big, sweet bunches, like they had never seen before.",
+        "The sons sold the grapes at the market and earned a lot of money. Then the eldest understood.\n– That’s Dad’s treasure! – he said. – Next year we’ll work like this again, and we’ll have another treasure.",
+        "This is the moral of the fable: the real treasure is work."
+      ],
+      "b1": [
+        "An old farmer had worked all his life in his vineyard, on the hills. With that vineyard he had bought the house, brought up three sons and put aside some savings. His sons, however, had never held a hoe: their father had always let them sleep late, and now he was worried.",
+        "When he realised he didn’t have long to live, he called them to his bed.\n– My sons – he said in a faint voice – I’m leaving you the vineyard. And in the vineyard there’s a treasure, under the ground. I won’t tell you where: look for it.\nShortly afterwards he died, without adding anything else.",
+        "Once the grief of the first days had passed, the sons remembered their father’s words. None of them had ever heard of a treasure, but their father had never told lies. So they took their hoes and started to dig.",
+        "They turned over the soil under every vine, row after row, from dawn to sunset. When one brother had finished his row, he checked the others’ rows as well, just to be sure. After a month they had hoed the whole vineyard twice. They had found stones, roots, an old horseshoe and a rusty coin, but no treasure.",
+        "Disappointed, they had almost decided to sell the vineyard. Then the grape harvest came. The vines, which nobody had ever tended so well, were laden with huge bunches. The neighbour, who had known that vineyard for fifty years, said it had never been so beautiful.",
+        "The sons sold the grapes at the market and earned more money than in any year before. Only then did they realise that their father hadn’t hidden anything under the ground: the treasure he had talked about was the work he had done all his life, and which they, at last, had learned to do.",
+        "This fable by Aesop was born in a world of farmers, more than two thousand five hundred years ago. The moral is simple: hard work is a treasure. And the father had found the best way to teach it: not with a lecture, but with a mystery."
+      ]
+    },
+    "es": {
+      "a2": [
+        "Érase una vez un viejo labrador. Tenía una viña muy bonita y tres hijos. Los hijos eran buenos chicos, pero un poco perezosos: preferían dormir o jugar en vez de trabajar.",
+        "Un día el labrador se puso enfermo. Sabía que le quedaba poco tiempo, así que llamó a sus hijos junto a la cama.\n– Hijos míos, pronto ya no estaré. Escuchad bien: en la viña hay un tesoro. No sé dónde, pero si buscáis bien, lo encontraréis.",
+        "Poco tiempo después el padre murió. Los hijos estaban tristes, pero también pensaban en el tesoro.\n– Mañana iremos a la viña – dijo el mayor. – Cavaremos por todas partes.\n– ¡Y con el tesoro seremos ricos! – dijo el pequeño. – Compraremos una casa en la ciudad.",
+        "Cogieron las azadas y empezaron a trabajar. Cavaron la tierra bajo cada planta, hilera tras hilera, durante semanas. Encontraron piedras, raíces y gusanos, pero ningún tesoro.\n– Mañana terminaremos la última hilera – decía el segundo hijo. – El tesoro estará ahí, ya veréis.",
+        "Pero el tesoro tampoco estaba en la última hilera. Los hijos estaban decepcionados. Luego llegó el otoño. La tierra, tan bien cavada, estaba blanda, y las plantas estaban llenas de uva: racimos grandes y dulces, nunca vistos así.",
+        "Los hijos vendieron la uva en el mercado y ganaron mucho dinero. Entonces el mayor lo entendió.\n– ¡Este es el tesoro de papá! – dijo. – El año que viene volveremos a trabajar así y tendremos otro tesoro.",
+        "Es la moraleja de la fábula: el verdadero tesoro es el trabajo."
+      ],
+      "b1": [
+        "Un viejo labrador había trabajado toda su vida en su viña, en las colinas. Con esa viña había comprado la casa, había criado a tres hijos y había ahorrado algo de dinero. Sus hijos, sin embargo, nunca habían cogido una azada: el padre siempre los había dejado dormir hasta tarde, y ahora estaba preocupado.",
+        "Cuando comprendió que le quedaba poco de vida, los llamó junto a su cama.\n– Hijos míos – dijo con un hilo de voz –, os dejo la viña. Y en la viña hay un tesoro, bajo tierra. No os digo dónde: buscadlo.\nPoco después murió, sin añadir nada más.",
+        "Pasado el dolor de los primeros días, los hijos se acordaron de las palabras del padre. Ninguno de ellos había oído hablar nunca de un tesoro, pero el padre nunca había dicho mentiras. Así que cogieron las azadas y empezaron a cavar.",
+        "Removieron la tierra bajo cada cepa, hilera tras hilera, del amanecer al atardecer. Cuando un hermano había terminado su hilera, revisaba también las de los demás, por si acaso. Al cabo de un mes habían cavado toda la viña dos veces. Habían encontrado piedras, raíces, una vieja herradura y una moneda oxidada, pero ningún tesoro.",
+        "Decepcionados, casi habían decidido vender la viña. Entonces llegó la vendimia. Las cepas, que nadie había cuidado nunca tan bien, estaban cargadas de racimos enormes. El vecino, que conocía aquella viña desde hacía cincuenta años, dijo que nunca había estado tan bonita.",
+        "Los hijos vendieron la uva en el mercado y ganaron más dinero que cualquier otro año. Solo entonces se dieron cuenta de que el padre no había escondido nada bajo tierra: el tesoro del que había hablado era el trabajo que él había hecho toda su vida y que ellos, por fin, habían aprendido a hacer.",
+        "Esta fábula de Esopo nació en un mundo de campesinos, hace más de dos mil quinientos años. La moraleja es sencilla: el esfuerzo es un tesoro. Y el padre había encontrado la mejor manera de enseñarlo: no con un sermón, sino con un misterio."
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Era uma vez um velho lavrador. Ele tinha uma bela vinha e três filhos. Os filhos eram bons rapazes, mas um pouco preguiçosos: preferiam dormir ou brincar em vez de trabalhar.",
+        "Um dia o lavrador ficou doente. Sabia que tinha pouco tempo, então chamou os filhos perto da cama.\n– Meus filhos, logo não vou estar mais aqui. Escutem bem: na vinha há um tesouro. Não sei onde, mas se vocês procurarem bem, vão encontrá-lo.",
+        "Pouco tempo depois o pai morreu. Os filhos estavam tristes, mas também pensavam no tesouro.\n– Amanhã iremos à vinha – disse o mais velho. – Vamos cavar por toda parte.\n– E com o tesouro seremos ricos! – disse o mais novo. – Vamos comprar uma casa na cidade.",
+        "Pegaram as enxadas e começaram a trabalhar. Cavaram a terra debaixo de cada planta, fileira por fileira, durante semanas. Encontraram pedras, raízes e minhocas, mas nenhum tesouro.\n– Amanhã vamos terminar a última fileira – dizia o segundo filho. – O tesouro vai estar lá, vocês vão ver.",
+        "Mas o tesouro não estava nem na última fileira. Os filhos ficaram decepcionados. Depois chegou o outono. A terra, tão bem cavada, estava fofa, e as plantas estavam cheias de uva: cachos grandes e doces, nunca vistos antes.",
+        "Os filhos venderam a uva na feira e ganharam muito dinheiro. Então o mais velho entendeu.\n– Este é o tesouro do papai! – disse. – No ano que vem vamos trabalhar assim de novo, e teremos outro tesouro.",
+        "É a moral da fábula: o verdadeiro tesouro é o trabalho."
+      ],
+      "b1": [
+        "Um velho lavrador tinha trabalhado a vida inteira na sua vinha, nas colinas. Com aquela vinha tinha comprado a casa, tinha criado três filhos e tinha guardado algumas economias. Os filhos, porém, nunca tinham pegado numa enxada: o pai sempre os tinha deixado dormir até tarde, e agora estava preocupado.",
+        "Quando percebeu que lhe restava pouco tempo de vida, chamou-os perto da cama.\n– Meus filhos – disse com um fio de voz –, deixo a vinha para vocês. E na vinha há um tesouro, debaixo da terra. Não vou dizer onde: procurem.\nPouco depois morreu, sem dizer mais nada.",
+        "Passada a dor dos primeiros dias, os filhos se lembraram das palavras do pai. Nenhum deles tinha ouvido falar de um tesouro, mas o pai nunca tinha contado mentiras. Então pegaram as enxadas e começaram a cavar.",
+        "Reviraram a terra debaixo de cada videira, fileira por fileira, do amanhecer ao pôr do sol. Quando um irmão terminava a sua fileira, conferia também as dos outros, por via das dúvidas. Depois de um mês tinham cavado a vinha inteira duas vezes. Tinham encontrado pedras, raízes, uma velha ferradura e uma moeda enferrujada, mas nenhum tesouro.",
+        "Decepcionados, quase tinham decidido vender a vinha. Então chegou a vindima. As videiras, que ninguém nunca tinha cuidado tão bem, estavam carregadas de cachos enormes. O vizinho, que conhecia aquela vinha havia cinquenta anos, disse que ela nunca tinha estado tão bonita.",
+        "Os filhos venderam a uva na feira e ganharam mais dinheiro do que em qualquer ano anterior. Só então perceberam que o pai não tinha escondido nada debaixo da terra: o tesouro de que ele tinha falado era o trabalho que tinha feito a vida inteira e que eles, finalmente, tinham aprendido a fazer.",
+        "Esta fábula de Esopo nasceu num mundo de camponeses, há mais de dois mil e quinhentos anos. A moral é simples: o esforço é um tesouro. E o pai tinha encontrado a melhor maneira de ensiná-lo: não com um sermão, mas com um mistério."
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Il était une fois un vieux paysan. Il avait une belle vigne et trois fils. Les fils étaient de bons garçons, mais un peu paresseux : ils préféraient dormir ou jouer plutôt que travailler.",
+        "Un jour, le paysan est tombé malade. Il savait qu’il n’avait plus beaucoup de temps, alors il a appelé ses fils près de son lit.\n– Mes fils, bientôt je ne serai plus là. Écoutez bien : dans la vigne, il y a un trésor. Je ne sais pas où, mais si vous cherchez bien, vous le trouverez.",
+        "Peu de temps après, le père est mort. Les fils étaient tristes, mais ils pensaient aussi au trésor.\n– Demain, nous irons dans la vigne – a dit l’aîné. – Nous creuserons partout.\n– Et avec le trésor, nous serons riches ! – a dit le plus jeune. – Nous achèterons une maison en ville.",
+        "Ils ont pris leurs houes et ils ont commencé à travailler. Ils ont retourné la terre sous chaque plante, rang après rang, pendant des semaines. Ils ont trouvé des pierres, des racines et des vers de terre, mais pas de trésor.\n– Demain, nous finirons le dernier rang – disait le deuxième fils. – Le trésor sera là, vous verrez.",
+        "Mais le trésor n’était même pas dans le dernier rang. Les fils étaient déçus. Puis l’automne est arrivé. La terre, si bien retournée, était meuble, et les plantes étaient pleines de raisin : de grandes grappes sucrées, jamais vues.",
+        "Les fils ont vendu le raisin au marché et ils ont gagné beaucoup d’argent. Alors l’aîné a compris.\n– Voilà le trésor de papa ! – a-t-il dit. – L’année prochaine, nous travaillerons encore comme ça, et nous aurons un autre trésor.",
+        "C’est la morale de la fable : le vrai trésor, c’est le travail."
+      ],
+      "b1": [
+        "Un vieux paysan avait travaillé toute sa vie dans sa vigne, sur les collines. Avec cette vigne, il avait acheté la maison, élevé trois fils et mis de côté quelques économies. Ses fils, pourtant, n’avaient jamais pris une houe en main : leur père les avait toujours laissés dormir tard, et maintenant il était inquiet.",
+        "Quand il a compris qu’il lui restait peu de temps à vivre, il les a appelés près de son lit.\n– Mes fils – a-t-il dit d’un filet de voix – je vous laisse la vigne. Et dans la vigne, il y a un trésor, sous la terre. Je ne vous dis pas où : cherchez-le.\nPeu après, il est mort, sans rien ajouter.",
+        "Une fois passée la douleur des premiers jours, les fils se sont souvenus des paroles de leur père. Aucun d’eux n’avait jamais entendu parler d’un trésor, mais leur père n’avait jamais menti. Alors ils ont pris leurs houes et ils ont commencé à creuser.",
+        "Ils ont retourné la terre sous chaque cep, rang après rang, de l’aube au coucher du soleil. Quand un frère avait fini son rang, il vérifiait aussi ceux des autres, par précaution. Au bout d’un mois, ils avaient retourné toute la vigne deux fois. Ils avaient trouvé des pierres, des racines, un vieux fer à cheval et une pièce rouillée, mais pas de trésor.",
+        "Déçus, ils avaient presque décidé de vendre la vigne. Puis sont arrivées les vendanges. Les ceps, que personne n’avait jamais aussi bien soignés, étaient chargés de grappes énormes. Le voisin, qui connaissait cette vigne depuis cinquante ans, a dit qu’elle n’avait jamais été aussi belle.",
+        "Les fils ont vendu le raisin au marché et ils ont gagné plus d’argent que n’importe quelle autre année. C’est seulement alors qu’ils se sont aperçus que leur père n’avait rien caché sous la terre : le trésor dont il avait parlé, c’était le travail qu’il avait fait toute sa vie et qu’eux, enfin, avaient appris à faire.",
+        "Cette fable d’Ésope est née dans un monde de paysans, il y a plus de deux mille cinq cents ans. La morale est simple : l’effort est un trésor. Et le père avait trouvé la meilleure façon de l’enseigner : pas avec un sermon, mais avec un mystère."
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Byl jednou jeden starý sedlák. Měl krásnou vinici a tři syny. Synové byli hodní kluci, ale trochu líní: raději spali nebo si hráli, než aby pracovali.",
+        "Jednoho dne sedlák onemocněl. Věděl, že mu nezbývá moc času, a tak si zavolal syny k posteli.\n– Synové moji, brzy tu už nebudu. Dobře poslouchejte: ve vinici je poklad. Nevím kde, ale když budete dobře hledat, najdete ho.",
+        "Krátce nato otec zemřel. Synové byli smutní, ale mysleli také na poklad.\n– Zítra půjdeme do vinice – řekl nejstarší. – Budeme kopat všude.\n– A s pokladem budeme bohatí! – řekl nejmladší. – Koupíme si dům ve městě.",
+        "Vzali motyky a začali pracovat. Okopali zem pod každou rostlinou, řádek po řádku, celé týdny. Našli kameny, kořeny a žížaly, ale žádný poklad.\n– Zítra dokončíme poslední řádek – říkal prostřední syn. – Poklad tam bude, uvidíte.",
+        "Ale poklad nebyl ani v posledním řádku. Synové byli zklamaní. Pak přišel podzim. Země, tak dobře okopaná, byla kyprá a rostliny byly plné hroznů: velkých a sladkých, jaké nikdy neviděli.",
+        "Synové prodali hrozny na trhu a vydělali hodně peněz. Tehdy to nejstarší pochopil.\n– Tohle je tátův poklad! – řekl. – Příští rok budeme zase pracovat takhle a budeme mít další poklad.",
+        "To je ponaučení bajky: skutečný poklad je práce."
+      ],
+      "b1": [
+        "Starý sedlák celý život pracoval ve své vinici na kopcích. Z té vinice koupil dům, vychoval tři syny a odložil si stranou nějaké úspory. Jeho synové ale nikdy nevzali do ruky motyku: otec je vždycky nechával spát dlouho do rána, a teď měl starost.",
+        "Když pochopil, že už nebude žít dlouho, zavolal si je k posteli.\n– Synové moji – řekl slabým hlasem – nechávám vám vinici. A ve vinici je poklad, pod zemí. Neřeknu vám kde: hledejte ho.\nKrátce nato zemřel a nic dalšího už neřekl.",
+        "Když přešel žal prvních dní, synové si vzpomněli na otcova slova. Nikdo z nich nikdy neslyšel o žádném pokladu, ale otec nikdy nelhal. Vzali tedy motyky a začali kopat.",
+        "Překopali zem pod každou révou, řádek po řádku, od svítání do západu slunce. Když jeden bratr dokončil svůj řádek, zkontroloval pro jistotu i řádky ostatních. Po měsíci měli celou vinici dvakrát překopanou. Našli kameny, kořeny, starou podkovu a rezavou minci, ale žádný poklad.",
+        "Zklamaní už se skoro rozhodli vinici prodat. Pak přišlo vinobraní. Révy, o které se nikdy nikdo tak dobře nestaral, byly obtěžkané obrovskými hrozny. Soused, který tu vinici znal padesát let, řekl, že nikdy nebyla tak krásná.",
+        "Synové prodali hrozny na trhu a vydělali víc peněz než kterýkoli rok předtím. Teprve tehdy si uvědomili, že otec pod zemí nic neschoval: poklad, o kterém mluvil, byla práce, kterou on dělal celý život a kterou se oni konečně naučili.",
+        "Tahle Ezopova bajka vznikla ve světě sedláků před více než dvěma a půl tisíci lety. Ponaučení je jednoduché: námaha je poklad. A otec našel nejlepší způsob, jak to naučit: ne kázáním, ale záhadou."
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Był sobie raz stary rolnik. Miał piękną winnicę i trzech synów. Synowie byli dobrymi chłopcami, ale trochę leniwymi: woleli spać albo się bawić, zamiast pracować.",
+        "Pewnego dnia rolnik zachorował. Wiedział, że zostało mu niewiele czasu, więc zawołał synów do łóżka.\n– Synowie moi, niedługo mnie już nie będzie. Słuchajcie uważnie: w winnicy jest skarb. Nie wiem gdzie, ale jeśli będziecie dobrze szukać, znajdziecie go.",
+        "Niedługo potem ojciec umarł. Synowie byli smutni, ale myśleli też o skarbie.\n– Jutro pójdziemy do winnicy – powiedział najstarszy. – Będziemy kopać wszędzie.\n– A ze skarbem będziemy bogaci! – powiedział najmłodszy. – Kupimy dom w mieście.",
+        "Wzięli motyki i zaczęli pracować. Przekopywali ziemię pod każdą rośliną, rząd po rzędzie, przez całe tygodnie. Znaleźli kamienie, korzenie i robaki, ale żadnego skarbu.\n– Jutro skończymy ostatni rząd – mówił średni syn. – Skarb tam będzie, zobaczycie.",
+        "Ale skarbu nie było nawet w ostatnim rzędzie. Synowie byli rozczarowani. Potem przyszła jesień. Ziemia, tak dobrze przekopana, była miękka, a krzewy były pełne winogron: wielkich, słodkich kiści, jakich nigdy nie widzieli.",
+        "Synowie sprzedali winogrona na targu i zarobili dużo pieniędzy. Wtedy najstarszy zrozumiał.\n– To jest skarb taty! – powiedział. – W przyszłym roku znowu będziemy tak pracować i będziemy mieć kolejny skarb.",
+        "Oto morał bajki: prawdziwym skarbem jest praca."
+      ],
+      "b1": [
+        "Stary rolnik przez całe życie pracował w swojej winnicy na wzgórzach. Dzięki tej winnicy kupił dom, wychował trzech synów i odłożył trochę oszczędności. Jego synowie jednak nigdy nie wzięli do ręki motyki: ojciec zawsze pozwalał im spać do późna, a teraz się martwił.",
+        "Kiedy zrozumiał, że nie zostało mu wiele życia, zawołał ich do łóżka.\n– Synowie moi – powiedział ledwie słyszalnym głosem – zostawiam wam winnicę. A w winnicy jest skarb, pod ziemią. Nie powiem wam gdzie: szukajcie go.\nNiedługo potem umarł, nic więcej nie dodając.",
+        "Kiedy minął żal pierwszych dni, synowie przypomnieli sobie słowa ojca. Żaden z nich nigdy nie słyszał o żadnym skarbie, ale ojciec nigdy nie kłamał. Wzięli więc motyki i zaczęli kopać.",
+        "Przekopali ziemię pod każdym krzewem winorośli, rząd po rzędzie, od świtu do zachodu słońca. Kiedy jeden brat skończył swój rząd, na wszelki wypadek sprawdzał też rzędy pozostałych. Po miesiącu przekopali całą winnicę dwa razy. Znaleźli kamienie, korzenie, starą podkowę i zardzewiałą monetę, ale żadnego skarbu.",
+        "Rozczarowani, prawie już zdecydowali się sprzedać winnicę. Potem przyszło winobranie. Krzewy, o które nikt nigdy tak dobrze nie dbał, były obładowane ogromnymi kiśćmi. Sąsiad, który znał tę winnicę od pięćdziesięciu lat, powiedział, że nigdy nie była tak piękna.",
+        "Synowie sprzedali winogrona na targu i zarobili więcej pieniędzy niż w jakimkolwiek wcześniejszym roku. Dopiero wtedy zrozumieli, że ojciec niczego nie zakopał w ziemi: skarbem, o którym mówił, była praca, którą on wykonywał przez całe życie i której oni wreszcie się nauczyli.",
+        "Ta bajka Ezopa narodziła się w świecie rolników ponad dwa i pół tysiąca lat temu. Morał jest prosty: trud jest skarbem. A ojciec znalazł najlepszy sposób, żeby tego nauczyć: nie kazaniem, ale tajemnicą."
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Bir zamanlar yaşlı bir çiftçi varmış. Güzel bir bağı ve üç oğlu varmış. Oğulları iyi çocuklarmış ama biraz tembellermiş: çalışmak yerine uyumayı ya da oyun oynamayı tercih ederlermiş.",
+        "Bir gün çiftçi hastalandı. Az zamanı kaldığını biliyordu, bu yüzden oğullarını yatağının yanına çağırdı.\n– Oğullarım, yakında artık burada olmayacağım. İyi dinleyin: bağda bir hazine var. Nerede olduğunu bilmiyorum ama iyi ararsanız bulacaksınız.",
+        "Kısa bir süre sonra baba öldü. Oğullar üzgündü ama hazineyi de düşünüyorlardı.\n– Yarın bağa gideceğiz – dedi en büyükleri. – Her yeri kazacağız.\n– Hazineyle zengin olacağız! – dedi en küçükleri. – Şehirde bir ev alacağız.",
+        "Çapalarını aldılar ve çalışmaya başladılar. Haftalarca her bitkinin altındaki toprağı sıra sıra çapaladılar. Taşlar, kökler ve solucanlar buldular ama hiç hazine bulamadılar.\n– Yarın son sırayı bitireceğiz – diyordu ortanca oğul. – Hazine orada olacak, göreceksiniz.",
+        "Ama hazine son sırada da yoktu. Oğullar hayal kırıklığına uğradı. Sonra sonbahar geldi. Böyle güzel çapalanmış toprak yumuşacıktı ve bitkiler üzüm doluydu: daha önce hiç görülmemiş büyük, tatlı salkımlar.",
+        "Oğullar üzümleri pazarda sattılar ve çok para kazandılar. O zaman en büyükleri anladı.\n– İşte babamızın hazinesi! – dedi. – Gelecek yıl yine böyle çalışacağız ve bir hazinemiz daha olacak.",
+        "Masalın ana fikri şu: gerçek hazine emektir."
+      ],
+      "b1": [
+        "Yaşlı bir çiftçi bütün hayatı boyunca tepelerdeki bağında çalışmıştı. O bağ sayesinde evini almış, üç oğlunu büyütmüş ve biraz da birikim yapmıştı. Ama oğulları eline hiç çapa almamıştı: babaları onları hep geç saatlere kadar uyuttuğu için şimdi endişeliydi.",
+        "Ömrünün az kaldığını anlayınca onları yatağının yanına çağırdı.\n– Oğullarım – dedi cılız bir sesle – bağı size bırakıyorum. Bağda da toprağın altında bir hazine var. Nerede olduğunu söylemeyeceğim: onu arayın.\nKısa süre sonra başka bir şey eklemeden öldü.",
+        "İlk günlerin acısı geçince oğullar babalarının sözlerini hatırladılar. Hiçbiri daha önce bir hazineden söz edildiğini duymamıştı ama babaları hiç yalan söylememişti. Böylece çapalarını aldılar ve kazmaya başladılar.",
+        "Şafaktan gün batımına kadar her asmanın altındaki toprağı sıra sıra altüst ettiler. Bir kardeş kendi sırasını bitirince, ne olur ne olmaz diye diğerlerininkini de kontrol ediyordu. Bir ay sonra bütün bağı iki kez çapalamışlardı. Taşlar, kökler, eski bir at nalı ve paslı bir madenî para bulmuşlardı ama hiç hazine bulamamışlardı.",
+        "Hayal kırıklığına uğrayan kardeşler bağı satmaya neredeyse karar vermişti. Sonra bağ bozumu geldi. Hiç kimsenin bu kadar iyi bakmadığı asmalar kocaman salkımlarla doluydu. O bağı elli yıldır tanıyan komşu, bağın hiç bu kadar güzel olmadığını söyledi.",
+        "Oğullar üzümleri pazarda sattılar ve önceki yılların hepsinden daha çok para kazandılar. Ancak o zaman babalarının toprağın altına hiçbir şey saklamadığını fark ettiler: sözünü ettiği hazine, onun bütün hayatı boyunca yaptığı ve kendilerinin de sonunda yapmayı öğrendiği emekti.",
+        "Ezop’un bu masalı iki bin beş yüz yıldan uzun zaman önce, çiftçilerin dünyasında doğdu. Ana fikri basit: emek bir hazinedir. Baba da bunu öğretmenin en iyi yolunu bulmuştu: bir nasihatle değil, bir gizemle."
+      ]
+    },
+    "de": {
+      "a2": [
+        "Es war einmal ein alter Bauer. Er hatte einen schönen Weinberg und drei Söhne. Die Söhne waren gute Jungen, aber ein bisschen faul: Sie schliefen oder spielten lieber, statt zu arbeiten.",
+        "Eines Tages wurde der Bauer krank. Er wusste, dass er nicht mehr viel Zeit hatte, deshalb rief er seine Söhne an sein Bett.\n– Meine Söhne, bald bin ich nicht mehr da. Hört gut zu: Im Weinberg liegt ein Schatz. Ich weiß nicht, wo, aber wenn ihr gut sucht, werdet ihr ihn finden.",
+        "Kurze Zeit später starb der Vater. Die Söhne waren traurig, aber sie dachten auch an den Schatz.\n– Morgen gehen wir in den Weinberg – sagte der Älteste. – Wir werden überall graben.\n– Und mit dem Schatz werden wir reich! – sagte der Jüngste. – Wir werden ein Haus in der Stadt kaufen.",
+        "Sie nahmen ihre Hacken und fingen an zu arbeiten. Sie hackten die Erde unter jeder Pflanze, Reihe für Reihe, wochenlang. Sie fanden Steine, Wurzeln und Würmer, aber keinen Schatz.\n– Morgen werden wir die letzte Reihe fertig machen – sagte der zweite Sohn immer wieder. – Der Schatz wird dort sein, ihr werdet sehen.",
+        "Aber der Schatz war nicht einmal in der letzten Reihe. Die Söhne waren enttäuscht. Dann kam der Herbst. Die Erde, so gut gehackt, war locker, und die Pflanzen waren voller Trauben: große, süße Trauben, wie sie sie noch nie gesehen hatten.",
+        "Die Söhne verkauften die Trauben auf dem Markt und verdienten viel Geld. Da verstand der Älteste.\n– Das ist Papas Schatz! – sagte er. – Nächstes Jahr werden wir wieder so arbeiten, und wir werden noch einen Schatz haben.",
+        "Das ist die Moral der Fabel: Der wahre Schatz ist die Arbeit."
+      ],
+      "b1": [
+        "Ein alter Bauer hatte sein ganzes Leben lang in seinem Weinberg auf den Hügeln gearbeitet. Mit diesem Weinberg hatte er das Haus gekauft, drei Söhne großgezogen und ein paar Ersparnisse beiseitegelegt. Seine Söhne hatten jedoch noch nie eine Hacke in die Hand genommen: Der Vater hatte sie immer lange schlafen lassen, und jetzt machte er sich Sorgen.",
+        "Als er merkte, dass er nicht mehr lange zu leben hatte, rief er sie an sein Bett.\n– Meine Söhne – sagte er mit schwacher Stimme – ich hinterlasse euch den Weinberg. Und im Weinberg liegt ein Schatz, unter der Erde. Ich sage euch nicht, wo: Sucht ihn.\nKurz darauf starb er, ohne noch etwas hinzuzufügen.",
+        "Als die Trauer der ersten Tage vorbei war, erinnerten sich die Söhne an die Worte ihres Vaters. Keiner von ihnen hatte je von einem Schatz gehört, aber der Vater hatte nie gelogen. Also nahmen sie die Hacken und fingen an zu graben.",
+        "Sie gruben die Erde unter jedem Rebstock um, Reihe für Reihe, vom Morgengrauen bis zum Sonnenuntergang. Wenn ein Bruder mit seiner Reihe fertig war, kontrollierte er sicherheitshalber auch die der anderen. Nach einem Monat hatten sie den ganzen Weinberg zweimal umgegraben. Sie hatten Steine, Wurzeln, ein altes Hufeisen und eine rostige Münze gefunden, aber keinen Schatz.",
+        "Enttäuscht hatten sie fast schon beschlossen, den Weinberg zu verkaufen. Dann kam die Weinlese. Die Rebstöcke, die noch nie jemand so gut gepflegt hatte, hingen voller riesiger Trauben. Der Nachbar, der diesen Weinberg seit fünfzig Jahren kannte, sagte, er sei noch nie so schön gewesen.",
+        "Die Söhne verkauften die Trauben auf dem Markt und verdienten mehr Geld als in jedem Jahr zuvor. Erst da merkten sie, dass ihr Vater nichts unter der Erde versteckt hatte: Der Schatz, von dem er gesprochen hatte, war die Arbeit, die er sein ganzes Leben lang getan hatte und die sie endlich gelernt hatten.",
+        "Diese Fabel von Äsop ist vor über zweieinhalbtausend Jahren in einer Welt von Bauern entstanden. Die Moral ist einfach: Harte Arbeit ist ein Schatz. Und der Vater hatte den besten Weg gefunden, das zu lehren: nicht mit einer Predigt, sondern mit einem Rätsel."
+      ]
+    },
+    "ja": {
+      "a2": [
+        "むかし、年老いた農夫がいました。農夫には美しいぶどう畑と三人の息子がいました。息子たちはいい子でしたが、少し怠け者で、働くより寝たり遊んだりするほうが好きでした。",
+        "ある日、農夫は病気になりました。もう長くないとわかっていたので、息子たちをベッドのそばに呼びました。\n「息子たちよ、わたしはもうすぐいなくなる。よく聞きなさい。ぶどう畑には宝物がある。どこにあるかは知らない。でも、よく探せば、きっと見つかるだろう。」",
+        "しばらくして、父親は亡くなりました。息子たちは悲しみましたが、宝物のことも考えていました。\n「明日、ぶどう畑へ行こう」と長男が言いました。「そこらじゅう掘るんだ。」\n「宝物があれば、お金持ちになれる！」と末っ子が言いました。「町に家を買おう。」",
+        "息子たちはくわを持って、働きはじめました。何週間も、一列ずつ、すべての木の下の土を耕しました。石や根っこやミミズは見つかりましたが、宝物はありませんでした。\n「明日で最後の列が終わる」と次男は言いつづけました。「宝物はきっとそこにある。いまにわかるよ。」",
+        "でも、宝物は最後の列にもありませんでした。息子たちはがっかりしました。やがて秋が来ました。よく耕された土はやわらかく、木にはぶどうがたくさんなっていました。見たこともないほど大きくて甘い房です。",
+        "息子たちはぶどうを市場で売り、たくさんのお金を稼ぎました。そのとき、長男はわかりました。\n「これがお父さんの宝物だったんだ！」と言いました。「来年もこうして働こう。そうすれば、また宝物が手に入る。」",
+        "これがこのお話の教訓です。本当の宝物は、働くことです。"
+      ],
+      "b1": [
+        "年老いた農夫は、丘の上のぶどう畑で一生働いてきました。そのぶどう畑のおかげで家を買い、三人の息子を育て、少しばかりの貯金もしてきました。けれども息子たちは、一度もくわを手にしたことがありませんでした。父親がいつも朝遅くまで寝かせておいたからです。そして今、父親は心配していました。",
+        "もう長くは生きられないとわかったとき、父親は息子たちをベッドのそばに呼びました。\n「息子たちよ」と父親はかすれた声で言いました。「おまえたちにぶどう畑を残す。そしてぶどう畑には、土の下に宝物がある。どこにあるかは言わない。自分たちで探しなさい。」\nそれからまもなく、父親はそれ以上何も言わずに亡くなりました。",
+        "最初の数日の悲しみが過ぎると、息子たちは父親の言葉を思い出しました。だれも宝物の話など聞いたことがありませんでしたが、父親はうそをついたことが一度もありませんでした。そこで、息子たちはくわを持って掘りはじめました。",
+        "夜明けから日が沈むまで、一列ずつ、すべてのぶどうの木の下の土を掘り返しました。自分の列を終えた兄弟は、念のためにほかの兄弟の列も確かめました。1か月後には、畑全体を二度も耕していました。石や根っこ、古い蹄鉄やさびたコインは見つかりましたが、宝物はありませんでした。",
+        "がっかりした息子たちは、ぶどう畑を売ろうとほとんど決めていました。そこへ、ぶどうの収穫の季節がやって来ました。それまでだれもこんなに手入れをしたことのないぶどうの木には、巨大な房がどっさりついていました。そのぶどう畑を50年前から知っている近所の人は、こんなに見事だったことはないと言いました。",
+        "息子たちはぶどうを市場で売り、それまでのどの年よりも多くのお金を稼ぎました。そのときはじめて、息子たちは気づきました。父親は土の下に何もかくしてはいなかったのです。父親が話していた宝物とは、父親が一生続けてきた仕事であり、息子たちがやっと身につけた仕事のことだったのです。",
+        "このイソップのお話は、二千五百年以上前、農民の世界で生まれました。教訓は簡単です。苦労こそが宝物なのです。そして父親は、それを教えるいちばんの方法を見つけていました。お説教ではなく、なぞを使って。"
+      ]
+    }
+  }
+}
