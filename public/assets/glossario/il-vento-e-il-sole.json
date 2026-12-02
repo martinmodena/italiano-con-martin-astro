@@ -1,0 +1,587 @@
+{
+  "id": "il-vento-e-il-sole",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "il vento",
+      "forme": ["vento"],
+      "formeEsempi": ["venti"],
+      "esempi": ["Oggi c’è molto vento.", "Il vento porta via le foglie.", "Chiudi la finestra: entra il vento!"],
+      "traduzioni": { "en": "wind", "es": "viento", "pt": "vento", "fr": "vent", "cs": "vítr", "pl": "wiatr", "tr": "rüzgâr", "de": "Wind", "ja": "風" }
+    },
+    {
+      "parola": "il sole",
+      "forme": ["sole"],
+      "esempi": ["Oggi c’è il sole.", "Al mare stiamo al sole.", "Il sole tramonta alle otto."],
+      "traduzioni": { "en": "sun", "es": "sol", "pt": "sol", "fr": "soleil", "cs": "slunce", "pl": "słońce", "tr": "güneş", "de": "Sonne", "ja": "太陽" }
+    },
+    {
+      "parola": "il cielo",
+      "forme": ["cielo"],
+      "esempi": ["Il cielo è azzurro.", "In cielo ci sono tante stelle.", "Guarda il cielo: arriva la pioggia."],
+      "traduzioni": { "en": "sky", "es": "cielo", "pt": "céu", "fr": "ciel", "cs": "nebe", "pl": "niebo", "tr": "gökyüzü", "de": "Himmel", "ja": "空" }
+    },
+    {
+      "parola": "forte",
+      "forme": ["forte"],
+      "formeEsempi": ["forti"],
+      "esempi": ["Mio fratello è molto forte.", "Oggi il vento è forte.", "Siamo forti quando stiamo insieme."],
+      "traduzioni": { "en": "strong", "es": "fuerte", "pt": "forte", "fr": "fort", "cs": "silný", "pl": "silny", "tr": "güçlü", "de": "stark", "ja": "強い" }
+    },
+    {
+      "parola": "naturalmente",
+      "forme": ["naturalmente"],
+      "esempi": ["– Vieni anche tu? – Naturalmente!", "Naturalmente il bambino vuole il gelato.", "Naturalmente parlo italiano con mia nonna."],
+      "traduzioni": { "en": "of course", "es": "naturalmente, por supuesto", "pt": "naturalmente, claro", "fr": "naturellement, bien sûr", "cs": "samozřejmě", "pl": "oczywiście", "tr": "tabii ki", "de": "natürlich", "ja": "もちろん" }
+    },
+    {
+      "parola": "la strada",
+      "forme": ["strada"],
+      "formeEsempi": ["strade"],
+      "esempi": ["La strada per il mare è lunga.", "Attraversa la strada con attenzione.", "In questa strada ci sono tanti negozi."],
+      "traduzioni": { "en": "road, street", "es": "camino, calle", "pt": "estrada, rua", "fr": "route, rue", "cs": "cesta, silnice", "pl": "droga, ulica", "tr": "yol", "de": "Weg, Straße", "ja": "道" }
+    },
+    {
+      "parola": "la campagna",
+      "forme": ["campagna"],
+      "esempi": ["I nonni abitano in campagna.", "In campagna l’aria è pulita.", "Domenica andiamo in campagna."],
+      "traduzioni": { "en": "countryside", "es": "campo", "pt": "campo, interior", "fr": "campagne", "cs": "venkov", "pl": "wieś", "tr": "kırsal, köy", "de": "Land (auf dem Land)", "ja": "田舎" }
+    },
+    {
+      "parola": "il viaggiatore",
+      "forme": ["viaggiatore"],
+      "formeEsempi": ["viaggiatori", "viaggiatrice"],
+      "esempi": ["Il viaggiatore cerca un albergo.", "I viaggiatori aspettano il treno.", "Mia zia è una grande viaggiatrice."],
+      "traduzioni": { "en": "traveller", "es": "viajero", "pt": "viajante", "fr": "voyageur", "cs": "poutník, cestovatel", "pl": "wędrowiec, podróżny", "tr": "yolcu", "de": "Wanderer, Reisender", "ja": "旅人" }
+    },
+    {
+      "parola": "il cappello",
+      "forme": ["cappello"],
+      "formeEsempi": ["cappelli"],
+      "esempi": ["D’estate porto un cappello di paglia.", "Il nonno ha un cappello nero.", "Dove ho messo il cappello?"],
+      "traduzioni": { "en": "hat", "es": "sombrero", "pt": "chapéu", "fr": "chapeau", "cs": "klobouk", "pl": "kapelusz", "tr": "şapka", "de": "Hut", "ja": "帽子" }
+    },
+    {
+      "parola": "il bastone",
+      "forme": ["bastone"],
+      "esempi": ["Il nonno cammina con il bastone.", "In montagna uso un bastone.", "Il cane porta un bastone in bocca."],
+      "traduzioni": { "en": "stick, walking stick", "es": "bastón", "pt": "bengala, cajado", "fr": "bâton", "cs": "hůl", "pl": "laska, kij", "tr": "baston, değnek", "de": "Stock, Wanderstab", "ja": "杖" }
+    },
+    {
+      "parola": "il mantello",
+      "forme": ["mantello"],
+      "esempi": ["Il re ha un mantello rosso.", "Di notte il viaggiatore dorme nel suo mantello.", "Il mantello è lungo e pesante."],
+      "traduzioni": { "en": "cloak", "es": "capa", "pt": "capa", "fr": "manteau, cape", "cs": "plášť", "pl": "płaszcz", "tr": "pelerin", "de": "Mantel, Umhang", "ja": "マント" }
+    },
+    {
+      "parola": "togliersi",
+      "forme": ["toglie", "togliere", "tolto"],
+      "formeEsempi": ["tolgo", "togli"],
+      "esempi": ["In casa mi tolgo le scarpe.", "Fa caldo: togli la giacca!", "Il bambino si è tolto il cappello."],
+      "traduzioni": { "en": "to take off (clothes)", "es": "quitarse", "pt": "tirar (a roupa)", "fr": "enlever, ôter", "cs": "sundat si", "pl": "zdjąć", "tr": "çıkarmak", "de": "ausziehen, abnehmen", "ja": "脱ぐ" }
+    },
+    {
+      "parola": "soffiare",
+      "forme": ["soffia", "soffiare", "soffiava"],
+      "formeEsempi": ["soffio"],
+      "esempi": ["Il vento soffia dal mare.", "Soffia sulle candeline!", "Soffio sul caffè perché è caldo."],
+      "traduzioni": { "en": "to blow", "es": "soplar", "pt": "soprar", "fr": "souffler", "cs": "foukat", "pl": "wiać, dmuchać", "tr": "esmek, üflemek", "de": "blasen, wehen", "ja": "吹く" }
+    },
+    {
+      "parola": "piegarsi",
+      "forme": ["piegano"],
+      "formeEsempi": ["piega", "piego"],
+      "esempi": ["Con il vento gli alberi si piegano.", "Il ramo si piega sotto la neve.", "Mi piego per prendere la palla."],
+      "traduzioni": { "en": "to bend", "es": "doblarse", "pt": "curvar-se, envergar", "fr": "se plier, se courber", "cs": "ohýbat se", "pl": "uginać się", "tr": "eğilmek", "de": "sich biegen", "ja": "しなる、曲がる" }
+    },
+    {
+      "parola": "la foglia",
+      "forme": ["foglie"],
+      "formeEsempi": ["foglia"],
+      "esempi": ["In autunno le foglie sono gialle.", "Una foglia cade nell’acqua.", "Il bambino raccoglie le foglie."],
+      "traduzioni": { "en": "leaf", "es": "hoja", "pt": "folha", "fr": "feuille", "cs": "list", "pl": "liść", "tr": "yaprak", "de": "Blatt", "ja": "葉" }
+    },
+    {
+      "parola": "il freddo",
+      "forme": ["freddo", "fredda"],
+      "esempi": ["Ho freddo: chiudi la porta.", "A gennaio fa freddo.", "Bevo un tè quando ho freddo."],
+      "traduzioni": { "en": "cold («avere freddo» = to be cold)", "es": "frío («avere freddo» = tener frío)", "pt": "frio («avere freddo» = estar com frio)", "fr": "froid («avere freddo» = avoir froid)", "cs": "zima, chlad («avere freddo» = je mi zima)", "pl": "zimno («avere freddo» = jest mi zimno)", "tr": "soğuk («avere freddo» = üşümek)", "de": "Kälte, kalt («avere freddo» = frieren)", "ja": "寒い（«avere freddo» = 寒い）" }
+    },
+    {
+      "parola": "succedere",
+      "forme": ["succede"],
+      "formeEsempi": ["successo"],
+      "esempi": ["Che cosa succede?", "Che cosa è successo ieri?", "A volte succede anche a me."],
+      "traduzioni": { "en": "to happen", "es": "pasar, suceder", "pt": "acontecer", "fr": "se passer, arriver", "cs": "dít se, stát se", "pl": "dziać się", "tr": "olmak (ne oluyor?)", "de": "passieren, los sein", "ja": "起こる" }
+    },
+    {
+      "parola": "stretto",
+      "forme": ["stretto"],
+      "formeEsempi": ["stretta"],
+      "esempi": ["Tieni stretto il mio braccio.", "La strada è stretta.", "Il bambino abbraccia stretto la mamma."],
+      "traduzioni": { "en": "tight", "es": "apretado, fuerte", "pt": "apertado, firme", "fr": "serré", "cs": "pevně", "pl": "mocno, ciasno", "tr": "sıkı", "de": "fest", "ja": "しっかり" }
+    },
+    {
+      "parola": "stanco",
+      "forme": ["stanco", "stanchissimo"],
+      "formeEsempi": ["stanca", "stanchi"],
+      "esempi": ["Dopo il lavoro sono stanco.", "La mamma è stanca e va a letto.", "Siamo stanchi dopo il viaggio."],
+      "traduzioni": { "en": "tired", "es": "cansado", "pt": "cansado", "fr": "fatigué", "cs": "unavený", "pl": "zmęczony", "tr": "yorgun", "de": "müde", "ja": "疲れた" }
+    },
+    {
+      "parola": "toccare a",
+      "forme": ["tocca", "toccato"],
+      "esempi": ["Adesso tocca a te!", "Domani tocca a me cucinare.", "A chi tocca?"],
+      "traduzioni": { "en": "to be someone’s turn", "es": "tocar a (te toca)", "pt": "ser a vez de", "fr": "être le tour de", "cs": "být na řadě", "pl": "być czyjąś kolej", "tr": "sıra birine gelmek", "de": "dran sein", "ja": "〜の番だ" }
+    },
+    {
+      "parola": "capace",
+      "forme": ["capace"],
+      "esempi": ["Sei capace di nuotare?", "Non sono capace di cucinare.", "Mia figlia è capace di leggere."],
+      "traduzioni": { "en": "able («essere capace di» = to be able to)", "es": "capaz", "pt": "capaz", "fr": "capable", "cs": "schopný (umět)", "pl": "zdolny (umieć)", "tr": "yapabilen, becerikli", "de": "fähig (können)", "ja": "できる" }
+    },
+    {
+      "parola": "la nuvola",
+      "forme": ["nuvole"],
+      "formeEsempi": ["nuvola"],
+      "esempi": ["Oggi ci sono molte nuvole.", "Una nuvola copre il sole.", "Guardiamo le nuvole nel cielo."],
+      "traduzioni": { "en": "cloud", "es": "nube", "pt": "nuvem", "fr": "nuage", "cs": "mrak", "pl": "chmura", "tr": "bulut", "de": "Wolke", "ja": "雲" }
+    },
+    {
+      "parola": "brillare",
+      "forme": ["brilla"],
+      "formeEsempi": ["brillano"],
+      "esempi": ["Il sole brilla sul mare.", "Le stelle brillano di notte.", "I suoi occhi brillano di gioia."],
+      "traduzioni": { "en": "to shine", "es": "brillar", "pt": "brilhar", "fr": "briller", "cs": "zářit", "pl": "świecić, błyszczeć", "tr": "parlamak", "de": "scheinen, leuchten", "ja": "輝く" }
+    },
+    {
+      "parola": "piano piano",
+      "forme": ["piano"],
+      "esempi": ["Piano piano imparo l’italiano.", "Il nonno cammina piano piano.", "Piano piano arriva la primavera."],
+      "traduzioni": { "en": "little by little, slowly", "es": "poco a poco", "pt": "devagarinho, pouco a pouco", "fr": "petit à petit", "cs": "pomalu", "pl": "powoli, po trochu", "tr": "yavaş yavaş", "de": "langsam, nach und nach", "ja": "ゆっくり、少しずつ" }
+    },
+    {
+      "parola": "il caldo",
+      "forme": ["caldo", "calda"],
+      "esempi": ["Ho caldo: apro la finestra.", "Ad agosto fa molto caldo.", "L’acqua del mare è calda."],
+      "traduzioni": { "en": "heat, hot («avere caldo» = to be hot)", "es": "calor, caliente («avere caldo» = tener calor)", "pt": "calor, quente («avere caldo» = estar com calor)", "fr": "chaleur, chaud («avere caldo» = avoir chaud)", "cs": "horko, teplý («avere caldo» = je mi horko)", "pl": "upał, ciepły («avere caldo» = jest mi gorąco)", "tr": "sıcak («avere caldo» = sıcaklamak)", "de": "Hitze, warm («avere caldo» = jemandem ist heiß)", "ja": "暑い、暖かい" }
+    },
+    {
+      "parola": "sorridere",
+      "forme": ["sorride"],
+      "formeEsempi": ["sorrido", "sorridi"],
+      "esempi": ["La bambina sorride alla mamma.", "Sorrido quando vedo i miei amici.", "Perché non sorridi mai?"],
+      "traduzioni": { "en": "to smile", "es": "sonreír", "pt": "sorrir", "fr": "sourire", "cs": "usmívat se", "pl": "uśmiechać się", "tr": "gülümsemek", "de": "lächeln", "ja": "ほほえむ" }
+    },
+    {
+      "parola": "l’ombra",
+      "forme": ["ombra"],
+      "esempi": ["Ci sediamo all’ombra.", "Il cane dorme all’ombra di un albero.", "Al mare cerco sempre l’ombra."],
+      "traduzioni": { "en": "shade", "es": "sombra", "pt": "sombra", "fr": "ombre", "cs": "stín", "pl": "cień", "tr": "gölge", "de": "Schatten", "ja": "日かげ" }
+    },
+    {
+      "parola": "sedersi",
+      "forme": ["siede", "seduto"],
+      "formeEsempi": ["siedo", "siediti"],
+      "esempi": ["Mi siedo vicino alla finestra.", "Siediti, per favore!", "Il nonno è seduto in giardino."],
+      "traduzioni": { "en": "to sit down", "es": "sentarse", "pt": "sentar-se", "fr": "s’asseoir", "cs": "sednout si", "pl": "usiąść", "tr": "oturmak", "de": "sich setzen", "ja": "すわる" }
+    },
+    {
+      "parola": "la gentilezza",
+      "forme": ["gentilezza"],
+      "esempi": ["Grazie per la tua gentilezza.", "La gentilezza non costa niente.", "Mi ha risposto con gentilezza."],
+      "traduzioni": { "en": "kindness", "es": "amabilidad", "pt": "gentileza", "fr": "gentillesse", "cs": "laskavost", "pl": "życzliwość, uprzejmość", "tr": "nezaket", "de": "Freundlichkeit", "ja": "やさしさ、親切" }
+    },
+    {
+      "parola": "la forza",
+      "forme": ["forza"],
+      "esempi": ["Non ho la forza di alzarmi.", "Con la forza non si ottiene niente.", "Il vento soffia con forza."],
+      "traduzioni": { "en": "strength, force", "es": "fuerza", "pt": "força", "fr": "force", "cs": "síla", "pl": "siła", "tr": "güç, kuvvet", "de": "Kraft, Gewalt", "ja": "力" }
+    },
+    {
+      "parola": "ottenere",
+      "forme": ["ottiene"],
+      "formeEsempi": ["ottenuto", "ottengo", "ottenere"],
+      "esempi": ["Con lo studio si ottiene molto.", "Ho ottenuto il visto.", "Che cosa vuoi ottenere?"],
+      "traduzioni": { "en": "to get, to achieve", "es": "conseguir, obtener", "pt": "conseguir, obter", "fr": "obtenir", "cs": "dosáhnout, získat", "pl": "osiągnąć, uzyskać", "tr": "elde etmek", "de": "erreichen, bekommen", "ja": "手に入れる、得る" }
+    },
+    {
+      "parola": "litigare",
+      "forme": ["litigare"],
+      "formeEsempi": ["litigano", "litigo"],
+      "esempi": ["I bambini litigano per un gioco.", "Non voglio litigare con te.", "Litigo spesso con mio fratello."],
+      "traduzioni": { "en": "to argue, to quarrel", "es": "discutir, pelearse", "pt": "brigar, discutir", "fr": "se disputer", "cs": "hádat se", "pl": "kłócić się", "tr": "tartışmak, kavga etmek", "de": "streiten", "ja": "言い争う" }
+    },
+    {
+      "parola": "piegare",
+      "forme": ["piegare"],
+      "formeEsempi": ["piego", "piega"],
+      "esempi": ["Il vento piega i rami.", "Piego i vestiti e li metto nell’armadio.", "Piega il foglio in due."],
+      "traduzioni": { "en": "to bend", "es": "doblar", "pt": "curvar, dobrar", "fr": "plier, courber", "cs": "ohnout", "pl": "zginać", "tr": "eğmek", "de": "biegen", "ja": "曲げる" }
+    },
+    {
+      "parola": "spingere",
+      "forme": ["spingere"],
+      "formeEsempi": ["spinge", "spingo"],
+      "esempi": ["Il vento spinge la barca.", "Spingo la porta ed entro.", "Non spingere, aspetta il tuo turno!"],
+      "traduzioni": { "en": "to push", "es": "empujar", "pt": "empurrar", "fr": "pousser", "cs": "tlačit", "pl": "pchać", "tr": "itmek", "de": "schieben, treiben", "ja": "押す" }
+    },
+    {
+      "parola": "la nave",
+      "forme": ["navi"],
+      "formeEsempi": ["nave"],
+      "esempi": ["La nave parte per la Sardegna.", "Nel porto ci sono molte navi.", "Vado in Sicilia con la nave."],
+      "traduzioni": { "en": "ship", "es": "barco, buque", "pt": "navio", "fr": "navire, bateau", "cs": "loď", "pl": "statek", "tr": "gemi", "de": "Schiff", "ja": "船" }
+    },
+    {
+      "parola": "avvolto",
+      "forme": ["avvolto"],
+      "formeEsempi": ["avvolta"],
+      "esempi": ["Il bambino dorme avvolto in una coperta.", "La città è avvolta nella nebbia.", "Il regalo è avvolto nella carta."],
+      "traduzioni": { "en": "wrapped", "es": "envuelto", "pt": "envolto", "fr": "enveloppé", "cs": "zabalený", "pl": "owinięty", "tr": "sarılı", "de": "eingehüllt", "ja": "くるまれた" }
+    },
+    {
+      "parola": "la lana",
+      "forme": ["lana"],
+      "esempi": ["D’inverno porto un maglione di lana.", "La nonna lavora a maglia con la lana.", "Questa sciarpa è di lana."],
+      "traduzioni": { "en": "wool", "es": "lana", "pt": "lã", "fr": "laine", "cs": "vlna", "pl": "wełna", "tr": "yün", "de": "Wolle", "ja": "ウール、羊毛" }
+    },
+    {
+      "parola": "pesante",
+      "forme": ["pesante"],
+      "formeEsempi": ["pesanti"],
+      "esempi": ["Questa valigia è pesante.", "D’inverno metto un cappotto pesante.", "Le borse della spesa sono pesanti."],
+      "traduzioni": { "en": "heavy", "es": "pesado", "pt": "pesado", "fr": "lourd", "cs": "těžký", "pl": "ciężki", "tr": "ağır", "de": "schwer", "ja": "重い" }
+    },
+    {
+      "parola": "la gara",
+      "forme": ["gara"],
+      "formeEsempi": ["gare"],
+      "esempi": ["Domenica c’è una gara di corsa.", "Chi vince la gara?", "Facciamo una gara: chi arriva primo?"],
+      "traduzioni": { "en": "contest, race", "es": "competición, carrera", "pt": "disputa, competição", "fr": "concours, course", "cs": "soutěž, závod", "pl": "zawody, wyścig", "tr": "yarışma", "de": "Wettstreit, Wettkampf", "ja": "勝負、競争" }
+    },
+    {
+      "parola": "proporre",
+      "forme": ["proposto"],
+      "formeEsempi": ["propongo", "proponi"],
+      "esempi": ["Ti propongo un caffè.", "Marco ha proposto una gita.", "Che cosa proponi per stasera?"],
+      "traduzioni": { "en": "to suggest, to propose", "es": "proponer", "pt": "propor", "fr": "proposer", "cs": "navrhnout", "pl": "zaproponować", "tr": "önermek", "de": "vorschlagen", "ja": "提案する" }
+    },
+    {
+      "parola": "accettare",
+      "forme": ["accettato"],
+      "formeEsempi": ["accetto", "accetta"],
+      "esempi": ["Ho accettato il nuovo lavoro.", "Accetto volentieri il tuo invito.", "Accetta le carte di credito?"],
+      "traduzioni": { "en": "to accept", "es": "aceptar", "pt": "aceitar", "fr": "accepter", "cs": "přijmout", "pl": "przyjąć, zgodzić się", "tr": "kabul etmek", "de": "annehmen, zustimmen", "ja": "受け入れる" }
+    },
+    {
+      "parola": "la raffica",
+      "forme": ["raffica"],
+      "formeEsempi": ["raffiche"],
+      "esempi": ["Una raffica di vento chiude la porta.", "Le raffiche portano via gli ombrelli.", "Arriva una raffica fortissima."],
+      "traduzioni": { "en": "gust (of wind)", "es": "ráfaga", "pt": "rajada", "fr": "rafale", "cs": "poryv větru", "pl": "poryw, podmuch", "tr": "ani ve sert esinti", "de": "Böe, Windstoß", "ja": "突風" }
+    },
+    {
+      "parola": "la tempesta",
+      "forme": ["tempesta"],
+      "esempi": ["Stanotte c’è stata una tempesta.", "Con la tempesta le navi restano in porto.", "La tempesta è passata."],
+      "traduzioni": { "en": "storm", "es": "tormenta, tempestad", "pt": "tempestade", "fr": "tempête", "cs": "bouře", "pl": "burza, sztorm", "tr": "fırtına", "de": "Sturm", "ja": "嵐" }
+    },
+    {
+      "parola": "la polvere",
+      "forme": ["polvere"],
+      "esempi": ["Sui mobili c’è tanta polvere.", "Il vento alza la polvere.", "Pulisco la polvere ogni sabato."],
+      "traduzioni": { "en": "dust", "es": "polvo", "pt": "poeira, pó", "fr": "poussière", "cs": "prach", "pl": "kurz", "tr": "toz", "de": "Staub", "ja": "ほこり" }
+    },
+    {
+      "parola": "stringere",
+      "forme": ["stringeva"],
+      "formeEsempi": ["stringo", "stringe"],
+      "esempi": ["Il bambino stringe la mano della mamma.", "Stringo forte la borsa sull’autobus.", "Lei stringeva il libro al petto."],
+      "traduzioni": { "en": "to hold tight, to squeeze", "es": "apretar", "pt": "apertar", "fr": "serrer", "cs": "tisknout, svírat", "pl": "ściskać", "tr": "sıkmak, sıkıca tutmak", "de": "festhalten, drücken", "ja": "握りしめる、押さえる" }
+    },
+    {
+      "parola": "abbottonarsi",
+      "forme": ["abbottonato"],
+      "formeEsempi": ["abbottono", "abbottonati"],
+      "esempi": ["Fa freddo: abbottonati la giacca!", "Mi abbottono il cappotto.", "Si è abbottonato la camicia fino al collo."],
+      "traduzioni": { "en": "to button up", "es": "abrocharse, abotonarse", "pt": "abotoar", "fr": "boutonner", "cs": "zapnout si (na knoflíky)", "pl": "zapiąć", "tr": "düğmelemek", "de": "zuknöpfen", "ja": "ボタンをとめる" }
+    },
+    {
+      "parola": "rinunciare",
+      "forme": ["rinunciare"],
+      "formeEsempi": ["rinuncio", "rinuncia"],
+      "esempi": ["Non rinunciare ai tuoi sogni!", "Oggi rinuncio al dolce.", "Era troppo difficile e ha dovuto rinunciare."],
+      "traduzioni": { "en": "to give up", "es": "renunciar, rendirse", "pt": "desistir, renunciar", "fr": "renoncer, abandonner", "cs": "vzdát se", "pl": "zrezygnować, poddać się", "tr": "vazgeçmek", "de": "aufgeben, verzichten", "ja": "あきらめる" }
+    },
+    {
+      "parola": "testardo",
+      "forme": ["testardo"],
+      "formeEsempi": ["testarda"],
+      "esempi": ["Mio figlio è testardo come il padre.", "Non essere testarda!", "Il gatto è testardo: non vuole scendere."],
+      "traduzioni": { "en": "stubborn", "es": "testarudo, terco", "pt": "teimoso", "fr": "têtu", "cs": "tvrdohlavý", "pl": "uparty", "tr": "inatçı", "de": "stur", "ja": "頑固な" }
+    },
+    {
+      "parola": "il mulo",
+      "forme": ["mulo"],
+      "esempi": ["Il mulo porta la legna in montagna.", "Sei testardo come un mulo!", "Il mulo non vuole camminare."],
+      "traduzioni": { "en": "mule", "es": "mula, mulo", "pt": "mula, burro", "fr": "mulet", "cs": "mezek", "pl": "muł", "tr": "katır", "de": "Maultier", "ja": "ラバ" }
+    },
+    {
+      "parola": "splendere",
+      "forme": ["splendere"],
+      "formeEsempi": ["splende"],
+      "esempi": ["Oggi il sole splende.", "La luna splende sul mare.", "Dopo la pioggia torna a splendere il sole."],
+      "traduzioni": { "en": "to shine", "es": "brillar, resplandecer", "pt": "brilhar", "fr": "briller, resplendir", "cs": "zářit, svítit", "pl": "świecić", "tr": "parlamak", "de": "scheinen, strahlen", "ja": "照る、輝く" }
+    },
+    {
+      "parola": "tiepido",
+      "forme": ["tiepida"],
+      "formeEsempi": ["tiepido"],
+      "esempi": ["Il latte è tiepido.", "In primavera l’aria è tiepida.", "Faccio il bagno nell’acqua tiepida."],
+      "traduzioni": { "en": "lukewarm, mild", "es": "tibio, templado", "pt": "morno", "fr": "tiède", "cs": "vlažný", "pl": "letni, ciepławy", "tr": "ılık", "de": "lauwarm, mild", "ja": "ぬるい、暖かい" }
+    },
+    {
+      "parola": "sbottonarsi",
+      "forme": ["sbottonato"],
+      "formeEsempi": ["sbottono", "sbottonati"],
+      "esempi": ["Fa caldo: mi sbottono la giacca.", "Sbottonati il cappotto, siamo in casa!", "Si è sbottonato la camicia."],
+      "traduzioni": { "en": "to unbutton", "es": "desabrocharse", "pt": "desabotoar", "fr": "déboutonner", "cs": "rozepnout si", "pl": "rozpiąć", "tr": "düğmelerini açmak", "de": "aufknöpfen", "ja": "ボタンを外す" }
+    },
+    {
+      "parola": "appoggiare",
+      "forme": ["appoggiato"],
+      "formeEsempi": ["appoggio", "appoggia"],
+      "esempi": ["Appoggio la borsa sulla sedia.", "Ha appoggiato la bici al muro.", "Appoggia il piatto sul tavolo."],
+      "traduzioni": { "en": "to lay, to rest (something on)", "es": "apoyar, dejar", "pt": "apoiar, colocar", "fr": "poser, appuyer", "cs": "opřít, položit", "pl": "oprzeć, położyć", "tr": "dayamak, koymak", "de": "ablegen, anlehnen", "ja": "置く、立てかける" }
+    },
+    {
+      "parola": "l’ulivo",
+      "forme": ["ulivo"],
+      "formeEsempi": ["ulivi"],
+      "esempi": ["In Puglia ci sono tanti ulivi.", "L’olio viene dagli ulivi.", "Ci sediamo sotto un ulivo."],
+      "traduzioni": { "en": "olive tree", "es": "olivo", "pt": "oliveira", "fr": "olivier", "cs": "olivovník", "pl": "drzewo oliwne", "tr": "zeytin ağacı", "de": "Olivenbaum", "ja": "オリーブの木" }
+    },
+    {
+      "parola": "il silenzio",
+      "forme": ["silenzio"],
+      "esempi": ["In biblioteca c’è silenzio.", "Silenzio, il bambino dorme!", "È rimasto in silenzio tutta la sera."],
+      "traduzioni": { "en": "silence", "es": "silencio", "pt": "silêncio", "fr": "silence", "cs": "ticho", "pl": "cisza", "tr": "sessizlik", "de": "Stille, Schweigen", "ja": "沈黙、静けさ" }
+    },
+    {
+      "parola": "attuale",
+      "forme": ["attuale"],
+      "formeEsempi": ["attuali"],
+      "esempi": ["È un problema ancora attuale.", "Questo libro è vecchio, ma molto attuale.", "Le sue idee sono attuali."],
+      "traduzioni": { "en": "still relevant, current (NOT “actual”)", "es": "actual, vigente", "pt": "atual", "fr": "actuel", "cs": "aktuální", "pl": "aktualny", "tr": "güncel", "de": "aktuell", "ja": "今も通用する、現代的な" }
+    },
+    {
+      "parola": "efficace",
+      "forme": ["efficace"],
+      "esempi": ["Questa medicina è molto efficace.", "Ho trovato un metodo efficace per studiare.", "Una parola gentile è più efficace di un urlo."],
+      "traduzioni": { "en": "effective", "es": "eficaz", "pt": "eficaz", "fr": "efficace", "cs": "účinný", "pl": "skuteczny", "tr": "etkili", "de": "wirksam", "ja": "効果的な" }
+    },
+    {
+      "parola": "convincere",
+      "forme": ["convincere"],
+      "formeEsempi": ["convinco", "convinto"],
+      "esempi": ["Voglio convincere mio padre a venire.", "Mi hai convinto!", "Non è facile convincere i bambini."],
+      "traduzioni": { "en": "to convince", "es": "convencer", "pt": "convencer", "fr": "convaincre", "cs": "přesvědčit", "pl": "przekonać", "tr": "ikna etmek", "de": "überzeugen", "ja": "説得する" }
+    },
+    {
+      "parola": "costringere",
+      "forme": ["costringere"],
+      "formeEsempi": ["costringe", "costretto"],
+      "esempi": ["Non puoi costringere nessuno ad amarti.", "La pioggia ci costringe a restare a casa.", "Sono costretto a lavorare domenica."],
+      "traduzioni": { "en": "to force, to compel", "es": "obligar, forzar", "pt": "obrigar, forçar", "fr": "forcer, contraindre", "cs": "donutit", "pl": "zmusić", "tr": "zorlamak", "de": "zwingen", "ja": "無理にさせる" }
+    },
+    {
+      "parola": "la voce",
+      "forme": ["voce"],
+      "esempi": ["Parla a voce bassa, per favore.", "Non alzare la voce con me!", "Ha una voce bellissima."],
+      "traduzioni": { "en": "voice («alzare la voce» = to raise one’s voice)", "es": "voz («alzare la voce» = levantar la voz)", "pt": "voz («alzare la voce» = levantar a voz)", "fr": "voix («alzare la voce» = hausser le ton)", "cs": "hlas («alzare la voce» = zvýšit hlas)", "pl": "głos («alzare la voce» = podnieść głos)", "tr": "ses («alzare la voce» = sesini yükseltmek)", "de": "Stimme («alzare la voce» = laut werden)", "ja": "声（«alzare la voce» = 声を荒げる）" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "The wind and the sun are talking in the sky.\n– Who’s stronger? – asks the wind. – Me, of course!\n– Why you? – answers the sun. – I’m strong too.",
+        "Below them, on a country road, there’s a traveller. He has a hat, a walking stick and a big brown cloak.\n– Do you see that man? – says the sun. – Whoever takes his cloak off him is the strongest. All right?\n– All right! – says the wind. – I’ll go first.",
+        "The wind blows. It blows hard, then harder, then very, very hard. The trees bend, the leaves fly.\nThe traveller is cold. “What’s happening? Where do I go now?” he thinks. And he holds his cloak tight, tight with both hands.",
+        "The wind blows again, for an hour. But the cloak always stays there. In the end the wind is tired.\n– When is it my turn? – asks the sun. – Now?\n– Yes, now. But you can’t do it!",
+        "The sun comes out of the clouds. It doesn’t do anything special: it shines, slowly, slowly. The air gets warm.\nThe traveller smiles. Then he’s hot, very hot. “Why do I have this cloak?” he thinks. He takes off his cloak and sits down in the shade of a tree.",
+        "– So, who’s the strongest? – asks the sun.\nThe wind doesn’t answer.",
+        "This is the moral of the fable: you get more with kindness than with force."
+      ],
+      "b1": [
+        "One spring day the north wind and the sun started to argue.\n– I’m stronger than you – the wind kept saying. – I can bend the tallest trees in the forest and push the biggest ships on the sea.\n– You’re strong, that’s true – the sun replied calmly. – But maybe you’re less strong than you think.",
+        "At that moment a traveller came along the road, wrapped in a heavy wool cloak.\n– Let’s have a contest – the sun suggested. – Whoever manages to take that man’s cloak off is the stronger of the two.\nThe wind agreed at once: it seemed to him the easiest contest in the world.",
+        "It started to blow. First a cool wind, then a more violent gust, then a real storm, the coldest of the year. The traveller’s hat flew away, the dust got into his eyes. But the harder the wind blew, the tighter the man wrapped the cloak around his body, and in the end he even buttoned it up to his neck.",
+        "After an hour the wind, exhausted, had to give up.\n– It’s impossible – it said. – That man is more stubborn than a mule.",
+        "Then it was the sun’s turn. It didn’t do anything spectacular: it came out from behind the clouds and began to shine, calmly. The air became milder, then warmer. The traveller unbuttoned his cloak. A few minutes later it was so hot that he took it off, laid it on a stone and sat down in the shade of an olive tree, delighted.",
+        "– Well? – asked the sun. – Who’s the strongest?\nThe wind, for the first time, said nothing.",
+        "This fable by Aesop is more than two thousand five hundred years old, and its moral still holds: kindness is more effective than force, and persuading is better than forcing. Think about it the next time you want someone to change their mind: raising your voice works less well than speaking calmly."
+      ]
+    },
+    "es": {
+      "a1": [
+        "El viento y el sol hablan en el cielo.\n– ¿Quién es más fuerte? – pregunta el viento. – ¡Yo, naturalmente!\n– ¿Por qué tú? – responde el sol. – Yo también soy fuerte.",
+        "Debajo de ellos, en un camino de campo, hay un viajero. Tiene un sombrero, un bastón y una gran capa marrón.\n– ¿Ves a ese hombre? – dice el sol. – Quien le quite la capa es el más fuerte. ¿Vale?\n– ¡Vale! – dice el viento. – Empiezo yo.",
+        "El viento sopla. Sopla fuerte, luego más fuerte, luego fortísimo. Los árboles se doblan, las hojas vuelan.\nEl viajero tiene frío. «¿Qué pasa? ¿Adónde voy ahora?», piensa. Y sujeta la capa bien apretada con las dos manos.",
+        "El viento sopla otra vez, durante una hora. Pero la capa sigue siempre ahí. Al final el viento está cansado.\n– ¿Cuándo me toca a mí? – pregunta el sol. – ¿Ahora?\n– Sí, ahora. ¡Pero tú no eres capaz!",
+        "El sol sale de las nubes. No hace nada especial: brilla, poco a poco. El aire se vuelve caliente.\nEl viajero sonríe. Luego tiene calor, mucho calor. «¿Por qué llevo esta capa?», piensa. Se quita la capa y se sienta a la sombra de un árbol.",
+        "– Entonces, ¿quién es el más fuerte? – pregunta el sol.\nEl viento no responde.",
+        "Es la moraleja de la fábula: con la amabilidad se consigue más que con la fuerza."
+      ],
+      "b1": [
+        "Un día de primavera, el viento del norte y el sol empezaron a discutir.\n– Soy más fuerte que tú – decía el viento. – Puedo doblar los árboles más altos del bosque y empujar los barcos más grandes del mar.\n– Eres fuerte, es verdad – respondía el sol, tranquilo. – Pero quizá eres menos fuerte de lo que crees.",
+        "En ese momento pasó por el camino un viajero, envuelto en una pesada capa de lana.\n– Hagamos una apuesta – propuso el sol. – Quien consiga quitarle la capa a ese hombre es el más fuerte de los dos.\nEl viento aceptó enseguida: le parecía la competición más fácil del mundo.",
+        "Empezó a soplar. Primero un viento fresco, luego una ráfaga más violenta, luego una verdadera tormenta, la más fría del año. El sombrero del viajero salió volando, el polvo le entraba en los ojos. Pero cuanto más soplaba el viento, más se apretaba el hombre la capa alrededor del cuerpo, y al final hasta se la abrochó hasta el cuello.",
+        "Después de una hora, el viento, agotado, tuvo que rendirse.\n– Es imposible – dijo. – Ese hombre es más testarudo que una mula.",
+        "Entonces le tocó al sol. No hizo nada espectacular: salió de detrás de las nubes y empezó a brillar, con calma. El aire se volvió más templado, luego más caliente. El viajero se desabrochó la capa. Unos minutos después hacía tanto calor que se la quitó, la dejó sobre una piedra y se sentó a la sombra de un olivo, encantado.",
+        "– ¿Y bien? – preguntó el sol. – ¿Quién es el más fuerte?\nEl viento, por primera vez, se quedó callado.",
+        "Esta fábula de Esopo tiene más de dos mil quinientos años, y su moraleja sigue siendo actual: la amabilidad es más eficaz que la fuerza, y convencer es mejor que obligar. Piénsalo la próxima vez que quieras hacer cambiar de idea a alguien: levantar la voz funciona peor que hablar con calma."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "O vento e o sol conversam no céu.\n– Quem é mais forte? – pergunta o vento. – Eu, naturalmente!\n– Por que você? – responde o sol. – Eu também sou forte.",
+        "Embaixo deles, numa estrada do campo, há um viajante. Ele tem um chapéu, um cajado e uma grande capa marrom.\n– Está vendo aquele homem? – diz o sol. – Quem tirar a capa dele é o mais forte. Combinado?\n– Combinado! – diz o vento. – Eu começo.",
+        "O vento sopra. Sopra forte, depois mais forte, depois fortíssimo. As árvores se curvam, as folhas voam.\nO viajante está com frio. «O que está acontecendo? Para onde eu vou agora?», pensa. E segura a capa bem apertada com as duas mãos.",
+        "O vento sopra de novo, por uma hora. Mas a capa continua sempre lá. No fim o vento está cansado.\n– Quando é a minha vez? – pergunta o sol. – Agora?\n– Sim, agora. Mas você não é capaz!",
+        "O sol sai das nuvens. Não faz nada de especial: brilha, devagarinho. O ar fica quente.\nO viajante sorri. Depois está com calor, muito calor. «Por que estou com esta capa?», pensa. Tira a capa e se senta à sombra de uma árvore.",
+        "– E então, quem é o mais forte? – pergunta o sol.\nO vento não responde.",
+        "É a moral da fábula: com gentileza se consegue mais do que com força."
+      ],
+      "b1": [
+        "Num dia de primavera, o vento norte e o sol começaram a brigar.\n– Sou mais forte que você – dizia o vento. – Posso curvar as árvores mais altas da floresta e empurrar os navios maiores do mar.\n– Você é forte, é verdade – respondia o sol, tranquilo. – Mas talvez seja menos forte do que pensa.",
+        "Naquele momento passou pela estrada um viajante, envolto numa pesada capa de lã.\n– Vamos fazer uma disputa – propôs o sol. – Quem conseguir tirar a capa daquele homem é o mais forte de nós dois.\nO vento aceitou na hora: achava que era a disputa mais fácil do mundo.",
+        "Começou a soprar. Primeiro um vento fresco, depois uma rajada mais violenta, depois uma verdadeira tempestade, a mais fria do ano. O chapéu do viajante voou longe, a poeira entrava nos olhos dele. Mas quanto mais o vento soprava, mais o homem apertava a capa em volta do corpo, e no fim até a abotoou até o pescoço.",
+        "Depois de uma hora, o vento, exausto, teve que desistir.\n– É impossível – disse. – Aquele homem é mais teimoso que uma mula.",
+        "Então foi a vez do sol. Não fez nada de espetacular: saiu de trás das nuvens e começou a brilhar, com calma. O ar ficou mais morno, depois mais quente. O viajante desabotoou a capa. Alguns minutos depois estava tão quente que ele a tirou, deixou-a sobre uma pedra e se sentou à sombra de uma oliveira, felicíssimo.",
+        "– E aí? – perguntou o sol. – Quem é o mais forte?\nO vento, pela primeira vez, ficou em silêncio.",
+        "Esta fábula de Esopo tem mais de dois mil e quinhentos anos, e a sua moral continua atual: a gentileza é mais eficaz que a força, e convencer é melhor do que obrigar. Pense nisso da próxima vez que quiser fazer alguém mudar de ideia: levantar a voz funciona menos do que falar com calma."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Le vent et le soleil parlent dans le ciel.\n– Qui est le plus fort ? – demande le vent. – Moi, naturellement !\n– Pourquoi toi ? – répond le soleil. – Moi aussi, je suis fort.",
+        "Sous eux, sur une route de campagne, il y a un voyageur. Il a un chapeau, un bâton et un grand manteau marron.\n– Tu vois cet homme ? – dit le soleil. – Celui qui lui enlève son manteau est le plus fort. D’accord ?\n– D’accord ! – dit le vent. – Je commence.",
+        "Le vent souffle. Il souffle fort, puis plus fort, puis très très fort. Les arbres se plient, les feuilles s’envolent.\nLe voyageur a froid. « Qu’est-ce qui se passe ? Où est-ce que je vais maintenant ? » pense-t-il. Et il tient son manteau bien serré avec les deux mains.",
+        "Le vent souffle encore, pendant une heure. Mais le manteau reste toujours là. À la fin, le vent est fatigué.\n– Quand est-ce que c’est mon tour ? – demande le soleil. – Maintenant ?\n– Oui, maintenant. Mais tu n’en es pas capable !",
+        "Le soleil sort des nuages. Il ne fait rien de spécial : il brille, tout doucement. L’air devient chaud.\nLe voyageur sourit. Puis il a chaud, très chaud. « Pourquoi est-ce que j’ai ce manteau ? » pense-t-il. Il enlève son manteau et s’assoit à l’ombre d’un arbre.",
+        "– Alors, qui est le plus fort ? – demande le soleil.\nLe vent ne répond pas.",
+        "C’est la morale de la fable : on obtient plus avec la gentillesse qu’avec la force."
+      ],
+      "b1": [
+        "Un jour de printemps, le vent du nord et le soleil ont commencé à se disputer.\n– Je suis plus fort que toi – disait le vent. – Je peux plier les arbres les plus hauts de la forêt et pousser les plus grands navires de la mer.\n– Tu es fort, c’est vrai – répondait le soleil, tranquille. – Mais tu es peut-être moins fort que tu ne le crois.",
+        "À ce moment-là, un voyageur est passé sur la route, enveloppé dans un lourd manteau de laine.\n– Faisons un concours – a proposé le soleil. – Celui qui réussit à enlever le manteau de cet homme est le plus fort des deux.\nLe vent a accepté tout de suite : cela lui semblait le concours le plus facile du monde.",
+        "Il a commencé à souffler. D’abord un vent frais, puis une rafale plus violente, puis une vraie tempête, la plus froide de l’année. Le chapeau du voyageur s’est envolé, la poussière lui entrait dans les yeux. Mais plus le vent soufflait, plus l’homme serrait son manteau autour de lui, et à la fin il l’a même boutonné jusqu’au cou.",
+        "Au bout d’une heure, le vent, épuisé, a dû renoncer.\n– C’est impossible – a-t-il dit. – Cet homme est plus têtu qu’une mule.",
+        "Alors ça a été le tour du soleil. Il n’a rien fait de spectaculaire : il est sorti de derrière les nuages et il a commencé à briller, calmement. L’air est devenu plus tiède, puis plus chaud. Le voyageur a déboutonné son manteau. Quelques minutes plus tard, il faisait si chaud qu’il l’a enlevé, l’a posé sur une pierre et s’est assis à l’ombre d’un olivier, ravi.",
+        "– Alors ? – a demandé le soleil. – Qui est le plus fort ?\nLe vent, pour la première fois, est resté silencieux.",
+        "Cette fable d’Ésope a plus de deux mille cinq cents ans, et sa morale est toujours actuelle : la gentillesse est plus efficace que la force, et convaincre vaut mieux que contraindre. Penses-y la prochaine fois que tu voudras faire changer d’avis quelqu’un : hausser le ton marche moins bien que parler calmement."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "Vítr a slunce si povídají na nebi.\n– Kdo je silnější? – ptá se vítr. – Já, samozřejmě!\n– Proč ty? – odpovídá slunce. – Já jsem taky silné.",
+        "Pod nimi, na polní cestě, je poutník. Má klobouk, hůl a velký hnědý plášť.\n– Vidíš toho muže? – říká slunce. – Kdo mu sundá plášť, je nejsilnější. Platí?\n– Platí! – říká vítr. – Začnu já.",
+        "Vítr fouká. Fouká silně, pak silněji, pak strašně silně. Stromy se ohýbají, listí létá.\nPoutníkovi je zima. „Co se děje? Kam teď půjdu?“ myslí si. A drží plášť pevně, pevně oběma rukama.",
+        "Vítr fouká dál, celou hodinu. Ale plášť pořád zůstává na místě. Nakonec je vítr unavený.\n– Kdy jsem na řadě já? – ptá se slunce. – Teď?\n– Ano, teď. Ale ty to nedokážeš!",
+        "Slunce vyjde z mraků. Nedělá nic zvláštního: svítí, pomalu, pomaloučku. Vzduch je teplý.\nPoutník se usmívá. Pak je mu horko, velké horko. „Proč mám na sobě ten plášť?“ myslí si. Sundá si plášť a sedne si do stínu pod strom.",
+        "– Tak kdo je nejsilnější? – ptá se slunce.\nVítr neodpovídá.",
+        "To je ponaučení bajky: laskavostí se dosáhne víc než silou."
+      ],
+      "b1": [
+        "Jednoho jarního dne se severní vítr a slunce začali hádat.\n– Jsem silnější než ty – říkal vítr. – Dokážu ohnout nejvyšší stromy v lese a hnát největší lodě na moři.\n– Jsi silný, to je pravda – odpovídalo klidně slunce. – Ale možná jsi slabší, než si myslíš.",
+        "V tu chvíli šel po cestě poutník, zabalený do těžkého vlněného pláště.\n– Uděláme si soutěž – navrhlo slunce. – Kdo dokáže tomu muži sundat plášť, je silnější z nás dvou.\nVítr hned souhlasil: připadalo mu to jako nejsnazší soutěž na světě.",
+        "Začal foukat. Nejdřív svěží vánek, pak prudší poryv, pak opravdová bouře, nejstudenější v roce. Poutníkovi uletěl klobouk, prach mu lezl do očí. Ale čím víc vítr foukal, tím pevněji si muž tiskl plášť k tělu, a nakonec si ho dokonce zapnul až ke krku.",
+        "Po hodině se vítr, úplně vyčerpaný, musel vzdát.\n– To je nemožné – řekl. – Ten člověk je tvrdohlavější než mezek.",
+        "Pak přišlo na řadu slunce. Neudělalo nic okázalého: vyšlo zpoza mraků a začalo klidně svítit. Vzduch byl vlažnější, pak teplejší. Poutník si rozepnul plášť. O pár minut později bylo takové horko, že si ho sundal, položil ho na kámen a spokojeně si sedl do stínu olivovníku.",
+        "– Tak co? – zeptalo se slunce. – Kdo je nejsilnější?\nVítr poprvé mlčel.",
+        "Tahle Ezopova bajka je stará přes dva a půl tisíce let a její ponaučení platí dodnes: laskavost je účinnější než síla a přesvědčit je lepší než donutit. Vzpomeň si na to, až budeš chtít někomu změnit názor: zvýšený hlas funguje hůř než klidná řeč."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "Wiatr i słońce rozmawiają na niebie.\n– Kto jest silniejszy? – pyta wiatr. – Ja, oczywiście!\n– Dlaczego ty? – odpowiada słońce. – Ja też jestem silne.",
+        "Pod nimi, na wiejskiej drodze, jest wędrowiec. Ma kapelusz, laskę i duży brązowy płaszcz.\n– Widzisz tego człowieka? – mówi słońce. – Kto zdejmie mu płaszcz, ten jest najsilniejszy. Dobrze?\n– Dobrze! – mówi wiatr. – Ja zaczynam.",
+        "Wiatr wieje. Wieje mocno, potem mocniej, potem bardzo, bardzo mocno. Drzewa się uginają, liście latają.\nWędrowcowi jest zimno. „Co się dzieje? Dokąd mam teraz iść?” – myśli. I trzyma płaszcz mocno, mocno obiema rękami.",
+        "Wiatr wieje dalej, przez godzinę. Ale płaszcz ciągle zostaje na miejscu. W końcu wiatr jest zmęczony.\n– Kiedy moja kolej? – pyta słońce. – Teraz?\n– Tak, teraz. Ale ty nie dasz rady!",
+        "Słońce wychodzi zza chmur. Nie robi nic specjalnego: świeci, powoli, powolutku. Powietrze robi się ciepłe.\nWędrowiec się uśmiecha. Potem jest mu gorąco, bardzo gorąco. „Po co mi ten płaszcz?” – myśli. Zdejmuje płaszcz i siada w cieniu drzewa.",
+        "– No to kto jest najsilniejszy? – pyta słońce.\nWiatr nie odpowiada.",
+        "Oto morał bajki: życzliwością osiąga się więcej niż siłą."
+      ],
+      "b1": [
+        "Pewnego wiosennego dnia północny wiatr i słońce zaczęli się kłócić.\n– Jestem silniejszy od ciebie – mówił wiatr. – Potrafię zgiąć najwyższe drzewa w lesie i pchać największe statki na morzu.\n– Jesteś silny, to prawda – odpowiadało spokojnie słońce. – Ale może jesteś mniej silny, niż myślisz.",
+        "W tej chwili drogą przechodził wędrowiec, owinięty ciężkim wełnianym płaszczem.\n– Urządźmy zawody – zaproponowało słońce. – Kto zdoła zdjąć płaszcz temu człowiekowi, ten jest silniejszy z nas dwojga.\nWiatr od razu się zgodził: wydawało mu się, że to najłatwiejsze zawody na świecie.",
+        "Zaczął wiać. Najpierw chłodny wiaterek, potem gwałtowniejszy poryw, potem prawdziwa burza, najzimniejsza w roku. Wędrowcowi zerwało kapelusz, kurz wpadał mu do oczu. Ale im mocniej wiał wiatr, tym mocniej człowiek owijał się płaszczem, a w końcu nawet zapiął go pod samą szyję.",
+        "Po godzinie wiatr, wykończony, musiał się poddać.\n– To niemożliwe – powiedział. – Ten człowiek jest bardziej uparty niż muł.",
+        "Wtedy przyszła kolej na słońce. Nie zrobiło nic widowiskowego: wyszło zza chmur i zaczęło spokojnie świecić. Powietrze zrobiło się cieplejsze, potem gorące. Wędrowiec rozpiął płaszcz. Kilka minut później było tak gorąco, że go zdjął, położył na kamieniu i usiadł zadowolony w cieniu drzewa oliwnego.",
+        "– No i? – zapytało słońce. – Kto jest najsilniejszy?\nWiatr pierwszy raz zamilkł.",
+        "Ta bajka Ezopa ma ponad dwa i pół tysiąca lat, a jej morał jest wciąż aktualny: życzliwość jest skuteczniejsza niż siła, a przekonać jest lepiej niż zmusić. Pomyśl o tym, kiedy następnym razem zechcesz, żeby ktoś zmienił zdanie: podnoszenie głosu działa gorzej niż spokojna rozmowa."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Rüzgâr ile güneş gökyüzünde konuşuyor.\n– Kim daha güçlü? – diye soruyor rüzgâr. – Ben, tabii ki!\n– Neden sen? – diye cevap veriyor güneş. – Ben de güçlüyüm.",
+        "Onların altında, bir köy yolunda bir yolcu var. Bir şapkası, bir bastonu ve büyük, kahverengi bir pelerini var.\n– Şu adamı görüyor musun? – diyor güneş. – Onun pelerinini kim çıkarırsa en güçlü odur. Tamam mı?\n– Tamam! – diyor rüzgâr. – Ben başlıyorum.",
+        "Rüzgâr esiyor. Sert esiyor, sonra daha sert, sonra çok çok sert. Ağaçlar eğiliyor, yapraklar uçuşuyor.\nYolcu üşüyor. “Neler oluyor? Şimdi nereye gideceğim?” diye düşünüyor. Ve iki eliyle pelerinini sımsıkı tutuyor.",
+        "Rüzgâr bir saat boyunca esmeye devam ediyor. Ama pelerin hep yerinde kalıyor. Sonunda rüzgâr yoruluyor.\n– Sıra bana ne zaman gelecek? – diye soruyor güneş. – Şimdi mi?\n– Evet, şimdi. Ama sen yapamazsın!",
+        "Güneş bulutların arasından çıkıyor. Özel bir şey yapmıyor: yavaş yavaş parlıyor. Hava ısınıyor.\nYolcu gülümsüyor. Sonra sıcaklıyor, çok sıcaklıyor. “Bu pelerin neden üstümde?” diye düşünüyor. Pelerinini çıkarıyor ve bir ağacın gölgesine oturuyor.",
+        "– Eee, en güçlü kim? – diye soruyor güneş.\nRüzgâr cevap vermiyor.",
+        "Masalın ana fikri şu: nezaketle güçten daha fazlası elde edilir."
+      ],
+      "b1": [
+        "Bir bahar günü kuzey rüzgârı ile güneş tartışmaya başladı.\n– Ben senden güçlüyüm – diyordu rüzgâr. – Ormanın en yüksek ağaçlarını eğebilir, denizin en büyük gemilerini itebilirim.\n– Güçlüsün, doğru – diye sakin sakin cevap veriyordu güneş. – Ama belki sandığın kadar güçlü değilsin.",
+        "O sırada yoldan kalın yün bir pelerine sarılmış bir yolcu geçti.\n– Bir yarışma yapalım – diye önerdi güneş. – Şu adamın pelerinini kim çıkarabilirse ikimizin en güçlüsü odur.\nRüzgâr hemen kabul etti: bu ona dünyanın en kolay yarışması gibi geldi.",
+        "Esmeye başladı. Önce serin bir rüzgâr, sonra daha şiddetli bir esinti, sonra yılın en soğuk fırtınası. Yolcunun şapkası uçtu, gözlerine toz kaçtı. Ama rüzgâr estikçe adam pelerinine daha sıkı sarıldı, sonunda düğmelerini boynuna kadar bile ilikledi.",
+        "Bir saat sonra rüzgâr, bitkin bir hâlde, vazgeçmek zorunda kaldı.\n– İmkânsız – dedi. – Bu adam katırdan da inatçı.",
+        "Sonra sıra güneşe geldi. Gösterişli hiçbir şey yapmadı: bulutların arkasından çıktı ve sakin sakin parlamaya başladı. Hava önce ılıdı, sonra ısındı. Yolcu pelerininin düğmelerini açtı. Birkaç dakika sonra hava o kadar sıcaktı ki pelerinini çıkardı, bir taşın üstüne koydu ve mutlu mutlu bir zeytin ağacının gölgesine oturdu.",
+        "– Eee? – diye sordu güneş. – En güçlü kim?\nRüzgâr ilk kez sesini çıkarmadı.",
+        "Ezop’un bu masalı iki bin beş yüz yıldan daha eski, ama ana fikri hâlâ güncel: nezaket güçten daha etkilidir, ikna etmek zorlamaktan daha iyidir. Bir dahaki sefere birinin fikrini değiştirmek istediğinde bunu düşün: sesini yükseltmek, sakin konuşmaktan daha az işe yarar."
+      ]
+    },
+    "de": {
+      "a1": [
+        "Der Wind und die Sonne unterhalten sich am Himmel.\n– Wer ist stärker? – fragt der Wind. – Ich natürlich!\n– Warum du? – antwortet die Sonne. – Ich bin auch stark.",
+        "Unter ihnen, auf einem Landweg, ist ein Wanderer. Er hat einen Hut, einen Stock und einen großen braunen Mantel.\n– Siehst du den Mann? – sagt die Sonne. – Wer ihm den Mantel auszieht, ist der Stärkste. Einverstanden?\n– Einverstanden! – sagt der Wind. – Ich fange an.",
+        "Der Wind bläst. Er bläst stark, dann stärker, dann ganz, ganz stark. Die Bäume biegen sich, die Blätter fliegen.\nDem Wanderer ist kalt. „Was ist los? Wohin gehe ich jetzt?“, denkt er. Und er hält den Mantel ganz fest mit beiden Händen.",
+        "Der Wind bläst weiter, eine Stunde lang. Aber der Mantel bleibt immer da. Am Ende ist der Wind müde.\n– Wann bin ich dran? – fragt die Sonne. – Jetzt?\n– Ja, jetzt. Aber du schaffst das nicht!",
+        "Die Sonne kommt aus den Wolken. Sie macht nichts Besonderes: Sie scheint, ganz langsam. Die Luft wird warm.\nDer Wanderer lächelt. Dann ist ihm heiß, sehr heiß. „Warum habe ich diesen Mantel an?“, denkt er. Er zieht den Mantel aus und setzt sich in den Schatten eines Baumes.",
+        "– Also, wer ist der Stärkste? – fragt die Sonne.\nDer Wind antwortet nicht.",
+        "Das ist die Moral der Fabel: Mit Freundlichkeit erreicht man mehr als mit Gewalt."
+      ],
+      "b1": [
+        "An einem Frühlingstag fingen der Nordwind und die Sonne an zu streiten.\n– Ich bin stärker als du – sagte der Wind. – Ich kann die höchsten Bäume im Wald biegen und die größten Schiffe auf dem Meer antreiben.\n– Du bist stark, das stimmt – antwortete die Sonne ruhig. – Aber vielleicht bist du weniger stark, als du glaubst.",
+        "In diesem Moment kam ein Wanderer den Weg entlang, eingehüllt in einen schweren Wollmantel.\n– Machen wir einen Wettstreit – schlug die Sonne vor. – Wer es schafft, dem Mann den Mantel auszuziehen, ist der Stärkere von uns beiden.\nDer Wind war sofort einverstanden: Es schien ihm der leichteste Wettstreit der Welt.",
+        "Er fing an zu blasen. Zuerst ein frischer Wind, dann eine heftigere Böe, dann ein richtiger Sturm, der kälteste des Jahres. Dem Wanderer flog der Hut davon, der Staub drang ihm in die Augen. Aber je stärker der Wind blies, desto fester zog der Mann den Mantel um sich, und am Ende knöpfte er ihn sogar bis zum Hals zu.",
+        "Nach einer Stunde musste der Wind völlig erschöpft aufgeben.\n– Es ist unmöglich – sagte er. – Der Mann ist sturer als ein Maultier.",
+        "Dann war die Sonne dran. Sie tat nichts Spektakuläres: Sie kam hinter den Wolken hervor und begann in aller Ruhe zu scheinen. Die Luft wurde milder, dann wärmer. Der Wanderer knöpfte seinen Mantel auf. Ein paar Minuten später war es so heiß, dass er ihn auszog, auf einen Stein legte und sich zufrieden in den Schatten eines Olivenbaums setzte.",
+        "– Na? – fragte die Sonne. – Wer ist der Stärkste?\nDer Wind schwieg zum ersten Mal.",
+        "Diese Fabel von Äsop ist über zweieinhalbtausend Jahre alt, und ihre Moral ist immer noch aktuell: Freundlichkeit ist wirksamer als Gewalt, und überzeugen ist besser als zwingen. Denk daran, wenn du das nächste Mal willst, dass jemand seine Meinung ändert: Laut werden funktioniert schlechter als ruhig reden."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "風と太陽が空で話しています。\n「どっちが強い？」と風がききます。「もちろん、おれだ！」\n「どうしてきみなの？」と太陽が答えます。「わたしだって強いよ。」",
+        "その下の田舎道に、旅人がいます。帽子と杖を持ち、大きな茶色のマントを着ています。\n「あの人が見える？」と太陽が言います。「あの人のマントを脱がせたほうが、いちばん強い。いい？」\n「いいよ！」と風が言います。「おれが先だ。」",
+        "風が吹きます。強く、もっと強く、ものすごく強く吹きます。木々はしなり、葉っぱが飛びます。\n旅人は寒くなります。「何が起きているんだ？これからどこへ行こう？」と考えます。そして両手でマントをぎゅっと押さえます。",
+        "風は1時間、また吹きつづけます。でも、マントはずっとそのままです。とうとう風は疲れてしまいます。\n「わたしの番はいつ？」と太陽がききます。「今？」\n「ああ、今だ。でも、きみにはできないよ！」",
+        "太陽が雲から出てきます。特別なことは何もしません。ゆっくり、ゆっくり照らすだけです。空気が暖かくなります。\n旅人はほほえみます。それから暑くなります。とても暑くなります。「どうしてこのマントを着ているんだろう？」と考えます。マントを脱いで、木の陰にすわります。",
+        "「それで、いちばん強いのはだれ？」と太陽がききます。\n風は答えません。",
+        "これがこのお話の教訓です。力よりやさしさのほうが、多くのものを手に入れられます。"
+      ],
+      "b1": [
+        "ある春の日、北風と太陽が言い争いを始めました。\n「おれはおまえより強い」と風は言っていました。「森でいちばん高い木も曲げられるし、海でいちばん大きな船も押し流せる。」\n「強いのは本当ね」と太陽は落ち着いて答えていました。「でも、もしかしたら自分で思っているほど強くないかもしれないよ。」",
+        "そのとき、重いウールのマントにくるまった旅人が道を通りかかりました。\n「勝負をしよう」と太陽が提案しました。「あの人のマントを脱がせたほうが、ふたりのうちで強いということにしよう。」\n風はすぐに受け入れました。世界でいちばん簡単な勝負に思えたのです。",
+        "風は吹きはじめました。はじめは涼しい風、それからもっと激しい突風、そして本物の嵐、その年でいちばん冷たい嵐です。旅人の帽子は飛ばされ、目にはほこりが入りました。でも、風が強く吹けば吹くほど、旅人はマントを体にきつく巻きつけ、とうとう首元までボタンをとめてしまいました。",
+        "1時間後、風はくたくたになって、あきらめるしかありませんでした。\n「無理だ」と風は言いました。「あの男はラバより頑固だ。」",
+        "次は太陽の番です。太陽は派手なことは何もしませんでした。雲の後ろから出てきて、静かに照りはじめただけです。空気はだんだん暖かくなり、やがて暑くなりました。旅人はマントのボタンを外しました。数分後にはとても暑くなったので、マントを脱いで石の上に置き、オリーブの木陰にすわって、すっかりいい気分になりました。",
+        "「さて」と太陽はききました。「いちばん強いのはだれ？」\n風ははじめて黙りこみました。",
+        "このイソップのお話は二千五百年以上前のものですが、その教訓は今も通用します。やさしさは力より効果があり、無理にさせるより説得するほうがいいのです。今度だれかの考えを変えたいと思ったら、思い出してください。声を荒げるより、落ち着いて話すほうがうまくいきます。"
+      ]
+    }
+  }
+}
