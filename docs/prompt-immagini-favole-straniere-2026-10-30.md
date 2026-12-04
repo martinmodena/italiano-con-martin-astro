@@ -271,3 +271,19 @@ La casa finita sulla riva del fiume; il caprone e il giaguaro si guardano di sbi
 ```
 Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated folk tales book, soft warm late-afternoon light filtering through the trees, no black outlines. A clearing on the bank of a calm river in the lush Brazilian Amazon forest, with tall palms, big tropical leaves and colourful flowers. In the middle, a small finished hut with mud walls, wooden posts, a little wooden door, a window and a thick roof of palm leaves. On the left of the hut, a white and brown billy goat with a beard and big curved horns; on the right, a spotted jaguar sitting upright. The two animals eye each other sideways with comic suspicion and wide nervous eyes, each pretending to be calm, both a bit scared of the other. Humorous, gentle atmosphere, no violence, no blood, mouths closed. Clean composition, a single clear scene. No people, no religious symbols, no text, no words, no letters.
 ```
+
+## 33. `story-hai-ragione` — «Hai ragione anche tu» (Nasreddin Hoca, Turchia) — 2026-12-04
+
+Nasreddin, seduto sulla panca, dà ragione ai due vicini che litigano davanti al fico; sulla porta la moglie lo guarda con le mani sui fianchi. Stesso aspetto di Nasreddin dei prompt 1 e 2. 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated folk tale book, soft golden afternoon light, no black outlines. The sunny courtyard of an old Anatolian village house with whitewashed stone walls, a wooden door and a big leafy fig tree with green figs growing right on the low stone wall between two yards. In the centre, a cheerful elderly man with a short white beard, a large white turban and a long simple brown robe sits on a wooden bench, nodding kindly with his palms open. In front of him, two middle-aged neighbours in simple long-sleeved shirts, waistcoats and caps argue, each pointing at the fig tree with an indignant face. Behind the old man, in the doorway, his wife in a long modest dress and a simple headscarf stands with her hands on her hips, looking at him with an exasperated, amused expression. Humorous, gentle folk-tale atmosphere. Clean composition, a single clear scene. No religious symbols, no text, no words, no letters, no numbers.
+```
+
+## 34. `story-montagna-anziani` — «La montagna degli anziani» (Ubasute-yama, Giappone) — 2026-12-04
+
+Il figlio sale il sentiero fra gli aceri rossi con la madre sulle spalle; lei spezza i rametti. Niente santuari, torii o simboli religiosi. 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Japanese folk tales book, soft golden autumn light, no black outlines. A steep narrow mountain path in old rural Japan, among bright red and orange autumn maple trees, with misty blue mountains in the distance. A young farmer of the Edo period, in a modest dark blue long-sleeved cotton kimono, trousers and straw sandals, with a sad, tender face, climbs the path carrying his small elderly mother on his back. The kind old woman, with white hair in a simple bun and a modest grey long-sleeved kimono, holds on to his shoulders with one arm and with the other hand calmly breaks off a small twig from a branch beside the path; a few broken twigs lie along the path behind them. Moving, gentle, dignified atmosphere. Clean composition, a single clear scene. No shrines, no torii gates, no temples, no religious symbols, no text, no words, no letters.
+```

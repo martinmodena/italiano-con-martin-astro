@@ -1,0 +1,671 @@
+{
+  "id": "hai-ragione-anche-tu",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "abitare",
+      "forme": ["abita"],
+      "formeEsempi": ["abito", "abiti"],
+      "esempi": ["Dove abiti?", "Abito a Napoli con la mia famiglia.", "Mia nonna abita in campagna."],
+      "traduzioni": { "en": "to live (somewhere)", "es": "vivir", "pt": "morar", "fr": "habiter", "cs": "bydlet", "pl": "mieszkać", "tr": "oturmak, yaşamak", "de": "wohnen", "ja": "住む" }
+    },
+    {
+      "parola": "la città",
+      "forme": ["città"],
+      "esempi": ["Roma è una città antica.", "Vivo in una piccola città di mare.", "In città c’è molto traffico."],
+      "traduzioni": { "en": "city, town", "es": "ciudad", "pt": "cidade", "fr": "ville", "cs": "město", "pl": "miasto", "tr": "şehir", "de": "Stadt", "ja": "町、都市" }
+    },
+    {
+      "parola": "la moglie",
+      "forme": ["moglie"],
+      "formeEsempi": ["mogli"],
+      "esempi": ["Questa è mia moglie, Anna.", "Mio fratello e sua moglie abitano a Torino.", "Le mogli dei miei amici sono simpatiche."],
+      "traduzioni": { "en": "wife", "es": "esposa, mujer", "pt": "esposa, mulher", "fr": "femme, épouse", "cs": "manželka", "pl": "żona", "tr": "eş, karı", "de": "Ehefrau, Frau", "ja": "妻" }
+    },
+    {
+      "parola": "il marito",
+      "forme": ["marito"],
+      "formeEsempi": ["mariti"],
+      "esempi": ["Mio marito lavora in banca.", "Lei e suo marito sono in vacanza.", "Il marito di Giulia è spagnolo."],
+      "traduzioni": { "en": "husband", "es": "marido", "pt": "marido", "fr": "mari", "cs": "manžel", "pl": "mąż", "tr": "koca", "de": "Ehemann, Mann", "ja": "夫" }
+    },
+    {
+      "parola": "intelligente",
+      "forme": ["intelligente"],
+      "formeEsempi": ["intelligenti"],
+      "esempi": ["Il mio cane è molto intelligente.", "È una domanda intelligente.", "I bambini sono più intelligenti di quanto pensiamo."],
+      "traduzioni": { "en": "intelligent, clever", "es": "inteligente", "pt": "inteligente", "fr": "intelligent", "cs": "inteligentní, chytrý", "pl": "inteligentny, mądry", "tr": "zeki", "de": "intelligent, klug", "ja": "頭がいい" }
+    },
+    {
+      "parola": "il lavoro",
+      "forme": ["lavoro"],
+      "formeEsempi": ["lavori"],
+      "esempi": ["Ho un lavoro nuovo.", "Vado al lavoro in autobus.", "Che lavoro fai?"],
+      "traduzioni": { "en": "work, job", "es": "trabajo", "pt": "trabalho", "fr": "travail", "cs": "práce", "pl": "praca", "tr": "iş", "de": "Arbeit", "ja": "仕事" }
+    },
+    {
+      "parola": "il giudice",
+      "forme": ["giudice"],
+      "formeEsempi": ["giudici"],
+      "esempi": ["Il giudice ascolta i testimoni.", "Mia zia fa il giudice.", "I giudici della gara sono tre."],
+      "traduzioni": { "en": "judge", "es": "juez", "pt": "juiz", "fr": "juge", "cs": "soudce", "pl": "sędzia", "tr": "kadı, hâkim, yargıç", "de": "Richter", "ja": "裁判官" }
+    },
+    {
+      "parola": "il vicino",
+      "forme": ["vicini", "vicino"],
+      "formeEsempi": ["vicina"],
+      "esempi": ["Il mio vicino ha un cane grande.", "I vicini fanno una festa stasera.", "La vicina mi ha portato una torta."],
+      "traduzioni": { "en": "neighbour", "es": "vecino", "pt": "vizinho", "fr": "voisin", "cs": "soused", "pl": "sąsiad", "tr": "komşu", "de": "Nachbar", "ja": "隣人、近所の人" }
+    },
+    {
+      "parola": "arrivare",
+      "forme": ["arrivano"],
+      "formeEsempi": ["arrivo", "arriva", "arrivato", "arrivata"],
+      "esempi": ["A che ora arriva il treno?", "Sono arrivata tardi.", "Arrivo subito!"],
+      "traduzioni": { "en": "to arrive, to come", "es": "llegar", "pt": "chegar", "fr": "arriver", "cs": "přijít, přijet", "pl": "przyjść, przyjechać", "tr": "gelmek, varmak", "de": "ankommen, kommen", "ja": "着く、来る" }
+    },
+    {
+      "parola": "il problema",
+      "forme": ["problema"],
+      "formeEsempi": ["problemi"],
+      "esempi": ["Non c’è problema!", "Ho un problema con il computer.", "Tutti hanno dei problemi."],
+      "traduzioni": { "en": "problem", "es": "problema", "pt": "problema", "fr": "problème", "cs": "problém", "pl": "problem", "tr": "sorun", "de": "Problem", "ja": "問題" }
+    },
+    {
+      "parola": "l’albero",
+      "forme": ["albero"],
+      "formeEsempi": ["alberi"],
+      "esempi": ["In giardino c’è un albero molto alto.", "Gli alberi perdono le foglie in autunno.", "Ci sediamo all’ombra di un albero."],
+      "traduzioni": { "en": "tree", "es": "árbol", "pt": "árvore", "fr": "arbre", "cs": "strom", "pl": "drzewo", "tr": "ağaç", "de": "Baum", "ja": "木" }
+    },
+    {
+      "parola": "il fico",
+      "forme": ["fichi"],
+      "formeEsempi": ["fico"],
+      "esempi": ["Mi piacciono molto i fichi.", "Ad agosto i fichi sono maturi.", "Il fico è un albero del Mediterraneo."],
+      "traduzioni": { "en": "fig; fig tree", "es": "higo; higuera", "pt": "figo; figueira", "fr": "figue; figuier", "cs": "fík; fíkovník", "pl": "figa; drzewo figowe", "tr": "incir", "de": "Feige; Feigenbaum", "ja": "イチジク" }
+    },
+    {
+      "parola": "litigare",
+      "forme": ["litigano"],
+      "formeEsempi": ["litigare", "litigato", "litigo"],
+      "esempi": ["I bambini litigano sempre per i giochi.", "Ho litigato con mio fratello.", "Non voglio litigare con te."],
+      "traduzioni": { "en": "to quarrel, to argue", "es": "discutir, pelearse", "pt": "brigar, discutir", "fr": "se disputer", "cs": "hádat se", "pl": "kłócić się", "tr": "kavga etmek, tartışmak", "de": "streiten", "ja": "けんかする、言い争う" }
+    },
+    {
+      "parola": "ascoltare",
+      "forme": ["ascolta", "ascoltato"],
+      "formeEsempi": ["ascolto", "ascolti", "ascoltare"],
+      "esempi": ["Ascolto la radio in macchina.", "Ascolta, ho un’idea!", "Ti ho ascoltato con attenzione."],
+      "traduzioni": { "en": "to listen (to)", "es": "escuchar", "pt": "escutar, ouvir", "fr": "écouter", "cs": "poslouchat, vyslechnout", "pl": "słuchać, wysłuchać", "tr": "dinlemek", "de": "zuhören, anhören", "ja": "聞く" }
+    },
+    {
+      "parola": "il giardino",
+      "forme": ["giardino"],
+      "formeEsempi": ["giardini"],
+      "esempi": ["D’estate mangiamo in giardino.", "Il giardino della nonna è pieno di fiori.", "A Roma ci sono giardini bellissimi."],
+      "traduzioni": { "en": "garden", "es": "jardín", "pt": "jardim, quintal", "fr": "jardin", "cs": "zahrada", "pl": "ogród", "tr": "bahçe", "de": "Garten", "ja": "庭" }
+    },
+    {
+      "parola": "rispondere",
+      "forme": ["risponde"],
+      "formeEsempi": ["rispondo", "rispondi", "risposto"],
+      "esempi": ["Perché non rispondi al telefono?", "Il professore risponde alle domande.", "Ti ho risposto ieri."],
+      "traduzioni": { "en": "to answer, to reply", "es": "responder", "pt": "responder", "fr": "répondre", "cs": "odpovědět", "pl": "odpowiedzieć", "tr": "cevap vermek", "de": "antworten", "ja": "答える" }
+    },
+    {
+      "parola": "avere ragione",
+      "forme": ["ragione"],
+      "esempi": ["Hai ragione, è tardi.", "Non ho sempre ragione.", "Secondo me ha ragione Marta."],
+      "traduzioni": { "en": "to be right", "es": "tener razón", "pt": "ter razão", "fr": "avoir raison", "cs": "mít pravdu", "pl": "mieć rację", "tr": "haklı olmak", "de": "recht haben", "ja": "正しい、言う通りだ" }
+    },
+    {
+      "parola": "avere torto",
+      "forme": ["torto"],
+      "esempi": ["Questa volta hai torto tu.", "Ammetto che avevo torto.", "Chi ha torto deve chiedere scusa."],
+      "traduzioni": { "en": "to be wrong", "es": "no tener razón, estar equivocado", "pt": "não ter razão, estar errado", "fr": "avoir tort", "cs": "nemít pravdu, mýlit se", "pl": "nie mieć racji, mylić się", "tr": "haksız olmak", "de": "unrecht haben", "ja": "まちがっている" }
+    },
+    {
+      "parola": "contento",
+      "forme": ["contento"],
+      "formeEsempi": ["contenta", "contenti"],
+      "esempi": ["Sono contento di vederti!", "La bambina è contenta del regalo.", "Siamo contenti della nuova casa."],
+      "traduzioni": { "en": "happy, pleased", "es": "contento", "pt": "contente, feliz", "fr": "content", "cs": "spokojený, rád", "pl": "zadowolony", "tr": "memnun", "de": "zufrieden, froh", "ja": "うれしい、満足した" }
+    },
+    {
+      "parola": "il pozzo",
+      "forme": ["pozzo"],
+      "formeEsempi": ["pozzi"],
+      "esempi": ["In campagna prendiamo l’acqua dal pozzo.", "Il secchio è caduto nel pozzo.", "Nel cortile c’è un vecchio pozzo."],
+      "traduzioni": { "en": "well (for water)", "es": "pozo", "pt": "poço", "fr": "puits", "cs": "studna", "pl": "studnia", "tr": "kuyu", "de": "Brunnen", "ja": "井戸" }
+    },
+    {
+      "parola": "il ramo",
+      "forme": ["rami"],
+      "formeEsempi": ["ramo"],
+      "esempi": ["Un uccello canta sul ramo.", "Il vento ha rotto molti rami.", "Il gatto è salito sul ramo più alto."],
+      "traduzioni": { "en": "branch", "es": "rama", "pt": "galho", "fr": "branche", "cs": "větev", "pl": "gałąź", "tr": "dal", "de": "Ast, Zweig", "ja": "枝" }
+    },
+    {
+      "parola": "il fianco",
+      "forme": ["fianchi"],
+      "formeEsempi": ["fianco"],
+      "esempi": ["Mi fa male il fianco destro.", "Era sulla porta, con le mani sui fianchi.", "Il cane cammina al mio fianco."],
+      "traduzioni": { "en": "hip, side", "es": "cadera, costado", "pt": "quadril, lado", "fr": "hanche, côté", "cs": "bok", "pl": "biodro, bok", "tr": "bel, yan", "de": "Hüfte, Seite", "ja": "腰、わき腹" }
+    },
+    {
+      "parola": "diverso",
+      "forme": ["diverse"],
+      "formeEsempi": ["diverso", "diversa", "diversi"],
+      "esempi": ["Io e mia sorella siamo molto diverse.", "Oggi ho un’idea diversa.", "In Italia ci sono dialetti diversi."],
+      "traduzioni": { "en": "different", "es": "diferente, distinto", "pt": "diferente", "fr": "différent", "cs": "jiný, odlišný", "pl": "inny, różny", "tr": "farklı", "de": "verschieden, anders", "ja": "ちがう、異なる" }
+    },
+    {
+      "parola": "pensare",
+      "forme": ["pensa"],
+      "formeEsempi": ["penso", "pensi", "pensato"],
+      "esempi": ["Che cosa pensi di questo film?", "Penso a te.", "Ho pensato tutto il giorno al problema."],
+      "traduzioni": { "en": "to think", "es": "pensar", "pt": "pensar", "fr": "penser", "cs": "myslet", "pl": "myśleć", "tr": "düşünmek", "de": "denken, nachdenken", "ja": "考える、思う" }
+    },
+    {
+      "parola": "sorridere",
+      "forme": ["sorride", "sorriso"],
+      "formeEsempi": ["sorrido", "sorridi"],
+      "esempi": ["Sorridi, ti faccio una foto!", "La nonna sorride sempre.", "Mi ha guardato e ha sorriso."],
+      "traduzioni": { "en": "to smile", "es": "sonreír", "pt": "sorrir", "fr": "sourire", "cs": "usmát se", "pl": "uśmiechać się", "tr": "gülümsemek", "de": "lächeln", "ja": "ほほえむ" }
+    },
+    {
+      "parola": "ridere",
+      "forme": ["ridono", "ridere"],
+      "formeEsempi": ["rido", "ride", "ridi"],
+      "esempi": ["Rido sempre ai suoi scherzi.", "Perché ridi?", "I bambini ridono e giocano in piazza."],
+      "traduzioni": { "en": "to laugh", "es": "reír", "pt": "rir", "fr": "rire", "cs": "smát se", "pl": "śmiać się", "tr": "gülmek", "de": "lachen", "ja": "笑う" }
+    },
+    {
+      "parola": "decidere",
+      "forme": ["decidono", "decidere"],
+      "formeEsempi": ["decido", "deciso", "decidi"],
+      "esempi": ["Decidi tu dove andiamo a cena.", "Non riesco a decidere.", "Abbiamo deciso di partire domani."],
+      "traduzioni": { "en": "to decide", "es": "decidir", "pt": "decidir", "fr": "décider", "cs": "rozhodnout", "pl": "zdecydować", "tr": "karar vermek", "de": "entscheiden", "ja": "決める" }
+    },
+    {
+      "parola": "la morale",
+      "forme": ["morale"],
+      "esempi": ["Qual è la morale di questa favola?", "La morale è semplice: non mentire.", "Ogni storia di Esopo ha una morale."],
+      "traduzioni": { "en": "moral (of a story)", "es": "moraleja", "pt": "moral", "fr": "morale", "cs": "ponaučení", "pl": "morał", "tr": "kıssadan hisse, ders", "de": "Moral, Lehre", "ja": "教訓" }
+    },
+    {
+      "parola": "spesso",
+      "forme": ["spesso"],
+      "esempi": ["Vado spesso al cinema.", "D’inverno piove spesso.", "Ci vediamo spesso?"],
+      "traduzioni": { "en": "often", "es": "a menudo", "pt": "muitas vezes, com frequência", "fr": "souvent", "cs": "často", "pl": "często", "tr": "sık sık", "de": "oft", "ja": "よく、しばしば" }
+    },
+    {
+      "parola": "ognuno",
+      "forme": ["ognuno"],
+      "esempi": ["Ognuno ha i suoi gusti.", "Ognuno paga il suo caffè.", "Alla festa ognuno porta qualcosa."],
+      "traduzioni": { "en": "everyone, each one", "es": "cada uno", "pt": "cada um", "fr": "chacun", "cs": "každý", "pl": "każdy", "tr": "herkes", "de": "jeder", "ja": "一人ひとり、それぞれ" }
+    },
+    {
+      "parola": "importante",
+      "forme": ["importante"],
+      "formeEsempi": ["importanti"],
+      "esempi": ["È importante bere molta acqua.", "Domani ho un esame importante.", "Ci sono notizie importanti."],
+      "traduzioni": { "en": "important", "es": "importante", "pt": "importante", "fr": "important", "cs": "důležitý", "pl": "ważny", "tr": "önemli", "de": "wichtig", "ja": "大切な、重要な" }
+    },
+    {
+      "parola": "il protagonista",
+      "forme": ["protagonista"],
+      "formeEsempi": ["protagonisti"],
+      "esempi": ["Il protagonista del film è un bambino.", "Chi è la protagonista del romanzo?", "I protagonisti di questa storia sono due vicini."],
+      "traduzioni": { "en": "main character, protagonist", "es": "protagonista", "pt": "protagonista", "fr": "héros, protagoniste", "cs": "hlavní postava", "pl": "bohater, główna postać", "tr": "kahraman, başrol", "de": "Hauptfigur", "ja": "主人公" }
+    },
+    {
+      "parola": "le centinaia",
+      "forme": ["centinaia"],
+      "esempi": ["Alla festa c’erano centinaia di persone.", "Ho centinaia di foto sul telefono.", "Questo libro ha centinaia di pagine."],
+      "traduzioni": { "en": "hundreds", "es": "cientos, centenares", "pt": "centenas", "fr": "des centaines", "cs": "stovky", "pl": "setki", "tr": "yüzlerce", "de": "Hunderte", "ja": "何百" }
+    },
+    {
+      "parola": "saggio",
+      "forme": ["saggio"],
+      "formeEsempi": ["saggia", "saggi"],
+      "esempi": ["Mio nonno è un uomo saggio.", "È una decisione saggia.", "I saggi ascoltano prima di parlare."],
+      "traduzioni": { "en": "wise", "es": "sabio", "pt": "sábio", "fr": "sage", "cs": "moudrý", "pl": "mądry", "tr": "bilge, akıllı", "de": "weise", "ja": "賢い" }
+    },
+    {
+      "parola": "matto",
+      "forme": ["matto"],
+      "formeEsempi": ["matta", "matti"],
+      "esempi": ["Sei matto? Fa freddo per il mare!", "Questo traffico mi fa diventare matta.", "Vado matto per il gelato."],
+      "traduzioni": { "en": "crazy, mad", "es": "loco", "pt": "louco, maluco", "fr": "fou", "cs": "blázen, šílený", "pl": "szalony, wariat", "tr": "deli", "de": "verrückt", "ja": "変わり者の、頭がおかしい" }
+    },
+    {
+      "parola": "furbo",
+      "forme": ["furbo"],
+      "formeEsempi": ["furba", "furbi"],
+      "esempi": ["La volpe è un animale furbo.", "Che bambina furba!", "Non fare il furbo, mettiti in fila."],
+      "traduzioni": { "en": "cunning, clever, sly", "es": "astuto, listo", "pt": "esperto, espertinho", "fr": "malin, rusé", "cs": "mazaný, chytrý", "pl": "sprytny, cwany", "tr": "kurnaz, açıkgöz", "de": "schlau, gerissen", "ja": "ずるがしこい、ぬけめない" }
+    },
+    {
+      "parola": "ingenuo",
+      "forme": ["ingenuo"],
+      "formeEsempi": ["ingenua"],
+      "esempi": ["Sei troppo ingenuo: credi a tutti.", "È una domanda un po’ ingenua.", "Da giovane ero molto ingenua."],
+      "traduzioni": { "en": "naive", "es": "ingenuo", "pt": "ingênuo", "fr": "naïf", "cs": "naivní", "pl": "naiwny", "tr": "saf", "de": "naiv", "ja": "世間知らずの、うぶな" }
+    },
+    {
+      "parola": "risolvere",
+      "forme": ["risolvere"],
+      "formeEsempi": ["risolto", "risolvo"],
+      "esempi": ["Dobbiamo risolvere questo problema.", "Ho risolto l’esercizio in cinque minuti.", "Come risolvo questo guasto?"],
+      "traduzioni": { "en": "to solve, to settle", "es": "resolver", "pt": "resolver", "fr": "résoudre, régler", "cs": "vyřešit", "pl": "rozwiązać", "tr": "çözmek", "de": "lösen, schlichten", "ja": "解決する" }
+    },
+    {
+      "parola": "la lite",
+      "forme": ["lite"],
+      "formeEsempi": ["liti"],
+      "esempi": ["C’è stata una lite tra i due vicini.", "Le liti in famiglia sono normali.", "Dopo la lite hanno fatto pace."],
+      "traduzioni": { "en": "quarrel, dispute", "es": "pelea, disputa", "pt": "briga, disputa", "fr": "dispute, litige", "cs": "hádka, spor", "pl": "kłótnia, spór", "tr": "kavga, anlaşmazlık", "de": "Streit", "ja": "けんか、争い" }
+    },
+    {
+      "parola": "presentarsi",
+      "forme": ["presentati"],
+      "formeEsempi": ["presento", "presentarsi", "presentata"],
+      "esempi": ["Mi presento: mi chiamo Luca.", "Si è presentata al colloquio in anticipo.", "Bisogna presentarsi alle otto."],
+      "traduzioni": { "en": "to introduce oneself; to show up", "es": "presentarse", "pt": "apresentar-se, aparecer", "fr": "se présenter", "cs": "představit se; dostavit se", "pl": "przedstawić się; stawić się", "tr": "kendini tanıtmak; gelmek", "de": "sich vorstellen; erscheinen", "ja": "自己紹介する、現れる" }
+    },
+    {
+      "parola": "la rabbia",
+      "forme": ["rabbia"],
+      "esempi": ["Ho gridato per la rabbia.", "La rabbia passa presto.", "Era rosso di rabbia."],
+      "traduzioni": { "en": "anger, rage", "es": "rabia, ira", "pt": "raiva", "fr": "colère, rage", "cs": "vztek, zlost", "pl": "złość, gniew", "tr": "öfke", "de": "Wut, Zorn", "ja": "怒り" }
+    },
+    {
+      "parola": "crescere",
+      "forme": ["cresceva"],
+      "formeEsempi": ["cresce", "cresciuto", "crescono"],
+      "esempi": ["Il basilico cresce bene al sole.", "Come sei cresciuto!", "I bambini crescono in fretta."],
+      "traduzioni": { "en": "to grow", "es": "crecer", "pt": "crescer", "fr": "pousser, grandir", "cs": "růst", "pl": "rosnąć", "tr": "büyümek, yetişmek", "de": "wachsen", "ja": "育つ、生える" }
+    },
+    {
+      "parola": "la giustizia",
+      "forme": ["giustizia"],
+      "esempi": ["Tutti vogliono giustizia.", "La giustizia deve essere uguale per tutti.", "Il Ministero della Giustizia è a Roma."],
+      "traduzioni": { "en": "justice", "es": "justicia", "pt": "justiça", "fr": "justice", "cs": "spravedlnost", "pl": "sprawiedliwość", "tr": "adalet", "de": "Gerechtigkeit", "ja": "正義、公正な裁き" }
+    },
+    {
+      "parola": "la radice",
+      "forme": ["radici"],
+      "formeEsempi": ["radice"],
+      "esempi": ["Le radici dell’albero sono profonde.", "Questa pianta ha una radice lunghissima.", "Le mie radici sono in Sicilia."],
+      "traduzioni": { "en": "root", "es": "raíz", "pt": "raiz", "fr": "racine", "cs": "kořen", "pl": "korzeń", "tr": "kök", "de": "Wurzel", "ja": "根" }
+    },
+    {
+      "parola": "il terreno",
+      "forme": ["terreno"],
+      "formeEsempi": ["terreni"],
+      "esempi": ["Abbiamo comprato un terreno in campagna.", "Il terreno è bagnato dopo la pioggia.", "Su questo terreno costruiremo la casa."],
+      "traduzioni": { "en": "ground, land, plot", "es": "terreno", "pt": "terreno", "fr": "terrain", "cs": "pozemek, půda", "pl": "teren, działka", "tr": "arazi, arsa, toprak", "de": "Grundstück, Boden", "ja": "土地、地面" }
+    },
+    {
+      "parola": "chiunque",
+      "forme": ["chiunque"],
+      "esempi": ["Chiunque può imparare l’italiano.", "Puoi chiedere a chiunque.", "Chiunque arrivi, apri la porta."],
+      "traduzioni": { "en": "anyone, whoever", "es": "cualquiera", "pt": "qualquer um", "fr": "n’importe qui, quiconque", "cs": "kdokoli", "pl": "ktokolwiek", "tr": "kim olursa, herkes", "de": "jeder, wer auch immer", "ja": "だれでも" }
+    },
+    {
+      "parola": "annuire",
+      "forme": ["annuito"],
+      "formeEsempi": ["annuisce", "annuire"],
+      "esempi": ["Il professore annuisce e sorride.", "Ho annuito, ma non avevo capito.", "Invece di rispondere, ha annuito."],
+      "traduzioni": { "en": "to nod", "es": "asentir", "pt": "concordar com a cabeça", "fr": "acquiescer, hocher la tête", "cs": "přikývnout", "pl": "kiwnąć głową", "tr": "başıyla onaylamak", "de": "nicken", "ja": "うなずく" }
+    },
+    {
+      "parola": "saltare in piedi",
+      "forme": ["saltato"],
+      "formeEsempi": ["salta", "saltare"],
+      "esempi": ["Quando ha sentito la notizia è saltato in piedi.", "Il gatto salta sul tavolo.", "I bambini amano saltare nelle pozzanghere."],
+      "traduzioni": { "en": "to jump up, to leap to one’s feet", "es": "ponerse de pie de un salto", "pt": "levantar-se de um pulo", "fr": "bondir sur ses pieds", "cs": "vyskočit na nohy", "pl": "zerwać się na nogi", "tr": "ayağa fırlamak", "de": "aufspringen", "ja": "飛び上がる、さっと立ち上がる" }
+    },
+    {
+      "parola": "innaffiare",
+      "forme": ["innaffio", "innaffiarlo"],
+      "formeEsempi": ["innaffiare", "innaffia"],
+      "esempi": ["Innaffio i fiori ogni sera.", "Chi innaffia le piante quando sei in vacanza?", "Ricordati di innaffiare il basilico!"],
+      "traduzioni": { "en": "to water (plants)", "es": "regar", "pt": "regar", "fr": "arroser", "cs": "zalévat", "pl": "podlewać", "tr": "sulamak", "de": "gießen", "ja": "水をやる" }
+    },
+    {
+      "parola": "pendere",
+      "forme": ["pende"],
+      "formeEsempi": ["pendono"],
+      "esempi": ["La lampada pende dal soffitto.", "I rami pendono sopra la strada.", "La Torre di Pisa pende da una parte."],
+      "traduzioni": { "en": "to hang (down); to lean", "es": "colgar; inclinarse", "pt": "pender", "fr": "pendre; pencher", "cs": "viset; naklánět se", "pl": "zwisać; przechylać się", "tr": "sarkmak; eğik durmak", "de": "hängen; sich neigen", "ja": "垂れ下がる、傾く" }
+    },
+    {
+      "parola": "il tetto",
+      "forme": ["tetto"],
+      "formeEsempi": ["tetti"],
+      "esempi": ["Il gatto dorme sul tetto.", "Dal tetto entra l’acqua.", "A Roma ci sono tante terrazze sui tetti."],
+      "traduzioni": { "en": "roof", "es": "techo, tejado", "pt": "telhado, teto", "fr": "toit", "cs": "střecha", "pl": "dach", "tr": "çatı, dam", "de": "Dach", "ja": "屋根" }
+    },
+    {
+      "parola": "secco",
+      "forme": ["secco"],
+      "formeEsempi": ["secca", "secchi"],
+      "esempi": ["Il pane è secco: è di ieri.", "D’estate l’erba è secca.", "Mi piacciono i fichi secchi."],
+      "traduzioni": { "en": "dry, dried up", "es": "seco", "pt": "seco", "fr": "sec", "cs": "suchý, uschlý", "pl": "suchy, uschnięty", "tr": "kuru", "de": "trocken, vertrocknet", "ja": "乾いた、枯れた" }
+    },
+    {
+      "parola": "giusto",
+      "forme": ["giusto"],
+      "formeEsempi": ["giusta"],
+      "esempi": ["Non è giusto!", "Questa è la risposta giusta.", "Il prezzo mi sembra giusto."],
+      "traduzioni": { "en": "fair, right, correct", "es": "justo, correcto", "pt": "justo, certo", "fr": "juste", "cs": "spravedlivý, správný", "pl": "sprawiedliwy, właściwy", "tr": "adil, doğru", "de": "gerecht, richtig", "ja": "公平な、正しい" }
+    },
+    {
+      "parola": "intervenire",
+      "forme": ["intervenuta"],
+      "formeEsempi": ["intervenire", "interviene", "intervenuto"],
+      "esempi": ["Il professore interviene solo se serve.", "La polizia è intervenuta subito.", "Posso intervenire un momento?"],
+      "traduzioni": { "en": "to step in, to intervene", "es": "intervenir", "pt": "intervir", "fr": "intervenir", "cs": "zasáhnout, vložit se do toho", "pl": "wtrącić się, interweniować", "tr": "araya girmek, müdahale etmek", "de": "eingreifen, sich einmischen", "ja": "口をはさむ、介入する" }
+    },
+    {
+      "parola": "opposto",
+      "forme": ["opposte"],
+      "formeEsempi": ["opposto", "opposta"],
+      "esempi": ["Abbiamo idee opposte sulla politica.", "Lui è andato nella direzione opposta.", "Il mio carattere è l’opposto del tuo."],
+      "traduzioni": { "en": "opposite", "es": "opuesto", "pt": "oposto", "fr": "opposé", "cs": "opačný, protichůdný", "pl": "przeciwny", "tr": "zıt, karşıt", "de": "entgegengesetzt", "ja": "正反対の" }
+    },
+    {
+      "parola": "una buona volta",
+      "forme": ["volta"],
+      "esempi": ["Decidi una buona volta!", "Smettila una buona volta!", "Questa volta pago io."],
+      "traduzioni": { "en": "once and for all", "es": "de una vez (por todas)", "pt": "de uma vez (por todas)", "fr": "une bonne fois pour toutes", "cs": "jednou provždy, konečně", "pl": "raz na zawsze, wreszcie", "tr": "artık, nihayet", "de": "endlich einmal", "ja": "いいかげんに、いよいよ" }
+    },
+    {
+      "parola": "al tuo posto",
+      "forme": ["posto"],
+      "esempi": ["Al tuo posto aspetterei un po’.", "Al posto tuo non lo farei.", "Scusi, è libero questo posto?"],
+      "traduzioni": { "en": "in your place, if I were you", "es": "en tu lugar, yo que tú", "pt": "no seu lugar", "fr": "à ta place", "cs": "na tvém místě", "pl": "na twoim miejscu", "tr": "senin yerinde", "de": "an deiner Stelle", "ja": "わたしがあなたなら" }
+    },
+    {
+      "parola": "scegliere",
+      "forme": ["sceglierei"],
+      "formeEsempi": ["scelgo", "scegliere", "scelto"],
+      "esempi": ["Scelgo il vestito rosso.", "È difficile scegliere un regalo.", "Hai già scelto il ristorante?"],
+      "traduzioni": { "en": "to choose", "es": "elegir, escoger", "pt": "escolher", "fr": "choisir", "cs": "vybrat", "pl": "wybrać", "tr": "seçmek", "de": "wählen, aussuchen", "ja": "選ぶ" }
+    },
+    {
+      "parola": "grattarsi",
+      "forme": ["grattato"],
+      "formeEsempi": ["gratta", "grattarsi", "grattarti"],
+      "esempi": ["Il cane si gratta l’orecchio.", "Si è grattato la testa, confuso.", "Non grattarti, peggiora!"],
+      "traduzioni": { "en": "to scratch (oneself)", "es": "rascarse", "pt": "coçar-se", "fr": "se gratter", "cs": "poškrábat se", "pl": "podrapać się", "tr": "kaşınmak, kaşımak", "de": "sich kratzen", "ja": "かく" }
+    },
+    {
+      "parola": "la barba",
+      "forme": ["barba"],
+      "esempi": ["Mio padre ha la barba bianca.", "Ogni mattina mi faccio la barba.", "Che barba! (= che noia!)"],
+      "traduzioni": { "en": "beard", "es": "barba", "pt": "barba", "fr": "barbe", "cs": "vousy, plnovous", "pl": "broda", "tr": "sakal", "de": "Bart", "ja": "ひげ" }
+    },
+    {
+      "parola": "scoppiare a ridere",
+      "forme": ["scoppiati"],
+      "formeEsempi": ["scoppiato", "scoppia"],
+      "esempi": ["Quando ha visto il cappello, è scoppiato a ridere.", "Il palloncino scoppia.", "Siamo scoppiati a ridere tutti insieme."],
+      "traduzioni": { "en": "to burst out laughing", "es": "echarse a reír", "pt": "cair na risada", "fr": "éclater de rire", "cs": "vybuchnout smíchy", "pl": "wybuchnąć śmiechem", "tr": "kahkahayı basmak", "de": "in Lachen ausbrechen", "ja": "どっと笑い出す" }
+    },
+    {
+      "parola": "sparire",
+      "forme": ["sparita"],
+      "formeEsempi": ["sparito", "sparisce"],
+      "esempi": ["Il mio portafoglio è sparito!", "Il sole sparisce dietro le nuvole.", "Dopo il caffè il mal di testa è sparito."],
+      "traduzioni": { "en": "to disappear, to vanish", "es": "desaparecer", "pt": "desaparecer, sumir", "fr": "disparaître", "cs": "zmizet", "pl": "zniknąć", "tr": "kaybolmak, yok olmak", "de": "verschwinden", "ja": "消える" }
+    },
+    {
+      "parola": "dividere",
+      "forme": ["dividere"],
+      "formeEsempi": ["divido", "diviso", "dividiamo"],
+      "esempi": ["Dividiamo la pizza in quattro.", "Divido l’appartamento con due amiche.", "Abbiamo diviso il conto."],
+      "traduzioni": { "en": "to share, to divide", "es": "dividir, repartir", "pt": "dividir", "fr": "partager, diviser", "cs": "rozdělit (se)", "pl": "dzielić, podzielić", "tr": "paylaşmak, bölmek", "de": "teilen", "ja": "分ける" }
+    },
+    {
+      "parola": "proporre",
+      "forme": ["proposto"],
+      "formeEsempi": ["propongo", "proporre"],
+      "esempi": ["Propongo di andare al mare.", "Mi ha proposto un lavoro a Milano.", "Che cosa vuoi proporre?"],
+      "traduzioni": { "en": "to propose, to suggest", "es": "proponer", "pt": "propor", "fr": "proposer", "cs": "navrhnout", "pl": "zaproponować", "tr": "önermek", "de": "vorschlagen", "ja": "提案する" }
+    },
+    {
+      "parola": "aggiungere",
+      "forme": ["aggiunto"],
+      "formeEsempi": ["aggiungo", "aggiungere"],
+      "esempi": ["Aggiungo un po’ di sale.", "Vuoi aggiungere qualcosa?", "Ha aggiunto il suo nome alla lista."],
+      "traduzioni": { "en": "to add", "es": "añadir, agregar", "pt": "acrescentar", "fr": "ajouter", "cs": "dodat, přidat", "pl": "dodać", "tr": "eklemek", "de": "hinzufügen", "ja": "付け加える" }
+    },
+    {
+      "parola": "il cesto",
+      "forme": ["cesto"],
+      "formeEsempi": ["cesti"],
+      "esempi": ["Abbiamo un cesto pieno di mele.", "Il gatto dorme nel cesto.", "Al mercato vendono cesti di vimini."],
+      "traduzioni": { "en": "basket", "es": "cesta", "pt": "cesto", "fr": "panier", "cs": "koš", "pl": "kosz", "tr": "sepet", "de": "Korb", "ja": "かご" }
+    },
+    {
+      "parola": "il secolo",
+      "forme": ["secoli"],
+      "formeEsempi": ["secolo"],
+      "esempi": ["Questa chiesa ha otto secoli.", "Il Novecento è il secolo scorso.", "Sono secoli che non ti vedo!"],
+      "traduzioni": { "en": "century; (fig.) ages", "es": "siglo", "pt": "século", "fr": "siècle", "cs": "století", "pl": "wiek, stulecie", "tr": "yüzyıl, asır", "de": "Jahrhundert", "ja": "世紀" }
+    },
+    {
+      "parola": "il modo",
+      "forme": ["modo"],
+      "formeEsempi": ["modi"],
+      "esempi": ["Non è il modo di parlare!", "«In bocca al lupo» è un modo di dire.", "Ci sono molti modi per imparare."],
+      "traduzioni": { "en": "way, manner (un modo di dire = a saying)", "es": "modo, manera (un modo di dire = un dicho)", "pt": "modo, jeito (un modo di dire = um ditado)", "fr": "façon, manière (un modo di dire = une expression)", "cs": "způsob (un modo di dire = rčení)", "pl": "sposób (un modo di dire = powiedzenie)", "tr": "yol, biçim (un modo di dire = deyim)", "de": "Art, Weise (un modo di dire = Redensart)", "ja": "やり方（un modo di dire＝ことわざ、言い回し）" }
+    },
+    {
+      "parola": "incapace",
+      "forme": ["incapace"],
+      "formeEsempi": ["incapaci"],
+      "esempi": ["Sono incapace di cucinare.", "Non è incapace, è solo stanco.", "Sembrano incapaci di stare zitti."],
+      "traduzioni": { "en": "unable, incapable", "es": "incapaz", "pt": "incapaz", "fr": "incapable", "cs": "neschopný", "pl": "niezdolny, nieudolny", "tr": "beceriksiz, yapamayan", "de": "unfähig", "ja": "できない、無能な" }
+    },
+    {
+      "parola": "giudicare",
+      "forme": ["giudicare"],
+      "formeEsempi": ["giudica", "giudicato", "giudico"],
+      "esempi": ["Non giudicare le persone dall’aspetto.", "Chi giudica la gara?", "Mi hanno giudicato senza conoscermi."],
+      "traduzioni": { "en": "to judge", "es": "juzgar", "pt": "julgar", "fr": "juger", "cs": "soudit", "pl": "oceniać, sądzić", "tr": "yargılamak", "de": "urteilen, beurteilen", "ja": "判断する、裁く" }
+    },
+    {
+      "parola": "la verità",
+      "forme": ["verità"],
+      "esempi": ["Dimmi la verità!", "Non è tutta la verità.", "La verità è che sono stanco."],
+      "traduzioni": { "en": "truth", "es": "verdad", "pt": "verdade", "fr": "vérité", "cs": "pravda", "pl": "prawda", "tr": "gerçek, doğru", "de": "Wahrheit", "ja": "真実、本当のこと" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "Nasreddin Hodja lives in Akşehir, a small town in Turkey. He has a house, a donkey and a very clever wife. He also has an important job: he is the town judge.",
+        "One day two neighbours come to his house. They have a problem: between their houses there is a fig tree, and the two of them are quarrelling.\n– Judge, listen! – says the first. – The tree is in my garden. The figs are mine!",
+        "Nasreddin listens and answers:\n– You’re right.\nThe man is very happy.",
+        "– Oh no, judge! – says the second. – I have a well and I give water to the tree every day. And the branches are over my house. We both have the tree!\nNasreddin listens and answers:\n– You’re right too.",
+        "Nasreddin’s wife has her hands on her hips.\n– My dear husband, what are you saying? They have two different ideas. They can’t both be right! One is right and one is wrong!",
+        "Nasreddin looks at his wife, thinks a little and smiles.\n– You’re right too, my dear wife.\nThe two neighbours laugh. Then they decide: the figs are for both of them. And for the judge too!",
+        "This is the moral of the story: often everyone is a little bit right. That’s why it’s important to listen to everyone."
+      ],
+      "b1": [
+        "Nasreddin Hodja is the hero of hundreds of Turkish stories: he is wise and a little crazy, cunning and naive at the same time. In this story, one of the most famous, he is the judge in the town of Akşehir, and people go to him to settle every quarrel.",
+        "One morning two neighbours turned up, red in the face with anger. Between their houses grew an old fig tree, and both of them wanted the fruit.\n– Judge, I would like justice, – the first began. – The tree has its roots in my land, so the figs should be mine. Anyone would say the same thing!\nNasreddin listened to him carefully, nodded and said:\n– You’re right.",
+        "The second neighbour jumped to his feet.\n– Just a moment! I’m the one who waters it every summer, and half the branches hang over my roof. Without me that tree would already be dry! It wouldn’t be fair to leave me with nothing.\nNasreddin listened to him just as carefully, nodded again and said:\n– You’re right too.",
+        "At that point his wife stepped in; she had been following everything from the doorway.\n– Excuse me, husband, but is this the way to be a judge? They are saying two opposite things: they could never both be right! You should decide, once and for all. If I were you, I would choose one of the two.",
+        "Nasreddin scratched his beard, thought about it for a moment and smiled at her.\n– You know what, my dear wife? You’re right too.",
+        "The two neighbours looked at each other and burst out laughing. Their anger had vanished.\n– Maybe we could share the figs, – one suggested.\n– And we could water it together, – added the other.\nThey went home as friends, and from that summer on they also brought a basket of figs to the judge.",
+        "This story has been told in Turkey for centuries, and “You’re right too” has become a saying. It’s funny because Nasreddin seems unable to decide; but perhaps it teaches us that in a quarrel everyone sees part of the truth, and that sometimes it would be better to listen before judging."
+      ]
+    },
+    "es": {
+      "a1": [
+        "Nasreddín Hoca vive en Akşehir, una pequeña ciudad de Turquía. Tiene una casa, un burro y una mujer muy inteligente. También tiene un trabajo importante: es el juez de la ciudad.",
+        "Un día llegan a su casa dos vecinos. Tienen un problema: entre sus casas hay una higuera, y los dos se pelean.\n–¡Juez, escucha! –dice el primero–. El árbol está en mi jardín. ¡Los higos son míos!",
+        "Nasreddín escucha y responde:\n–Tienes razón.\nEl hombre está muy contento.",
+        "–¡Pero no, juez! –dice el segundo–. Yo tengo un pozo y le doy agua al árbol todos los días. Y las ramas están encima de mi casa. ¡El árbol es de los dos!\nNasreddín escucha y responde:\n–Tú también tienes razón.",
+        "La mujer de Nasreddín tiene los brazos en jarras.\n–Marido mío, pero ¿qué dices? Ellos tienen dos ideas distintas. ¡No pueden tener razón los dos! ¡Uno tiene razón y el otro no!",
+        "Nasreddín mira a su mujer, piensa un poco y sonríe.\n–Tú también tienes razón, mujer mía.\nLos dos vecinos se ríen. Luego deciden: los higos son para los dos. ¡Y también para el juez!",
+        "Esta es la moraleja de la historia: a menudo cada uno tiene un poco de razón. Por eso es importante escuchar a todos."
+      ],
+      "b1": [
+        "Nasreddín Hoca es el protagonista de cientos de historias turcas: es sabio y un poco loco, astuto e ingenuo al mismo tiempo. En esta historia, una de las más famosas, es juez en la ciudad de Akşehir, y la gente acude a él para resolver cualquier pelea.",
+        "Una mañana se presentaron dos vecinos, rojos de rabia. Entre sus casas crecía una vieja higuera, y los dos querían los frutos.\n–Juez, querría justicia –empezó el primero–. El árbol tiene las raíces en mi terreno, así que los higos deberían ser míos. ¡Cualquiera diría lo mismo!\nNasreddín lo escuchó con atención, asintió y dijo:\n–Tienes razón.",
+        "El segundo vecino se puso de pie de un salto.\n–¡Un momento! Soy yo quien la riega todos los veranos, y la mitad de las ramas cuelga sobre mi tejado. ¡Sin mí esa higuera ya estaría seca! No sería justo dejarme sin nada.\nNasreddín lo escuchó con la misma atención, asintió de nuevo y dijo:\n–Tú también tienes razón.",
+        "En ese momento intervino su mujer, que lo seguía todo desde la puerta.\n–Perdona, marido mío, pero ¿te parece esa manera de hacer de juez? Dicen dos cosas opuestas: ¡nunca podrían tener razón los dos! Deberías decidir de una vez. Yo que tú elegiría a uno de los dos.",
+        "Nasreddín se rascó la barba, lo pensó un momento y le sonrió.\n–¿Sabes una cosa, mujer mía? Tú también tienes razón.",
+        "Los dos vecinos se miraron y se echaron a reír. La rabia había desaparecido.\n–Quizá podríamos repartir los higos –propuso uno.\n–Y podríamos regarla juntos –añadió el otro.\nVolvieron a casa como amigos, y desde aquel verano le llevaron también al juez una cesta de higos.",
+        "Esta historia se cuenta en Turquía desde hace siglos, y «Tú también tienes razón» se ha convertido en un dicho. Hace reír porque Nasreddín parece incapaz de decidir; pero quizá nos enseña que en una pelea cada uno ve una parte de la verdad, y que a veces sería mejor escuchar antes de juzgar."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "Nasreddin Hoca mora em Akşehir, uma pequena cidade da Turquia. Ele tem uma casa, um burro e uma mulher muito inteligente. Também tem um trabalho importante: é o juiz da cidade.",
+        "Um dia dois vizinhos chegam à casa dele. Eles têm um problema: entre as casas deles há uma figueira, e os dois estão brigando.\n– Juiz, escute! – diz o primeiro. – A árvore está no meu quintal. Os figos são meus!",
+        "Nasreddin escuta e responde:\n– Você tem razão.\nO homem fica muito contente.",
+        "– Mas não, juiz! – diz o segundo. – Eu tenho um poço e dou água à árvore todos os dias. E os galhos ficam em cima da minha casa. A árvore é dos dois!\nNasreddin escuta e responde:\n– Você também tem razão.",
+        "A mulher de Nasreddin está com as mãos na cintura.\n– Meu marido, mas o que você está dizendo? Eles têm duas ideias diferentes. Os dois não podem ter razão! Um tem razão e o outro está errado!",
+        "Nasreddin olha para a mulher, pensa um pouco e sorri.\n– Você também tem razão, minha mulher.\nOs dois vizinhos riem. Depois decidem: os figos são para os dois. E para o juiz também!",
+        "Esta é a moral da história: muitas vezes cada um tem um pouco de razão. Por isso é importante escutar todo mundo."
+      ],
+      "b1": [
+        "Nasreddin Hoca é o protagonista de centenas de histórias turcas: é sábio e um pouco maluco, esperto e ingênuo ao mesmo tempo. Nesta história, uma das mais famosas, ele é juiz na cidade de Akşehir, e as pessoas o procuram para resolver qualquer briga.",
+        "Uma manhã apareceram dois vizinhos, vermelhos de raiva. Entre as casas deles crescia uma velha figueira, e os dois queriam os frutos.\n– Juiz, eu queria justiça – começou o primeiro. – A árvore tem as raízes no meu terreno, então os figos deveriam ser meus. Qualquer um diria a mesma coisa!\nNasreddin o escutou com atenção, concordou com a cabeça e disse:\n– Você tem razão.",
+        "O segundo vizinho levantou-se de um pulo.\n– Um momento! Sou eu que rego a figueira todo verão, e metade dos galhos pende sobre o meu telhado. Sem mim essa árvore já estaria seca! Não seria justo me deixar sem nada.\nNasreddin o escutou com a mesma atenção, concordou de novo com a cabeça e disse:\n– Você também tem razão.",
+        "Nessa hora interveio a mulher, que acompanhava tudo da porta.\n– Desculpe, meu marido, mas isso é jeito de ser juiz? Eles dizem duas coisas opostas: os dois nunca poderiam ter razão! Você deveria decidir de uma vez. No seu lugar, eu escolheria um dos dois.",
+        "Nasreddin coçou a barba, pensou um momento e sorriu para ela.\n– Sabe de uma coisa, minha mulher? Você também tem razão.",
+        "Os dois vizinhos se olharam e caíram na risada. A raiva tinha sumido.\n– Talvez a gente pudesse dividir os figos – propôs um.\n– E poderíamos regá-la juntos – acrescentou o outro.\nVoltaram para casa como amigos, e daquele verão em diante levaram também um cesto de figos para o juiz.",
+        "Esta história é contada na Turquia há séculos, e «Você também tem razão» virou um ditado. Faz rir porque Nasreddin parece incapaz de decidir; mas talvez nos ensine que numa briga cada um vê uma parte da verdade, e que às vezes seria melhor escutar antes de julgar."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Nasreddin Hodja habite à Akşehir, une petite ville de Turquie. Il a une maison, un âne et une femme très intelligente. Il a aussi un travail important : il est le juge de la ville.",
+        "Un jour, deux voisins arrivent chez lui. Ils ont un problème : entre leurs maisons il y a un figuier, et les deux se disputent.\n– Juge, écoute ! dit le premier. L’arbre est dans mon jardin. Les figues sont à moi !",
+        "Nasreddin écoute et répond :\n– Tu as raison.\nL’homme est très content.",
+        "– Mais non, juge ! dit le second. Moi, j’ai un puits et je donne de l’eau à l’arbre tous les jours. Et les branches sont au-dessus de ma maison. L’arbre est à nous deux !\nNasreddin écoute et répond :\n– Toi aussi, tu as raison.",
+        "La femme de Nasreddin a les mains sur les hanches.\n– Mon mari, mais qu’est-ce que tu dis ? Ils ont deux idées différentes. Ils ne peuvent pas avoir raison tous les deux ! L’un a raison et l’autre a tort !",
+        "Nasreddin regarde sa femme, réfléchit un peu et sourit.\n– Toi aussi, tu as raison, ma femme.\nLes deux voisins rient. Puis ils décident : les figues sont pour tous les deux. Et pour le juge aussi !",
+        "Voici la morale de l’histoire : souvent, chacun a un peu raison. C’est pourquoi il est important d’écouter tout le monde."
+      ],
+      "b1": [
+        "Nasreddin Hodja est le héros de centaines d’histoires turques : il est sage et un peu fou, malin et naïf à la fois. Dans cette histoire, l’une des plus célèbres, il est juge dans la ville d’Akşehir, et les gens viennent le voir pour régler toutes leurs disputes.",
+        "Un matin, deux voisins se sont présentés, rouges de colère. Entre leurs maisons poussait un vieux figuier, et tous les deux en voulaient les fruits.\n– Juge, je voudrais justice, a commencé le premier. L’arbre a ses racines dans mon terrain, donc les figues devraient être à moi. N’importe qui dirait la même chose !\nNasreddin l’a écouté attentivement, a hoché la tête et a dit :\n– Tu as raison.",
+        "Le second voisin a bondi sur ses pieds.\n– Un instant ! C’est moi qui l’arrose tous les étés, et la moitié des branches pend au-dessus de mon toit. Sans moi, cet arbre serait déjà sec ! Ce ne serait pas juste de me laisser sans rien.\nNasreddin l’a écouté tout aussi attentivement, a de nouveau hoché la tête et a dit :\n– Toi aussi, tu as raison.",
+        "C’est alors qu’est intervenue sa femme, qui suivait tout depuis la porte.\n– Excuse-moi, mon mari, mais c’est comme ça que tu fais le juge ? Ils disent deux choses opposées : ils ne pourraient jamais avoir raison tous les deux ! Tu devrais décider, une bonne fois pour toutes. À ta place, je choisirais l’un des deux.",
+        "Nasreddin s’est gratté la barbe, a réfléchi un instant et lui a souri.\n– Tu sais quoi, ma femme ? Toi aussi, tu as raison.",
+        "Les deux voisins se sont regardés et ont éclaté de rire. La colère avait disparu.\n– Nous pourrions peut-être partager les figues, a proposé l’un.\n– Et nous pourrions l’arroser ensemble, a ajouté l’autre.\nIls sont rentrés chez eux amis, et à partir de cet été-là ils ont aussi apporté un panier de figues au juge.",
+        "Cette histoire se raconte en Turquie depuis des siècles, et « Toi aussi, tu as raison » est devenu une expression. Elle fait rire parce que Nasreddin semble incapable de décider ; mais elle nous apprend peut-être que dans une dispute chacun voit une partie de la vérité, et qu’il vaudrait parfois mieux écouter avant de juger."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "Nasreddin Hodža bydlí v Akşehiru, malém městě v Turecku. Má dům, osla a velmi chytrou ženu. Má taky důležitou práci: je soudcem města.",
+        "Jednoho dne k němu přijdou dva sousedé. Mají problém: mezi jejich domy roste fíkovník a ti dva se hádají.\n„Soudce, poslouchej!“ říká první. „Strom je v mé zahradě. Fíky jsou moje!“",
+        "Nasreddin poslouchá a odpovídá:\n„Máš pravdu.“\nMuž je velmi spokojený.",
+        "„Ale ne, soudce!“ říká druhý. „Já mám studnu a každý den dávám stromu vodu. A větve jsou nad mým domem. Strom máme oba dva!“\nNasreddin poslouchá a odpovídá:\n„Ty máš taky pravdu.“",
+        "Nasreddinova žena stojí s rukama v bok.\n„Můj milý muži, co to říkáš? Mají dva různé názory. Nemůžou mít pravdu oba! Jeden má pravdu a druhý ne!“",
+        "Nasreddin se podívá na ženu, chvíli přemýšlí a usměje se.\n„Ty máš taky pravdu, moje milá ženo.“\nOba sousedé se smějí. Pak se rozhodnou: fíky jsou pro oba. A taky pro soudce!",
+        "To je ponaučení z příběhu: často má každý trochu pravdy. Proto je důležité vyslechnout všechny."
+      ],
+      "b1": [
+        "Nasreddin Hodža je hrdinou stovek tureckých příběhů: je moudrý i trochu blázen, mazaný i naivní zároveň. V tomto příběhu, jednom z nejslavnějších, je soudcem ve městě Akşehir a lidé za ním chodí, aby jim vyřešil každý spor.",
+        "Jednoho rána se dostavili dva sousedé, rudí vzteky. Mezi jejich domy rostl starý fíkovník a oba chtěli jeho plody.\n„Soudce, chtěl bych spravedlnost,“ začal první. „Strom má kořeny na mém pozemku, takže fíky by měly být moje. Každý by řekl totéž!“\nNasreddin ho pozorně vyslechl, přikývl a řekl:\n„Máš pravdu.“",
+        "Druhý soused vyskočil na nohy.\n„Moment! To já ho každé léto zalévám a polovina větví visí nad mou střechou. Beze mě by ten strom už byl suchý! Nebylo by spravedlivé nechat mě bez ničeho.“\nNasreddin ho stejně pozorně vyslechl, znovu přikývl a řekl:\n„Ty máš taky pravdu.“",
+        "V tu chvíli se do toho vložila jeho žena, která všechno sledovala ode dveří.\n„Promiň, muži, ale to je způsob, jak dělat soudce? Říkají dvě opačné věci: nikdy by nemohli mít pravdu oba! Měl bys jednou provždy rozhodnout. Na tvém místě bych si vybrala jednoho z nich.“",
+        "Nasreddin se poškrábal na vousech, chvíli přemýšlel a usmál se na ni.\n„Víš co, má milá ženo? Ty máš taky pravdu.“",
+        "Oba sousedé se na sebe podívali a vybuchli smíchy. Vztek byl pryč.\n„Možná bychom se mohli o fíky rozdělit,“ navrhl jeden.\n„A mohli bychom ho zalévat spolu,“ dodal druhý.\nVrátili se domů jako přátelé a od toho léta nosili košík fíků i soudci.",
+        "Tento příběh se v Turecku vypráví celá staletí a „Ty máš taky pravdu“ se stalo rčením. Je k smíchu, protože Nasreddin se zdá neschopný rozhodnout; ale možná nás učí, že ve sporu každý vidí kus pravdy a že někdy by bylo lepší nejdřív poslouchat a teprve potom soudit."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "Nasreddin Hodża mieszka w Akşehirze, małym mieście w Turcji. Ma dom, osła i bardzo mądrą żonę. Ma też ważną pracę: jest sędzią w mieście.",
+        "Pewnego dnia do jego domu przychodzi dwóch sąsiadów. Mają problem: między ich domami rośnie drzewo figowe i obaj się kłócą.\n– Sędzio, posłuchaj! – mówi pierwszy. – Drzewo jest w moim ogrodzie. Figi są moje!",
+        "Nasreddin słucha i odpowiada:\n– Masz rację.\nMężczyzna jest bardzo zadowolony.",
+        "– Ależ nie, sędzio! – mówi drugi. – Ja mam studnię i codziennie podlewam drzewo. A gałęzie są nad moim domem. Drzewo mamy obaj!\nNasreddin słucha i odpowiada:\n– Ty też masz rację.",
+        "Żona Nasreddina stoi z rękami na biodrach.\n– Mężu mój, co ty mówisz? Oni mają dwa różne zdania. Nie mogą obaj mieć racji! Jeden ma rację, a drugi nie!",
+        "Nasreddin patrzy na żonę, chwilę myśli i się uśmiecha.\n– Ty też masz rację, żono moja.\nDwaj sąsiedzi się śmieją. Potem postanawiają: figi są dla obu. I dla sędziego też!",
+        "Oto morał tej historii: często każdy ma trochę racji. Dlatego ważne jest, żeby wysłuchać wszystkich."
+      ],
+      "b1": [
+        "Nasreddin Hodża jest bohaterem setek tureckich opowieści: jest mądry i trochę szalony, sprytny i naiwny jednocześnie. W tej historii, jednej z najsłynniejszych, jest sędzią w mieście Akşehir, a ludzie przychodzą do niego, żeby rozstrzygał każdy spór.",
+        "Pewnego ranka zjawiło się dwóch sąsiadów, czerwonych ze złości. Między ich domami rosło stare drzewo figowe i obaj chcieli jego owoców.\n– Sędzio, chciałbym sprawiedliwości – zaczął pierwszy. – Drzewo ma korzenie na mojej ziemi, więc figi powinny być moje. Każdy powiedziałby to samo!\nNasreddin uważnie go wysłuchał, kiwnął głową i powiedział:\n– Masz rację.",
+        "Drugi sąsiad zerwał się na nogi.\n– Chwileczkę! To ja je podlewam każdego lata, a połowa gałęzi zwisa nad moim dachem. Beze mnie to drzewo byłoby już suche! Nie byłoby sprawiedliwie zostawić mnie z niczym.\nNasreddin wysłuchał go równie uważnie, znowu kiwnął głową i powiedział:\n– Ty też masz rację.",
+        "W tym momencie wtrąciła się jego żona, która wszystko obserwowała od drzwi.\n– Przepraszam, mężu, ale czy tak się sądzi? Mówią dwie przeciwne rzeczy: nigdy nie mogliby obaj mieć racji! Powinieneś wreszcie zdecydować. Na twoim miejscu wybrałabym jednego z nich.",
+        "Nasreddin podrapał się po brodzie, chwilę pomyślał i uśmiechnął się do niej.\n– Wiesz co, żono moja? Ty też masz rację.",
+        "Dwaj sąsiedzi spojrzeli na siebie i wybuchnęli śmiechem. Złość zniknęła.\n– Może moglibyśmy podzielić się figami – zaproponował jeden.\n– I moglibyśmy je podlewać razem – dodał drugi.\nWrócili do domu jako przyjaciele, a od tamtego lata zanosili kosz fig także sędziemu.",
+        "Tę historię opowiada się w Turcji od wieków, a „Ty też masz rację” stało się powiedzeniem. Śmieszy, bo Nasreddin wydaje się niezdolny do podjęcia decyzji; ale może uczy nas, że w sporze każdy widzi część prawdy i że czasem lepiej byłoby wysłuchać, zanim się osądzi."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Nasreddin Hoca, Türkiye’de küçük bir şehir olan Akşehir’de oturuyor. Bir evi, bir eşeği ve çok akıllı bir karısı var. Önemli bir işi de var: şehrin kadısı.",
+        "Bir gün evine iki komşu geliyor. Bir sorunları var: evlerinin arasında bir incir ağacı var ve ikisi kavga ediyor.\n– Kadı efendi, dinle! – diyor birincisi. – Ağaç benim bahçemde. İncirler benim!",
+        "Nasreddin dinliyor ve cevap veriyor:\n– Haklısın.\nAdam çok memnun.",
+        "– Ama hayır, kadı efendi! – diyor ikincisi. – Benim bir kuyum var ve ağaca her gün su veriyorum. Dalları da benim evimin üstünde. Ağaç ikimizin!\nNasreddin dinliyor ve cevap veriyor:\n– Sen de haklısın.",
+        "Nasreddin’in karısı ellerini beline koymuş.\n– Kocacığım, ne diyorsun sen? Onların iki farklı fikri var. İkisi birden haklı olamaz! Biri haklıdır, biri haksız!",
+        "Nasreddin karısına bakıyor, biraz düşünüyor ve gülümsüyor.\n– Sen de haklısın, hanım.\nİki komşu gülüyor. Sonra karar veriyorlar: incirler ikisinin. Kadının da!",
+        "Fıkranın dersi şu: çoğu zaman herkes biraz haklıdır. Bu yüzden herkesi dinlemek önemlidir."
+      ],
+      "b1": [
+        "Nasreddin Hoca yüzlerce Türk fıkrasının kahramanıdır: hem bilge hem biraz deli, hem kurnaz hem saftır. Bu fıkrada, en ünlülerinden birinde, Akşehir’de kadılık yapar ve insanlar her anlaşmazlığı çözmesi için ona gelir.",
+        "Bir sabah iki komşu çıkageldi, öfkeden yüzleri kıpkırmızıydı. Evlerinin arasında yaşlı bir incir ağacı büyüyordu ve ikisi de meyvelerini istiyordu.\n– Kadı efendi, adalet istiyorum – diye başladı birincisi. – Ağacın kökleri benim arazimde, yani incirler benim olmalı. Kim olsa aynı şeyi söylerdi!\nNasreddin onu dikkatle dinledi, başıyla onayladı ve dedi ki:\n– Haklısın.",
+        "İkinci komşu ayağa fırladı.\n– Bir dakika! Her yaz onu sulayan benim, dallarının yarısı da benim damımın üstüne sarkıyor. Ben olmasam o ağaç çoktan kururdu! Beni eli boş bırakmak adil olmaz.\nNasreddin onu da aynı dikkatle dinledi, yine başıyla onayladı ve dedi ki:\n– Sen de haklısın.",
+        "O anda, her şeyi kapıdan izleyen karısı araya girdi.\n– Kusura bakma kocacığım, ama kadılık böyle mi yapılır? Birbirine zıt iki şey söylüyorlar: ikisi birden asla haklı olamaz! Artık bir karar vermelisin. Senin yerinde olsam ikisinden birini seçerdim.",
+        "Nasreddin sakalını kaşıdı, bir an düşündü ve ona gülümsedi.\n– Biliyor musun hanım? Sen de haklısın.",
+        "İki komşu birbirine baktı ve kahkahayı bastı. Öfke kaybolmuştu.\n– Belki incirleri paylaşabiliriz – diye önerdi biri.\n– Ağacı da birlikte sulayabiliriz – diye ekledi öteki.\nEvlerine dost olarak döndüler ve o yazdan sonra kadıya da bir sepet incir götürdüler.",
+        "Bu fıkra Türkiye’de yüzyıllardır anlatılır ve “Sen de haklısın” bir deyim olmuştur. Güldürür, çünkü Nasreddin karar veremeyen biri gibi görünür; ama belki de bize bir kavgada herkesin gerçeğin bir parçasını gördüğünü ve bazen yargılamadan önce dinlemenin daha iyi olacağını öğretir."
+      ]
+    },
+    "de": {
+      "a1": [
+        "Nasreddin Hodscha wohnt in Akşehir, einer kleinen Stadt in der Türkei. Er hat ein Haus, einen Esel und eine sehr kluge Frau. Er hat auch eine wichtige Arbeit: Er ist der Richter der Stadt.",
+        "Eines Tages kommen zwei Nachbarn zu seinem Haus. Sie haben ein Problem: Zwischen ihren Häusern steht ein Feigenbaum, und die beiden streiten.\n„Richter, hör zu!“, sagt der erste. „Der Baum ist in meinem Garten. Die Feigen gehören mir!“",
+        "Nasreddin hört zu und antwortet:\n„Du hast recht.“\nDer Mann ist sehr zufrieden.",
+        "„Aber nein, Richter!“, sagt der zweite. „Ich habe einen Brunnen und gebe dem Baum jeden Tag Wasser. Und die Äste sind über meinem Haus. Der Baum gehört uns beiden!“\nNasreddin hört zu und antwortet:\n„Du hast auch recht.“",
+        "Nasreddins Frau stemmt die Hände in die Hüften.\n„Mein lieber Mann, was sagst du denn da? Sie haben zwei verschiedene Meinungen. Sie können nicht beide recht haben! Einer hat recht und einer hat unrecht!“",
+        "Nasreddin sieht seine Frau an, denkt ein bisschen nach und lächelt.\n„Du hast auch recht, meine liebe Frau.“\nDie beiden Nachbarn lachen. Dann beschließen sie: Die Feigen sind für beide. Und auch für den Richter!",
+        "Das ist die Moral der Geschichte: Oft hat jeder ein bisschen recht. Darum ist es wichtig, allen zuzuhören."
+      ],
+      "b1": [
+        "Nasreddin Hodscha ist die Hauptfigur von Hunderten türkischer Geschichten: Er ist weise und ein bisschen verrückt, schlau und naiv zugleich. In dieser Geschichte, einer der berühmtesten, ist er Richter in der Stadt Akşehir, und die Leute kommen zu ihm, damit er jeden Streit schlichtet.",
+        "Eines Morgens erschienen zwei Nachbarn, rot im Gesicht vor Wut. Zwischen ihren Häusern wuchs ein alter Feigenbaum, und beide wollten die Früchte.\n„Richter, ich möchte Gerechtigkeit“, begann der erste. „Der Baum hat seine Wurzeln auf meinem Grundstück, also sollten die Feigen mir gehören. Jeder würde dasselbe sagen!“\nNasreddin hörte ihm aufmerksam zu, nickte und sagte:\n„Du hast recht.“",
+        "Der zweite Nachbar sprang auf.\n„Moment mal! Ich bin es doch, der ihn jeden Sommer gießt, und die Hälfte der Äste hängt über mein Dach. Ohne mich wäre der Baum schon vertrocknet! Es wäre nicht gerecht, mich leer ausgehen zu lassen.“\nNasreddin hörte ihm genauso aufmerksam zu, nickte wieder und sagte:\n„Du hast auch recht.“",
+        "In diesem Moment mischte sich seine Frau ein, die alles von der Tür aus verfolgt hatte.\n„Entschuldige, mein Mann, aber ist das eine Art, Richter zu sein? Sie sagen zwei entgegengesetzte Dinge: Sie könnten niemals beide recht haben! Du solltest endlich einmal entscheiden. An deiner Stelle würde ich einen der beiden wählen.“",
+        "Nasreddin kratzte sich am Bart, dachte einen Moment nach und lächelte ihr zu.\n„Weißt du was, meine liebe Frau? Du hast auch recht.“",
+        "Die beiden Nachbarn sahen sich an und brachen in Lachen aus. Die Wut war verschwunden.\n„Vielleicht könnten wir die Feigen teilen“, schlug der eine vor.\n„Und wir könnten ihn zusammen gießen“, fügte der andere hinzu.\nSie gingen als Freunde nach Hause, und von diesem Sommer an brachten sie auch dem Richter einen Korb Feigen.",
+        "Diese Geschichte erzählt man in der Türkei seit Jahrhunderten, und „Du hast auch recht“ ist zu einer Redensart geworden. Sie ist lustig, weil Nasreddin unfähig scheint, sich zu entscheiden; aber vielleicht lehrt sie uns, dass in einem Streit jeder einen Teil der Wahrheit sieht und dass es manchmal besser wäre, erst zuzuhören und dann zu urteilen."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "ナスレッディン・ホジャは、トルコの小さな町アクシェヒルに住んでいます。家とロバと、とても頭のいい奥さんがいます。大切な仕事もあります。町の裁判官です。",
+        "ある日、2人の隣人が彼の家にやって来ます。2人には問題があります。家と家のあいだにイチジクの木があって、けんかしているのです。\n「裁判官、聞いてくれ！」と1人目が言います。「木はわたしの庭にある。イチジクはわたしのものだ！」",
+        "ナスレッディンは聞いて、答えます。\n「おまえは正しい。」\n男はとても喜びます。",
+        "「とんでもない、裁判官！」と2人目が言います。「わたしは井戸を持っていて、毎日木に水をやっている。それに枝はわたしの家の上にある。木は2人のものだ！」\nナスレッディンは聞いて、答えます。\n「おまえも正しい。」",
+        "ナスレッディンの奥さんは腰に手を当てています。\n「あなた、何を言っているの？2人は考えがちがうのよ。2人とも正しいなんてありえない！1人が正しくて、もう1人はまちがっているの！」",
+        "ナスレッディンは奥さんを見て、少し考えて、ほほえみます。\n「おまえも正しいよ。」\n2人の隣人は笑います。それから決めます。イチジクは2人のもの。そして裁判官のものでもあります！",
+        "このお話の教訓：たいてい、だれにでも少しずつ正しいところがあります。だから、みんなの話を聞くことが大切です。"
+      ],
+      "b1": [
+        "ナスレッディン・ホジャは、何百ものトルコのお話の主人公です。賢くて少し変わり者、ずるがしこいのにお人よし、そのどちらでもあるのです。このお話は、いちばん有名なものの1つで、彼はアクシェヒルの町の裁判官をしていて、人々はどんな争いも解決してもらおうと彼のところへやって来ます。",
+        "ある朝、2人の隣人が怒りで顔を真っ赤にしてやって来ました。2人の家のあいだには古いイチジクの木が生えていて、2人とも実がほしかったのです。\n「裁判官、正しい裁きをお願いしたい」と1人目が話しはじめました。「木の根はわたしの土地にある。だからイチジクはわたしのものであるべきだ。だれだって同じことを言うだろう！」\nナスレッディンは注意深く話を聞き、うなずいて言いました。\n「おまえは正しい。」",
+        "2人目の隣人がさっと立ち上がりました。\n「ちょっと待ってくれ！毎年夏に水をやっているのはわたしだし、枝の半分はわたしの家の屋根の上に垂れている。わたしがいなければ、あの木はとっくに枯れているだろう！わたしに何もくれないなんて、公平じゃない。」\nナスレッディンは同じように注意深く話を聞き、またうなずいて言いました。\n「おまえも正しい。」",
+        "そのとき、戸口から全部見ていた奥さんが口をはさみました。\n「ちょっと、あなた、それが裁判官のやり方なの？2人は正反対のことを言っているのよ。2人とも正しいなんて、ありえないわ！いいかげんに決めるべきよ。わたしなら、どちらか1人を選ぶわ。」",
+        "ナスレッディンはひげをかき、少し考えて、奥さんにほほえみかけました。\n「なあ、おまえ。おまえも正しいよ。」",
+        "2人の隣人は顔を見合わせて、どっと笑い出しました。怒りは消えていました。\n「イチジクを分けたらどうだろう」と1人が提案しました。\n「それに、いっしょに水をやればいい」ともう1人が付け加えました。\n2人は友だちになって家に帰り、その夏から、裁判官にもイチジクをひとかご届けるようになりました。",
+        "このお話はトルコで何世紀も語りつがれ、「おまえも正しい」はことわざのようになりました。ナスレッディンが何も決められない人に見えるので笑えます。でも、もしかするとこのお話は、争いではだれもが真実の一部を見ていること、そして、ときには裁く前に聞くほうがいいことを教えてくれるのかもしれません。"
+      ]
+    }
+  }
+}

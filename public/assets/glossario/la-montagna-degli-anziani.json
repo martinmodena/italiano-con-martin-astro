@@ -1,0 +1,723 @@
+{
+  "id": "la-montagna-degli-anziani",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "il paese",
+      "forme": ["paese"],
+      "formeEsempi": ["paesi"],
+      "esempi": ["Mia nonna abita in un piccolo paese.", "L’Italia è un paese bellissimo.", "In estate i paesi di montagna sono pieni di turisti."],
+      "traduzioni": { "en": "village; country", "es": "pueblo; país", "pt": "aldeia, vilarejo; país", "fr": "village; pays", "cs": "vesnice; země", "pl": "wioska; kraj", "tr": "köy, kasaba; ülke", "de": "Dorf; Land", "ja": "村；国" }
+    },
+    {
+      "parola": "ai piedi di",
+      "forme": ["piedi"],
+      "formeEsempi": ["piede"],
+      "esempi": ["Il paese è ai piedi delle Alpi.", "Mi fanno male i piedi.", "Andiamo a piedi?"],
+      "traduzioni": { "en": "at the foot of", "es": "al pie de", "pt": "ao pé de", "fr": "au pied de", "cs": "na úpatí", "pl": "u stóp", "tr": "eteğinde", "de": "am Fuß von", "ja": "〜のふもとに" }
+    },
+    {
+      "parola": "la montagna",
+      "forme": ["montagna"],
+      "formeEsempi": ["montagne"],
+      "esempi": ["D’estate andiamo in montagna.", "Le montagne sono coperte di neve.", "Questa montagna è alta tremila metri."],
+      "traduzioni": { "en": "mountain", "es": "montaña", "pt": "montanha", "fr": "montagne", "cs": "hora", "pl": "góra", "tr": "dağ", "de": "Berg", "ja": "山" }
+    },
+    {
+      "parola": "il signore",
+      "forme": ["signore"],
+      "formeEsempi": ["signori"],
+      "esempi": ["Il signore del castello era molto ricco.", "Buongiorno, signore!", "Quel signore è il mio vicino."],
+      "traduzioni": { "en": "lord; gentleman, sir", "es": "señor", "pt": "senhor", "fr": "seigneur; monsieur", "cs": "pán", "pl": "pan", "tr": "bey, efendi", "de": "Herr, Fürst", "ja": "殿様；（男の）かた" }
+    },
+    {
+      "parola": "crudele",
+      "forme": ["crudele"],
+      "formeEsempi": ["crudeli"],
+      "esempi": ["Il re della favola è crudele.", "Non essere crudele con gli animali!", "È stata una decisione crudele."],
+      "traduzioni": { "en": "cruel", "es": "cruel", "pt": "cruel", "fr": "cruel", "cs": "krutý", "pl": "okrutny", "tr": "zalim, acımasız", "de": "grausam", "ja": "残酷な" }
+    },
+    {
+      "parola": "l’anziano",
+      "forme": ["anziani"],
+      "formeEsempi": ["anziano", "anziana"],
+      "esempi": ["Mio nonno è un anziano molto attivo.", "Sull’autobus lasciamo il posto agli anziani.", "Una signora anziana mi ha chiesto la strada."],
+      "traduzioni": { "en": "elderly person; elderly", "es": "anciano", "pt": "idoso", "fr": "personne âgée", "cs": "starý člověk, senior", "pl": "starsza osoba, starzec", "tr": "yaşlı", "de": "älterer Mensch, alt", "ja": "お年寄り、年配の" }
+    },
+    {
+      "parola": "il riso",
+      "forme": ["riso"],
+      "esempi": ["Stasera faccio il riso con le verdure.", "In Giappone si mangia molto riso.", "Il risotto si fa con il riso."],
+      "traduzioni": { "en": "rice", "es": "arroz", "pt": "arroz", "fr": "riz", "cs": "rýže", "pl": "ryż", "tr": "pirinç", "de": "Reis", "ja": "米、ごはん" }
+    },
+    {
+      "parola": "la legge",
+      "forme": ["legge"],
+      "formeEsempi": ["leggi"],
+      "esempi": ["La legge è uguale per tutti.", "Il governo ha fatto una nuova legge.", "Bisogna rispettare le leggi."],
+      "traduzioni": { "en": "law", "es": "ley", "pt": "lei", "fr": "loi", "cs": "zákon", "pl": "prawo, ustawa", "tr": "kanun, yasa", "de": "Gesetz", "ja": "法、おきて" }
+    },
+    {
+      "parola": "terribile",
+      "forme": ["terribile"],
+      "formeEsempi": ["terribili"],
+      "esempi": ["Oggi fa un caldo terribile.", "Ho avuto un’idea terribile.", "Sono notizie terribili."],
+      "traduzioni": { "en": "terrible", "es": "terrible", "pt": "terrível", "fr": "terrible", "cs": "hrozný", "pl": "straszny", "tr": "korkunç", "de": "schrecklich", "ja": "ひどい、恐ろしい" }
+    },
+    {
+      "parola": "compiere (gli anni)",
+      "forme": ["compiva", "compiuto"],
+      "formeEsempi": ["compie", "compio"],
+      "esempi": ["Domani mio figlio compie dieci anni.", "Quando ho compiuto diciotto anni, ho fatto una festa.", "Compio gli anni a maggio."],
+      "traduzioni": { "en": "to turn (an age)", "es": "cumplir (años)", "pt": "fazer (anos)", "fr": "avoir (… ans), fêter ses … ans", "cs": "dovršit (věk), mít narozeniny", "pl": "skończyć (… lat)", "tr": "(… yaşına) girmek", "de": "(… Jahre alt) werden", "ja": "（〜歳に）なる" }
+    },
+    {
+      "parola": "portare",
+      "forme": ["portato", "portate", "portatemi", "porterà"],
+      "formeEsempi": ["porto", "porti"],
+      "esempi": ["Porto il cane al parco.", "Mi hai portato un regalo?", "Portatemi un bicchiere d’acqua, per favore!"],
+      "traduzioni": { "en": "to carry, to take, to bring", "es": "llevar, traer", "pt": "levar, trazer", "fr": "porter, apporter", "cs": "nést, přinést", "pl": "nieść, przynieść", "tr": "götürmek, getirmek", "de": "tragen, bringen", "ja": "運ぶ、持って来る" }
+    },
+    {
+      "parola": "lasciare",
+      "forme": ["lasciato", "lasciava", "lasciarla"],
+      "formeEsempi": ["lascio", "lascia"],
+      "esempi": ["Lascio la macchina davanti a casa.", "Mi ha lasciato un messaggio.", "Lascia la porta aperta, per favore."],
+      "traduzioni": { "en": "to leave", "es": "dejar", "pt": "deixar", "fr": "laisser", "cs": "nechat", "pl": "zostawić", "tr": "bırakmak", "de": "lassen, zurücklassen", "ja": "置いていく、残す" }
+    },
+    {
+      "parola": "il contadino",
+      "forme": ["contadino"],
+      "formeEsempi": ["contadini"],
+      "esempi": ["Il contadino lavora nei campi.", "I contadini si alzano presto.", "Compro le uova da un contadino."],
+      "traduzioni": { "en": "farmer, peasant", "es": "campesino", "pt": "camponês", "fr": "paysan", "cs": "rolník, sedlák", "pl": "chłop, rolnik", "tr": "çiftçi, köylü", "de": "Bauer", "ja": "農民、お百姓" }
+    },
+    {
+      "parola": "rispettare",
+      "forme": ["rispettare"],
+      "formeEsempi": ["rispetto", "rispetta"],
+      "esempi": ["Bisogna rispettare gli altri.", "Rispetto molto il mio professore.", "Chi non rispetta le regole paga una multa."],
+      "traduzioni": { "en": "to respect, to obey", "es": "respetar", "pt": "respeitar", "fr": "respecter", "cs": "respektovat, dodržovat", "pl": "szanować, przestrzegać", "tr": "saygı göstermek, uymak", "de": "respektieren, einhalten", "ja": "守る、尊重する" }
+    },
+    {
+      "parola": "la spalla",
+      "forme": ["spalle"],
+      "formeEsempi": ["spalla"],
+      "esempi": ["Il papà porta il bambino sulle spalle.", "Mi fa male la spalla.", "Ha alzato le spalle e non ha risposto."],
+      "traduzioni": { "en": "shoulder", "es": "hombro", "pt": "ombro", "fr": "épaule", "cs": "rameno", "pl": "ramię", "tr": "omuz", "de": "Schulter", "ja": "肩" }
+    },
+    {
+      "parola": "partire",
+      "forme": ["partito"],
+      "formeEsempi": ["parto", "parte", "partiamo", "partiti"],
+      "esempi": ["Il treno parte alle otto.", "Domani parto per Roma.", "Sono partiti senza salutare."],
+      "traduzioni": { "en": "to leave, to set off", "es": "salir, partir", "pt": "partir", "fr": "partir", "cs": "odjet, vyrazit", "pl": "wyjechać, wyruszyć", "tr": "yola çıkmak", "de": "abfahren, aufbrechen", "ja": "出発する" }
+    },
+    {
+      "parola": "il sentiero",
+      "forme": ["sentiero"],
+      "formeEsempi": ["sentieri"],
+      "esempi": ["Seguiamo il sentiero nel bosco.", "Questo sentiero porta al lago.", "In montagna ci sono molti sentieri."],
+      "traduzioni": { "en": "path, trail", "es": "sendero", "pt": "trilha", "fr": "sentier", "cs": "stezka", "pl": "ścieżka", "tr": "patika", "de": "Pfad, Weg", "ja": "山道、小道" }
+    },
+    {
+      "parola": "buio",
+      "forme": ["buio"],
+      "formeEsempi": ["buia"],
+      "esempi": ["D’inverno alle cinque è già buio.", "Ho paura del buio.", "La stanza è buia: accendi la luce!"],
+      "traduzioni": { "en": "dark; darkness", "es": "oscuro; oscuridad", "pt": "escuro; escuridão", "fr": "sombre; obscurité", "cs": "tmavý; tma", "pl": "ciemny; ciemność", "tr": "karanlık", "de": "dunkel; Dunkelheit", "ja": "暗い；暗やみ" }
+    },
+    {
+      "parola": "spezzare",
+      "forme": ["spezzava"],
+      "formeEsempi": ["spezzare", "spezzato", "spezza"],
+      "esempi": ["Il vento ha spezzato un ramo.", "Spezza il pane con le mani.", "Non spezzare gli spaghetti!"],
+      "traduzioni": { "en": "to break (off), to snap", "es": "romper, quebrar", "pt": "quebrar, partir", "fr": "casser, briser", "cs": "zlomit, ulomit", "pl": "łamać, złamać", "tr": "kırmak", "de": "abbrechen, zerbrechen", "ja": "折る" }
+    },
+    {
+      "parola": "il ramo (il rametto)",
+      "forme": ["rami", "rametti"],
+      "formeEsempi": ["ramo", "rametto"],
+      "esempi": ["Un uccello canta sul ramo.", "Il vento ha rotto molti rami.", "Per il fuoco servono dei rametti secchi."],
+      "traduzioni": { "en": "branch (twig)", "es": "rama (ramita)", "pt": "galho (raminho)", "fr": "branche (brindille)", "cs": "větev (větvička)", "pl": "gałąź (gałązka)", "tr": "dal (ince dal)", "de": "Ast (Zweig)", "ja": "枝（小枝）" }
+    },
+    {
+      "parola": "cadere",
+      "forme": ["cadere"],
+      "formeEsempi": ["cade", "caduto", "caduta"],
+      "esempi": ["Attento, non cadere!", "Mi è caduto il telefono.", "In autunno cadono le foglie e la pioggia cade forte."],
+      "traduzioni": { "en": "to fall", "es": "caer", "pt": "cair", "fr": "tomber", "cs": "padat, spadnout", "pl": "upaść, spadać", "tr": "düşmek", "de": "fallen", "ja": "落ちる" }
+    },
+    {
+      "parola": "la strada",
+      "forme": ["strada"],
+      "formeEsempi": ["strade"],
+      "esempi": ["Scusi, qual è la strada per la stazione?", "Abito in una strada tranquilla.", "Le strade sono bagnate."],
+      "traduzioni": { "en": "road, way, street", "es": "camino, calle", "pt": "caminho, rua, estrada", "fr": "chemin, route, rue", "cs": "cesta, ulice", "pl": "droga, ulica", "tr": "yol, sokak", "de": "Weg, Straße", "ja": "道" }
+    },
+    {
+      "parola": "tornare",
+      "forme": ["tornare", "tornato", "tornerai"],
+      "formeEsempi": ["torno", "torni"],
+      "esempi": ["Torno a casa alle sette.", "Quando torni dalle vacanze?", "Sono tornato ieri da Parigi."],
+      "traduzioni": { "en": "to go back, to return", "es": "volver, regresar", "pt": "voltar", "fr": "revenir, rentrer", "cs": "vrátit se", "pl": "wrócić", "tr": "dönmek", "de": "zurückkehren, zurückkommen", "ja": "帰る、もどる" }
+    },
+    {
+      "parola": "piangere",
+      "forme": ["piangeva"],
+      "formeEsempi": ["piango", "piange", "pianto", "piangere"],
+      "esempi": ["Il bambino piange perché ha fame.", "Ho pianto alla fine del film.", "Non piangere, va tutto bene!"],
+      "traduzioni": { "en": "to cry, to weep", "es": "llorar", "pt": "chorar", "fr": "pleurer", "cs": "plakat", "pl": "płakać", "tr": "ağlamak", "de": "weinen", "ja": "泣く" }
+    },
+    {
+      "parola": "nascondere",
+      "forme": ["nascosto", "nascosta"],
+      "formeEsempi": ["nascondo", "nascondere", "nascondi"],
+      "esempi": ["Ho nascosto il regalo nell’armadio.", "Dove nascondi le chiavi?", "Il gatto si è nascosto sotto il letto."],
+      "traduzioni": { "en": "to hide", "es": "esconder", "pt": "esconder", "fr": "cacher", "cs": "schovat, ukrýt", "pl": "ukryć, schować", "tr": "saklamak", "de": "verstecken", "ja": "かくす" }
+    },
+    {
+      "parola": "segreto",
+      "forme": ["segreta"],
+      "formeEsempi": ["segreto", "segreti"],
+      "esempi": ["Ti dico un segreto.", "Nel castello c’è una porta segreta.", "È la ricetta segreta della nonna."],
+      "traduzioni": { "en": "secret", "es": "secreto", "pt": "secreto", "fr": "secret", "cs": "tajný; tajemství", "pl": "tajny; sekret", "tr": "gizli; sır", "de": "geheim; Geheimnis", "ja": "秘密の；秘密" }
+    },
+    {
+      "parola": "il pavimento",
+      "forme": ["pavimento"],
+      "esempi": ["Il pavimento della cucina è bagnato.", "Il bambino gioca sul pavimento.", "Abbiamo un pavimento di legno."],
+      "traduzioni": { "en": "floor", "es": "suelo, piso", "pt": "chão, piso", "fr": "sol, plancher", "cs": "podlaha", "pl": "podłoga", "tr": "zemin, döşeme", "de": "Fußboden", "ja": "床" }
+    },
+    {
+      "parola": "il re",
+      "forme": ["re"],
+      "esempi": ["Il re vive in un grande castello.", "Nella favola il re ha tre figlie.", "Vittorio Emanuele II è stato il primo re d’Italia."],
+      "traduzioni": { "en": "king", "es": "rey", "pt": "rei", "fr": "roi", "cs": "král", "pl": "król", "tr": "kral", "de": "König", "ja": "王" }
+    },
+    {
+      "parola": "straniero",
+      "forme": ["straniero"],
+      "formeEsempi": ["straniera", "stranieri"],
+      "esempi": ["Studio una lingua straniera.", "In questa città ci sono molti stranieri.", "Il film è di un regista straniero."],
+      "traduzioni": { "en": "foreign; foreigner", "es": "extranjero", "pt": "estrangeiro", "fr": "étranger", "cs": "cizí; cizinec", "pl": "obcy, zagraniczny; cudzoziemiec", "tr": "yabancı", "de": "ausländisch, fremd; Ausländer", "ja": "外国の；外国人" }
+    },
+    {
+      "parola": "conquistare",
+      "forme": ["conquistare"],
+      "formeEsempi": ["conquistato"],
+      "esempi": ["I Romani hanno conquistato molti paesi.", "Il re voleva conquistare il mondo.", "Con la sua gentilezza ha conquistato tutti."],
+      "traduzioni": { "en": "to conquer, to win over", "es": "conquistar", "pt": "conquistar", "fr": "conquérir", "cs": "dobýt, získat", "pl": "podbić, zdobyć", "tr": "fethetmek", "de": "erobern", "ja": "征服する" }
+    },
+    {
+      "parola": "impossibile",
+      "forme": ["impossibile"],
+      "esempi": ["Niente è impossibile!", "È impossibile trovare parcheggio in centro.", "Mi chiede una cosa impossibile."],
+      "traduzioni": { "en": "impossible", "es": "imposible", "pt": "impossível", "fr": "impossible", "cs": "nemožný", "pl": "niemożliwy", "tr": "imkânsız", "de": "unmöglich", "ja": "不可能な、無理な" }
+    },
+    {
+      "parola": "la corda",
+      "forme": ["corda"],
+      "formeEsempi": ["corde"],
+      "esempi": ["Lega la barca con una corda.", "I bambini saltano la corda.", "La chitarra ha sei corde."],
+      "traduzioni": { "en": "rope, cord; string", "es": "cuerda", "pt": "corda", "fr": "corde", "cs": "provaz, lano; struna", "pl": "sznur, lina; struna", "tr": "ip, halat; tel", "de": "Seil, Strick; Saite", "ja": "縄、ロープ；弦" }
+    },
+    {
+      "parola": "la cenere",
+      "forme": ["cenere"],
+      "formeEsempi": ["ceneri"],
+      "esempi": ["Nel camino è rimasta solo la cenere.", "Il vulcano ha coperto il paese di cenere.", "Dopo l’incendio c’erano ceneri dappertutto."],
+      "traduzioni": { "en": "ash, ashes", "es": "ceniza", "pt": "cinza", "fr": "cendre", "cs": "popel", "pl": "popiół", "tr": "kül", "de": "Asche", "ja": "灰" }
+    },
+    {
+      "parola": "la guerra",
+      "forme": ["guerra"],
+      "formeEsempi": ["guerre"],
+      "esempi": ["Mio nonno ha raccontato la guerra.", "Nessuno vuole la guerra.", "Le guerre portano solo dolore."],
+      "traduzioni": { "en": "war", "es": "guerra", "pt": "guerra", "fr": "guerre", "cs": "válka", "pl": "wojna", "tr": "savaş", "de": "Krieg", "ja": "戦争" }
+    },
+    {
+      "parola": "disperato",
+      "forme": ["disperato"],
+      "formeEsempi": ["disperata", "disperati"],
+      "esempi": ["Ho perso il passaporto: sono disperato!", "La madre era disperata.", "Erano disperati, ma qualcuno li ha aiutati."],
+      "traduzioni": { "en": "desperate, in despair", "es": "desesperado", "pt": "desesperado", "fr": "désespéré", "cs": "zoufalý", "pl": "zrozpaczony", "tr": "çaresiz, umutsuz", "de": "verzweifelt", "ja": "途方に暮れた、必死の" }
+    },
+    {
+      "parola": "raccontare",
+      "forme": ["raccontato", "racconta"],
+      "formeEsempi": ["racconto", "raccontare", "racconti"],
+      "esempi": ["Mi racconti com’è andata?", "La nonna racconta sempre storie bellissime.", "Ti ho raccontato del mio viaggio?"],
+      "traduzioni": { "en": "to tell (a story)", "es": "contar", "pt": "contar", "fr": "raconter", "cs": "vyprávět", "pl": "opowiadać", "tr": "anlatmak", "de": "erzählen", "ja": "話す、語る" }
+    },
+    {
+      "parola": "bruciare",
+      "forme": ["bruciala"],
+      "formeEsempi": ["bruciare", "bruciato", "brucia"],
+      "esempi": ["Attento, il forno brucia!", "Ho bruciato la torta.", "Non bruciare la carta in casa!"],
+      "traduzioni": { "en": "to burn", "es": "quemar", "pt": "queimar", "fr": "brûler", "cs": "pálit, spálit", "pl": "palić, spalić", "tr": "yakmak", "de": "verbrennen", "ja": "燃やす、焼く" }
+    },
+    {
+      "parola": "piano piano",
+      "forme": ["piano"],
+      "esempi": ["Piano piano imparo l’italiano.", "Parla piano, il bambino dorme.", "Abito al primo piano."],
+      "traduzioni": { "en": "slowly, little by little", "es": "poco a poco, despacio", "pt": "devagarinho, aos poucos", "fr": "tout doucement, petit à petit", "cs": "pomalu, pomaloučku", "pl": "powoli, po trochu", "tr": "yavaş yavaş", "de": "ganz langsam, nach und nach", "ja": "ゆっくり、少しずつ" }
+    },
+    {
+      "parola": "la pietra",
+      "forme": ["pietra"],
+      "formeEsempi": ["pietre"],
+      "esempi": ["La casa è di pietra.", "Mi sono seduto su una pietra.", "Queste pietre sono molto antiche."],
+      "traduzioni": { "en": "stone", "es": "piedra", "pt": "pedra", "fr": "pierre", "cs": "kámen", "pl": "kamień", "tr": "taş", "de": "Stein", "ja": "石" }
+    },
+    {
+      "parola": "rinunciare",
+      "forme": ["rinunciato"],
+      "formeEsempi": ["rinuncio", "rinunciare"],
+      "esempi": ["Non rinuncio al caffè!", "Ha rinunciato al viaggio per il lavoro.", "È difficile rinunciare ai dolci."],
+      "traduzioni": { "en": "to give up", "es": "renunciar", "pt": "renunciar, desistir", "fr": "renoncer", "cs": "vzdát se", "pl": "zrezygnować", "tr": "vazgeçmek", "de": "verzichten, aufgeben", "ja": "あきらめる、断念する" }
+    },
+    {
+      "parola": "la verità",
+      "forme": ["verità"],
+      "esempi": ["Dimmi la verità!", "Non è tutta la verità.", "La verità è che sono stanco."],
+      "traduzioni": { "en": "truth", "es": "verdad", "pt": "verdade", "fr": "vérité", "cs": "pravda", "pl": "prawda", "tr": "gerçek, doğru", "de": "Wahrheit", "ja": "真実、本当のこと" }
+    },
+    {
+      "parola": "cancellare",
+      "forme": ["cancellato"],
+      "formeEsempi": ["cancello", "cancellare"],
+      "esempi": ["Hanno cancellato il volo per la neve.", "Cancello la parola sbagliata.", "Puoi cancellare la foto, per favore?"],
+      "traduzioni": { "en": "to cancel, to delete, to abolish", "es": "cancelar, borrar, abolir", "pt": "cancelar, apagar, abolir", "fr": "annuler, effacer, abolir", "cs": "zrušit, smazat", "pl": "odwołać, skasować, znieść", "tr": "iptal etmek, silmek, kaldırmak", "de": "absagen, löschen, aufheben", "ja": "取り消す、廃止する" }
+    },
+    {
+      "parola": "la saggezza",
+      "forme": ["saggezza"],
+      "esempi": ["La saggezza viene con l’età.", "Ammiro la saggezza di mia nonna.", "Questo proverbio è pieno di saggezza."],
+      "traduzioni": { "en": "wisdom", "es": "sabiduría", "pt": "sabedoria", "fr": "sagesse", "cs": "moudrost", "pl": "mądrość", "tr": "bilgelik", "de": "Weisheit", "ja": "知恵" }
+    },
+    {
+      "parola": "il tesoro",
+      "forme": ["tesoro"],
+      "formeEsempi": ["tesori"],
+      "esempi": ["I pirati cercano il tesoro.", "I musei italiani sono pieni di tesori.", "Vieni qui, tesoro!"],
+      "traduzioni": { "en": "treasure; (to a person) darling", "es": "tesoro", "pt": "tesouro", "fr": "trésor", "cs": "poklad", "pl": "skarb", "tr": "hazine", "de": "Schatz", "ja": "宝物" }
+    },
+    {
+      "parola": "governare",
+      "forme": ["governava"],
+      "formeEsempi": ["governare", "governa"],
+      "esempi": ["Chi governa il paese adesso?", "È difficile governare una grande città.", "Il re governava con giustizia."],
+      "traduzioni": { "en": "to govern, to rule", "es": "gobernar", "pt": "governar", "fr": "gouverner", "cs": "vládnout", "pl": "rządzić", "tr": "yönetmek", "de": "regieren", "ja": "治める" }
+    },
+    {
+      "parola": "il peso",
+      "forme": ["peso"],
+      "formeEsempi": ["pesi"],
+      "esempi": ["Qual è il tuo peso?", "Questa valigia ha un peso di venti chili.", "Non voglio essere un peso per nessuno."],
+      "traduzioni": { "en": "weight; burden", "es": "peso; carga", "pt": "peso; fardo", "fr": "poids; fardeau", "cs": "váha; přítěž, břemeno", "pl": "waga; ciężar", "tr": "ağırlık; yük", "de": "Gewicht; Last", "ja": "重さ；重荷、お荷物" }
+    },
+    {
+      "parola": "osare",
+      "forme": ["osava"],
+      "formeEsempi": ["oso", "osare", "osi"],
+      "esempi": ["Non oso chiederle di uscire.", "Nessuno osava parlare.", "Come osi rispondermi così?"],
+      "traduzioni": { "en": "to dare", "es": "atreverse, osar", "pt": "ousar, atrever-se", "fr": "oser", "cs": "odvážit se", "pl": "odważyć się, śmieć", "tr": "cesaret etmek", "de": "wagen", "ja": "あえて〜する" }
+    },
+    {
+      "parola": "opporsi",
+      "forme": ["opporsi"],
+      "formeEsempi": ["oppongo", "oppone"],
+      "esempi": ["Mi oppongo a questa idea.", "I cittadini volevano opporsi alla nuova legge.", "Il padre si oppone al matrimonio."],
+      "traduzioni": { "en": "to oppose, to resist", "es": "oponerse", "pt": "opor-se", "fr": "s’opposer", "cs": "postavit se proti, odporovat", "pl": "sprzeciwić się", "tr": "karşı çıkmak", "de": "sich widersetzen", "ja": "反対する、逆らう" }
+    },
+    {
+      "parola": "triste",
+      "forme": ["triste"],
+      "formeEsempi": ["tristi"],
+      "esempi": ["Perché sei triste?", "È una canzone triste.", "Le giornate di pioggia mi rendono triste."],
+      "traduzioni": { "en": "sad", "es": "triste", "pt": "triste", "fr": "triste", "cs": "smutný", "pl": "smutny", "tr": "üzgün, hüzünlü", "de": "traurig", "ja": "悲しい" }
+    },
+    {
+      "parola": "caricarsi",
+      "forme": ["caricata"],
+      "formeEsempi": ["carico", "caricare", "caricato"],
+      "esempi": ["Ho caricato le valigie in macchina.", "Carico il telefono ogni notte.", "Si è caricata lo zaino sulle spalle."],
+      "traduzioni": { "en": "to load, to take (on one’s back)", "es": "cargar(se)", "pt": "carregar", "fr": "charger, prendre (sur son dos)", "cs": "naložit, vzít na sebe", "pl": "załadować, wziąć na plecy", "tr": "yüklemek, sırtına almak", "de": "laden, sich aufladen", "ja": "背負う、積む" }
+    },
+    {
+      "parola": "la schiena",
+      "forme": ["schiena"],
+      "esempi": ["Mi fa male la schiena.", "Dormo sulla schiena.", "Porta lo zaino sulla schiena."],
+      "traduzioni": { "en": "back (of the body)", "es": "espalda", "pt": "costas", "fr": "dos", "cs": "záda", "pl": "plecy", "tr": "sırt", "de": "Rücken", "ja": "背中" }
+    },
+    {
+      "parola": "pesante",
+      "forme": ["pesante"],
+      "formeEsempi": ["pesanti"],
+      "esempi": ["Questa valigia è troppo pesante.", "Oggi ho una giornata pesante.", "Ho le gambe pesanti dopo la corsa."],
+      "traduzioni": { "en": "heavy", "es": "pesado", "pt": "pesado", "fr": "lourd", "cs": "těžký", "pl": "ciężki", "tr": "ağır", "de": "schwer", "ja": "重い" }
+    },
+    {
+      "parola": "il rumore",
+      "forme": ["rumore"],
+      "formeEsempi": ["rumori"],
+      "esempi": ["Che cos’è questo rumore?", "Di notte sento il rumore del mare.", "Non fate rumore, il bambino dorme!"],
+      "traduzioni": { "en": "noise, sound", "es": "ruido", "pt": "barulho, ruído", "fr": "bruit", "cs": "hluk, zvuk", "pl": "hałas, dźwięk", "tr": "ses, gürültü", "de": "Geräusch, Lärm", "ja": "音、物音" }
+    },
+    {
+      "parola": "perdersi",
+      "forme": ["perderai"],
+      "formeEsempi": ["perso", "perdo", "perdere"],
+      "esempi": ["Ho perso le chiavi.", "In questa città mi perdo sempre.", "Non perdere il treno!"],
+      "traduzioni": { "en": "to get lost; to lose", "es": "perderse; perder", "pt": "perder-se; perder", "fr": "se perdre; perdre", "cs": "ztratit se, zabloudit; ztratit", "pl": "zgubić się; zgubić", "tr": "kaybolmak; kaybetmek", "de": "sich verlaufen; verlieren", "ja": "道に迷う；なくす" }
+    },
+    {
+      "parola": "trattenere le lacrime",
+      "forme": ["trattenere", "lacrime"],
+      "formeEsempi": ["trattengo", "trattenuto", "lacrima"],
+      "esempi": ["Non riesco a trattenere le lacrime.", "Ho trattenuto il respiro sott’acqua.", "Una lacrima le è scesa sul viso."],
+      "traduzioni": { "en": "to hold back tears", "es": "contener las lágrimas", "pt": "segurar as lágrimas", "fr": "retenir ses larmes", "cs": "zadržet slzy", "pl": "powstrzymać łzy", "tr": "gözyaşlarını tutmak", "de": "die Tränen zurückhalten", "ja": "涙をこらえる" }
+    },
+    {
+      "parola": "abbandonare",
+      "forme": ["abbandonato", "abbandonata", "abbandona"],
+      "formeEsempi": ["abbandono", "abbandonare"],
+      "esempi": ["Non abbandonare mai un cane!", "Hanno abbandonato la vecchia casa.", "Non abbandono il mio sogno."],
+      "traduzioni": { "en": "to abandon, to leave behind", "es": "abandonar", "pt": "abandonar", "fr": "abandonner", "cs": "opustit", "pl": "porzucić, opuścić", "tr": "terk etmek", "de": "aussetzen, im Stich lassen", "ja": "捨てる、見捨てる" }
+    },
+    {
+      "parola": "scavare",
+      "forme": ["scavato"],
+      "formeEsempi": ["scavo", "scavare", "scava"],
+      "esempi": ["Il cane scava una buca in giardino.", "Gli archeologi hanno scavato per anni.", "Scavo la terra per piantare un albero."],
+      "traduzioni": { "en": "to dig", "es": "cavar, excavar", "pt": "cavar", "fr": "creuser", "cs": "kopat, vykopat", "pl": "kopać, wykopać", "tr": "kazmak", "de": "graben", "ja": "掘る" }
+    },
+    {
+      "parola": "nemmeno",
+      "forme": ["nemmeno"],
+      "esempi": ["Non ho fame e nemmeno sete.", "Non l’ho detto nemmeno a mia madre.", "Nemmeno io lo so!"],
+      "traduzioni": { "en": "not even; neither", "es": "ni siquiera; tampoco", "pt": "nem (mesmo); também não", "fr": "même pas; non plus", "cs": "ani", "pl": "nawet nie; też nie", "tr": "bile … değil; de … değil", "de": "nicht einmal; auch nicht", "ja": "〜さえ…ない" }
+    },
+    {
+      "parola": "potente",
+      "forme": ["potente"],
+      "formeEsempi": ["potenti"],
+      "esempi": ["È l’uomo più potente del paese.", "Questa macchina ha un motore potente.", "I re erano molto potenti."],
+      "traduzioni": { "en": "powerful", "es": "poderoso", "pt": "poderoso", "fr": "puissant", "cs": "mocný", "pl": "potężny", "tr": "güçlü", "de": "mächtig", "ja": "強い、力のある" }
+    },
+    {
+      "parola": "la sfida",
+      "forme": ["sfida"],
+      "formeEsempi": ["sfide"],
+      "esempi": ["Imparare il giapponese è una bella sfida.", "Accetto la sfida!", "La vita è piena di sfide."],
+      "traduzioni": { "en": "challenge", "es": "desafío, reto", "pt": "desafio", "fr": "défi", "cs": "výzva", "pl": "wyzwanie", "tr": "meydan okuma", "de": "Herausforderung", "ja": "挑戦、難題" }
+    },
+    {
+      "parola": "infilare",
+      "forme": ["infilate"],
+      "formeEsempi": ["infilo", "infilare", "infilato"],
+      "esempi": ["Infilo il filo nell’ago.", "Ha infilato le mani in tasca.", "Infilate le scarpe, usciamo!"],
+      "traduzioni": { "en": "to thread, to slip (into)", "es": "enhebrar, meter", "pt": "enfiar", "fr": "enfiler", "cs": "navléknout, strčit", "pl": "nawlec, wsunąć", "tr": "geçirmek, sokmak", "de": "einfädeln, stecken", "ja": "通す、入れる" }
+    },
+    {
+      "parola": "il filo",
+      "forme": ["filo"],
+      "formeEsempi": ["fili"],
+      "esempi": ["Mi serve ago e filo.", "Il filo del telefono è troppo corto.", "Ho perso il filo del discorso."],
+      "traduzioni": { "en": "thread", "es": "hilo", "pt": "fio, linha", "fr": "fil", "cs": "nit", "pl": "nitka, nić", "tr": "iplik", "de": "Faden", "ja": "糸" }
+    },
+    {
+      "parola": "la conchiglia",
+      "forme": ["conchiglia"],
+      "formeEsempi": ["conchiglie"],
+      "esempi": ["Sulla spiaggia ho trovato una conchiglia.", "I bambini raccolgono conchiglie.", "Questa conchiglia ha la forma di una spirale."],
+      "traduzioni": { "en": "shell, seashell", "es": "concha, caracola", "pt": "concha", "fr": "coquillage", "cs": "mušle, lastura", "pl": "muszla", "tr": "deniz kabuğu", "de": "Muschel", "ja": "貝がら" }
+    },
+    {
+      "parola": "dichiarare guerra",
+      "forme": ["dichiaro"],
+      "formeEsempi": ["dichiarato", "dichiarare"],
+      "esempi": ["Il re ha dichiarato guerra al paese vicino.", "Dichiaro aperta la riunione.", "Devi dichiarare i tuoi redditi."],
+      "traduzioni": { "en": "to declare war", "es": "declarar la guerra", "pt": "declarar guerra", "fr": "déclarer la guerre", "cs": "vyhlásit válku", "pl": "wypowiedzieć wojnę", "tr": "savaş ilan etmek", "de": "den Krieg erklären", "ja": "宣戦布告する" }
+    },
+    {
+      "parola": "il consigliere",
+      "forme": ["consiglieri"],
+      "formeEsempi": ["consigliere", "consigliera"],
+      "esempi": ["Il re ha chiamato i suoi consiglieri.", "Mia madre è la mia migliore consigliera.", "Il consigliere comunale ha risposto ai cittadini."],
+      "traduzioni": { "en": "adviser, counsellor", "es": "consejero", "pt": "conselheiro", "fr": "conseiller", "cs": "rádce, poradce", "pl": "doradca", "tr": "danışman", "de": "Berater", "ja": "家来、相談役" }
+    },
+    {
+      "parola": "intrecciare",
+      "forme": ["intrecciala"],
+      "formeEsempi": ["intrecciare", "intrecciato", "intreccia"],
+      "esempi": ["La nonna mi intreccia i capelli.", "Hanno intrecciato dei fiori per fare una corona.", "È difficile intrecciare una corda."],
+      "traduzioni": { "en": "to braid, to twist, to weave", "es": "trenzar", "pt": "trançar", "fr": "tresser", "cs": "splést, uplést", "pl": "spleść, upleść", "tr": "örmek", "de": "flechten", "ja": "なう、編む" }
+    },
+    {
+      "parola": "piatto",
+      "forme": ["piatta"],
+      "formeEsempi": ["piatto"],
+      "esempi": ["L’Olanda è un paese piatto.", "Cerco una pietra piatta per sedermi.", "La pianura padana è molto piatta."],
+      "traduzioni": { "en": "flat", "es": "plano", "pt": "plano, chato", "fr": "plat", "cs": "plochý", "pl": "płaski", "tr": "düz, yassı", "de": "flach", "ja": "平らな" }
+    },
+    {
+      "parola": "lentamente",
+      "forme": ["lentamente"],
+      "esempi": ["Parla lentamente, per favore.", "Il treno si muove lentamente.", "Mangia lentamente!"],
+      "traduzioni": { "en": "slowly", "es": "lentamente, despacio", "pt": "lentamente, devagar", "fr": "lentement", "cs": "pomalu", "pl": "powoli", "tr": "yavaşça", "de": "langsam", "ja": "ゆっくりと" }
+    },
+    {
+      "parola": "legare",
+      "forme": ["legalo"],
+      "formeEsempi": ["lego", "legare", "legato"],
+      "esempi": ["Lego la bicicletta al palo.", "Ha legato i capelli con un nastro.", "Legalo bene, se no cade!"],
+      "traduzioni": { "en": "to tie", "es": "atar", "pt": "amarrar", "fr": "attacher", "cs": "přivázat, svázat", "pl": "przywiązać, związać", "tr": "bağlamak", "de": "festbinden", "ja": "結ぶ、しばる" }
+    },
+    {
+      "parola": "la formica",
+      "forme": ["formica"],
+      "formeEsempi": ["formiche"],
+      "esempi": ["Una formica cammina sul tavolo.", "Le formiche lavorano tutto il giorno.", "In cucina ci sono le formiche!"],
+      "traduzioni": { "en": "ant", "es": "hormiga", "pt": "formiga", "fr": "fourmi", "cs": "mravenec", "pl": "mrówka", "tr": "karınca", "de": "Ameise", "ja": "アリ" }
+    },
+    {
+      "parola": "il miele",
+      "forme": ["miele"],
+      "esempi": ["Metto il miele nel tè.", "Le api fanno il miele.", "Il miele di castagno è un po’ amaro."],
+      "traduzioni": { "en": "honey", "es": "miel", "pt": "mel", "fr": "miel", "cs": "med", "pl": "miód", "tr": "bal", "de": "Honig", "ja": "はちみつ" }
+    },
+    {
+      "parola": "l’apertura",
+      "forme": ["apertura"],
+      "formeEsempi": ["aperture"],
+      "esempi": ["L’apertura del negozio è alle nove.", "La bottiglia ha un’apertura stretta.", "Domani c’è l’apertura della mostra."],
+      "traduzioni": { "en": "opening", "es": "abertura, apertura", "pt": "abertura", "fr": "ouverture", "cs": "otvor; otevření", "pl": "otwór; otwarcie", "tr": "ağız, delik; açılış", "de": "Öffnung", "ja": "口、開口部" }
+    },
+    {
+      "parola": "insegnare",
+      "forme": ["insegnato"],
+      "formeEsempi": ["insegno", "insegna", "insegnare"],
+      "esempi": ["Insegno italiano agli stranieri.", "Mi ha insegnato a nuotare mio padre.", "Chi ti insegna la chitarra?"],
+      "traduzioni": { "en": "to teach", "es": "enseñar", "pt": "ensinar", "fr": "apprendre, enseigner", "cs": "učit, naučit", "pl": "uczyć, nauczyć", "tr": "öğretmek", "de": "beibringen, lehren", "ja": "教える" }
+    },
+    {
+      "parola": "confessare",
+      "forme": ["confessarglielo"],
+      "formeEsempi": ["confesso", "confessare", "confessato"],
+      "esempi": ["Ti confesso una cosa: ho mangiato io la torta.", "Ha confessato tutto alla polizia.", "Devo confessare che avevi ragione."],
+      "traduzioni": { "en": "to confess, to admit", "es": "confesar", "pt": "confessar", "fr": "avouer", "cs": "přiznat", "pl": "wyznać, przyznać się", "tr": "itiraf etmek", "de": "gestehen", "ja": "打ち明ける、白状する" }
+    },
+    {
+      "parola": "premiare",
+      "forme": ["premiato"],
+      "formeEsempi": ["premiare", "premia"],
+      "esempi": ["La scuola ha premiato i migliori studenti.", "Il film è stato premiato a Venezia.", "Il lavoro duro premia sempre."],
+      "traduzioni": { "en": "to reward, to give a prize", "es": "premiar", "pt": "premiar, recompensar", "fr": "récompenser", "cs": "odměnit, ocenit", "pl": "nagrodzić", "tr": "ödüllendirmek", "de": "belohnen, auszeichnen", "ja": "ほうびを与える" }
+    },
+    {
+      "parola": "l’esperienza",
+      "forme": ["esperienza"],
+      "formeEsempi": ["esperienze"],
+      "esempi": ["Ho molta esperienza in questo lavoro.", "Vivere all’estero è una bella esperienza.", "Si impara dalle esperienze."],
+      "traduzioni": { "en": "experience", "es": "experiencia", "pt": "experiência", "fr": "expérience", "cs": "zkušenost", "pl": "doświadczenie", "tr": "tecrübe, deneyim", "de": "Erfahrung", "ja": "経験" }
+    },
+    {
+      "parola": "la ricchezza",
+      "forme": ["ricchezza"],
+      "formeEsempi": ["ricchezze"],
+      "esempi": ["La salute è la vera ricchezza.", "Il re aveva grandi ricchezze.", "La varietà delle lingue è una ricchezza."],
+      "traduzioni": { "en": "wealth, riches", "es": "riqueza", "pt": "riqueza", "fr": "richesse", "cs": "bohatství", "pl": "bogactwo", "tr": "zenginlik, servet", "de": "Reichtum", "ja": "富、財産" }
+    },
+    {
+      "parola": "la lezione",
+      "forme": ["lezione"],
+      "formeEsempi": ["lezioni"],
+      "esempi": ["La lezione di italiano comincia alle dieci.", "Ho imparato la lezione: non lo faccio più!", "Prendo lezioni di piano."],
+      "traduzioni": { "en": "lesson", "es": "lección, clase", "pt": "lição, aula", "fr": "leçon, cours", "cs": "lekce, ponaučení", "pl": "lekcja, nauczka", "tr": "ders", "de": "Lektion, Lehre", "ja": "授業、教訓" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "A long time ago, in Japan, there was a village at the foot of a mountain. The lord of the village was cruel and did not love old people. He used to say: “The old don’t work and they eat the young people’s rice.” So he had made a terrible law: anyone who turned sixty had to be carried up the mountain and left there.",
+        "In that village lived a young farmer with his mother. The mother was sixty. Her son loved her very much, but everyone had to obey the law. So one evening he took his mother on his shoulders and set off towards the mountain.",
+        "The path was long and dark. While the son was walking, the mother kept breaking off small twigs and letting them fall to the ground.\n– Mum, why are you doing that? – the son asked.\n– So that tomorrow you’ll find the way back home, – she answered.",
+        "The son was crying: his mother was thinking of him even at that moment! So he decided he couldn’t leave her there. He went back home following the twigs and hid his mother in a secret room, under the floor.",
+        "A few months later a message arrived from a foreign king who wanted to conquer the village. The king asked for something impossible: “Bring me a rope made of ash. If you don’t bring it, I will make war on you.” Nobody knew what to do, and the lord was desperate.",
+        "The son told his mother everything, and she smiled.\n– It’s easy. Take an ordinary rope, put it on a stone and burn it very slowly. The ash stays there, in the shape of the rope.\nThe son brought the rope of ash to the lord, and the foreign king gave up the war.",
+        "The lord wanted to know who was so clever. The son told the truth: it was his mother. Then the lord understood that old people know many things, and he cancelled the law. This is the moral of the story: the wisdom of the old is a treasure for everyone."
+      ],
+      "b1": [
+        "Long ago, in a province of Japan, there ruled a lord who considered old people a burden. One day he had issued a law: anyone who turned sixty had to be carried up the mountain and abandoned there. Nobody dared to oppose it, and the mountain had taken on a sad name: the mountain of the elders.",
+        "When a young farmer’s mother turned sixty, he lifted her onto his back and set off with a heavy heart. Along the path, in the dark, he heard the dry snap of the twigs his mother was breaking.\n– Why are you doing that? – he asked her.\n– I’ll explain it to you right away: so that tomorrow, when you come back alone, you won’t get lost.",
+        "The son couldn’t hold back his tears: his mother was about to be abandoned, and she was still thinking of him. So he turned back, following the twigs, dug a room under the floor of the house and hid her there. He didn’t tell anyone, not even the neighbours.",
+        "Not long after, a powerful foreign lord sent a challenge: “Get me a rope of ash and pass a thread through this spiral shell. If you don’t send them to me within a month, I will declare war on you.” The lord of the province asked all his advisers for help, but nobody knew how to do it.",
+        "At night the son told his mother everything, and she explained it to him calmly.\n– The rope? Braid it well, put it on a flat stone and burn it slowly: its shape will remain, made only of ash. The thread? Tie it to an ant and put a little honey at the other opening of the shell: the ant will carry it to the other side for you.",
+        "The young man did exactly that and brought the two tests to the lord, who sent them off to him at once. The foreigner, impressed, gave up the war. The lord, however, wanted to know everything.\n– Who taught you that? Tell me!\n– My lord, my mother taught me. I must confess it to you: I hid her at home instead of leaving her on the mountain.",
+        "The lord remained silent for a long time. Then he understood that the experience of the old is worth more than any wealth; he cancelled the law and rewarded the son. In Japan this story is called “Ubasute-yama” and it is told in many versions; they all end with the same lesson: whoever abandons the old also loses their wisdom."
+      ]
+    },
+    "es": {
+      "a2": [
+        "Hace mucho tiempo, en Japón, había un pueblo al pie de una montaña. El señor del pueblo era cruel y no quería a los ancianos. Decía: «Los viejos no trabajan y se comen el arroz de los jóvenes». Así que había hecho una ley terrible: quien cumplía sesenta años tenía que ser llevado a la montaña y dejado allí.",
+        "En aquel pueblo vivía un joven campesino con su madre. La madre tenía sesenta años. El hijo la quería mucho, pero todos tenían que respetar la ley. Así que una tarde se puso a su madre a hombros y salió hacia la montaña.",
+        "El sendero era largo y oscuro. Mientras el hijo caminaba, la madre rompía ramitas y las dejaba caer al suelo.\n–Mamá, ¿por qué haces eso? –preguntaba el hijo.\n–Para que mañana encuentres el camino de vuelta a casa –respondía ella.",
+        "El hijo lloraba: ¡su madre pensaba en él incluso en ese momento! Entonces decidió que no podía dejarla allí. Volvió a casa siguiendo las ramitas y escondió a su madre en una habitación secreta, bajo el suelo.",
+        "Unos meses después llegó un mensaje de un rey extranjero que quería conquistar el pueblo. El rey pedía algo imposible: «Traedme una cuerda hecha de ceniza. Si no la traéis, os declaro la guerra». Nadie sabía qué hacer, y el señor estaba desesperado.",
+        "El hijo se lo contó todo a su madre, y ella sonreía.\n–Es fácil. Coge una cuerda normal, ponla sobre una piedra y quémala poco a poco. La ceniza se queda allí, con la forma de la cuerda.\nEl hijo llevó la cuerda de ceniza al señor, y el rey extranjero renunció a la guerra.",
+        "El señor quería saber quién era tan inteligente. El hijo dijo la verdad: era su madre. Entonces el señor comprendió que los ancianos saben muchas cosas y anuló la ley. Esta es la moraleja de la historia: la sabiduría de los ancianos es un tesoro para todos."
+      ],
+      "b1": [
+        "Hace mucho tiempo, en una provincia de Japón, gobernaba un señor que consideraba a los ancianos una carga. Un día había promulgado una ley: quien cumplía sesenta años tenía que ser llevado a la montaña y abandonado allí. Nadie se atrevía a oponerse, y la montaña había recibido un nombre triste: la montaña de los ancianos.",
+        "Cuando la madre de un joven campesino cumplió sesenta años, él se la cargó a la espalda y salió con el corazón encogido. A lo largo del sendero, en la oscuridad, oía el ruido seco de las ramitas que su madre rompía.\n–¿Por qué lo haces? –le preguntó.\n–Te lo explico enseguida: así mañana, cuando vuelvas solo, no te perderás.",
+        "El hijo no pudo contener las lágrimas: su madre estaba a punto de ser abandonada y todavía pensaba en él. Entonces volvió atrás siguiendo las ramitas, excavó una habitación bajo el suelo de la casa y la escondió allí. No se lo dijo a nadie, ni siquiera a los vecinos.",
+        "Poco tiempo después, un poderoso señor extranjero envió un desafío: «Hacedme llegar una cuerda de ceniza y pasad un hilo por esta concha en espiral. Si no me las enviáis en un mes, os declaro la guerra». El señor de la provincia pidió ayuda a todos sus consejeros, pero nadie sabía cómo hacerlo.",
+        "Por la noche el hijo se lo contó todo a su madre, y ella se lo explicó con calma.\n–¿La cuerda? Trénzala bien, ponla sobre una piedra plana y quémala lentamente: quedará su forma, hecha solo de ceniza. ¿El hilo? Átalo a una hormiga y pon un poco de miel en la otra abertura de la concha: la hormiga te lo llevará al otro lado.",
+        "El joven hizo exactamente eso y llevó las dos pruebas al señor, que se las envió enseguida. El extranjero, impresionado, renunció a la guerra. El señor, sin embargo, quería saberlo todo.\n–¿Quién te lo ha enseñado? ¡Dímelo!\n–Señor, me lo ha enseñado mi madre. Tengo que confesároslo: la escondí en casa en lugar de dejarla en la montaña.",
+        "El señor se quedó mucho tiempo en silencio. Luego comprendió que la experiencia de los ancianos vale más que cualquier riqueza, anuló la ley y premió al hijo. En Japón esta historia se llama «Ubasute-yama» y se cuenta en muchas versiones; todas terminan con la misma lección: quien abandona a los ancianos pierde también su sabiduría."
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Há muito tempo, no Japão, havia uma aldeia ao pé de uma montanha. O senhor da aldeia era cruel e não gostava dos idosos. Dizia: «Os velhos não trabalham e comem o arroz dos jovens». Por isso tinha feito uma lei terrível: quem fazia sessenta anos tinha de ser levado para a montanha e deixado lá.",
+        "Naquela aldeia morava um jovem camponês com a mãe. A mãe tinha sessenta anos. O filho gostava muito dela, mas todos tinham de respeitar a lei. Então, uma noite, ele pôs a mãe nas costas e partiu para a montanha.",
+        "A trilha era longa e escura. Enquanto o filho andava, a mãe quebrava raminhos e os deixava cair no chão.\n– Mãe, por que você está fazendo isso? – perguntava o filho.\n– Assim amanhã você encontra o caminho de volta para casa – respondia ela.",
+        "O filho chorava: a mãe pensava nele até naquele momento! Então decidiu que não podia deixá-la lá. Voltou para casa seguindo os raminhos e escondeu a mãe num quarto secreto, debaixo do chão.",
+        "Alguns meses depois chegou uma mensagem de um rei estrangeiro que queria conquistar a aldeia. O rei pedia uma coisa impossível: «Tragam-me uma corda feita de cinza. Se não a trouxerem, faço guerra contra vocês». Ninguém sabia o que fazer, e o senhor estava desesperado.",
+        "O filho contou tudo à mãe, e ela sorria.\n– É fácil. Pegue uma corda comum, coloque-a sobre uma pedra e queime-a bem devagar. A cinza fica lá, com a forma da corda.\nO filho levou a corda de cinza ao senhor, e o rei estrangeiro desistiu da guerra.",
+        "O senhor queria saber quem era tão inteligente. O filho disse a verdade: era a mãe dele. Então o senhor entendeu que os idosos sabem muitas coisas e cancelou a lei. Esta é a moral da história: a sabedoria dos idosos é um tesouro para todos."
+      ],
+      "b1": [
+        "Há muito tempo, numa província do Japão, governava um senhor que considerava os idosos um peso. Um dia ele tinha decretado uma lei: quem fazia sessenta anos tinha de ser levado para a montanha e abandonado lá. Ninguém ousava se opor, e a montanha tinha ganhado um nome triste: a montanha dos idosos.",
+        "Quando a mãe de um jovem camponês fez sessenta anos, ele a colocou nas costas e partiu com o coração pesado. Ao longo da trilha, no escuro, ouvia o barulho seco dos raminhos que a mãe quebrava.\n– Por que você está fazendo isso? – perguntou a ela.\n– Eu já explico: assim amanhã, quando você voltar sozinho, não vai se perder.",
+        "O filho não conseguiu segurar as lágrimas: a mãe estava prestes a ser abandonada e ainda pensava nele. Então ele voltou seguindo os raminhos, cavou um quarto debaixo do chão da casa e a escondeu lá. Não contou para ninguém, nem para os vizinhos.",
+        "Pouco tempo depois, um poderoso senhor estrangeiro mandou um desafio: «Mandem-me uma corda de cinza e passem um fio por esta concha em espiral. Se não me mandarem as duas coisas dentro de um mês, declaro guerra a vocês». O senhor da província pediu ajuda a todos os seus conselheiros, mas ninguém sabia como fazer.",
+        "À noite o filho contou tudo à mãe, e ela explicou tudo com calma.\n– A corda? Trance-a bem, coloque-a sobre uma pedra chata e queime-a devagar: vai ficar a forma dela, feita só de cinza. O fio? Amarre-o a uma formiga e ponha um pouco de mel na outra abertura da concha: a formiga vai levá-lo para o outro lado.",
+        "O jovem fez exatamente assim e levou as duas provas ao senhor, que as mandou na mesma hora. O estrangeiro, impressionado, desistiu da guerra. O senhor, porém, queria saber tudo.\n– Quem lhe ensinou isso? Diga!\n– Senhor, foi minha mãe que me ensinou. Preciso lhe confessar: eu a escondi em casa, em vez de deixá-la na montanha.",
+        "O senhor ficou muito tempo em silêncio. Depois entendeu que a experiência dos idosos vale mais do que qualquer riqueza, cancelou a lei e premiou o filho. No Japão esta história se chama «Ubasute-yama» e é contada em muitas versões; todas terminam com a mesma lição: quem abandona os idosos perde também a sabedoria deles."
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Il y a très longtemps, au Japon, il y avait un village au pied d’une montagne. Le seigneur du village était cruel et n’aimait pas les personnes âgées. Il disait : « Les vieux ne travaillent pas et mangent le riz des jeunes. » Il avait donc fait une loi terrible : quiconque avait soixante ans devait être porté sur la montagne et laissé là-haut.",
+        "Dans ce village vivait un jeune paysan avec sa mère. La mère avait soixante ans. Le fils l’aimait beaucoup, mais tout le monde devait respecter la loi. Alors, un soir, il a pris sa mère sur ses épaules et il est parti vers la montagne.",
+        "Le sentier était long et sombre. Pendant que le fils marchait, la mère cassait de petites branches et les laissait tomber par terre.\n– Maman, pourquoi tu fais ça ? demandait le fils.\n– Comme ça, demain, tu trouveras le chemin pour rentrer à la maison, répondait-elle.",
+        "Le fils pleurait : sa mère pensait à lui même à ce moment-là ! Alors il a décidé qu’il ne pouvait pas la laisser là. Il est rentré chez lui en suivant les brindilles et il a caché sa mère dans une pièce secrète, sous le plancher.",
+        "Quelques mois plus tard est arrivé un message d’un roi étranger qui voulait conquérir le village. Le roi demandait une chose impossible : « Apportez-moi une corde faite de cendre. Si vous ne l’apportez pas, je vous fais la guerre. » Personne ne savait quoi faire, et le seigneur était désespéré.",
+        "Le fils a tout raconté à sa mère, et elle souriait.\n– C’est facile. Prends une corde ordinaire, pose-la sur une pierre et brûle-la tout doucement. La cendre reste là, avec la forme de la corde.\nLe fils a apporté la corde de cendre au seigneur, et le roi étranger a renoncé à la guerre.",
+        "Le seigneur voulait savoir qui était si intelligent. Le fils a dit la vérité : c’était sa mère. Alors le seigneur a compris que les personnes âgées savent beaucoup de choses et il a annulé la loi. Voici la morale de l’histoire : la sagesse des anciens est un trésor pour tous."
+      ],
+      "b1": [
+        "Il y a bien longtemps, dans une province du Japon, régnait un seigneur qui considérait les personnes âgées comme un fardeau. Un jour, il avait promulgué une loi : quiconque atteignait soixante ans devait être porté sur la montagne et abandonné là. Personne n’osait s’y opposer, et la montagne avait pris un triste nom : la montagne des anciens.",
+        "Quand la mère d’un jeune paysan a eu soixante ans, il l’a chargée sur son dos et il est parti, le cœur lourd. Le long du sentier, dans l’obscurité, il entendait le bruit sec des brindilles que sa mère cassait.\n– Pourquoi fais-tu cela ? lui a-t-il demandé.\n– Je vais te l’expliquer tout de suite : comme ça, demain, quand tu rentreras seul, tu ne te perdras pas.",
+        "Le fils n’a pas pu retenir ses larmes : sa mère allait être abandonnée, et elle pensait encore à lui. Alors il a fait demi-tour en suivant les brindilles, il a creusé une pièce sous le plancher de la maison et il l’y a cachée. Il ne l’a dit à personne, pas même aux voisins.",
+        "Peu de temps après, un puissant seigneur étranger a lancé un défi : « Faites-moi parvenir une corde de cendre et passez un fil dans ce coquillage en spirale. Si vous ne me les envoyez pas d’ici un mois, je vous déclare la guerre. » Le seigneur de la province a demandé de l’aide à tous ses conseillers, mais personne ne savait comment faire.",
+        "La nuit, le fils a tout raconté à sa mère, et elle le lui a expliqué calmement.\n– La corde ? Tresse-la bien, pose-la sur une pierre plate et brûle-la lentement : sa forme restera, faite uniquement de cendre. Le fil ? Attache-le à une fourmi et mets un peu de miel à l’autre ouverture du coquillage : la fourmi te l’apportera de l’autre côté.",
+        "Le jeune homme a fait exactement ainsi et il a apporté les deux épreuves au seigneur, qui les lui a aussitôt envoyées. L’étranger, impressionné, a renoncé à la guerre. Le seigneur, pourtant, voulait tout savoir.\n– Qui te l’a appris ? Dis-le-moi !\n– Seigneur, c’est ma mère qui me l’a appris. Je dois vous l’avouer : je l’ai cachée à la maison au lieu de la laisser sur la montagne.",
+        "Le seigneur est resté longtemps silencieux. Puis il a compris que l’expérience des anciens vaut plus que n’importe quelle richesse ; il a annulé la loi et a récompensé le fils. Au Japon, cette histoire s’appelle « Ubasute-yama » et se raconte en de nombreuses versions ; toutes se terminent par la même leçon : qui abandonne les anciens perd aussi leur sagesse."
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Kdysi dávno byla v Japonsku vesnice na úpatí hory. Pán vesnice byl krutý a neměl rád staré lidi. Říkal: „Staří nepracují a jedí rýži mladým.“ Proto vydal hrozný zákon: kdo dovršil šedesát let, musel být odnesen na horu a nechán tam.",
+        "V té vesnici žil mladý rolník se svou matkou. Matce bylo šedesát let. Syn ji měl moc rád, ale všichni museli zákon dodržovat. A tak jednoho večera vzal matku na ramena a vyrazil k hoře.",
+        "Stezka byla dlouhá a tmavá. Zatímco syn šel, matka lámala malé větvičky a nechávala je padat na zem.\n„Mami, proč to děláš?“ ptal se syn.\n„Aby sis zítra našel cestu domů,“ odpovídala ona.",
+        "Syn plakal: jeho matka myslela na něj i v takové chvíli! Rozhodl se tedy, že ji tam nechat nemůže. Vrátil se domů podle větviček a schoval matku do tajné místnosti pod podlahou.",
+        "O několik měsíců později přišla zpráva od cizího krále, který chtěl vesnici dobýt. Král žádal nemožnou věc: „Přineste mi provaz z popela. Jestli ho nepřinesete, vyhlásím vám válku.“ Nikdo nevěděl, co dělat, a pán byl zoufalý.",
+        "Syn všechno vyprávěl matce a ona se usmívala.\n„To je snadné. Vezmi obyčejný provaz, polož ho na kámen a pomaloučku ho spal. Popel tam zůstane ve tvaru provazu.“\nSyn přinesl provaz z popela pánovi a cizí král se války vzdal.",
+        "Pán chtěl vědět, kdo je tak chytrý. Syn řekl pravdu: byla to jeho matka. Tehdy pán pochopil, že staří lidé vědí spoustu věcí, a zákon zrušil. To je ponaučení z příběhu: moudrost starých lidí je pokladem pro všechny."
+      ],
+      "b1": [
+        "Před dávnými časy vládl v jedné japonské provincii pán, který považoval staré lidi za přítěž. Jednoho dne vydal zákon: kdo dovršil šedesát let, musel být odnesen na horu a tam opuštěn. Nikdo se neodvážil postavit se proti a hora dostala smutné jméno: hora starých lidí.",
+        "Když matka jednoho mladého rolníka dovršila šedesát let, naložil si ji na záda a vyrazil s těžkým srdcem. Po celé stezce slyšel ve tmě suché praskání větviček, které matka lámala.\n„Proč to děláš?“ zeptal se jí.\n„Hned ti to vysvětlím: abys zítra, až se budeš vracet sám, nezabloudil.“",
+        "Syn nedokázal zadržet slzy: jeho matka měla být opuštěna, a přesto myslela na něj. Vrátil se tedy podle větviček, vykopal pod podlahou domu místnost a schoval ji tam. Nikomu to neřekl, ani sousedům.",
+        "Zanedlouho poslal jeden mocný cizí pán výzvu: „Pošlete mi provaz z popela a provlékněte nit touto spirálovou mušlí. Jestli mi je do měsíce nepošlete, vyhlásím vám válku.“ Pán provincie požádal o pomoc všechny své rádce, ale nikdo nevěděl, jak na to.",
+        "V noci syn všechno vyprávěl matce a ona mu to klidně vysvětlila.\n„Provaz? Pořádně ho upleť, polož ho na plochý kámen a pomalu ho spal: zůstane jeho tvar, jen z popela. Nit? Přivaž ji k mravenci a dej trochu medu k druhému otvoru mušle: mravenec ti ji donese na druhou stranu.“",
+        "Mladík to tak udělal a přinesl obě zkoušky pánovi, který mu je hned poslal. Cizinec byl ohromen a války se vzdal. Pán ale chtěl vědět všechno.\n„Kdo tě to naučil? Řekni mi to!“\n„Pane, naučila mě to moje matka. Musím se vám přiznat: schoval jsem ji doma, místo abych ji nechal na hoře.“",
+        "Pán dlouho mlčel. Potom pochopil, že zkušenost starých lidí má větší cenu než jakékoli bohatství, zákon zrušil a syna odměnil. V Japonsku se tento příběh jmenuje „Ubasute-jama“ a vypráví se v mnoha verzích; všechny končí stejným ponaučením: kdo opustí staré lidi, ztratí i jejich moudrost."
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Dawno, dawno temu w Japonii była wioska u stóp góry. Pan tej wioski był okrutny i nie lubił starych ludzi. Mówił: „Starzy nie pracują i jedzą ryż młodych”. Dlatego wydał straszne prawo: kto kończył sześćdziesiąt lat, musiał zostać zaniesiony na górę i tam zostawiony.",
+        "W tej wiosce mieszkał młody chłop ze swoją matką. Matka miała sześćdziesiąt lat. Syn bardzo ją kochał, ale wszyscy musieli przestrzegać prawa. Pewnego wieczoru wziął więc matkę na ramiona i wyruszył w stronę góry.",
+        "Ścieżka była długa i ciemna. Kiedy syn szedł, matka łamała małe gałązki i rzucała je na ziemię.\n– Mamo, dlaczego to robisz? – pytał syn.\n– Żebyś jutro znalazł drogę do domu – odpowiadała.",
+        "Syn płakał: jego matka myślała o nim nawet w takiej chwili! Postanowił więc, że nie może jej tam zostawić. Wrócił do domu po gałązkach i ukrył matkę w tajnym pokoju pod podłogą.",
+        "Kilka miesięcy później przyszła wiadomość od obcego króla, który chciał podbić wioskę. Król żądał czegoś niemożliwego: „Przynieście mi sznur z popiołu. Jeśli go nie przyniesiecie, wypowiem wam wojnę”. Nikt nie wiedział, co robić, a pan był zrozpaczony.",
+        "Syn opowiedział wszystko matce, a ona się uśmiechała.\n– To łatwe. Weź zwykły sznur, połóż go na kamieniu i spal go powolutku. Popiół zostanie, w kształcie sznura.\nSyn zaniósł sznur z popiołu panu, a obcy król zrezygnował z wojny.",
+        "Pan chciał wiedzieć, kto jest taki mądry. Syn powiedział prawdę: to była jego matka. Wtedy pan zrozumiał, że starzy ludzie wiedzą wiele rzeczy, i zniósł prawo. Oto morał tej historii: mądrość starszych jest skarbem dla wszystkich."
+      ],
+      "b1": [
+        "Dawno temu w jednej z prowincji Japonii rządził pan, który uważał starych ludzi za ciężar. Pewnego dnia wydał prawo: kto kończył sześćdziesiąt lat, musiał zostać zaniesiony na górę i tam porzucony. Nikt nie śmiał się sprzeciwić, a góra dostała smutną nazwę: góra starców.",
+        "Kiedy matka pewnego młodego chłopa skończyła sześćdziesiąt lat, wziął ją na plecy i wyruszył z ciężkim sercem. Wzdłuż ścieżki, w ciemności, słyszał suchy trzask gałązek, które matka łamała.\n– Dlaczego to robisz? – zapytał ją.\n– Zaraz ci to wyjaśnię: żebyś jutro, kiedy będziesz wracał sam, nie zgubił się.",
+        "Syn nie zdołał powstrzymać łez: jego matka miała zostać porzucona, a wciąż myślała o nim. Zawrócił więc po gałązkach, wykopał pokój pod podłogą domu i tam ją ukrył. Nikomu o tym nie powiedział, nawet sąsiadom.",
+        "Niedługo potem pewien potężny obcy pan rzucił wyzwanie: „Dostarczcie mi sznur z popiołu i przewleczcie nitkę przez tę spiralną muszlę. Jeśli nie przyślecie mi ich w ciągu miesiąca, wypowiem wam wojnę”. Pan prowincji poprosił o pomoc wszystkich swoich doradców, ale nikt nie wiedział, jak to zrobić.",
+        "W nocy syn opowiedział wszystko matce, a ona spokojnie mu to wyjaśniła.\n– Sznur? Dobrze go spleć, połóż na płaskim kamieniu i powoli spal: zostanie jego kształt, zrobiony z samego popiołu. Nitka? Przywiąż ją do mrówki i nałóż trochę miodu przy drugim otworze muszli: mrówka przeniesie ci ją na drugą stronę.",
+        "Młodzieniec zrobił dokładnie tak i zaniósł obie próby panu, który od razu mu je wysłał. Cudzoziemiec, pod wrażeniem, zrezygnował z wojny. Pan jednak chciał wiedzieć wszystko.\n– Kto cię tego nauczył? Powiedz mi!\n– Panie, nauczyła mnie tego moja matka. Muszę ci to wyznać: ukryłem ją w domu, zamiast zostawić na górze.",
+        "Pan długo milczał. Potem zrozumiał, że doświadczenie starszych jest warte więcej niż jakiekolwiek bogactwo, zniósł prawo i nagrodził syna. W Japonii ta historia nazywa się „Ubasute-yama” i opowiada się ją w wielu wersjach; wszystkie kończą się tą samą lekcją: kto porzuca starszych, traci też ich mądrość."
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Çok eskiden, Japonya’da bir dağın eteğinde bir köy vardı. Köyün beyi zalimdi ve yaşlıları sevmezdi. “Yaşlılar çalışmaz, gençlerin pirincini yer,” derdi. Bu yüzden korkunç bir kanun çıkarmıştı: altmış yaşına giren herkes dağa götürülüp orada bırakılacaktı.",
+        "O köyde genç bir çiftçi annesiyle birlikte yaşıyordu. Anne altmış yaşındaydı. Oğlu onu çok seviyordu ama herkes kanuna uymak zorundaydı. Böylece bir akşam annesini omuzlarına aldı ve dağa doğru yola çıktı.",
+        "Patika uzun ve karanlıktı. Oğlu yürürken annesi küçük dallar kırıyor ve onları yere düşürüyordu.\n– Anne, neden böyle yapıyorsun? – diye soruyordu oğlu.\n– Yarın eve dönüş yolunu bulasın diye, – diye cevap veriyordu annesi.",
+        "Oğul ağlıyordu: annesi o anda bile onu düşünüyordu! Bunun üzerine onu orada bırakamayacağına karar verdi. Dalları takip ederek eve döndü ve annesini döşemenin altındaki gizli bir odaya sakladı.",
+        "Birkaç ay sonra köyü fethetmek isteyen yabancı bir kraldan bir mesaj geldi. Kral imkânsız bir şey istiyordu: “Bana külden yapılmış bir ip getirin. Getirmezseniz size savaş açarım.” Kimse ne yapacağını bilmiyordu ve bey çaresizdi.",
+        "Oğul her şeyi annesine anlattı, annesi de gülümsüyordu.\n– Çok kolay. Sıradan bir ip al, bir taşın üstüne koy ve yavaş yavaş yak. Kül orada kalır, ipin şeklinde.\nOğul külden ipi beye götürdü ve yabancı kral savaştan vazgeçti.",
+        "Bey bu kadar akıllı olanın kim olduğunu bilmek istiyordu. Oğul gerçeği söyledi: annesiydi. O zaman bey yaşlıların çok şey bildiğini anladı ve kanunu kaldırdı. Masalın dersi şu: yaşlıların bilgeliği herkes için bir hazinedir."
+      ],
+      "b1": [
+        "Çok uzun zaman önce, Japonya’nın bir eyaletini yaşlıları yük olarak gören bir bey yönetiyordu. Bir gün bir kanun çıkarmıştı: altmış yaşına giren herkes dağa götürülecek ve orada terk edilecekti. Kimse karşı çıkmaya cesaret edemiyordu ve dağ hüzünlü bir ad almıştı: Yaşlılar Dağı.",
+        "Genç bir çiftçinin annesi altmış yaşına girince, oğlu onu sırtına aldı ve ağır bir yürekle yola çıktı. Patika boyunca, karanlıkta, annesinin kırdığı dalların kuru çıtırtısını duyuyordu.\n– Neden bunu yapıyorsun? – diye sordu ona.\n– Sana hemen açıklayayım: yarın tek başına dönerken yolunu kaybetme diye.",
+        "Oğul gözyaşlarını tutamadı: annesi terk edilmek üzereydi ve hâlâ onu düşünüyordu. Bunun üzerine dalları takip ederek geri döndü, evin döşemesinin altına bir oda kazdı ve onu oraya sakladı. Kimseye söylemedi, komşularına bile.",
+        "Kısa bir süre sonra güçlü bir yabancı bey bir meydan okuma gönderdi: “Bana külden bir ip ulaştırın ve bu sarmal deniz kabuğundan bir iplik geçirin. Bir ay içinde bunları bana göndermezseniz size savaş ilan ederim.” Eyaletin beyi bütün danışmanlarından yardım istedi ama kimse nasıl yapılacağını bilmiyordu.",
+        "Gece oğul her şeyi annesine anlattı, o da ona sakin sakin açıkladı.\n– İp mi? Onu iyice ör, düz bir taşın üstüne koy ve yavaşça yak: şekli kalacak, sadece külden. İplik mi? Onu bir karıncaya bağla ve kabuğun öbür ağzına biraz bal koy: karınca onu senin için öbür tarafa taşıyacak.",
+        "Genç adam tam böyle yaptı ve iki sınavı beye götürdü, bey de onları hemen yabancıya gönderdi. Yabancı etkilendi ve savaştan vazgeçti. Ama bey her şeyi bilmek istiyordu.\n– Bunu sana kim öğretti? Söyle bana!\n– Efendim, bunu bana annem öğretti. Size itiraf etmeliyim: onu dağda bırakmak yerine evde sakladım.",
+        "Bey uzun süre sessiz kaldı. Sonra yaşlıların tecrübesinin her türlü servetten daha değerli olduğunu anladı, kanunu kaldırdı ve oğlu ödüllendirdi. Japonya’da bu hikâyenin adı “Ubasute-yama”dır ve birçok farklı şekilde anlatılır; hepsi aynı dersle biter: yaşlıları terk eden, onların bilgeliğini de kaybeder."
+      ]
+    },
+    "de": {
+      "a2": [
+        "Vor langer Zeit gab es in Japan ein Dorf am Fuß eines Berges. Der Herr des Dorfes war grausam und mochte die alten Menschen nicht. Er sagte: „Die Alten arbeiten nicht und essen den Reis der Jungen.“ Darum hatte er ein schreckliches Gesetz gemacht: Wer sechzig Jahre alt wurde, musste auf den Berg gebracht und dort zurückgelassen werden.",
+        "In diesem Dorf lebte ein junger Bauer mit seiner Mutter. Die Mutter war sechzig Jahre alt. Der Sohn hatte sie sehr lieb, aber alle mussten das Gesetz befolgen. So nahm er eines Abends seine Mutter auf die Schultern und machte sich auf den Weg zum Berg.",
+        "Der Pfad war lang und dunkel. Während der Sohn ging, brach die Mutter kleine Zweige ab und ließ sie auf den Boden fallen.\n„Mama, warum machst du das?“, fragte der Sohn.\n„Damit du morgen den Weg nach Hause findest“, antwortete sie.",
+        "Der Sohn weinte: Seine Mutter dachte sogar in diesem Moment an ihn! Da beschloss er, dass er sie nicht dort lassen konnte. Er ging den Zweigen nach zurück nach Hause und versteckte seine Mutter in einem geheimen Raum unter dem Fußboden.",
+        "Einige Monate später kam eine Nachricht von einem fremden König, der das Dorf erobern wollte. Der König verlangte etwas Unmögliches: „Bringt mir ein Seil aus Asche. Wenn ihr es nicht bringt, führe ich Krieg gegen euch.“ Niemand wusste, was zu tun war, und der Herr war verzweifelt.",
+        "Der Sohn erzählte seiner Mutter alles, und sie lächelte.\n„Das ist leicht. Nimm ein normales Seil, leg es auf einen Stein und verbrenne es ganz langsam. Die Asche bleibt liegen, in der Form des Seils.“\nDer Sohn brachte das Seil aus Asche zum Herrn, und der fremde König verzichtete auf den Krieg.",
+        "Der Herr wollte wissen, wer so klug war. Der Sohn sagte die Wahrheit: Es war seine Mutter. Da verstand der Herr, dass alte Menschen viele Dinge wissen, und er hob das Gesetz auf. Das ist die Moral der Geschichte: Die Weisheit der Alten ist ein Schatz für alle."
+      ],
+      "b1": [
+        "Vor langer Zeit regierte in einer Provinz Japans ein Fürst, der die alten Menschen für eine Last hielt. Eines Tages hatte er ein Gesetz erlassen: Wer sechzig Jahre alt wurde, musste auf den Berg gebracht und dort ausgesetzt werden. Niemand wagte, sich dem zu widersetzen, und der Berg hatte einen traurigen Namen bekommen: der Berg der Alten.",
+        "Als die Mutter eines jungen Bauern sechzig wurde, lud er sie sich auf den Rücken und machte sich schweren Herzens auf den Weg. Den ganzen Pfad entlang hörte er im Dunkeln das trockene Knacken der Zweige, die seine Mutter abbrach.\n„Warum machst du das?“, fragte er sie.\n„Ich erkläre es dir gleich: damit du dich morgen, wenn du allein zurückgehst, nicht verirrst.“",
+        "Der Sohn konnte die Tränen nicht zurückhalten: Seine Mutter sollte gleich ausgesetzt werden und dachte immer noch an ihn. Also kehrte er um, den Zweigen nach, grub unter dem Fußboden des Hauses einen Raum und versteckte sie dort. Er sagte es niemandem, nicht einmal den Nachbarn.",
+        "Kurz darauf schickte ein mächtiger fremder Fürst eine Herausforderung: „Lasst mir ein Seil aus Asche zukommen und fädelt einen Faden durch diese spiralförmige Muschel. Wenn ihr sie mir nicht innerhalb eines Monats schickt, erkläre ich euch den Krieg.“ Der Fürst der Provinz bat alle seine Berater um Hilfe, aber niemand wusste, wie das gehen sollte.",
+        "In der Nacht erzählte der Sohn seiner Mutter alles, und sie erklärte es ihm ruhig.\n„Das Seil? Flicht es gut, leg es auf einen flachen Stein und verbrenne es langsam: Seine Form bleibt, nur aus Asche. Der Faden? Binde ihn an eine Ameise und gib ein wenig Honig an die andere Öffnung der Muschel: Die Ameise trägt ihn dir auf die andere Seite.“",
+        "Der junge Mann machte es genau so und brachte die beiden Aufgaben zum Fürsten, der sie ihm sofort schickte. Der Fremde war beeindruckt und verzichtete auf den Krieg. Der Fürst aber wollte alles wissen.\n„Wer hat dir das beigebracht? Sag es mir!“\n„Herr, meine Mutter hat es mir beigebracht. Ich muss es Euch gestehen: Ich habe sie zu Hause versteckt, statt sie auf dem Berg zu lassen.“",
+        "Der Fürst schwieg lange. Dann verstand er, dass die Erfahrung der Alten mehr wert ist als jeder Reichtum; er hob das Gesetz auf und belohnte den Sohn. In Japan heißt diese Geschichte „Ubasute-yama“, und man erzählt sie in vielen Fassungen; alle enden mit derselben Lehre: Wer die Alten im Stich lässt, verliert auch ihre Weisheit."
+      ]
+    },
+    "ja": {
+      "a2": [
+        "むかしむかし、日本のある山のふもとに村がありました。村のお殿様は残酷で、お年寄りが好きではありませんでした。「年寄りは働かないで、若い者の米を食べる」と言っていました。そこでお殿様は、ひどいおきてを作っていました。60歳になった者は山に連れていかれ、そこに置いてこられなければならないのです。",
+        "その村に、若い農夫が母親と暮らしていました。母親は60歳でした。息子は母親が大好きでしたが、だれもがおきてを守らなければなりませんでした。それで、ある晩、息子は母親を肩に乗せて、山へ向かって出発しました。",
+        "山道は長くて暗いものでした。息子が歩いているあいだ、母親は小枝を折っては、地面に落としていました。\n「おっかさん、どうしてそんなことをするの？」と息子はたずねました。\n「こうすれば、あした、家へ帰る道がわかるからね」と母親は答えました。",
+        "息子は泣いていました。母親はこんなときでも、自分のことを思ってくれているのです！そこで息子は、母親をそこに置いていけないと決めました。小枝をたどって家に帰り、床下のひみつの部屋に母親をかくしました。",
+        "何か月かたって、村を自分のものにしようとしている外国の王から手紙が来ました。王は無理なことを求めていました。「灰でできた縄を持ってこい。持ってこなければ、戦争をしかけるぞ。」だれもどうすればいいかわからず、お殿様は途方に暮れていました。",
+        "息子は母親に全部話しました。すると母親はほほえんでいました。\n「かんたんだよ。ふつうの縄を石の上に置いて、ゆっくりゆっくり燃やしなさい。灰が縄の形のまま残るから。」\n息子は灰の縄をお殿様のところへ持っていき、外国の王は戦争をあきらめました。",
+        "お殿様は、だれがそんなに賢いのか知りたがりました。息子は本当のことを言いました。それは母親でした。そこでお殿様は、お年寄りはたくさんのことを知っているとわかり、おきてを取り消しました。このお話の教訓：お年寄りの知恵は、みんなの宝物です。"
+      ],
+      "b1": [
+        "むかし、日本のある国を、お年寄りをお荷物だと考えるお殿様が治めていました。ある日、お殿様はおきてを出していました。60歳になった者は山に連れていかれ、そこに捨てられなければならないのです。だれも逆らおうとはせず、山には悲しい名前がついていました。「姥捨て山」です。",
+        "ある若い農夫の母親が60歳になると、息子は母親を背負い、重い心で出発しました。山道を進むあいだ、暗やみの中で、母親が折る小枝のパキッという乾いた音が聞こえていました。\n「どうしてそんなことをするの？」と息子はたずねました。\n「すぐに教えてあげるよ。あした、おまえが1人で帰るとき、道に迷わないようにだよ。」",
+        "息子は涙をこらえきれませんでした。母親はもうすぐ捨てられるというのに、まだ自分のことを思ってくれているのです。そこで息子は小枝をたどって引き返し、家の床下に部屋を掘って、そこに母親をかくしました。だれにも、近所の人にさえ言いませんでした。",
+        "それから間もなく、力の強い外国の殿様が難題を送ってきました。「灰の縄をよこせ。そして、このうず巻きの貝がらに糸を通せ。1か月のうちに送ってこなければ、戦争をしかけるぞ。」この国のお殿様は家来たちみんなに助けを求めましたが、だれもやり方がわかりませんでした。",
+        "夜、息子が母親に全部話すと、母親は落ち着いてそれを説明しました。\n「縄かい？しっかりなって、平らな石の上に置き、ゆっくり燃やしなさい。灰だけでできた縄の形が残るよ。糸かい？アリに結びつけて、貝がらのもう一方の口に少しはちみつをつけなさい。アリが糸を向こう側へ運んでくれるよ。」",
+        "若者はそのとおりにして、2つの品をお殿様に届け、お殿様はすぐにそれを送りました。外国の殿様は感心して、戦争をあきらめました。けれども、お殿様は何もかも知りたがりました。\n「だれに教わったのだ？言いなさい！」\n「お殿様、母が教えてくれたのです。打ち明けなければなりません。わたしは母を山に置いてこないで、家にかくしていたのです。」",
+        "お殿様は長いあいだだまっていました。それから、お年寄りの経験はどんな財産よりも値打ちがあるとわかり、おきてを取り消して、息子にほうびを与えました。日本ではこのお話は「姥捨て山」と呼ばれ、いろいろな形で語られています。どれも同じ教えで終わります。お年寄りを捨てる者は、お年寄りの知恵も失うのです。"
+      ]
+    }
+  }
+}
