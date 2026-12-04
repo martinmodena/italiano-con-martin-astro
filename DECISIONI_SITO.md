@@ -1373,3 +1373,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Immagini**: `story-hai-ragione` e `story-montagna-anziani` (prompt n. 33 e 34), 0,28 $ in tutto, nessuna rifatta.
 - **Peso del sito**: 918 MB su 1000 (circa 8,5 MB per favola). Restano circa 80 MB, cioè otto o nove favole, prima di dover decidere se alleggerire i PDF o passare a Cloudflare.
 - Proposte ancora aperte: le altre riserve straniere (Dick Whittington, Il trombettiere di Cracovia, Budulínek, Il lupo e i sette capretti) e i temi di vocabolario (Al bar e al ristorante, Mezzi di trasporto e strada, Uffici e documenti, Natura e giardino, Feste e ricorrenze).
+
+## 2026-12-04 — «Sapere o conoscere?» e la sezione «Dubbi frequenti»
+
+- **Richiesta di Martin**: una sezione per le domande degli studenti, a partire da sapere o conoscere con 30 esercizi; «in ogni lingua la spiegazione deve essere adattata, chissà in spagnolo la puoi saltare».
+- **Dove sta**: nella grammatica, non nel vocabolario. Il vocabolario è fatto di schede per argomento con una foto per parola; i dubbi riguardano l'uso (che cosa viene dopo il verbo, il passato che cambia senso) e vogliono spiegazione, 30 esercizi, PDF e libro. Martin ha chiesto di studiarlo bene e ha approvato. Ogni lezione resta nel suo livello (questa in A2, dopo i verbi modali); la pagina «Dubbi frequenti» le raccoglie, con un riquadro in cima all'indice di grammatica e uno in cima all'indice del vocabolario.
+- **Spagnolo**: la spiegazione non è saltata, è corta. La pagina dice subito che sapere e conoscere funzionano come saber e conocer e parla solo di quello che cambia (la «a» personale, «saber a» → sapere di, «sé» → so, «me enteré» → ho saputo). Lo stesso per francese, tedesco, ceco, polacco e portoghese, ognuno con le sue trappole; la regola intera solo per inglese, turco e giapponese.
+- **Testata**: OpenRouter non ha più `openai/gpt-image-1-mini` (404); fatta gratis con Hugging Face Z-Image-Turbo.
+- **Prossimi dubbi possibili**: chiedere o domandare, andare o venire, portare o prendere, ci vuole o ci vogliono, uscire, partire o lasciare.

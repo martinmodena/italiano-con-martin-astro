@@ -13,7 +13,7 @@ const it = (s) => `<span lang="it">${s}</span>`;
 export default {
   slug: 'verbi-modali',
   level: 'a2',
-  next: 'pronomi-diretti',
+  next: 'sapere-o-conoscere',
   minutes: 20,
   hero: { src: 'grammatica/verbi-modali-hero.webp', width: 1280, height: 720 },
   // Gli slug stranieri esistono dal 2026-08 e non cambiano.

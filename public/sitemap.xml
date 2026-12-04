@@ -7,6 +7,7 @@
   <url><loc>https://italianoconmartin.com/letture/a2/</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://italianoconmartin.com/favole/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/grammatica/dubbi/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/vocabolario/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/favole/i-vestiti-nuovi-dellimperatore.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/favole/il-cane-e-losso.html</loc><changefreq>monthly</changefreq></url>
@@ -52,6 +53,7 @@
   <url><loc>https://italianoconmartin.com/grammatica/a2/contrari.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/a2/pronomi-indiretti.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/a2/verbo-piacere.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/grammatica/a2/sapere-o-conoscere.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/b1/comparativo-e-superlativo.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/b1/condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/grammatica/b1/imperativo.html</loc><changefreq>monthly</changefreq></url>
@@ -126,6 +128,7 @@
   <url><loc>https://italianoconmartin.com/en/readings/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/stories/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/en/grammar/common-doubts/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/vocabulary/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/stories/the-emperors-new-clothes.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/stories/the-dog-and-the-bone.html</loc><changefreq>monthly</changefreq></url>
@@ -171,6 +174,7 @@
   <url><loc>https://italianoconmartin.com/en/grammar/a2/italian-opposites-prefixes.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/a2/italian-indirect-object-pronouns.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/a2/the-italian-verb-piacere.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/en/grammar/a2/sapere-vs-conoscere-in-italian.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/b1/italian-comparative-and-superlative.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/b1/the-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/en/grammar/b1/the-italian-imperative.html</loc><changefreq>monthly</changefreq></url>
@@ -249,7 +253,9 @@
   <url><loc>https://italianoconmartin.com/es/cuentos/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/fabulas/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/es/gramatica/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/es/gramatica/dudas-frecuentes/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/gramatica/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/pt/gramatica/duvidas-frequentes/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/es/vocabulario/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/vocabulario/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/es/cuentos/los-vestidos-nuevos-del-emperador.html</loc><changefreq>monthly</changefreq></url>
@@ -336,6 +342,8 @@
   <url><loc>https://italianoconmartin.com/es/gramatica/a2/contrarios-en-italiano.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/es/gramatica/a2/pronombres-indirectos-en-italiano.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/es/gramatica/a2/el-verbo-piacere-en-italiano.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/es/gramatica/a2/sapere-o-conoscere-en-italiano.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/pt/gramatica/a2/sapere-ou-conoscere-em-italiano.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/gramatica/a2/o-verbo-piacere-em-italiano.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/gramatica/a2/pronomes-indiretos-em-italiano.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pt/gramatica/a2/contrarios-em-italiano.html</loc><changefreq>monthly</changefreq></url>
@@ -486,6 +494,7 @@
   <url><loc>https://italianoconmartin.com/fr/lectures/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/histoires/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/fr/grammaire/doutes-frequents/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/vocabulaire/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/histoires/les-habits-neufs-de-lempereur.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/histoires/le-chien-et-los.html</loc><changefreq>monthly</changefreq></url>
@@ -531,6 +540,7 @@
   <url><loc>https://italianoconmartin.com/fr/grammaire/a2/les-contraires-en-italien.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/a2/pronoms-indirects-en-italien.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/a2/le-verbe-piacere-en-italien.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/fr/grammaire/a2/sapere-ou-conoscere-en-italien.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/b1/comparatif-et-superlatif-en-italien.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/b1/le-condizionale-presente-italien.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/fr/grammaire/b1/limperatif-italien.html</loc><changefreq>monthly</changefreq></url>
@@ -606,6 +616,7 @@
   <url><loc>https://italianoconmartin.com/cs/cteni/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/pribehy/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/cs/gramatika/casto-zamenovane/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/slovni-zasoba/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/pribehy/cisarovy-nove-saty.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/pribehy/pes-a-kost.html</loc><changefreq>monthly</changefreq></url>
@@ -651,6 +662,7 @@
   <url><loc>https://italianoconmartin.com/cs/gramatika/a2/opaky-v-italstine.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/a2/neprima-zajmena-v-italstine.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/a2/sloveso-piacere-v-italstine.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/cs/gramatika/a2/sapere-nebo-conoscere-v-italstine.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/b1/komparativ-a-superlativ-v-italstine.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/b1/italsky-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/cs/gramatika/b1/italsky-imperativ.html</loc><changefreq>monthly</changefreq></url>
@@ -725,6 +737,7 @@
   <url><loc>https://italianoconmartin.com/pl/czytanki/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/historie/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/pl/gramatyka/czeste-watpliwosci/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/slownictwo/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/historie/nowe-szaty-cesarza.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/historie/pies-i-kosc.html</loc><changefreq>monthly</changefreq></url>
@@ -770,6 +783,7 @@
   <url><loc>https://italianoconmartin.com/pl/gramatyka/a2/przeciwienstwa-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/a2/zaimki-dopelnienia-dalszego-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/a2/czasownik-piacere-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/pl/gramatyka/a2/sapere-czy-conoscere-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/b1/stopien-wyzszy-i-najwyzszy-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/b1/wloski-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/pl/gramatyka/b1/tryb-rozkazujacy-po-wlosku.html</loc><changefreq>monthly</changefreq></url>
@@ -844,6 +858,7 @@
   <url><loc>https://italianoconmartin.com/tr/okumalar/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/hikayeler/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/tr/dilbilgisi/sik-karistirilanlar/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/kelime-bilgisi/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/hikayeler/imparatorun-yeni-giysileri.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/hikayeler/kopek-ve-kemik.html</loc><changefreq>monthly</changefreq></url>
@@ -889,6 +904,7 @@
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/a2/italyancada-zit-anlamlilar.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/a2/italyanca-dolayli-nesne-zamirleri.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/a2/italyanca-piacere-fiili.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/tr/dilbilgisi/a2/italyanca-sapere-ve-conoscere.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/b1/italyanca-karsilastirma-ve-ustunluk.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/b1/italyanca-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/tr/dilbilgisi/b1/italyanca-emir-kipi.html</loc><changefreq>monthly</changefreq></url>
@@ -963,6 +979,7 @@
   <url><loc>https://italianoconmartin.com/de/lesetexte/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/geschichten/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/de/grammatik/zweifelsfaelle/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/wortschatz/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/geschichten/des-kaisers-neue-kleider.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/geschichten/der-hund-und-der-knochen.html</loc><changefreq>monthly</changefreq></url>
@@ -1008,6 +1025,7 @@
   <url><loc>https://italianoconmartin.com/de/grammatik/a2/gegenteile-im-italienischen.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/a2/indirekte-pronomen-im-italienischen.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/a2/das-verb-piacere-im-italienischen.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/de/grammatik/a2/sapere-oder-conoscere-im-italienischen.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/b1/komparativ-und-superlativ-im-italienischen.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/b1/das-italienische-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/de/grammatik/b1/der-italienische-imperativ.html</loc><changefreq>monthly</changefreq></url>
@@ -1083,6 +1101,7 @@
   <url><loc>https://italianoconmartin.com/ja/dokkai/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/monogatari/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/ja/bunpo/magirawashii/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/goi/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/monogatari/hadaka-no-osama.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/monogatari/&#x72ac;&#x3068;&#x9aa8;.html</loc><changefreq>monthly</changefreq></url>
@@ -1128,6 +1147,7 @@
   <url><loc>https://italianoconmartin.com/ja/bunpo/a2/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;&#x53cd;&#x5bfe;&#x8a9e;.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/a2/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;&#x9593;&#x63a5;&#x76ee;&#x7684;&#x8a9e;&#x4ee3;&#x540d;&#x8a5e;.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/a2/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;&#x52d5;&#x8a5e;piacere.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://italianoconmartin.com/ja/bunpo/a2/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;sapere&#x3068;conoscere.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/b1/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;&#x6bd4;&#x8f03;&#x7d1a;&#x3068;&#x6700;&#x4e0a;&#x7d1a;.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/b1/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;-condizionale-presente.html</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://italianoconmartin.com/ja/bunpo/b1/&#x30a4;&#x30bf;&#x30ea;&#x30a2;&#x8a9e;&#x306e;&#x547d;&#x4ee4;&#x6cd5;.html</loc><changefreq>monthly</changefreq></url>

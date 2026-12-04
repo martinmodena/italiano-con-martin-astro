@@ -35,6 +35,7 @@ import { NOTES_MODALI } from './confronti-verbi-modali.mjs';
 import { NOTES_AGGETTIVI } from './confronti-aggettivi-qualificativi.mjs';
 import { NOTES_COMBINATI } from './confronti-pronomi-combinati.mjs';
 import { NOTES_INTERROGATIVI } from './confronti-interrogativi.mjs';
+import { NOTES_SAPERE_CONOSCERE } from './confronti-sapere-o-conoscere.mjs';
 import { NOTES_CONG_PRESENTE } from './confronti-congiuntivo-presente.mjs';
 import { NOTES_PASSIVA } from './confronti-forma-passiva.mjs';
 
@@ -3177,6 +3178,7 @@ Object.assign(NOTES, NOTES_AGGETTIVI);
 Object.assign(NOTES, NOTES_COMBINATI);
 // 2026-11-27: lezione nuova «Gli interrogativi» (A1).
 Object.assign(NOTES, NOTES_INTERROGATIVI);
+Object.assign(NOTES, NOTES_SAPERE_CONOSCERE);
 // 2026-11-27: «Il congiuntivo presente» (B2) rifatta, con il confronto per la prima volta.
 Object.assign(NOTES, NOTES_CONG_PRESENTE);
 // 2026-11-28: «La forma passiva» (C1) rifatta, con il confronto per la prima volta.

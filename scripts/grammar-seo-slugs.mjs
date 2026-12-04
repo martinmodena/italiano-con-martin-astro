@@ -49,6 +49,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'the-italian-congiuntivo-passato-and-trapassato',
     'futuro-anteriore': 'the-italian-futuro-anteriore',
     'interrogativi': 'italian-question-words',
+    'sapere-o-conoscere': 'sapere-vs-conoscere-in-italian',
   },
   es: {
     'aggettivi-e-pronomi-possessivi': 'adjetivos-y-pronombres-posesivos-en-italiano',
@@ -98,6 +99,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'el-congiuntivo-passato-y-trapassato-en-italiano',
     'futuro-anteriore': 'el-futuro-anteriore-en-italiano',
     'interrogativi': 'interrogativos-en-italiano',
+    'sapere-o-conoscere': 'sapere-o-conoscere-en-italiano',
   },
   fr: {
     'aggettivi-e-pronomi-possessivi': 'adjectifs-et-pronoms-possessifs-en-italien',
@@ -147,6 +149,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'le-congiuntivo-passato-et-trapassato-en-italien',
     'futuro-anteriore': 'le-futuro-anteriore-en-italien',
     'interrogativi': 'mots-interrogatifs-en-italien',
+    'sapere-o-conoscere': 'sapere-ou-conoscere-en-italien',
   },
   cs: {
     'aggettivi-e-pronomi-possessivi': 'italska-privlastnovaci-pridavna-jmena-a-zajmena',
@@ -196,6 +199,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'congiuntivo-passato-a-trapassato-v-italstine',
     'futuro-anteriore': 'futuro-anteriore-v-italstine',
     'interrogativi': 'tazaci-slova-v-italstine',
+    'sapere-o-conoscere': 'sapere-nebo-conoscere-v-italstine',
   },
   pl: {
     'aggettivi-e-pronomi-possessivi': 'wloskie-przymiotniki-i-zaimki-dzierzawcze',
@@ -245,6 +249,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'congiuntivo-passato-i-trapassato-po-wlosku',
     'futuro-anteriore': 'futuro-anteriore-po-wlosku',
     'interrogativi': 'zaimki-pytajne-po-wlosku',
+    'sapere-o-conoscere': 'sapere-czy-conoscere-po-wlosku',
   },
   tr: {
     'aggettivi-e-pronomi-possessivi': 'italyanca-iyelik-sifatlari-ve-zamirleri',
@@ -294,6 +299,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'italyanca-congiuntivo-passato-ve-trapassato',
     'futuro-anteriore': 'italyanca-futuro-anteriore',
     'interrogativi': 'italyanca-soru-kelimeleri',
+    'sapere-o-conoscere': 'italyanca-sapere-ve-conoscere',
   },
   de: {
     'aggettivi-e-pronomi-possessivi': 'italienische-possessivadjektive-und-pronomen',
@@ -343,6 +349,7 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'congiuntivo-passato-und-trapassato-im-italienischen',
     'futuro-anteriore': 'das-futuro-anteriore-im-italienischen',
     'interrogativi': 'fragewoerter-im-italienischen',
+    'sapere-o-conoscere': 'sapere-oder-conoscere-im-italienischen',
   },
   ja: {
     'aggettivi-e-pronomi-possessivi': 'イタリア語の所有形容詞と代名詞',
@@ -392,5 +399,6 @@ export const grammarSeoSlugs = {
     'congiuntivo-passato-e-trapassato': 'イタリア語の接続法過去と大過去',
     'futuro-anteriore': 'イタリア語の未来完了',
     'interrogativi': 'イタリア語の疑問詞',
+    'sapere-o-conoscere': 'イタリア語のsapereとconoscere',
   },
 };

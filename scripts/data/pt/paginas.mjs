@@ -11,6 +11,7 @@ export const PAGES = [
 
   // Grammatica A1
   { it: 'grammatica/index.html', pt: 'pt/gramatica/index.html' },
+  { it: 'grammatica/dubbi/index.html', pt: 'pt/gramatica/duvidas-frequentes/index.html', own: true },
   // La pronuncia (2026-10-17): scritta da scripts/create-pronuncia-lesson.mjs, non tradotta dallo spagnolo.
   { it: 'grammatica/a1/pronuncia.html', pt: 'pt/gramatica/a1/pronuncia-do-italiano.html', own: true },
   { it: 'grammatica/a1/verbo-essere.html', pt: 'pt/gramatica/a1/o-verbo-essere-em-italiano.html' },
@@ -132,6 +133,7 @@ export const PAGES = [
   { it: 'grammatica/a2/verbo-piacere.html', pt: 'pt/gramatica/a2/o-verbo-piacere-em-italiano.html' },
   { it: 'grammatica/a2/stare-gerundio.html', pt: 'pt/gramatica/a2/stare-e-gerundio-em-italiano.html' },
   { it: 'grammatica/a2/verbi-modali.html', pt: 'pt/gramatica/a2/verbos-modais-italianos-potere-volere-dovere.html' },
+  { it: 'grammatica/a2/sapere-o-conoscere.html', pt: 'pt/gramatica/a2/sapere-ou-conoscere-em-italiano.html' },
   {
     it: 'grammatica/b1/comparativo-e-superlativo.html',
     pt: 'pt/gramatica/b1/comparativo-e-superlativo-em-italiano.html',

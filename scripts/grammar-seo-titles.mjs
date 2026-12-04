@@ -47,6 +47,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'The Italian congiuntivo passato and trapassato: abbia fatto, avessi fatto',
     'futuro-anteriore': 'The Italian futuro anteriore: avrò fatto, sarò andato',
     'interrogativi': 'Italian question words',
+    'sapere-o-conoscere': 'Sapere or conoscere? “To know” in Italian',
   },
   es: {
     'aggettivi-e-pronomi-possessivi': 'Adjetivos y pronombres posesivos en italiano',
@@ -96,6 +97,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'El congiuntivo passato y trapassato en italiano: abbia fatto, avessi fatto',
     'futuro-anteriore': 'El futuro anteriore en italiano: avrò fatto, sarò andato',
     'interrogativi': 'Los interrogativos en italiano',
+    'sapere-o-conoscere': 'Sapere o conoscere en italiano: saber y conocer',
   },
   fr: {
     'aggettivi-e-pronomi-possessivi': 'Adjectifs et pronoms possessifs en italien',
@@ -145,6 +147,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'Le congiuntivo passato et trapassato en italien : abbia fatto, avessi fatto',
     'futuro-anteriore': 'Le futuro anteriore en italien : avrò fatto, sarò andato',
     'interrogativi': 'Les mots interrogatifs en italien',
+    'sapere-o-conoscere': 'Sapere ou conoscere en italien : savoir et connaître',
   },
   cs: {
     'aggettivi-e-pronomi-possessivi': 'Italská přivlastňovací přídavná jména a zájmena',
@@ -194,6 +197,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'Congiuntivo passato a trapassato v italštině: abbia fatto, avessi fatto',
     'futuro-anteriore': 'Futuro anteriore v italštině: avrò fatto, sarò andato',
     'interrogativi': 'Tázací slova v italštině',
+    'sapere-o-conoscere': 'Sapere nebo conoscere v italštině: vědět, umět a znát',
   },
   pl: {
     'aggettivi-e-pronomi-possessivi': 'Włoskie przymiotniki i zaimki dzierżawcze',
@@ -243,6 +247,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'Congiuntivo passato i trapassato po włosku: abbia fatto, avessi fatto',
     'futuro-anteriore': 'Futuro anteriore po włosku: avrò fatto, sarò andato',
     'interrogativi': 'Zaimki pytajne po włosku',
+    'sapere-o-conoscere': 'Sapere czy conoscere po włosku: wiedzieć, umieć i znać',
   },
   tr: {
     'aggettivi-e-pronomi-possessivi': 'İtalyanca iyelik sıfatları ve zamirleri',
@@ -292,6 +297,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'İtalyancada congiuntivo passato ve trapassato: abbia fatto, avessi fatto',
     'futuro-anteriore': 'İtalyancada futuro anteriore: avrò fatto, sarò andato',
     'interrogativi': 'İtalyanca soru kelimeleri',
+    'sapere-o-conoscere': 'İtalyancada sapere ve conoscere: bilmek ve tanımak',
   },
   de: {
     'aggettivi-e-pronomi-possessivi': 'Italienische Possessivadjektive und Pronomen',
@@ -341,6 +347,7 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'Das congiuntivo passato und trapassato im Italienischen: abbia fatto, avessi fatto',
     'futuro-anteriore': 'Das futuro anteriore im Italienischen: avrò fatto, sarò andato',
     'interrogativi': 'Fragewörter im Italienischen',
+    'sapere-o-conoscere': 'Sapere oder conoscere im Italienischen: wissen und kennen',
   },
   ja: {
     'aggettivi-e-pronomi-possessivi': 'イタリア語の所有形容詞と代名詞',
@@ -390,5 +397,6 @@ export const grammarSeoTitles = {
     'congiuntivo-passato-e-trapassato': 'イタリア語の接続法過去と大過去 congiuntivo passato・trapassato：abbia fatto, avessi fatto',
     'futuro-anteriore': 'イタリア語の未来完了 futuro anteriore：avrò fatto, sarò andato',
     'interrogativi': 'イタリア語の疑問詞',
+    'sapere-o-conoscere': 'イタリア語のsapereとconoscere：「知っている」の使い分け',
   },
 };
