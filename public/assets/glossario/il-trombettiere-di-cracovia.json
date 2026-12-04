@@ -1,0 +1,741 @@
+{
+  "id": "il-trombettiere-di-cracovia",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "antico",
+      "forme": ["antica"],
+      "formeEsempi": ["antico", "antichi"],
+      "esempi": ["Roma è una città antica.", "Ho comprato un tavolo antico.", "Gli antichi romani costruivano strade."],
+      "traduzioni": { "en": "ancient, old", "es": "antiguo", "pt": "antigo", "fr": "ancien", "cs": "starobylý, starý", "pl": "starożytny, stary", "tr": "eski, antik", "de": "alt, antik", "ja": "古い、古代の" }
+    },
+    {
+      "parola": "la piazza",
+      "forme": ["piazza"],
+      "formeEsempi": ["piazze"],
+      "esempi": ["Ci vediamo in piazza alle sei.", "La piazza è piena di gente.", "In Italia ci sono tante piazze belle."],
+      "traduzioni": { "en": "square", "es": "plaza", "pt": "praça", "fr": "place", "cs": "náměstí", "pl": "plac, rynek", "tr": "meydan", "de": "Platz", "ja": "広場" }
+    },
+    {
+      "parola": "la torre",
+      "forme": ["torre"],
+      "formeEsempi": ["torri"],
+      "esempi": ["La torre di Pisa è famosa.", "Dalla torre si vede tutta la città.", "Il castello ha quattro torri."],
+      "traduzioni": { "en": "tower", "es": "torre", "pt": "torre", "fr": "tour", "cs": "věž", "pl": "wieża", "tr": "kule", "de": "Turm", "ja": "塔" }
+    },
+    {
+      "parola": "alto",
+      "forme": ["alta"],
+      "formeEsempi": ["alto", "alti"],
+      "esempi": ["Mio fratello è molto alto.", "La montagna è alta tremila metri.", "Qui ci sono palazzi alti."],
+      "traduzioni": { "en": "tall, high", "es": "alto", "pt": "alto", "fr": "haut, grand", "cs": "vysoký", "pl": "wysoki", "tr": "yüksek, uzun", "de": "hoch, groß", "ja": "高い" }
+    },
+    {
+      "parola": "la finestra",
+      "forme": ["finestra"],
+      "formeEsempi": ["finestre"],
+      "esempi": ["Apri la finestra, fa caldo.", "Dalla finestra vedo il mare.", "La casa ha sei finestre."],
+      "traduzioni": { "en": "window", "es": "ventana", "pt": "janela", "fr": "fenêtre", "cs": "okno", "pl": "okno", "tr": "pencere", "de": "Fenster", "ja": "窓" }
+    },
+    {
+      "parola": "in cima",
+      "forme": ["in", "cima"],
+      "formeEsempi": ["cima"],
+      "esempi": ["Siamo arrivati in cima alla montagna.", "Il libro è in cima allo scaffale.", "La cima è coperta di neve."],
+      "traduzioni": { "en": "at the top", "es": "en lo alto, en la cima", "pt": "no alto, no topo", "fr": "en haut, au sommet", "cs": "nahoře, na vrcholu", "pl": "na szczycie", "tr": "tepesinde", "de": "oben, auf der Spitze", "ja": "てっぺんに" }
+    },
+    {
+      "parola": "il trombettiere",
+      "forme": ["trombettiere"],
+      "formeEsempi": ["trombettieri"],
+      "esempi": ["Il trombettiere suona ogni ora.", "Il trombettiere della banda è giovane.", "Due trombettieri aprono la festa."],
+      "traduzioni": { "en": "trumpeter", "es": "trompetista", "pt": "trompetista, corneteiro", "fr": "trompettiste", "cs": "trubač", "pl": "trębacz", "tr": "trompetçi, borazancı", "de": "Trompeter, Turmbläser", "ja": "ラッパ吹き" }
+    },
+    {
+      "parola": "suonare",
+      "forme": ["suona", "suonava", "suonato", "suonare"],
+      "formeEsempi": ["suono", "suoni", "suonano"],
+      "esempi": ["Suono la chitarra da dieci anni.", "Il telefono suona!", "Le campane suonano a mezzogiorno."],
+      "traduzioni": { "en": "to play (an instrument), to ring", "es": "tocar, sonar", "pt": "tocar", "fr": "jouer, sonner", "cs": "hrát, zvonit", "pl": "grać, dzwonić", "tr": "çalmak", "de": "spielen, läuten, klingeln", "ja": "演奏する、鳴る" }
+    },
+    {
+      "parola": "la melodia",
+      "forme": ["melodia"],
+      "formeEsempi": ["melodie"],
+      "esempi": ["Questa melodia è molto dolce.", "Non ricordo la melodia della canzone.", "Conosco tante melodie italiane."],
+      "traduzioni": { "en": "melody, tune", "es": "melodía", "pt": "melodia", "fr": "mélodie", "cs": "melodie", "pl": "melodia", "tr": "melodi, ezgi", "de": "Melodie", "ja": "メロディー" }
+    },
+    {
+      "parola": "strano",
+      "forme": ["strana", "strano"],
+      "formeEsempi": ["strani", "strane"],
+      "esempi": ["Che strano, non c’è nessuno!", "Ho sentito un rumore strano.", "Sono giorni strani."],
+      "traduzioni": { "en": "strange, odd", "es": "extraño, raro", "pt": "estranho", "fr": "étrange, bizarre", "cs": "zvláštní, divný", "pl": "dziwny", "tr": "garip, tuhaf", "de": "seltsam, komisch", "ja": "変な、不思議な" }
+    },
+    {
+      "parola": "finire",
+      "forme": ["finisce"],
+      "formeEsempi": ["finisco", "finito"],
+      "esempi": ["Il film finisce alle dieci.", "Finisco il lavoro e arrivo.", "Ho finito i compiti."],
+      "traduzioni": { "en": "to end, to finish", "es": "terminar, acabar", "pt": "terminar, acabar", "fr": "finir", "cs": "skončit, končit", "pl": "kończyć się, skończyć", "tr": "bitmek, bitirmek", "de": "enden, beenden", "ja": "終わる、終える" }
+    },
+    {
+      "parola": "a metà",
+      "forme": ["a", "metà"],
+      "formeEsempi": ["metà"],
+      "esempi": ["Ho letto il libro solo a metà.", "Dividiamo la pizza a metà.", "La metà degli studenti è assente."],
+      "traduzioni": { "en": "halfway, in half", "es": "a la mitad, por la mitad", "pt": "no meio, pela metade", "fr": "à moitié, au milieu", "cs": "v polovině, napůl", "pl": "w połowie, na pół", "tr": "yarıda", "de": "in der Mitte, zur Hälfte", "ja": "途中で、半分で" }
+    },
+    {
+      "parola": "di colpo",
+      "forme": ["di", "colpo"],
+      "formeEsempi": ["colpo"],
+      "esempi": ["La luce si è spenta di colpo.", "Di colpo ha cominciato a piovere.", "Mi sono svegliato di colpo."],
+      "traduzioni": { "en": "suddenly, all of a sudden", "es": "de golpe, de repente", "pt": "de repente, de golpe", "fr": "tout à coup, d’un coup", "cs": "najednou", "pl": "nagle", "tr": "birden, aniden", "de": "plötzlich, auf einmal", "ja": "急に、突然" }
+    },
+    {
+      "parola": "di guardia",
+      "forme": ["di", "guardia"],
+      "formeEsempi": ["guardia"],
+      "esempi": ["Stanotte il medico è di guardia.", "Un soldato è di guardia alla porta.", "Il cane fa la guardia alla casa."],
+      "traduzioni": { "en": "on guard, on duty", "es": "de guardia", "pt": "de guarda, de plantão", "fr": "de garde", "cs": "na stráži, ve službě", "pl": "na warcie, na dyżurze", "tr": "nöbette", "de": "Wache haben, im Dienst", "ja": "見張りで、当番で" }
+    },
+    {
+      "parola": "il campo",
+      "forme": ["campi"],
+      "formeEsempi": ["campo"],
+      "esempi": ["Il contadino lavora nel campo.", "I bambini giocano nel campo di calcio.", "D’estate i campi sono gialli."],
+      "traduzioni": { "en": "field", "es": "campo", "pt": "campo", "fr": "champ", "cs": "pole", "pl": "pole", "tr": "tarla", "de": "Feld", "ja": "畑、野原" }
+    },
+    {
+      "parola": "il fiume",
+      "forme": ["fiume"],
+      "formeEsempi": ["fiumi"],
+      "esempi": ["Il Tevere è il fiume di Roma.", "Facciamo una passeggiata lungo il fiume.", "In Italia ci sono tanti fiumi."],
+      "traduzioni": { "en": "river", "es": "río", "pt": "rio", "fr": "fleuve, rivière", "cs": "řeka", "pl": "rzeka", "tr": "nehir", "de": "Fluss", "ja": "川" }
+    },
+    {
+      "parola": "tranquillo",
+      "forme": ["tranquillo"],
+      "formeEsempi": ["tranquilla", "tranquilli"],
+      "esempi": ["Stai tranquillo, va tutto bene.", "È una zona tranquilla.", "I bambini oggi sono tranquilli."],
+      "traduzioni": { "en": "calm, quiet", "es": "tranquilo", "pt": "tranquilo", "fr": "tranquille, calme", "cs": "klidný", "pl": "spokojny, cichy", "tr": "sakin", "de": "ruhig", "ja": "静かな、穏やかな" }
+    },
+    {
+      "parola": "l’alba",
+      "forme": ["alba"],
+      "formeEsempi": ["albe"],
+      "esempi": ["Mi sono svegliato all’alba.", "All’alba il cielo è rosa.", "D’estate le albe sono presto."],
+      "traduzioni": { "en": "dawn", "es": "amanecer, alba", "pt": "amanhecer, alvorada", "fr": "aube", "cs": "úsvit, svítání", "pl": "świt", "tr": "şafak", "de": "Morgengrauen, Morgendämmerung", "ja": "夜明け" }
+    },
+    {
+      "parola": "da lontano",
+      "forme": ["da", "lontano"],
+      "formeEsempi": ["lontano"],
+      "esempi": ["Da lontano non vedo bene.", "Ti ho riconosciuto da lontano.", "Abito lontano dal centro."],
+      "traduzioni": { "en": "from afar, from a distance", "es": "de lejos", "pt": "de longe", "fr": "de loin", "cs": "zdálky, z dálky", "pl": "z daleka", "tr": "uzaktan", "de": "von weitem", "ja": "遠くから" }
+    },
+    {
+      "parola": "il cavaliere",
+      "forme": ["cavalieri"],
+      "formeEsempi": ["cavaliere"],
+      "esempi": ["Il cavaliere scende dal cavallo.", "Nel film ci sono cavalieri e castelli.", "Un cavaliere arriva al galoppo."],
+      "traduzioni": { "en": "horseman, knight", "es": "jinete, caballero", "pt": "cavaleiro", "fr": "cavalier", "cs": "jezdec, rytíř", "pl": "jeździec, rycerz", "tr": "atlı, süvari", "de": "Reiter, Ritter", "ja": "騎手、騎士" }
+    },
+    {
+      "parola": "l’esercito",
+      "forme": ["esercito"],
+      "formeEsempi": ["eserciti"],
+      "esempi": ["Mio nonno era nell’esercito.", "L’esercito ha aiutato dopo il terremoto.", "Due eserciti si sono incontrati."],
+      "traduzioni": { "en": "army", "es": "ejército", "pt": "exército", "fr": "armée", "cs": "armáda, vojsko", "pl": "armia, wojsko", "tr": "ordu", "de": "Heer, Armee", "ja": "軍隊" }
+    },
+    {
+      "parola": "forte",
+      "forme": ["forte"],
+      "formeEsempi": ["forti"],
+      "esempi": ["Il caffè è troppo forte.", "È un ragazzo forte.", "Oggi c’è un vento forte."],
+      "traduzioni": { "en": "strong", "es": "fuerte", "pt": "forte", "fr": "fort", "cs": "silný", "pl": "silny", "tr": "güçlü, kuvvetli", "de": "stark", "ja": "強い" }
+    },
+    {
+      "parola": "veloce",
+      "forme": ["veloce"],
+      "formeEsempi": ["veloci"],
+      "esempi": ["Il treno è molto veloce.", "Sei veloce a scrivere!", "Le macchine veloci sono care."],
+      "traduzioni": { "en": "fast, quick", "es": "rápido, veloz", "pt": "rápido, veloz", "fr": "rapide", "cs": "rychlý", "pl": "szybki", "tr": "hızlı", "de": "schnell", "ja": "速い" }
+    },
+    {
+      "parola": "la tromba",
+      "forme": ["tromba"],
+      "formeEsempi": ["trombe"],
+      "esempi": ["Mio figlio studia la tromba.", "Il suono della tromba è forte.", "Nella banda ci sono tre trombe."],
+      "traduzioni": { "en": "trumpet", "es": "trompeta", "pt": "trompete", "fr": "trompette", "cs": "trubka", "pl": "trąbka", "tr": "trompet, boru", "de": "Trompete", "ja": "ラッパ、トランペット" }
+    },
+    {
+      "parola": "la forza",
+      "forme": ["forza"],
+      "formeEsempi": ["forze"],
+      "esempi": ["Non ho la forza di alzarmi.", "Spingi con forza!", "Ha perso le forze."],
+      "traduzioni": { "en": "strength, force", "es": "fuerza", "pt": "força", "fr": "force", "cs": "síla", "pl": "siła", "tr": "güç, kuvvet", "de": "Kraft", "ja": "力" }
+    },
+    {
+      "parola": "il segnale",
+      "forme": ["segnale"],
+      "formeEsempi": ["segnali"],
+      "esempi": ["Qui il telefono non ha segnale.", "Al mio segnale, partite!", "Leggi bene i segnali stradali."],
+      "traduzioni": { "en": "signal", "es": "señal", "pt": "sinal", "fr": "signal", "cs": "signál", "pl": "sygnał", "tr": "işaret, sinyal", "de": "Signal, Zeichen", "ja": "合図、信号" }
+    },
+    {
+      "parola": "il pericolo",
+      "forme": ["pericolo"],
+      "formeEsempi": ["pericoli"],
+      "esempi": ["Attenzione, pericolo!", "Il bambino non vede il pericolo.", "La montagna ha tanti pericoli."],
+      "traduzioni": { "en": "danger", "es": "peligro", "pt": "perigo", "fr": "danger", "cs": "nebezpečí", "pl": "niebezpieczeństwo", "tr": "tehlike", "de": "Gefahr", "ja": "危険" }
+    },
+    {
+      "parola": "svegliarsi",
+      "forme": ["sveglia", "svegliati"],
+      "formeEsempi": ["sveglio", "svegli", "svegliato"],
+      "esempi": ["Mi sveglio alle sette.", "A che ora ti svegli?", "Stamattina mi sono svegliato tardi."],
+      "traduzioni": { "en": "to wake up", "es": "despertarse", "pt": "acordar", "fr": "se réveiller", "cs": "probudit se", "pl": "obudzić się, budzić się", "tr": "uyanmak", "de": "aufwachen", "ja": "目を覚ます、起きる" }
+    },
+    {
+      "parola": "chiudere",
+      "forme": ["chiude", "chiuso"],
+      "formeEsempi": ["chiudo", "chiudi"],
+      "esempi": ["Chiudo la porta a chiave.", "Chiudi gli occhi!", "Il negozio è chiuso la domenica."],
+      "traduzioni": { "en": "to close", "es": "cerrar", "pt": "fechar", "fr": "fermer", "cs": "zavřít", "pl": "zamknąć, zamykać", "tr": "kapatmak", "de": "schließen", "ja": "閉める、閉じる" }
+    },
+    {
+      "parola": "la porta",
+      "forme": ["porte"],
+      "formeEsempi": ["porta"],
+      "esempi": ["Qualcuno bussa alla porta.", "Le porte del treno si chiudono.", "Lascia la porta aperta."],
+      "traduzioni": { "en": "door, gate", "es": "puerta", "pt": "porta, portão", "fr": "porte", "cs": "dveře, brána", "pl": "drzwi, brama", "tr": "kapı", "de": "Tür, Tor", "ja": "戸、門" }
+    },
+    {
+      "parola": "correre",
+      "forme": ["corre", "corsi"],
+      "formeEsempi": ["corro", "corri", "correre"],
+      "esempi": ["Corro nel parco ogni mattina.", "Non correre, c’è tempo!", "Siamo corsi a casa sotto la pioggia."],
+      "traduzioni": { "en": "to run", "es": "correr", "pt": "correr", "fr": "courir", "cs": "běžet", "pl": "biec, biegać", "tr": "koşmak", "de": "laufen, rennen", "ja": "走る" }
+    },
+    {
+      "parola": "le mura",
+      "forme": ["mura"],
+      "formeEsempi": ["muro"],
+      "esempi": ["Lucca ha delle mura bellissime.", "Facciamo un giro sulle mura.", "Il muro della cucina è bianco."],
+      "traduzioni": { "en": "city walls", "es": "murallas", "pt": "muralhas", "fr": "remparts", "cs": "hradby", "pl": "mury obronne", "tr": "surlar", "de": "Stadtmauer", "ja": "城壁" }
+    },
+    {
+      "parola": "il nemico",
+      "forme": ["nemico", "nemici"],
+      "formeEsempi": ["nemica"],
+      "esempi": ["Il gatto è il nemico del topo.", "Non ha nemici, è simpatico a tutti.", "La fretta è nemica del lavoro fatto bene."],
+      "traduzioni": { "en": "enemy", "es": "enemigo", "pt": "inimigo", "fr": "ennemi", "cs": "nepřítel", "pl": "wróg", "tr": "düşman", "de": "Feind", "ja": "敵" }
+    },
+    {
+      "parola": "tirare",
+      "forme": ["tira", "tirato"],
+      "formeEsempi": ["tiro", "tirano"],
+      "esempi": ["Tira la palla al cane!", "I bambini tirano sassi nel lago.", "Ha tirato la porta con forza."],
+      "traduzioni": { "en": "to throw, to shoot, to pull", "es": "tirar, lanzar", "pt": "atirar, jogar, puxar", "fr": "tirer, lancer", "cs": "házet, střílet, táhnout", "pl": "rzucać, strzelać, ciągnąć", "tr": "atmak, çekmek", "de": "werfen, schießen, ziehen", "ja": "投げる、射る、引く" }
+    },
+    {
+      "parola": "la freccia",
+      "forme": ["freccia"],
+      "formeEsempi": ["frecce"],
+      "esempi": ["Segui la freccia per l’uscita.", "Le frecce indicano la strada.", "L’arciere prende una freccia."],
+      "traduzioni": { "en": "arrow", "es": "flecha", "pt": "flecha", "fr": "flèche", "cs": "šíp, šipka", "pl": "strzała", "tr": "ok", "de": "Pfeil", "ja": "矢" }
+    },
+    {
+      "parola": "colpire",
+      "forme": ["colpisce", "colpito"],
+      "formeEsempi": ["colpisco", "colpita"],
+      "esempi": ["La palla mi ha colpito in testa.", "Il film mi ha colpita molto.", "Il fulmine colpisce l’albero."],
+      "traduzioni": { "en": "to hit, to strike", "es": "golpear, alcanzar", "pt": "atingir, acertar", "fr": "frapper, toucher", "cs": "zasáhnout, udeřit", "pl": "trafić, uderzyć", "tr": "vurmak, isabet etmek", "de": "treffen", "ja": "当たる、打つ" }
+    },
+    {
+      "parola": "la gola",
+      "forme": ["gola"],
+      "formeEsempi": ["gole"],
+      "esempi": ["Ho mal di gola.", "Bevi qualcosa di caldo per la gola.", "Mi si è chiusa la gola dalla paura."],
+      "traduzioni": { "en": "throat", "es": "garganta", "pt": "garganta", "fr": "gorge", "cs": "krk, hrdlo", "pl": "gardło", "tr": "boğaz", "de": "Kehle, Hals", "ja": "のど" }
+    },
+    {
+      "parola": "fermarsi",
+      "forme": ["ferma"],
+      "formeEsempi": ["fermo", "fermarsi", "fermati"],
+      "esempi": ["Il treno si ferma a Bologna.", "Mi fermo un attimo a riposare.", "Ci siamo fermati al bar."],
+      "traduzioni": { "en": "to stop", "es": "pararse, detenerse", "pt": "parar", "fr": "s’arrêter", "cs": "zastavit se", "pl": "zatrzymać się", "tr": "durmak", "de": "anhalten, stehen bleiben", "ja": "止まる" }
+    },
+    {
+      "parola": "la nota",
+      "forme": ["nota"],
+      "formeEsempi": ["note"],
+      "esempi": ["Do è la prima nota.", "Non so leggere le note.", "Ha cantato una nota altissima."],
+      "traduzioni": { "en": "note (music)", "es": "nota", "pt": "nota", "fr": "note", "cs": "tón, nota", "pl": "nuta, dźwięk", "tr": "nota", "de": "Note, Ton", "ja": "音、音符" }
+    },
+    {
+      "parola": "salvo",
+      "forme": ["salva"],
+      "formeEsempi": ["salvi", "salvo"],
+      "esempi": ["Grazie al medico, il bambino è salvo.", "Siamo tutti salvi!", "Dopo la tempesta la barca è salva."],
+      "traduzioni": { "en": "safe, saved", "es": "a salvo, salvado", "pt": "salvo", "fr": "sauf, sauvé", "cs": "zachráněný, v bezpečí", "pl": "ocalony, bezpieczny", "tr": "kurtulmuş, güvende", "de": "gerettet, in Sicherheit", "ja": "助かった、無事な" }
+    },
+    {
+      "parola": "ricordare",
+      "forme": ["ricordare", "ricorda", "ricordarlo"],
+      "formeEsempi": ["ricordo", "ricordi"],
+      "esempi": ["Non ricordo il suo nome.", "Ti ricordi di me?", "Questa canzone mi ricorda l’estate."],
+      "traduzioni": { "en": "to remember, to commemorate", "es": "recordar", "pt": "lembrar, recordar", "fr": "se souvenir, commémorer", "cs": "pamatovat si, připomínat", "pl": "pamiętać, upamiętniać", "tr": "hatırlamak, anmak", "de": "sich erinnern, gedenken", "ja": "覚えている、しのぶ" }
+    },
+    {
+      "parola": "coraggioso",
+      "forme": ["coraggioso"],
+      "formeEsempi": ["coraggiosa", "coraggiosi"],
+      "esempi": ["È stata una scelta coraggiosa.", "I pompieri sono coraggiosi.", "Sii coraggioso!"],
+      "traduzioni": { "en": "brave", "es": "valiente", "pt": "corajoso", "fr": "courageux", "cs": "statečný", "pl": "odważny", "tr": "cesur", "de": "mutig, tapfer", "ja": "勇敢な" }
+    },
+    {
+      "parola": "alzare",
+      "forme": ["alzano"],
+      "formeEsempi": ["alzo", "alza", "alzato"],
+      "esempi": ["Alza la mano se hai una domanda.", "Alzo il volume della radio.", "Ha alzato gli occhi dal libro."],
+      "traduzioni": { "en": "to raise, to lift", "es": "levantar, alzar", "pt": "levantar", "fr": "lever", "cs": "zvednout", "pl": "podnieść", "tr": "kaldırmak", "de": "heben", "ja": "上げる" }
+    },
+    {
+      "parola": "salvare",
+      "forme": ["salvare", "salvato"],
+      "formeEsempi": ["salva", "salvo"],
+      "esempi": ["Il cane ha salvato il bambino.", "Salva il documento prima di chiudere!", "Voglio salvare un po’ di soldi."],
+      "traduzioni": { "en": "to save, to rescue", "es": "salvar", "pt": "salvar", "fr": "sauver", "cs": "zachránit", "pl": "uratować", "tr": "kurtarmak", "de": "retten", "ja": "救う" }
+    },
+    {
+      "parola": "il mercato",
+      "forme": ["mercato"],
+      "formeEsempi": ["mercati"],
+      "esempi": ["Il sabato vado al mercato.", "Al mercato la frutta costa poco.", "A Firenze ci sono mercati bellissimi."],
+      "traduzioni": { "en": "market", "es": "mercado", "pt": "mercado", "fr": "marché", "cs": "trh", "pl": "targ, rynek", "tr": "pazar", "de": "Markt", "ja": "市場" }
+    },
+    {
+      "parola": "diverso",
+      "forme": ["diverse"],
+      "formeEsempi": ["diverso", "diversa", "diversi"],
+      "esempi": ["Siamo fratelli, ma molto diversi.", "Ho un’idea diversa.", "Ci sono diverse possibilità."],
+      "traduzioni": { "en": "different", "es": "diferente, distinto", "pt": "diferente", "fr": "différent", "cs": "různý, odlišný", "pl": "różny, inny", "tr": "farklı", "de": "verschieden, anders", "ja": "違う、異なる" }
+    },
+    {
+      "parola": "i punti cardinali",
+      "forme": ["punti", "cardinali"],
+      "formeEsempi": ["punto", "cardinale"],
+      "esempi": ["I punti cardinali sono quattro: nord, sud, est e ovest.", "Il sole sorge a est, un punto cardinale.", "Conosci i punti cardinali?"],
+      "traduzioni": { "en": "cardinal points", "es": "puntos cardinales", "pt": "pontos cardeais", "fr": "points cardinaux", "cs": "světové strany", "pl": "strony świata", "tr": "ana yönler", "de": "Himmelsrichtungen", "ja": "東西南北、方位" }
+    },
+    {
+      "parola": "improvvisamente",
+      "forme": ["improvvisamente"],
+      "formeEsempi": ["improvviso", "improvvisa"],
+      "esempi": ["Improvvisamente è andata via la luce.", "È arrivato un temporale improvviso.", "Una pioggia improvvisa ci ha bagnati."],
+      "traduzioni": { "en": "suddenly", "es": "de repente, repentinamente", "pt": "de repente, repentinamente", "fr": "soudain, brusquement", "cs": "náhle, najednou", "pl": "nagle, niespodziewanie", "tr": "aniden, birdenbire", "de": "plötzlich", "ja": "突然" }
+    },
+    {
+      "parola": "stupito",
+      "forme": ["stupiti"],
+      "formeEsempi": ["stupito", "stupita"],
+      "esempi": ["Sono rimasto stupito dal prezzo.", "Mi guardava stupita.", "Tutti erano stupiti della notizia."],
+      "traduzioni": { "en": "amazed, surprised", "es": "asombrado, sorprendido", "pt": "espantado, surpreso", "fr": "étonné, stupéfait", "cs": "udivený, překvapený", "pl": "zdumiony, zdziwiony", "tr": "şaşkın", "de": "erstaunt, verblüfft", "ja": "驚いた" }
+    },
+    {
+      "parola": "la leggenda",
+      "forme": ["leggenda"],
+      "formeEsempi": ["leggende"],
+      "esempi": ["Secondo la leggenda, qui è nato un re.", "Ogni città ha le sue leggende.", "È una vecchia leggenda."],
+      "traduzioni": { "en": "legend", "es": "leyenda", "pt": "lenda", "fr": "légende", "cs": "legenda, pověst", "pl": "legenda", "tr": "efsane", "de": "Legende, Sage", "ja": "伝説" }
+    },
+    {
+      "parola": "la guardia",
+      "forme": ["guardia"],
+      "formeEsempi": ["guardie"],
+      "esempi": ["La guardia controlla i documenti.", "Davanti al palazzo ci sono due guardie.", "Il cane fa la guardia."],
+      "traduzioni": { "en": "guard, watchman", "es": "guardia, centinela", "pt": "guarda, sentinela", "fr": "garde, sentinelle", "cs": "stráž, strážce", "pl": "strażnik, wartownik", "tr": "bekçi, nöbetçi", "de": "Wache, Wächter", "ja": "見張り、番人" }
+    },
+    {
+      "parola": "controllare",
+      "forme": ["controllava"],
+      "formeEsempi": ["controllo", "controlla", "controllato"],
+      "esempi": ["Controllo la posta ogni mattina.", "Il medico controlla la pressione.", "Hai controllato l’orario del treno?"],
+      "traduzioni": { "en": "to check, to watch over", "es": "controlar, vigilar", "pt": "controlar, vigiar", "fr": "contrôler, surveiller", "cs": "kontrolovat, hlídat", "pl": "kontrolować, pilnować", "tr": "kontrol etmek, gözetlemek", "de": "kontrollieren, überwachen", "ja": "確かめる、見張る" }
+    },
+    {
+      "parola": "attentamente",
+      "forme": ["attentamente"],
+      "formeEsempi": ["attento", "attenta"],
+      "esempi": ["Ascoltate attentamente.", "Leggi attentamente le istruzioni.", "Sta’ attento quando attraversi!"],
+      "traduzioni": { "en": "carefully, attentively", "es": "atentamente", "pt": "atentamente", "fr": "attentivement", "cs": "pozorně", "pl": "uważnie", "tr": "dikkatlice", "de": "aufmerksam, sorgfältig", "ja": "注意深く" }
+    },
+    {
+      "parola": "la campagna",
+      "forme": ["campagna"],
+      "formeEsempi": ["campagne"],
+      "esempi": ["D’estate andiamo in campagna.", "Abitano in campagna, vicino a Siena.", "Le campagne toscane sono bellissime."],
+      "traduzioni": { "en": "countryside", "es": "campo", "pt": "campo, interior", "fr": "campagne", "cs": "venkov", "pl": "wieś", "tr": "kırsal bölge, kır", "de": "Land, Umland", "ja": "田舎、郊外" }
+    },
+    {
+      "parola": "pazientemente",
+      "forme": ["pazientemente"],
+      "formeEsempi": ["paziente", "pazienti"],
+      "esempi": ["Aspetto pazientemente il mio turno.", "La maestra è molto paziente.", "Spiega tutto pazientemente."],
+      "traduzioni": { "en": "patiently", "es": "pacientemente", "pt": "pacientemente", "fr": "patiemment", "cs": "trpělivě", "pl": "cierpliwie", "tr": "sabırla", "de": "geduldig", "ja": "根気よく、辛抱強く" }
+    },
+    {
+      "parola": "l’orizzonte",
+      "forme": ["orizzonte"],
+      "formeEsempi": ["orizzonti"],
+      "esempi": ["Il sole scende all’orizzonte.", "Guardo l’orizzonte dal molo.", "Viaggiare apre nuovi orizzonti."],
+      "traduzioni": { "en": "horizon", "es": "horizonte", "pt": "horizonte", "fr": "horizon", "cs": "obzor, horizont", "pl": "horyzont", "tr": "ufuk", "de": "Horizont", "ja": "地平線、水平線" }
+    },
+    {
+      "parola": "la nuvola di polvere",
+      "forme": ["nuvola", "di", "polvere"],
+      "formeEsempi": ["nuvola", "polvere"],
+      "esempi": ["La macchina ha alzato una nuvola di polvere.", "In cielo c’è una nuvola nera.", "Sul tavolo c’è tanta polvere."],
+      "traduzioni": { "en": "cloud of dust", "es": "nube de polvo", "pt": "nuvem de poeira", "fr": "nuage de poussière", "cs": "oblak prachu", "pl": "tuman kurzu, chmura pyłu", "tr": "toz bulutu", "de": "Staubwolke", "ja": "砂ぼこり、土煙" }
+    },
+    {
+      "parola": "avvicinarsi",
+      "forme": ["avvicinava"],
+      "formeEsempi": ["avvicino", "avvicinati", "avvicinarsi", "avvicina"],
+      "esempi": ["Mi avvicino alla finestra.", "Avvicinati, non ti sento!", "Si avvicina l’estate."],
+      "traduzioni": { "en": "to approach, to come closer", "es": "acercarse", "pt": "aproximar-se, chegar perto", "fr": "s’approcher", "cs": "přibližovat se", "pl": "zbliżać się", "tr": "yaklaşmak", "de": "sich nähern", "ja": "近づく" }
+    },
+    {
+      "parola": "velocemente",
+      "forme": ["velocemente"],
+      "formeEsempi": ["veloce"],
+      "esempi": ["Parla troppo velocemente.", "Il tempo passa velocemente.", "Ho mangiato velocemente."],
+      "traduzioni": { "en": "quickly, fast", "es": "rápidamente", "pt": "rapidamente", "fr": "rapidement, vite", "cs": "rychle", "pl": "szybko", "tr": "hızla, hızlıca", "de": "schnell", "ja": "速く" }
+    },
+    {
+      "parola": "silenziosamente",
+      "forme": ["silenziosamente"],
+      "formeEsempi": ["silenzioso", "silenziosa"],
+      "esempi": ["Il gatto entra silenziosamente.", "È una strada silenziosa.", "Siamo usciti silenziosamente."],
+      "traduzioni": { "en": "silently, quietly", "es": "silenciosamente", "pt": "silenciosamente", "fr": "silencieusement", "cs": "tiše", "pl": "cicho, bezszelestnie", "tr": "sessizce", "de": "leise, lautlos", "ja": "静かに、音もなく" }
+    },
+    {
+      "parola": "attaccare",
+      "forme": ["attaccare"],
+      "formeEsempi": ["attacca", "attaccato"],
+      "esempi": ["Il cane non attacca, è buono.", "Ho attaccato una foto al frigo.", "La squadra attacca nel secondo tempo."],
+      "traduzioni": { "en": "to attack, to stick", "es": "atacar, pegar", "pt": "atacar, colar", "fr": "attaquer, coller", "cs": "zaútočit, přilepit", "pl": "zaatakować, przykleić", "tr": "saldırmak, yapıştırmak", "de": "angreifen, ankleben", "ja": "攻撃する、貼る" }
+    },
+    {
+      "parola": "immediatamente",
+      "forme": ["immediatamente"],
+      "formeEsempi": ["immediato"],
+      "esempi": ["Vieni qui immediatamente!", "Ha risposto immediatamente.", "Serve un aiuto immediato."],
+      "traduzioni": { "en": "immediately", "es": "inmediatamente", "pt": "imediatamente", "fr": "immédiatement", "cs": "okamžitě", "pl": "natychmiast", "tr": "hemen, derhal", "de": "sofort", "ja": "すぐに" }
+    },
+    {
+      "parola": "l’allarme",
+      "forme": ["allarme"],
+      "formeEsempi": ["allarmi"],
+      "esempi": ["È suonato l’allarme antincendio.", "L’allarme della macchina suona di notte.", "Hanno dato l’allarme."],
+      "traduzioni": { "en": "alarm", "es": "alarma", "pt": "alarme", "fr": "alarme", "cs": "poplach, alarm", "pl": "alarm", "tr": "alarm", "de": "Alarm", "ja": "警報" }
+    },
+    {
+      "parola": "l’abitante",
+      "forme": ["abitanti"],
+      "formeEsempi": ["abitante"],
+      "esempi": ["Roma ha quasi tre milioni di abitanti.", "Gli abitanti del paese sono gentili.", "Ogni abitante ha una bicicletta."],
+      "traduzioni": { "en": "inhabitant", "es": "habitante", "pt": "habitante, morador", "fr": "habitant", "cs": "obyvatel", "pl": "mieszkaniec", "tr": "sakin, halk", "de": "Einwohner", "ja": "住民" }
+    },
+    {
+      "parola": "bruscamente",
+      "forme": ["bruscamente"],
+      "formeEsempi": ["brusco", "brusca"],
+      "esempi": ["Il treno si è fermato bruscamente.", "Mi ha risposto bruscamente.", "Ha un modo di fare brusco."],
+      "traduzioni": { "en": "abruptly, sharply", "es": "bruscamente", "pt": "bruscamente", "fr": "brusquement", "cs": "prudce, náhle", "pl": "gwałtownie, nagle", "tr": "aniden, sertçe", "de": "abrupt, jäh", "ja": "いきなり、急に" }
+    },
+    {
+      "parola": "rapidamente",
+      "forme": ["rapidamente"],
+      "formeEsempi": ["rapido", "rapida"],
+      "esempi": ["La notizia si è diffusa rapidamente.", "Facciamo un pranzo rapido.", "La neve si scioglie rapidamente."],
+      "traduzioni": { "en": "rapidly, quickly", "es": "rápidamente", "pt": "rapidamente", "fr": "rapidement", "cs": "rychle", "pl": "szybko", "tr": "hızla", "de": "rasch, schnell", "ja": "素早く" }
+    },
+    {
+      "parola": "l’arciere",
+      "forme": ["arciere"],
+      "formeEsempi": ["arcieri"],
+      "esempi": ["L’arciere prende la mira.", "Gli arcieri si allenano nel parco.", "Robin Hood era un arciere."],
+      "traduzioni": { "en": "archer", "es": "arquero", "pt": "arqueiro", "fr": "archer", "cs": "lučištník", "pl": "łucznik", "tr": "okçu", "de": "Bogenschütze", "ja": "弓の射手" }
+    },
+    {
+      "parola": "interrompersi",
+      "forme": ["interrotta"],
+      "formeEsempi": ["interrompe", "interrotto", "interrompere", "interrompo"],
+      "esempi": ["Scusa se ti interrompo.", "La telefonata si è interrotta.", "Non interrompere quando parlo!"],
+      "traduzioni": { "en": "to break off, to stop", "es": "interrumpirse", "pt": "interromper-se", "fr": "s’interrompre", "cs": "přerušit se", "pl": "urwać się, przerwać się", "tr": "kesilmek", "de": "abbrechen", "ja": "途切れる" }
+    },
+    {
+      "parola": "ormai",
+      "forme": ["ormai"],
+      "formeEsempi": ["ormai"],
+      "esempi": ["Ormai è tardi, andiamo a dormire.", "Ormai parli bene l’italiano!", "Il treno ormai è partito."],
+      "traduzioni": { "en": "by now, by then, already", "es": "ya", "pt": "já, agora", "fr": "désormais, maintenant, déjà", "cs": "už, teď už", "pl": "już", "tr": "artık", "de": "inzwischen, schon", "ja": "もう、もはや" }
+    },
+    {
+      "parola": "pronto",
+      "forme": ["pronta"],
+      "formeEsempi": ["pronto", "pronti"],
+      "esempi": ["La cena è pronta!", "Sei pronto per l’esame?", "Siamo pronti, partiamo."],
+      "traduzioni": { "en": "ready", "es": "listo", "pt": "pronto", "fr": "prêt", "cs": "připravený", "pl": "gotowy", "tr": "hazır", "de": "bereit, fertig", "ja": "準備ができた" }
+    },
+    {
+      "parola": "difendersi",
+      "forme": ["difendersi"],
+      "formeEsempi": ["difendo", "difende", "difeso"],
+      "esempi": ["Ha imparato a difendersi.", "Il gatto si difende con le unghie.", "Ho difeso il mio amico."],
+      "traduzioni": { "en": "to defend oneself", "es": "defenderse", "pt": "defender-se", "fr": "se défendre", "cs": "bránit se", "pl": "bronić się", "tr": "kendini savunmak", "de": "sich verteidigen", "ja": "身を守る" }
+    },
+    {
+      "parola": "trasmettere",
+      "forme": ["trasmette"],
+      "formeEsempi": ["trasmettono", "trasmesso"],
+      "esempi": ["La tv trasmette la partita stasera.", "La radio trasmette musica tutto il giorno.", "Hanno trasmesso il concerto in diretta."],
+      "traduzioni": { "en": "to broadcast, to transmit", "es": "transmitir, emitir", "pt": "transmitir", "fr": "diffuser, transmettre", "cs": "vysílat", "pl": "transmitować, nadawać", "tr": "yayınlamak", "de": "übertragen, senden", "ja": "放送する" }
+    },
+    {
+      "parola": "il mezzogiorno",
+      "forme": ["mezzogiorno"],
+      "formeEsempi": ["mezzogiorno"],
+      "esempi": ["Pranziamo a mezzogiorno.", "A mezzogiorno il negozio chiude.", "È quasi mezzogiorno."],
+      "traduzioni": { "en": "noon, midday", "es": "mediodía", "pt": "meio-dia", "fr": "midi", "cs": "poledne", "pl": "południe", "tr": "öğle", "de": "Mittag", "ja": "正午、昼の12時" }
+    },
+    {
+      "parola": "probabilmente",
+      "forme": ["probabilmente"],
+      "formeEsempi": ["probabile"],
+      "esempi": ["Probabilmente domani piove.", "È probabile che arrivi tardi.", "Probabilmente ha ragione lei."],
+      "traduzioni": { "en": "probably", "es": "probablemente", "pt": "provavelmente", "fr": "probablement", "cs": "pravděpodobně", "pl": "prawdopodobnie", "tr": "muhtemelen", "de": "wahrscheinlich", "ja": "たぶん、おそらく" }
+    },
+    {
+      "parola": "lo storico",
+      "forme": ["storici"],
+      "formeEsempi": ["storico", "storica"],
+      "esempi": ["Lo storico studia il passato.", "È un edificio storico.", "Gli storici non sono d’accordo."],
+      "traduzioni": { "en": "historian; historic", "es": "historiador; histórico", "pt": "historiador; histórico", "fr": "historien; historique", "cs": "historik; historický", "pl": "historyk; historyczny", "tr": "tarihçi; tarihî", "de": "Historiker; historisch", "ja": "歴史家；歴史的な" }
+    },
+    {
+      "parola": "il secolo",
+      "forme": ["secoli"],
+      "formeEsempi": ["secolo"],
+      "esempi": ["Questo castello ha sei secoli.", "Viviamo nel ventunesimo secolo.", "È passato quasi un secolo."],
+      "traduzioni": { "en": "century", "es": "siglo", "pt": "século", "fr": "siècle", "cs": "století", "pl": "wiek, stulecie", "tr": "yüzyıl", "de": "Jahrhundert", "ja": "世紀" }
+    },
+    {
+      "parola": "veramente",
+      "forme": ["veramente"],
+      "formeEsempi": ["vero", "vera"],
+      "esempi": ["Sei veramente gentile.", "È una storia vera.", "Veramente non lo sapevo."],
+      "traduzioni": { "en": "really, truly", "es": "realmente, de verdad", "pt": "realmente, de verdade", "fr": "vraiment", "cs": "opravdu, skutečně", "pl": "naprawdę", "tr": "gerçekten", "de": "wirklich", "ja": "本当に" }
+    },
+    {
+      "parola": "il coraggio",
+      "forme": ["coraggio"],
+      "formeEsempi": ["coraggio"],
+      "esempi": ["Ci vuole coraggio per dire la verità.", "Coraggio, ce la fai!", "Non ho il coraggio di guardare."],
+      "traduzioni": { "en": "courage", "es": "valor, coraje", "pt": "coragem", "fr": "courage", "cs": "odvaha", "pl": "odwaga", "tr": "cesaret", "de": "Mut", "ja": "勇気" }
+    },
+    {
+      "parola": "il destino",
+      "forme": ["destino"],
+      "formeEsempi": ["destini"],
+      "esempi": ["Nessuno conosce il suo destino.", "È stato il destino a farci incontrare.", "Due destini diversi."],
+      "traduzioni": { "en": "fate, destiny", "es": "destino", "pt": "destino", "fr": "destin", "cs": "osud", "pl": "los, przeznaczenie", "tr": "kader", "de": "Schicksal", "ja": "運命" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a1": [
+        "Kraków is an ancient city in Poland. In the centre there is a big square with a very tall tower. Every hour, from a window at the top of the tower, a trumpeter plays a tune for the city: it is called the “hejnał”.",
+        "But the tune is strange: it stops halfway, all of a sudden. Why? There is a very old story.",
+        "Many years ago, in 1241, a trumpeter is on guard on the tower. It is night. He looks at the city, the fields and the river. Everything is quiet.",
+        "At dawn he sees something in the distance: lots of horsemen are coming towards the city! They are the Tatars, a strong and fast army. Among the houses, the people of Kraków are sleeping.",
+        "The trumpeter takes his trumpet and plays with all his strength: it is the danger signal. The people wake up, close the city gates and run onto the walls.",
+        "But an enemy sees the trumpeter. He shoots an arrow, and the arrow hits the trumpeter in the throat. The music stops, in the middle of a note. The trumpeter dies, but the city is saved.",
+        "Since that day, in Kraków, the hejnał always stops halfway, to remember the brave trumpeter. Even today, every hour, the tourists in the square look up at the tower and listen. This is the moral of the story: sometimes one single person can save everyone."
+      ],
+      "a2": [
+        "In the heart of Kraków, on the market square, stands St Mary’s Basilica, with two different towers. From the taller tower, every hour, a trumpeter plays the hejnał towards the four points of the compass. But the tune ends suddenly, in the middle of a note. The tourists look at each other in amazement: why?",
+        "According to the legend, it all began in 1241. At that time there was always a guard on the tower: day and night he carefully watched over the city and the countryside, and every hour he played the trumpet to say that everything was fine.",
+        "One night the trumpeter was patiently watching the horizon. He was tired, but he didn’t close his eyes. Towards dawn he saw something strange: a cloud of dust was quickly coming closer. It was the Tatar horsemen, who were arriving silently to attack the city.",
+        "The trumpeter immediately understood the danger. He took his trumpet and played the alarm signal very loudly, again and again. The inhabitants woke up abruptly, ran onto the walls and quickly closed the city gates.",
+        "A Tatar archer saw the trumpeter at the window. He shot an arrow, which hit him right in the throat. The tune broke off suddenly, in the middle of a note. But by then it was too late for the enemies: the city was awake and ready to defend itself.",
+        "The trumpeter died, but he saved Kraków. Since then, to remember him, the hejnał always ends at the same point. Since 1927 Polish radio has broadcast the tune from the tower every day at noon, and so everyone hears it, in Poland and around the world.",
+        "The story of the arrow is probably not true: historians found it written down only many centuries later. But it doesn’t really matter. Every hour, when the music stops abruptly, Kraków remembers that the courage of one single person can change the fate of everyone."
+      ]
+    },
+    "es": {
+      "a1": [
+        "Cracovia es una ciudad antigua de Polonia. En el centro hay una plaza grande con una torre muy alta. Cada hora, desde una ventana en lo alto de la torre, un trompetista toca una melodía para la ciudad: se llama «hejnał».",
+        "Pero la melodía es extraña: termina a la mitad, de golpe. ¿Por qué? Hay una historia muy antigua.",
+        "Hace muchos años, en 1241, un trompetista está de guardia en la torre. Es de noche. Él mira la ciudad, los campos y el río. Todo está tranquilo.",
+        "Al amanecer ve algo a lo lejos: ¡muchos jinetes llegan hacia la ciudad! Son los tártaros, un ejército fuerte y rápido. Entre las casas, la gente de Cracovia duerme.",
+        "El trompetista toma la trompeta y toca con todas sus fuerzas: es la señal de peligro. La gente se despierta, cierra las puertas de la ciudad y corre a las murallas.",
+        "Pero un enemigo ve al trompetista. Dispara una flecha, y la flecha le da al trompetista en la garganta. La música se para, a mitad de una nota. El trompetista muere, pero la ciudad está a salvo.",
+        "Desde aquel día, en Cracovia, el hejnał termina siempre a la mitad, para recordar al trompetista valiente. Todavía hoy, cada hora, los turistas en la plaza levantan los ojos hacia la torre y escuchan. Esta es la moraleja de la historia: a veces una sola persona puede salvar a todos."
+      ],
+      "a2": [
+        "En el corazón de Cracovia, en la plaza del mercado, está la basílica de Santa María, con dos torres distintas. Desde la torre más alta, cada hora, un trompetista toca el hejnał hacia los cuatro puntos cardinales. Pero la melodía termina de repente, a mitad de una nota. Los turistas se miran asombrados: ¿por qué?",
+        "Según la leyenda, todo empezó en 1241. Entonces en la torre siempre había un guardia: de día y de noche vigilaba atentamente la ciudad y el campo, y cada hora tocaba la trompeta para decir que todo iba bien.",
+        "Una noche el trompetista miraba pacientemente el horizonte. Estaba cansado, pero no cerraba los ojos. Hacia el amanecer vio algo extraño: una nube de polvo se acercaba rápidamente. Eran los jinetes tártaros, que llegaban silenciosamente para atacar la ciudad.",
+        "El trompetista entendió inmediatamente el peligro. Tomó la trompeta y tocó fortísimo, varias veces, la señal de alarma. Los habitantes se despertaron bruscamente, corrieron a las murallas y cerraron rápidamente las puertas de la ciudad.",
+        "Un arquero tártaro vio al trompetista en la ventana. Disparó una flecha, que le dio justo en la garganta. La melodía se interrumpió de repente, a mitad de una nota. Pero ya era tarde para los enemigos: la ciudad estaba despierta y lista para defenderse.",
+        "El trompetista murió, pero salvó Cracovia. Desde entonces, para recordarlo, el hejnał termina siempre en el mismo punto. Desde 1927 la radio polaca transmite cada día, a mediodía, la melodía de la torre, y así la escuchan todos, en Polonia y en el mundo.",
+        "Probablemente la historia de la flecha no es verdad: los historiadores la encontraron escrita solo muchos siglos después. Pero no importa realmente. Cada hora, cuando la música se para bruscamente, Cracovia recuerda que el valor de una sola persona puede cambiar el destino de todos."
+      ]
+    },
+    "pt": {
+      "a1": [
+        "Cracóvia é uma cidade antiga da Polônia. No centro há uma praça grande com uma torre muito alta. A cada hora, de uma janela no alto da torre, um trompetista toca uma melodia para a cidade: ela se chama «hejnał».",
+        "Mas a melodia é estranha: termina no meio, de repente. Por quê? Existe uma história muito antiga.",
+        "Muitos anos atrás, em 1241, um trompetista está de guarda na torre. É noite. Ele olha a cidade, os campos e o rio. Tudo está tranquilo.",
+        "Ao amanhecer ele vê algo ao longe: muitos cavaleiros estão chegando à cidade! São os tártaros, um exército forte e veloz. Entre as casas, o povo de Cracóvia dorme.",
+        "O trompetista pega o trompete e toca com toda a força: é o sinal de perigo. As pessoas acordam, fecham os portões da cidade e correm para as muralhas.",
+        "Mas um inimigo vê o trompetista. Atira uma flecha, e a flecha atinge o trompetista na garganta. A música para, no meio de uma nota. O trompetista morre, mas a cidade está salva.",
+        "Desde aquele dia, em Cracóvia, o hejnał sempre termina no meio, para lembrar o trompetista corajoso. Até hoje, a cada hora, os turistas na praça levantam os olhos para a torre e escutam. Esta é a moral da história: às vezes uma pessoa sozinha pode salvar todos."
+      ],
+      "a2": [
+        "No coração de Cracóvia, na praça do mercado, fica a basílica de Santa Maria, com duas torres diferentes. Da torre mais alta, a cada hora, um trompetista toca o hejnał na direção dos quatro pontos cardeais. Mas a melodia termina de repente, no meio de uma nota. Os turistas se olham espantados: por quê?",
+        "Segundo a lenda, tudo começou em 1241. Naquela época sempre havia um vigia na torre: de dia e de noite ele vigiava atentamente a cidade e o campo, e a cada hora tocava o trompete para dizer que estava tudo bem.",
+        "Uma noite o trompetista olhava pacientemente o horizonte. Estava cansado, mas não fechava os olhos. Perto do amanhecer viu algo estranho: uma nuvem de poeira se aproximava rapidamente. Eram os cavaleiros tártaros, que chegavam silenciosamente para atacar a cidade.",
+        "O trompetista entendeu imediatamente o perigo. Pegou o trompete e tocou fortíssimo, várias vezes, o sinal de alarme. Os moradores acordaram bruscamente, correram para as muralhas e fecharam rapidamente os portões da cidade.",
+        "Um arqueiro tártaro viu o trompetista na janela. Atirou uma flecha, que o atingiu bem na garganta. A melodia se interrompeu de repente, no meio de uma nota. Mas já era tarde para os inimigos: a cidade estava acordada e pronta para se defender.",
+        "O trompetista morreu, mas salvou Cracóvia. Desde então, para lembrá-lo, o hejnał sempre termina no mesmo ponto. Desde 1927 a rádio polonesa transmite todos os dias, ao meio-dia, a melodia da torre, e assim todos a escutam, na Polônia e no mundo.",
+        "Provavelmente a história da flecha não é verdadeira: os historiadores a encontraram escrita só muitos séculos depois. Mas isso não importa realmente. A cada hora, quando a música para bruscamente, Cracóvia lembra que a coragem de uma só pessoa pode mudar o destino de todos."
+      ]
+    },
+    "fr": {
+      "a1": [
+        "Cracovie est une ville ancienne de Pologne. Dans le centre, il y a une grande place avec une tour très haute. Toutes les heures, d’une fenêtre en haut de la tour, un trompettiste joue une mélodie pour la ville : elle s’appelle le « hejnał ».",
+        "Mais la mélodie est étrange : elle s’arrête au milieu, d’un coup. Pourquoi ? Il y a une très vieille histoire.",
+        "Il y a bien longtemps, en 1241, un trompettiste est de garde sur la tour. C’est la nuit. Il regarde la ville, les champs et le fleuve. Tout est calme.",
+        "À l’aube, il voit quelque chose au loin : beaucoup de cavaliers arrivent vers la ville ! Ce sont les Tatars, une armée forte et rapide. Entre les maisons, les habitants de Cracovie dorment.",
+        "Le trompettiste prend sa trompette et joue de toutes ses forces : c’est le signal du danger. Les gens se réveillent, ferment les portes de la ville et courent sur les remparts.",
+        "Mais un ennemi voit le trompettiste. Il tire une flèche, et la flèche frappe le trompettiste à la gorge. La musique s’arrête, au milieu d’une note. Le trompettiste meurt, mais la ville est sauvée.",
+        "Depuis ce jour, à Cracovie, le hejnał s’arrête toujours au milieu, pour se souvenir du trompettiste courageux. Aujourd’hui encore, toutes les heures, les touristes sur la place lèvent les yeux vers la tour et écoutent. Voici la morale de l’histoire : parfois, une seule personne peut sauver tout le monde."
+      ],
+      "a2": [
+        "Au cœur de Cracovie, sur la place du marché, se trouve la basilique Sainte-Marie, avec deux tours différentes. De la tour la plus haute, toutes les heures, un trompettiste joue le hejnał vers les quatre points cardinaux. Mais la mélodie s’arrête soudain, au milieu d’une note. Les touristes se regardent, étonnés : pourquoi ?",
+        "Selon la légende, tout a commencé en 1241. À cette époque, il y avait toujours un garde sur la tour : de jour comme de nuit, il surveillait attentivement la ville et la campagne, et toutes les heures il jouait de la trompette pour dire que tout allait bien.",
+        "Une nuit, le trompettiste regardait patiemment l’horizon. Il était fatigué, mais il ne fermait pas les yeux. Vers l’aube, il a vu quelque chose d’étrange : un nuage de poussière s’approchait rapidement. C’étaient les cavaliers tatars, qui arrivaient silencieusement pour attaquer la ville.",
+        "Le trompettiste a immédiatement compris le danger. Il a pris sa trompette et a joué très fort, plusieurs fois, le signal d’alarme. Les habitants se sont réveillés brusquement, ont couru sur les remparts et ont rapidement fermé les portes de la ville.",
+        "Un archer tatar a vu le trompettiste à la fenêtre. Il a tiré une flèche, qui l’a frappé en pleine gorge. La mélodie s’est interrompue soudain, au milieu d’une note. Mais il était déjà trop tard pour les ennemis : la ville était réveillée et prête à se défendre.",
+        "Le trompettiste est mort, mais il a sauvé Cracovie. Depuis, pour se souvenir de lui, le hejnał s’arrête toujours au même endroit. Depuis 1927, la radio polonaise diffuse chaque jour, à midi, la mélodie de la tour, et ainsi tout le monde l’écoute, en Pologne et dans le monde.",
+        "L’histoire de la flèche n’est probablement pas vraie : les historiens l’ont trouvée écrite seulement plusieurs siècles plus tard. Mais cela n’a pas vraiment d’importance. Toutes les heures, quand la musique s’arrête brusquement, Cracovie se souvient que le courage d’une seule personne peut changer le destin de tous."
+      ]
+    },
+    "cs": {
+      "a1": [
+        "Krakov je starobylé město v Polsku. V centru je velké náměstí s velmi vysokou věží. Každou hodinu z okna nahoře na věži hraje trubač pro město melodii: jmenuje se „hejnał“.",
+        "Ale melodie je zvláštní: končí v polovině, najednou. Proč? Existuje jeden velmi starý příběh.",
+        "Před mnoha lety, v roce 1241, drží trubač stráž na věži. Je noc. Dívá se na město, na pole a na řeku. Všude je klid.",
+        "Za úsvitu vidí něco v dálce: k městu přijíždí spousta jezdců! Jsou to Tataři, silné a rychlé vojsko. Mezi domy lidé v Krakově spí.",
+        "Trubač vezme trubku a troubí ze všech sil: to je signál nebezpečí. Lidé se probudí, zavřou městské brány a běží na hradby.",
+        "Ale jeden nepřítel trubače uvidí. Vystřelí šíp a šíp zasáhne trubače do hrdla. Hudba se zastaví uprostřed tónu. Trubač zemře, ale město je zachráněno.",
+        "Od toho dne hejnał v Krakově vždycky končí v polovině, aby lidé vzpomínali na statečného trubače. Ještě dnes turisté na náměstí každou hodinu zvednou oči k věži a poslouchají. To je ponaučení z příběhu: někdy jediný člověk může zachránit všechny."
+      ],
+      "a2": [
+        "V srdci Krakova, na tržním náměstí, stojí bazilika Panny Marie se dvěma různými věžemi. Z vyšší věže hraje každou hodinu trubač hejnał do čtyř světových stran. Ale melodie náhle skončí, uprostřed tónu. Turisté se na sebe udiveně dívají: proč?",
+        "Podle legendy všechno začalo v roce 1241. Tehdy byla na věži vždycky stráž: ve dne i v noci pozorně hlídala město a okolní krajinu a každou hodinu troubila, aby oznámila, že je všechno v pořádku.",
+        "Jedné noci trubač trpělivě pozoroval obzor. Byl unavený, ale nezavíral oči. K ránu uviděl něco zvláštního: rychle se blížil oblak prachu. Byli to tatarští jezdci, kteří tiše přijížděli, aby zaútočili na město.",
+        "Trubač okamžitě pochopil nebezpečí. Vzal trubku a několikrát velmi silně zatroubil na poplach. Obyvatelé se prudce probudili, běželi na hradby a rychle zavřeli městské brány.",
+        "Tatarský lučištník uviděl trubače v okně. Vystřelil šíp, který ho zasáhl přímo do hrdla. Melodie se náhle přerušila, uprostřed tónu. Ale pro nepřátele už bylo pozdě: město bylo vzhůru a připravené se bránit.",
+        "Trubač zemřel, ale zachránil Krakov. Od té doby na jeho památku hejnał vždycky končí na stejném místě. Od roku 1927 vysílá polský rozhlas každý den v poledne melodii z věže, a tak ji slyší všichni, v Polsku i ve světě.",
+        "Příběh o šípu pravděpodobně není pravdivý: historici ho našli zapsaný až o mnoho století později. Ale na tom vlastně nezáleží. Každou hodinu, když se hudba prudce zastaví, si Krakov připomíná, že odvaha jediného člověka může změnit osud všech."
+      ]
+    },
+    "pl": {
+      "a1": [
+        "Kraków to stare miasto w Polsce. W centrum jest duży rynek z bardzo wysoką wieżą. Co godzinę z okna na szczycie wieży trębacz gra melodię dla miasta: nazywa się „hejnał”.",
+        "Ale melodia jest dziwna: kończy się w połowie, nagle. Dlaczego? Jest bardzo stara historia.",
+        "Wiele lat temu, w 1241 roku, trębacz trzyma wartę na wieży. Jest noc. Patrzy na miasto, na pola i na rzekę. Wszędzie jest spokojnie.",
+        "O świcie widzi coś z daleka: do miasta zbliża się wielu jeźdźców! To Tatarzy, silna i szybka armia. Między domami mieszkańcy Krakowa śpią.",
+        "Trębacz bierze trąbkę i gra z całej siły: to sygnał niebezpieczeństwa. Ludzie się budzą, zamykają bramy miasta i biegną na mury.",
+        "Ale jeden wróg widzi trębacza. Strzela z łuku, a strzała trafia trębacza w gardło. Muzyka urywa się w połowie dźwięku. Trębacz umiera, ale miasto jest ocalone.",
+        "Od tego dnia w Krakowie hejnał zawsze kończy się w połowie, żeby upamiętnić dzielnego trębacza. Do dziś co godzinę turyści na rynku podnoszą oczy na wieżę i słuchają. Oto morał tej historii: czasem jedna osoba może uratować wszystkich."
+      ],
+      "a2": [
+        "W sercu Krakowa, na Rynku Głównym, stoi bazylika Mariacka z dwiema różnymi wieżami. Z wyższej wieży co godzinę trębacz gra hejnał na cztery strony świata. Ale melodia nagle się kończy, w połowie dźwięku. Turyści patrzą na siebie zdziwieni: dlaczego?",
+        "Według legendy wszystko zaczęło się w 1241 roku. Wtedy na wieży zawsze był strażnik: w dzień i w nocy uważnie pilnował miasta i okolicy, a co godzinę grał na trąbce, żeby powiedzieć, że wszystko jest w porządku.",
+        "Pewnej nocy trębacz cierpliwie obserwował horyzont. Był zmęczony, ale nie zamykał oczu. Nad ranem zobaczył coś dziwnego: szybko zbliżała się chmura kurzu. To byli tatarscy jeźdźcy, którzy cicho nadciągali, żeby zaatakować miasto.",
+        "Trębacz natychmiast zrozumiał niebezpieczeństwo. Wziął trąbkę i kilka razy bardzo głośno zagrał sygnał alarmowy. Mieszkańcy gwałtownie się obudzili, pobiegli na mury i szybko zamknęli bramy miasta.",
+        "Tatarski łucznik zobaczył trębacza w oknie. Wystrzelił strzałę, która trafiła go prosto w gardło. Melodia nagle się urwała, w połowie dźwięku. Ale dla wrogów było już za późno: miasto było obudzone i gotowe do obrony.",
+        "Trębacz zginął, ale uratował Kraków. Od tamtej pory, na jego pamiątkę, hejnał zawsze kończy się w tym samym miejscu. Od 1927 roku Polskie Radio codziennie w południe transmituje melodię z wieży, i tak słuchają jej wszyscy, w Polsce i na świecie.",
+        "Historia o strzale prawdopodobnie nie jest prawdziwa: historycy znaleźli ją zapisaną dopiero wiele wieków później. Ale to naprawdę nie ma znaczenia. Co godzinę, kiedy muzyka gwałtownie się urywa, Kraków pamięta, że odwaga jednej osoby może zmienić los wszystkich."
+      ]
+    },
+    "tr": {
+      "a1": [
+        "Krakow, Polonya’da eski bir şehirdir. Merkezde çok yüksek bir kulesi olan büyük bir meydan var. Her saat başı, kulenin tepesindeki bir pencereden bir trompetçi şehir için bir melodi çalar: adı “hejnał”dır.",
+        "Ama melodi garip: yarıda, birden biter. Neden? Çok eski bir hikâye var.",
+        "Yıllar önce, 1241’de, bir trompetçi kulede nöbet tutuyor. Gece. Şehre, tarlalara ve nehre bakıyor. Her şey sakin.",
+        "Şafakta uzakta bir şey görüyor: birçok atlı şehre doğru geliyor! Bunlar Tatarlar, güçlü ve hızlı bir ordu. Evlerin arasında Krakow halkı uyuyor.",
+        "Trompetçi borusunu alıyor ve bütün gücüyle çalıyor: bu, tehlike işareti. İnsanlar uyanıyor, şehrin kapılarını kapatıyor ve surlara koşuyor.",
+        "Ama bir düşman trompetçiyi görüyor. Bir ok atıyor ve ok trompetçinin boğazına isabet ediyor. Müzik bir notanın ortasında duruyor. Trompetçi ölüyor, ama şehir kurtuluyor.",
+        "O günden beri Krakow’da hejnał, cesur trompetçiyi anmak için hep yarıda biter. Bugün bile her saat başı meydandaki turistler gözlerini kuleye kaldırır ve dinler. Hikâyenin dersi şu: bazen tek bir kişi herkesi kurtarabilir."
+      ],
+      "a2": [
+        "Krakow’un kalbinde, pazar meydanında, iki farklı kulesi olan Meryem Ana Bazilikası yükselir. Yüksek olan kuleden her saat başı bir trompetçi dört ana yöne doğru hejnał’ı çalar. Ama melodi bir notanın ortasında aniden biter. Turistler şaşkınlıkla birbirlerine bakar: neden?",
+        "Efsaneye göre her şey 1241’de başladı. O zamanlar kulede her zaman bir nöbetçi vardı: gece gündüz şehri ve kırları dikkatlice gözetler, her saat başı her şeyin yolunda olduğunu söylemek için boru çalardı.",
+        "Bir gece trompetçi sabırla ufku izliyordu. Yorgundu ama gözlerini kapatmıyordu. Şafağa doğru garip bir şey gördü: bir toz bulutu hızla yaklaşıyordu. Bunlar şehre saldırmak için sessizce gelen Tatar atlılarıydı.",
+        "Trompetçi tehlikeyi hemen anladı. Borusunu aldı ve alarm işaretini defalarca, çok güçlü çaldı. Şehir halkı aniden uyandı, surlara koştu ve şehrin kapılarını hızla kapattı.",
+        "Bir Tatar okçusu trompetçiyi pencerede gördü. Bir ok attı ve ok onu tam boğazından vurdu. Melodi bir notanın ortasında aniden kesildi. Ama artık düşmanlar için çok geçti: şehir uyanıktı ve kendini savunmaya hazırdı.",
+        "Trompetçi öldü, ama Krakow’u kurtardı. O zamandan beri onu anmak için hejnał hep aynı yerde biter. 1927’den beri Polonya radyosu her gün öğle vakti kulenin melodisini yayınlar; böylece herkes, Polonya’da ve dünyada, onu dinler.",
+        "Ok hikâyesi muhtemelen gerçek değil: tarihçiler onu ancak yüzyıllar sonra yazılı olarak buldular. Ama bu gerçekten önemli değil. Her saat başı müzik birden durduğunda Krakow, tek bir kişinin cesaretinin herkesin kaderini değiştirebileceğini hatırlar."
+      ]
+    },
+    "de": {
+      "a1": [
+        "Krakau ist eine alte Stadt in Polen. Im Zentrum gibt es einen großen Platz mit einem sehr hohen Turm. Jede Stunde spielt ein Trompeter aus einem Fenster oben im Turm eine Melodie für die Stadt: Sie heißt „Hejnał“.",
+        "Aber die Melodie ist seltsam: Sie hört in der Mitte auf, ganz plötzlich. Warum? Es gibt eine sehr alte Geschichte.",
+        "Vor vielen Jahren, im Jahr 1241, hält ein Trompeter Wache auf dem Turm. Es ist Nacht. Er schaut auf die Stadt, die Felder und den Fluss. Alles ist ruhig.",
+        "Im Morgengrauen sieht er etwas in der Ferne: Viele Reiter kommen auf die Stadt zu! Es sind die Tataren, ein starkes und schnelles Heer. Zwischen den Häusern schlafen die Menschen von Krakau.",
+        "Der Trompeter nimmt die Trompete und spielt mit aller Kraft: Das ist das Gefahrensignal. Die Leute wachen auf, schließen die Stadttore und laufen auf die Mauern.",
+        "Aber ein Feind sieht den Trompeter. Er schießt einen Pfeil, und der Pfeil trifft den Trompeter in die Kehle. Die Musik hört auf, mitten in einem Ton. Der Trompeter stirbt, aber die Stadt ist gerettet.",
+        "Seit diesem Tag hört der Hejnał in Krakau immer in der Mitte auf, zur Erinnerung an den mutigen Trompeter. Noch heute schauen die Touristen auf dem Platz jede Stunde zum Turm hinauf und hören zu. Das ist die Moral der Geschichte: Manchmal kann ein einziger Mensch alle retten."
+      ],
+      "a2": [
+        "Im Herzen von Krakau, am Marktplatz, steht die Marienkirche mit zwei verschiedenen Türmen. Vom höheren Turm spielt jede Stunde ein Trompeter den Hejnał in alle vier Himmelsrichtungen. Aber die Melodie endet plötzlich, mitten in einem Ton. Die Touristen schauen sich erstaunt an: Warum?",
+        "Der Legende nach begann alles im Jahr 1241. Damals stand auf dem Turm immer ein Wächter: Tag und Nacht beobachtete er aufmerksam die Stadt und das Umland, und jede Stunde blies er die Trompete, um zu sagen, dass alles in Ordnung war.",
+        "Eines Nachts beobachtete der Trompeter geduldig den Horizont. Er war müde, aber er schloss die Augen nicht. Gegen Morgen sah er etwas Seltsames: Eine Staubwolke kam schnell näher. Es waren die tatarischen Reiter, die lautlos heranritten, um die Stadt anzugreifen.",
+        "Der Trompeter erkannte sofort die Gefahr. Er nahm die Trompete und blies mehrmals ganz laut das Alarmsignal. Die Einwohner wachten jäh auf, liefen auf die Mauern und schlossen rasch die Stadttore.",
+        "Ein tatarischer Bogenschütze sah den Trompeter am Fenster. Er schoss einen Pfeil ab, der ihn genau in die Kehle traf. Die Melodie brach plötzlich ab, mitten in einem Ton. Aber für die Feinde war es inzwischen zu spät: Die Stadt war wach und bereit, sich zu verteidigen.",
+        "Der Trompeter starb, aber er rettete Krakau. Seitdem endet der Hejnał zu seiner Erinnerung immer an derselben Stelle. Seit 1927 überträgt der polnische Rundfunk jeden Tag um zwölf Uhr mittags die Melodie vom Turm, und so hören sie alle, in Polen und in der ganzen Welt.",
+        "Die Geschichte mit dem Pfeil ist wahrscheinlich nicht wahr: Die Historiker haben sie erst viele Jahrhunderte später aufgeschrieben gefunden. Aber das ist eigentlich nicht wichtig. Jede Stunde, wenn die Musik jäh abbricht, erinnert sich Krakau daran, dass der Mut eines einzigen Menschen das Schicksal aller verändern kann."
+      ]
+    },
+    "ja": {
+      "a1": [
+        "クラクフはポーランドの古い町です。町の中心には大きな広場があり、とても高い塔があります。毎時、塔のてっぺんの窓から、ラッパ吹きが町のためにメロディーを吹きます。そのメロディーは「ヘイナウ」といいます。",
+        "でも、そのメロディーは変です。途中で急に終わってしまうのです。どうしてでしょう？とても古いお話があります。",
+        "ずっとむかし、1241年、1人のラッパ吹きが塔の上で見張りをしています。夜です。彼は町や畑や川をながめています。すべてが静かです。",
+        "夜明けに、彼は遠くに何かを見ます。たくさんの騎手が町に向かって来るのです！それはタタール人、強くて速い軍隊です。家々の中では、クラクフの人々が眠っています。",
+        "ラッパ吹きはラッパを手に取り、力いっぱい吹きます。危険の合図です。人々は目を覚まし、町の門を閉めて、城壁へ走ります。",
+        "でも、1人の敵がラッパ吹きを見つけます。矢を放ち、矢はラッパ吹きののどに当たります。音楽は、1つの音の途中で止まります。ラッパ吹きは死にますが、町は助かります。",
+        "その日から、クラクフでは、勇敢なラッパ吹きをしのんで、ヘイナウはいつも途中で終わります。今でも毎時、広場の観光客は塔を見上げて耳をすませます。このお話の教訓：ときには、たった1人の人がみんなを救うことができるのです。"
+      ],
+      "a2": [
+        "クラクフの中心、市場広場には、高さのちがう2つの塔を持つ聖マリア教会があります。高いほうの塔から、毎時、ラッパ吹きが東西南北に向かってヘイナウを吹きます。でもメロディーは、1つの音の途中で突然終わります。観光客はおどろいて顔を見合わせます。どうして？",
+        "伝説によると、すべては1241年に始まりました。そのころ塔には、いつも見張りがいました。昼も夜も町と周りの田舎を注意深く見張り、毎時ラッパを吹いて、何も問題がないことを知らせていたのです。",
+        "ある夜、ラッパ吹きは根気よく地平線を見つめていました。疲れていましたが、目を閉じませんでした。夜明け近く、彼は変なものを見ました。土煙が速く近づいてきたのです。それは、町を攻撃するために音もなくやって来るタタールの騎手たちでした。",
+        "ラッパ吹きはすぐに危険に気づきました。ラッパを手に取り、とても大きな音で、何度も警報を吹きました。住民たちはいきなり目を覚まし、城壁へ走って、素早く町の門を閉めました。",
+        "タタールの弓の射手が、窓にいるラッパ吹きを見つけました。射手が矢を放つと、矢はちょうど彼ののどに当たりました。メロディーは1つの音の途中で、突然途切れました。でも、敵にとってはもう遅すぎました。町は目を覚まし、身を守る準備ができていたのです。",
+        "ラッパ吹きは死にましたが、クラクフを救いました。それ以来、彼をしのんで、ヘイナウはいつも同じところで終わります。1927年からはポーランドのラジオが毎日正午に塔のメロディーを放送しているので、ポーランドでも世界でも、みんながそれを聞いています。",
+        "矢の話は、たぶん本当ではありません。歴史家たちがそれを書かれた形で見つけたのは、何世紀もあとになってからでした。でも、それは本当はどうでもいいことです。毎時、音楽がいきなり止まるたびに、クラクフは、たった1人の勇気がみんなの運命を変えられることを思い出すのです。"
+      ]
+    }
+  }
+}

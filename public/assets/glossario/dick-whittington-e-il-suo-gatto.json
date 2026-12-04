@@ -1,0 +1,676 @@
+{
+  "id": "dick-whittington-e-il-suo-gatto",
+  "nota": "Glossario e traduzione della favola: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "povero",
+      "forme": ["povero"],
+      "formeEsempi": ["povera", "poveri", "povere"],
+      "esempi": ["Era un ragazzo povero, ma felice.", "Le famiglie povere ricevono un aiuto.", "Povero gatto, ha freddo!"],
+      "traduzioni": { "en": "poor", "es": "pobre", "pt": "pobre", "fr": "pauvre", "cs": "chudý", "pl": "biedny", "tr": "yoksul, fakir", "de": "arm", "ja": "貧しい" }
+    },
+    {
+      "parola": "i genitori",
+      "forme": ["genitori"],
+      "formeEsempi": ["genitore"],
+      "esempi": ["I miei genitori abitano a Torino.", "Vivo ancora con i genitori.", "Domenica pranziamo dai miei genitori."],
+      "traduzioni": { "en": "parents", "es": "padres", "pt": "pais", "fr": "parents", "cs": "rodiče", "pl": "rodzice", "tr": "anne baba", "de": "Eltern", "ja": "両親" }
+    },
+    {
+      "parola": "sapere",
+      "forme": ["sapeva", "so"],
+      "formeEsempi": ["sai", "sapere", "sappiamo"],
+      "esempi": ["Sai nuotare?", "Non so dov’è la stazione.", "Mia nonna sapeva cucinare benissimo."],
+      "traduzioni": { "en": "to know (a fact); to be able to (a skill)", "es": "saber", "pt": "saber", "fr": "savoir", "cs": "vědět; umět", "pl": "wiedzieć; umieć", "tr": "bilmek; -ebilmek", "de": "wissen; können", "ja": "知っている；〜できる" }
+    },
+    {
+      "parola": "conoscere",
+      "forme": ["conosceva", "conosco", "conoscere", "conoscono"],
+      "formeEsempi": ["conosci", "conosciuto", "conosciuti"],
+      "esempi": ["Conosci Marco?", "Non conosco bene Roma.", "Ci siamo conosciuti all’università."],
+      "traduzioni": { "en": "to know (a person, a place), to be familiar with", "es": "conocer", "pt": "conhecer", "fr": "connaître", "cs": "znát", "pl": "znać", "tr": "tanımak, bilmek", "de": "kennen", "ja": "知っている、知り合いだ" }
+    },
+    {
+      "parola": "leggere",
+      "forme": ["leggere"],
+      "formeEsempi": ["leggo", "letto"],
+      "esempi": ["Leggo un libro ogni mese.", "Mio figlio impara a leggere.", "Hai letto il giornale?"],
+      "traduzioni": { "en": "to read", "es": "leer", "pt": "ler", "fr": "lire", "cs": "číst", "pl": "czytać", "tr": "okumak", "de": "lesen", "ja": "読む" }
+    },
+    {
+      "parola": "la strada",
+      "forme": ["strade"],
+      "formeEsempi": ["strada"],
+      "esempi": ["Abito in una strada tranquilla.", "Scusi, qual è la strada per il centro?", "Le strade sono bagnate."],
+      "traduzioni": { "en": "street, road; way", "es": "calle, camino", "pt": "rua, caminho", "fr": "rue, route, chemin", "cs": "ulice, cesta", "pl": "ulica, droga", "tr": "sokak, yol", "de": "Straße, Weg", "ja": "道、通り" }
+    },
+    {
+      "parola": "coperto",
+      "forme": ["coperte"],
+      "formeEsempi": ["coperto", "coperta"],
+      "esempi": ["Le montagne sono coperte di neve.", "Il tavolo è coperto di libri.", "La macchina era coperta di polvere."],
+      "traduzioni": { "en": "covered", "es": "cubierto", "pt": "coberto", "fr": "couvert", "cs": "pokrytý", "pl": "pokryty", "tr": "kaplı, örtülü", "de": "bedeckt", "ja": "おおわれた" }
+    },
+    {
+      "parola": "l’oro",
+      "forme": ["oro"],
+      "esempi": ["È un anello d’oro.", "Il silenzio è d’oro.", "Ha vinto la medaglia d’oro."],
+      "traduzioni": { "en": "gold", "es": "oro", "pt": "ouro", "fr": "or", "cs": "zlato", "pl": "złoto", "tr": "altın", "de": "Gold", "ja": "金" }
+    },
+    {
+      "parola": "partire",
+      "forme": ["partito"],
+      "formeEsempi": ["parto", "parte"],
+      "esempi": ["Il treno parte alle otto.", "Domani parto per Londra.", "Mio fratello è partito ieri."],
+      "traduzioni": { "en": "to leave, to set off", "es": "irse, partir", "pt": "partir", "fr": "partir", "cs": "odjet, vyrazit", "pl": "wyjechać, wyruszyć", "tr": "yola çıkmak", "de": "abfahren, aufbrechen", "ja": "出発する" }
+    },
+    {
+      "parola": "a piedi",
+      "forme": ["piedi"],
+      "formeEsempi": ["piede"],
+      "esempi": ["Vado a scuola a piedi.", "Andiamo a piedi o in autobus?", "Mi fanno male i piedi."],
+      "traduzioni": { "en": "on foot", "es": "a pie", "pt": "a pé", "fr": "à pied", "cs": "pěšky", "pl": "pieszo", "tr": "yürüyerek", "de": "zu Fuß", "ja": "歩いて" }
+    },
+    {
+      "parola": "capire",
+      "forme": ["capito"],
+      "formeEsempi": ["capisco", "capisci"],
+      "esempi": ["Non capisco questa parola.", "Hai capito?", "Capisci l’italiano?"],
+      "traduzioni": { "en": "to understand, to realize", "es": "entender, comprender", "pt": "entender", "fr": "comprendre", "cs": "pochopit, rozumět", "pl": "zrozumieć", "tr": "anlamak", "de": "verstehen", "ja": "わかる、理解する" }
+    },
+    {
+      "parola": "il fango",
+      "forme": ["fango"],
+      "esempi": ["Dopo la pioggia la strada è piena di fango.", "I bambini giocano nel fango.", "Hai le scarpe sporche di fango!"],
+      "traduzioni": { "en": "mud", "es": "barro", "pt": "lama, barro", "fr": "boue", "cs": "bláto", "pl": "błoto", "tr": "çamur", "de": "Schlamm, Matsch", "ja": "泥" }
+    },
+    {
+      "parola": "affamato",
+      "forme": ["affamato"],
+      "formeEsempi": ["affamata", "affamati"],
+      "esempi": ["Torno a casa stanco e affamato.", "Il gatto è affamato: dagli da mangiare!", "I bambini erano affamati dopo la gita."],
+      "traduzioni": { "en": "hungry, starving", "es": "hambriento", "pt": "faminto", "fr": "affamé", "cs": "hladový", "pl": "głodny", "tr": "aç", "de": "hungrig", "ja": "おなかをすかせた" }
+    },
+    {
+      "parola": "addormentarsi",
+      "forme": ["addormentato"],
+      "formeEsempi": ["addormento", "addormentarsi", "addormentarmi"],
+      "esempi": ["Mi addormento sempre davanti alla tv.", "Il bambino si è addormentato subito.", "Non riesco ad addormentarmi."],
+      "traduzioni": { "en": "to fall asleep", "es": "dormirse", "pt": "adormecer", "fr": "s’endormir", "cs": "usnout", "pl": "zasnąć", "tr": "uyuyakalmak, uykuya dalmak", "de": "einschlafen", "ja": "寝入る、眠りこむ" }
+    },
+    {
+      "parola": "il mercante",
+      "forme": ["mercante"],
+      "formeEsempi": ["mercanti"],
+      "esempi": ["Il mercante vendeva stoffe e spezie.", "Venezia era una città di mercanti.", "Il ricco mercante aveva tre navi."],
+      "traduzioni": { "en": "merchant", "es": "mercader", "pt": "mercador", "fr": "marchand", "cs": "obchodník, kupec", "pl": "kupiec", "tr": "tüccar", "de": "Kaufmann", "ja": "商人" }
+    },
+    {
+      "parola": "la cucina",
+      "forme": ["cucina"],
+      "formeEsempi": ["cucine"],
+      "esempi": ["La cucina è la stanza più calda della casa.", "Mi piace la cucina italiana.", "Lavora nella cucina di un ristorante."],
+      "traduzioni": { "en": "kitchen; cooking, cuisine", "es": "cocina", "pt": "cozinha", "fr": "cuisine", "cs": "kuchyně", "pl": "kuchnia", "tr": "mutfak", "de": "Küche", "ja": "台所；料理" }
+    },
+    {
+      "parola": "il topo",
+      "forme": ["topi"],
+      "formeEsempi": ["topo"],
+      "esempi": ["Il gatto ha preso un topo.", "In cantina ci sono i topi!", "Ho paura dei topi."],
+      "traduzioni": { "en": "mouse, rat", "es": "ratón, rata", "pt": "rato", "fr": "souris, rat", "cs": "myš, krysa", "pl": "mysz, szczur", "tr": "fare", "de": "Maus, Ratte", "ja": "ネズミ" }
+    },
+    {
+      "parola": "il gatto",
+      "forme": ["gatto"],
+      "formeEsempi": ["gatti"],
+      "esempi": ["Il mio gatto dorme tutto il giorno.", "Hai un cane o un gatto?", "I gatti amano il sole."],
+      "traduzioni": { "en": "cat", "es": "gato", "pt": "gato", "fr": "chat", "cs": "kočka, kocour", "pl": "kot", "tr": "kedi", "de": "Katze, Kater", "ja": "ねこ" }
+    },
+    {
+      "parola": "scappare",
+      "forme": ["scappati"],
+      "formeEsempi": ["scappa", "scappato", "scappare"],
+      "esempi": ["Il ladro è scappato.", "Il cane scappa sempre dal giardino.", "Devo scappare, è tardi!"],
+      "traduzioni": { "en": "to run away, to escape", "es": "escapar, huir", "pt": "fugir", "fr": "s’enfuir, s’échapper", "cs": "utéct", "pl": "uciec", "tr": "kaçmak", "de": "weglaufen, fliehen", "ja": "逃げる" }
+    },
+    {
+      "parola": "la nave",
+      "forme": ["nave"],
+      "formeEsempi": ["navi"],
+      "esempi": ["La nave parte da Genova.", "Abbiamo fatto un viaggio in nave.", "Nel porto ci sono tante navi."],
+      "traduzioni": { "en": "ship", "es": "barco, buque", "pt": "navio", "fr": "navire, bateau", "cs": "loď", "pl": "statek", "tr": "gemi", "de": "Schiff", "ja": "船" }
+    },
+    {
+      "parola": "lontano",
+      "forme": ["lontano"],
+      "formeEsempi": ["lontana", "lontani"],
+      "esempi": ["Abito lontano dal centro.", "Il mare è lontano?", "Viene da un paese lontano."],
+      "traduzioni": { "en": "far, far away, distant", "es": "lejos, lejano", "pt": "longe, distante", "fr": "loin, lointain", "cs": "daleko, vzdálený", "pl": "daleko, daleki", "tr": "uzak", "de": "weit, fern", "ja": "遠い、遠くに" }
+    },
+    {
+      "parola": "mandare",
+      "forme": ["mandare", "mandato"],
+      "formeEsempi": ["mando", "manda"],
+      "esempi": ["Ti mando un messaggio.", "Ho mandato una cartolina alla nonna.", "Mia madre mi manda a fare la spesa."],
+      "traduzioni": { "en": "to send", "es": "mandar, enviar", "pt": "mandar, enviar", "fr": "envoyer", "cs": "poslat", "pl": "wysłać", "tr": "göndermek", "de": "schicken", "ja": "送る" }
+    },
+    {
+      "parola": "vendere",
+      "forme": ["vendere"],
+      "formeEsempi": ["vendo", "venduto", "vendono"],
+      "esempi": ["Vendo la mia bicicletta.", "Al mercato vendono frutta fresca.", "Hanno venduto la casa al mare."],
+      "traduzioni": { "en": "to sell", "es": "vender", "pt": "vender", "fr": "vendre", "cs": "prodat", "pl": "sprzedać", "tr": "satmak", "de": "verkaufen", "ja": "売る" }
+    },
+    {
+      "parola": "il capitano",
+      "forme": ["capitano"],
+      "formeEsempi": ["capitani"],
+      "esempi": ["Il capitano comanda la nave.", "Il capitano della squadra ha segnato.", "Buongiorno, capitano!"],
+      "traduzioni": { "en": "captain", "es": "capitán", "pt": "capitão", "fr": "capitaine", "cs": "kapitán", "pl": "kapitan", "tr": "kaptan", "de": "Kapitän", "ja": "船長" }
+    },
+    {
+      "parola": "il re",
+      "forme": ["re"],
+      "esempi": ["Il re vive in un grande castello.", "Nella favola il re ha tre figlie.", "Il leone è il re degli animali."],
+      "traduzioni": { "en": "king", "es": "rey", "pt": "rei", "fr": "roi", "cs": "král", "pl": "król", "tr": "kral", "de": "König", "ja": "王" }
+    },
+    {
+      "parola": "il palazzo",
+      "forme": ["palazzo"],
+      "formeEsempi": ["palazzi"],
+      "esempi": ["Abito in un palazzo di sei piani.", "Il palazzo del re era enorme.", "A Firenze ci sono palazzi bellissimi."],
+      "traduzioni": { "en": "palace; building, block of flats", "es": "palacio; edificio", "pt": "palácio; prédio", "fr": "palais; immeuble", "cs": "palác; činžovní dům", "pl": "pałac; kamienica, blok", "tr": "saray; apartman", "de": "Palast; Gebäude", "ja": "宮殿；建物" }
+    },
+    {
+      "parola": "pagare",
+      "forme": ["pagato"],
+      "formeEsempi": ["pago", "paghi", "pagare"],
+      "esempi": ["Pago io il caffè!", "Hai già pagato il conto?", "Posso pagare con la carta?"],
+      "traduzioni": { "en": "to pay", "es": "pagar", "pt": "pagar", "fr": "payer", "cs": "zaplatit", "pl": "zapłacić", "tr": "ödemek", "de": "bezahlen", "ja": "払う" }
+    },
+    {
+      "parola": "la cassa",
+      "forme": ["cassa"],
+      "formeEsempi": ["casse"],
+      "esempi": ["Ho trovato una vecchia cassa in soffitta.", "Paghi alla cassa, per favore.", "Una cassa d’acqua pesa nove chili."],
+      "traduzioni": { "en": "chest, box, crate; till, checkout", "es": "cofre, caja", "pt": "baú, caixa", "fr": "coffre, caisse", "cs": "truhla, bedna; pokladna", "pl": "skrzynia; kasa", "tr": "sandık; kasa", "de": "Truhe, Kiste; Kasse", "ja": "箱；レジ" }
+    },
+    {
+      "parola": "diventare",
+      "forme": ["diventato"],
+      "formeEsempi": ["divento", "diventa", "diventare", "diventano"],
+      "esempi": ["Mio figlio vuole diventare medico.", "È diventato famoso.", "In autunno le foglie diventano gialle."],
+      "traduzioni": { "en": "to become", "es": "hacerse, convertirse en, volverse", "pt": "ficar, tornar-se", "fr": "devenir", "cs": "stát se", "pl": "stać się, zostać", "tr": "olmak", "de": "werden", "ja": "〜になる" }
+    },
+    {
+      "parola": "dimenticare",
+      "forme": ["dimenticato"],
+      "formeEsempi": ["dimentico", "dimenticare"],
+      "esempi": ["Ho dimenticato le chiavi a casa!", "Non dimenticare il passaporto.", "Dimentico sempre il suo nome."],
+      "traduzioni": { "en": "to forget", "es": "olvidar", "pt": "esquecer", "fr": "oublier", "cs": "zapomenout", "pl": "zapomnieć", "tr": "unutmak", "de": "vergessen", "ja": "忘れる" }
+    },
+    {
+      "parola": "il sindaco",
+      "forme": ["sindaco"],
+      "formeEsempi": ["sindaci"],
+      "esempi": ["Il sindaco ha aperto la nuova biblioteca.", "Chi è il sindaco della tua città?", "Abbiamo votato per il nuovo sindaco."],
+      "traduzioni": { "en": "mayor", "es": "alcalde", "pt": "prefeito", "fr": "maire", "cs": "starosta", "pl": "burmistrz, prezydent miasta", "tr": "belediye başkanı", "de": "Bürgermeister", "ja": "市長" }
+    },
+    {
+      "parola": "la pazienza",
+      "forme": ["pazienza"],
+      "esempi": ["Ci vuole pazienza per imparare una lingua.", "Abbi pazienza, arrivo!", "Ho perso la pazienza."],
+      "traduzioni": { "en": "patience", "es": "paciencia", "pt": "paciência", "fr": "patience", "cs": "trpělivost", "pl": "cierpliwość", "tr": "sabır", "de": "Geduld", "ja": "忍耐、がまん" }
+    },
+    {
+      "parola": "esistere",
+      "forme": ["esistito"],
+      "formeEsempi": ["esiste", "esistono"],
+      "esempi": ["Questo negozio esiste da cento anni.", "I draghi non esistono.", "È esistito davvero?"],
+      "traduzioni": { "en": "to exist", "es": "existir", "pt": "existir", "fr": "exister", "cs": "existovat", "pl": "istnieć", "tr": "var olmak", "de": "existieren", "ja": "存在する、実在する" }
+    },
+    {
+      "parola": "la leggenda",
+      "forme": ["leggenda"],
+      "formeEsempi": ["leggende"],
+      "esempi": ["Secondo la leggenda, Roma è nata nel 753 a.C.", "Mi piacciono le leggende antiche.", "Questa leggenda si racconta da secoli."],
+      "traduzioni": { "en": "legend", "es": "leyenda", "pt": "lenda", "fr": "légende", "cs": "legenda, pověst", "pl": "legenda", "tr": "efsane", "de": "Legende, Sage", "ja": "伝説" }
+    },
+    {
+      "parola": "lo spettacolo",
+      "forme": ["spettacoli"],
+      "formeEsempi": ["spettacolo"],
+      "esempi": ["Lo spettacolo comincia alle nove.", "A teatro ci sono spettacoli per bambini.", "Che spettacolo, questo tramonto!"],
+      "traduzioni": { "en": "show, performance", "es": "espectáculo", "pt": "espetáculo", "fr": "spectacle", "cs": "představení", "pl": "przedstawienie", "tr": "gösteri", "de": "Vorstellung, Aufführung", "ja": "ショー、上演" }
+    },
+    {
+      "parola": "perdere",
+      "forme": ["perso"],
+      "formeEsempi": ["perdo", "perdere"],
+      "esempi": ["Ho perso il portafoglio.", "Non perdere il treno!", "Perdo sempre le chiavi."],
+      "traduzioni": { "en": "to lose; to miss", "es": "perder", "pt": "perder", "fr": "perdre", "cs": "ztratit", "pl": "stracić, zgubić", "tr": "kaybetmek", "de": "verlieren", "ja": "なくす、失う" }
+    },
+    {
+      "parola": "sentire dire",
+      "forme": ["sentito"],
+      "formeEsempi": ["sento", "sentire"],
+      "esempi": ["Ho sentito dire che il ristorante è chiuso.", "Hai sentito la notizia?", "Sento un rumore strano."],
+      "traduzioni": { "en": "to hear (it said)", "es": "oír decir", "pt": "ouvir dizer", "fr": "entendre dire", "cs": "slyšet (říkat)", "pl": "słyszeć", "tr": "duymak", "de": "sagen hören", "ja": "（うわさを）聞く" }
+    },
+    {
+      "parola": "lastricato",
+      "forme": ["lastricate"],
+      "formeEsempi": ["lastricato", "lastricata"],
+      "esempi": ["Le strade del centro sono lastricate di pietra.", "Camminiamo su una piazza lastricata.", "È una via lastricata molto antica."],
+      "traduzioni": { "en": "paved", "es": "empedrado, adoquinado", "pt": "calçado, pavimentado", "fr": "pavé", "cs": "dlážděný", "pl": "brukowany", "tr": "taş döşeli", "de": "gepflastert", "ja": "石畳の、舗装された" }
+    },
+    {
+      "parola": "la camicia",
+      "forme": ["camicia"],
+      "formeEsempi": ["camicie"],
+      "esempi": ["Metto una camicia bianca.", "Questa camicia è troppo grande.", "Ho stirato tutte le camicie."],
+      "traduzioni": { "en": "shirt", "es": "camisa", "pt": "camisa", "fr": "chemise", "cs": "košile", "pl": "koszula", "tr": "gömlek", "de": "Hemd", "ja": "シャツ" }
+    },
+    {
+      "parola": "scoprire",
+      "forme": ["scoperto"],
+      "formeEsempi": ["scopro", "scoprire"],
+      "esempi": ["Ho scoperto un ristorante buonissimo.", "Ha scoperto la verità.", "Mi piace scoprire posti nuovi."],
+      "traduzioni": { "en": "to discover, to find out", "es": "descubrir", "pt": "descobrir", "fr": "découvrir", "cs": "objevit, zjistit", "pl": "odkryć", "tr": "keşfetmek, öğrenmek", "de": "entdecken, herausfinden", "ja": "発見する、気づく" }
+    },
+    {
+      "parola": "la bugia",
+      "forme": ["bugia"],
+      "formeEsempi": ["bugie"],
+      "esempi": ["Non dire bugie!", "È una bugia, non ci credo.", "Ha detto una piccola bugia."],
+      "traduzioni": { "en": "lie", "es": "mentira", "pt": "mentira", "fr": "mensonge", "cs": "lež", "pl": "kłamstwo", "tr": "yalan", "de": "Lüge", "ja": "うそ" }
+    },
+    {
+      "parola": "il rumore",
+      "forme": ["rumore"],
+      "formeEsempi": ["rumori"],
+      "esempi": ["Che cos’è questo rumore?", "In città c’è troppo rumore.", "Non fate rumore, il bambino dorme!"],
+      "traduzioni": { "en": "noise", "es": "ruido", "pt": "barulho", "fr": "bruit", "cs": "hluk", "pl": "hałas", "tr": "gürültü", "de": "Lärm, Geräusch", "ja": "騒音、音" }
+    },
+    {
+      "parola": "la soglia",
+      "forme": ["soglia"],
+      "formeEsempi": ["soglie"],
+      "esempi": ["Si è fermato sulla soglia di casa.", "Non stare sulla soglia, entra!", "Il gatto dorme sulla soglia."],
+      "traduzioni": { "en": "doorstep, threshold", "es": "umbral", "pt": "soleira", "fr": "seuil", "cs": "práh", "pl": "próg", "tr": "eşik", "de": "Türschwelle", "ja": "戸口、しきい" }
+    },
+    {
+      "parola": "la cuoca",
+      "forme": ["cuoca"],
+      "formeEsempi": ["cuoco", "cuochi"],
+      "esempi": ["La cuoca prepara il pranzo.", "Mio zio fa il cuoco in un albergo.", "I cuochi italiani sono famosi."],
+      "traduzioni": { "en": "cook", "es": "cocinera, cocinero", "pt": "cozinheira, cozinheiro", "fr": "cuisinière, cuisinier", "cs": "kuchařka, kuchař", "pl": "kucharka, kucharz", "tr": "aşçı", "de": "Köchin, Koch", "ja": "料理人、コック" }
+    },
+    {
+      "parola": "cacciare",
+      "forme": ["cacciarlo"],
+      "formeEsempi": ["cacciare", "caccia", "cacciato"],
+      "esempi": ["Il padrone ha cacciato il cane dalla cucina.", "Non cacciare via il gatto!", "Lo hanno cacciato dalla scuola."],
+      "traduzioni": { "en": "to chase away, to throw out", "es": "echar, expulsar", "pt": "expulsar, enxotar", "fr": "chasser", "cs": "vyhnat", "pl": "wyrzucić, przegonić", "tr": "kovmak", "de": "verjagen, hinauswerfen", "ja": "追い払う、追い出す" }
+    },
+    {
+      "parola": "avere pietà",
+      "forme": ["pietà"],
+      "esempi": ["Abbi pietà di quel povero cane!", "Il re non ebbe pietà.", "Mi fa pietà vederlo così."],
+      "traduzioni": { "en": "to take pity, to have mercy", "es": "tener piedad, compadecerse", "pt": "ter pena, ter piedade", "fr": "avoir pitié", "cs": "mít soucit, slitovat se", "pl": "zlitować się, mieć litość", "tr": "acımak", "de": "Mitleid haben", "ja": "あわれむ、情けをかける" }
+    },
+    {
+      "parola": "guadagnare",
+      "forme": ["guadagnato"],
+      "formeEsempi": ["guadagno", "guadagnare", "guadagni"],
+      "esempi": ["Quanto guadagni al mese?", "Ho guadagnato i miei primi soldi a sedici anni.", "Vorrei guadagnare di più."],
+      "traduzioni": { "en": "to earn", "es": "ganar", "pt": "ganhar", "fr": "gagner", "cs": "vydělat", "pl": "zarobić", "tr": "kazanmak", "de": "verdienen", "ja": "かせぐ" }
+    },
+    {
+      "parola": "la costa",
+      "forme": ["coste"],
+      "formeEsempi": ["costa"],
+      "esempi": ["Abbiamo fatto un giro in barca lungo la costa.", "Le coste della Sardegna sono bellissime.", "Vivo sulla costa adriatica."],
+      "traduzioni": { "en": "coast", "es": "costa", "pt": "costa, litoral", "fr": "côte", "cs": "pobřeží", "pl": "wybrzeże", "tr": "kıyı, sahil", "de": "Küste", "ja": "海岸" }
+    },
+    {
+      "parola": "il servitore",
+      "forme": ["servitori"],
+      "formeEsempi": ["servitore"],
+      "esempi": ["Nel castello lavoravano molti servitori.", "Il servitore ha aperto la porta.", "Era un servitore fedele."],
+      "traduzioni": { "en": "servant", "es": "criado, sirviente", "pt": "criado, servo", "fr": "serviteur, domestique", "cs": "sluha", "pl": "sługa", "tr": "hizmetkâr", "de": "Diener", "ja": "召し使い" }
+    },
+    {
+      "parola": "a bordo",
+      "forme": ["bordo"],
+      "esempi": ["Benvenuti a bordo!", "Siamo saliti a bordo della nave.", "A bordo dell’aereo c’erano duecento persone."],
+      "traduzioni": { "en": "on board", "es": "a bordo", "pt": "a bordo", "fr": "à bord", "cs": "na palubě", "pl": "na pokładzie", "tr": "gemide, uçakta", "de": "an Bord", "ja": "船上に、機内に" }
+    },
+    {
+      "parola": "possedere",
+      "forme": ["possedeva"],
+      "formeEsempi": ["possiede", "possedere", "possiedo"],
+      "esempi": ["Mio nonno possedeva una piccola vigna.", "Non possiedo una macchina.", "Possiede tre case al mare."],
+      "traduzioni": { "en": "to own, to possess", "es": "poseer, tener", "pt": "possuir", "fr": "posséder", "cs": "vlastnit", "pl": "posiadać", "tr": "sahip olmak", "de": "besitzen", "ja": "所有する、持っている" }
+    },
+    {
+      "parola": "affidare",
+      "forme": ["affidato"],
+      "formeEsempi": ["affido", "affidare", "affidarti"],
+      "esempi": ["Ti affido le chiavi di casa.", "Ha affidato i figli alla nonna.", "Posso affidarti un segreto?"],
+      "traduzioni": { "en": "to entrust", "es": "confiar, encomendar", "pt": "confiar, entregar", "fr": "confier", "cs": "svěřit", "pl": "powierzyć", "tr": "emanet etmek", "de": "anvertrauen", "ja": "あずける、任せる" }
+    },
+    {
+      "parola": "sopportare",
+      "forme": ["sopportato"],
+      "formeEsempi": ["sopporto", "sopportare"],
+      "esempi": ["Non sopporto il caldo.", "Come fai a sopportare questo rumore?", "Non l’ho mai sopportato."],
+      "traduzioni": { "en": "to stand, to bear", "es": "soportar, aguantar", "pt": "suportar, aguentar", "fr": "supporter", "cs": "snést, vystát", "pl": "znosić", "tr": "katlanmak, tahammül etmek", "de": "ertragen, ausstehen", "ja": "がまんする、耐える" }
+    },
+    {
+      "parola": "cattivo",
+      "forme": ["cattiva"],
+      "formeEsempi": ["cattivo", "cattivi"],
+      "esempi": ["Il lupo cattivo è nelle favole.", "Questo caffè è cattivo.", "Non essere cattiva con tuo fratello!"],
+      "traduzioni": { "en": "bad; mean, nasty", "es": "malo", "pt": "mau, malvado", "fr": "méchant, mauvais", "cs": "zlý, špatný", "pl": "zły, niedobry", "tr": "kötü", "de": "böse, schlecht", "ja": "意地悪な、悪い" }
+    },
+    {
+      "parola": "l’alba",
+      "forme": ["alba"],
+      "esempi": ["Ci siamo alzati all’alba.", "Che bella alba sul mare!", "Il pescatore esce all’alba."],
+      "traduzioni": { "en": "dawn", "es": "alba, amanecer", "pt": "alvorada, amanhecer", "fr": "aube", "cs": "úsvit, svítání", "pl": "świt", "tr": "şafak", "de": "Morgengrauen", "ja": "夜明け" }
+    },
+    {
+      "parola": "la collina",
+      "forme": ["collina"],
+      "formeEsempi": ["colline"],
+      "esempi": ["La casa è sulla collina.", "Le colline della Toscana sono famose.", "Dalla collina si vede tutta la città."],
+      "traduzioni": { "en": "hill", "es": "colina", "pt": "colina", "fr": "colline", "cs": "kopec", "pl": "wzgórze", "tr": "tepe", "de": "Hügel", "ja": "丘" }
+    },
+    {
+      "parola": "la campana",
+      "forme": ["campane"],
+      "formeEsempi": ["campana"],
+      "esempi": ["Sento suonare le campane.", "La campana suona a mezzogiorno.", "Le campane della città sono antiche."],
+      "traduzioni": { "en": "bell", "es": "campana", "pt": "sino", "fr": "cloche", "cs": "zvon", "pl": "dzwon", "tr": "çan", "de": "Glocke", "ja": "鐘" }
+    },
+    {
+      "parola": "il suono",
+      "forme": ["suono"],
+      "formeEsempi": ["suoni"],
+      "esempi": ["Mi piace il suono della pioggia.", "Il suono del violino è dolce.", "Ogni lingua ha suoni diversi."],
+      "traduzioni": { "en": "sound", "es": "sonido", "pt": "som", "fr": "son", "cs": "zvuk", "pl": "dźwięk", "tr": "ses", "de": "Klang", "ja": "音、響き" }
+    },
+    {
+      "parola": "la fantasia",
+      "forme": ["fantasia"],
+      "esempi": ["I bambini hanno tanta fantasia.", "È solo una tua fantasia!", "Usa la fantasia per scrivere la storia."],
+      "traduzioni": { "en": "imagination, fancy", "es": "fantasía, imaginación", "pt": "fantasia, imaginação", "fr": "imagination", "cs": "fantazie, představivost", "pl": "wyobraźnia, fantazja", "tr": "hayal gücü, hayal", "de": "Fantasie", "ja": "想像（力）、空想" }
+    },
+    {
+      "parola": "il coraggio",
+      "forme": ["coraggio"],
+      "esempi": ["Ci vuole coraggio per dire la verità.", "Coraggio, ce la fai!", "Non ho avuto il coraggio di parlare."],
+      "traduzioni": { "en": "courage", "es": "valor, coraje", "pt": "coragem", "fr": "courage", "cs": "odvaha", "pl": "odwaga", "tr": "cesaret", "de": "Mut", "ja": "勇気" }
+    },
+    {
+      "parola": "accorgersi",
+      "forme": ["accorto"],
+      "formeEsempi": ["accorgo", "accorgersi", "accorta", "accorgi"],
+      "esempi": ["Non mi sono accorto dell’errore.", "Si è accorta che pioveva.", "Ti accorgi subito quando è stanco."],
+      "traduzioni": { "en": "to notice, to realize", "es": "darse cuenta", "pt": "perceber", "fr": "s’apercevoir", "cs": "všimnout si", "pl": "zauważyć", "tr": "fark etmek", "de": "bemerken, merken", "ja": "気づく" }
+    },
+    {
+      "parola": "il regno",
+      "forme": ["regno"],
+      "formeEsempi": ["regni"],
+      "esempi": ["Il Regno Unito è un’isola.", "Il re governava un regno lontano.", "Nel Medioevo c’erano tanti piccoli regni."],
+      "traduzioni": { "en": "kingdom", "es": "reino", "pt": "reino", "fr": "royaume", "cs": "království", "pl": "królestwo", "tr": "krallık", "de": "Königreich", "ja": "王国" }
+    },
+    {
+      "parola": "invadere",
+      "forme": ["invaso"],
+      "formeEsempi": ["invade", "invadono", "invasa"],
+      "esempi": ["Le formiche hanno invaso la cucina.", "I turisti invadono la piazza d’estate.", "La stanza era invasa dal fumo."],
+      "traduzioni": { "en": "to invade, to overrun", "es": "invadir", "pt": "invadir", "fr": "envahir", "cs": "zaplavit, obsadit", "pl": "opanować, najechać", "tr": "istila etmek", "de": "befallen, überfluten", "ja": "あふれる、侵入する" }
+    },
+    {
+      "parola": "il carico",
+      "forme": ["carico"],
+      "formeEsempi": ["carichi"],
+      "esempi": ["Il camion porta un carico di frutta.", "La nave aveva un carico prezioso.", "Ho un carico di lavoro enorme."],
+      "traduzioni": { "en": "cargo, load", "es": "carga, cargamento", "pt": "carga", "fr": "cargaison, chargement", "cs": "náklad", "pl": "ładunek", "tr": "yük, kargo", "de": "Ladung, Fracht", "ja": "積み荷" }
+    },
+    {
+      "parola": "pulire",
+      "forme": ["pulito"],
+      "formeEsempi": ["pulisco", "pulire"],
+      "esempi": ["Pulisco la casa il sabato.", "Hai pulito la cucina?", "Devo pulire le scarpe."],
+      "traduzioni": { "en": "to clean", "es": "limpiar", "pt": "limpar", "fr": "nettoyer", "cs": "čistit, uklidit", "pl": "czyścić, sprzątać", "tr": "temizlemek", "de": "putzen, reinigen", "ja": "そうじする、洗う" }
+    },
+    {
+      "parola": "la pentola",
+      "forme": ["pentole"],
+      "formeEsempi": ["pentola"],
+      "esempi": ["Metti l’acqua nella pentola.", "Le pentole sono nel mobile.", "Questa pentola è per la pasta."],
+      "traduzioni": { "en": "pot, pan", "es": "olla, cacerola", "pt": "panela", "fr": "casserole, marmite", "cs": "hrnec", "pl": "garnek", "tr": "tencere", "de": "Topf", "ja": "なべ" }
+    },
+    {
+      "parola": "sposare",
+      "forme": ["sposato"],
+      "formeEsempi": ["sposo", "sposare", "sposati"],
+      "esempi": ["Si sono sposati in primavera.", "Mi vuoi sposare?", "Ha sposato una ragazza francese."],
+      "traduzioni": { "en": "to marry", "es": "casarse con", "pt": "casar com", "fr": "épouser", "cs": "vzít si", "pl": "poślubić, ożenić się", "tr": "evlenmek", "de": "heiraten", "ja": "結婚する" }
+    },
+    {
+      "parola": "l’ospedale",
+      "forme": ["ospedale"],
+      "formeEsempi": ["ospedali"],
+      "esempi": ["Mia sorella lavora in ospedale.", "Lo hanno portato all’ospedale.", "L’ospedale è vicino alla stazione."],
+      "traduzioni": { "en": "hospital", "es": "hospital", "pt": "hospital", "fr": "hôpital", "cs": "nemocnice", "pl": "szpital", "tr": "hastane", "de": "Krankenhaus", "ja": "病院" }
+    },
+    {
+      "parola": "la biblioteca",
+      "forme": ["biblioteca"],
+      "formeEsempi": ["biblioteche"],
+      "esempi": ["Studio in biblioteca.", "La biblioteca chiude alle sette.", "Ho preso un libro in biblioteca."],
+      "traduzioni": { "en": "library", "es": "biblioteca", "pt": "biblioteca", "fr": "bibliothèque", "cs": "knihovna", "pl": "biblioteka", "tr": "kütüphane", "de": "Bibliothek", "ja": "図書館" }
+    },
+    {
+      "parola": "preferire",
+      "forme": ["preferito"],
+      "formeEsempi": ["preferisco", "preferire", "preferisci"],
+      "esempi": ["Preferisco il tè al caffè.", "Quale preferisci?", "Ho preferito restare a casa."],
+      "traduzioni": { "en": "to prefer", "es": "preferir", "pt": "preferir", "fr": "préférer", "cs": "dávat přednost", "pl": "woleć", "tr": "tercih etmek", "de": "vorziehen, lieber mögen", "ja": "〜のほうを好む" }
+    },
+    {
+      "parola": "arrendersi",
+      "forme": ["arreso"],
+      "formeEsempi": ["arrendo", "arrendersi", "arrenderti", "arresa"],
+      "esempi": ["Non arrenderti mai!", "Mi arrendo: non so la risposta.", "La città non si è arresa."],
+      "traduzioni": { "en": "to give up, to surrender", "es": "rendirse", "pt": "desistir, render-se", "fr": "abandonner, se rendre", "cs": "vzdát se", "pl": "poddać się", "tr": "pes etmek, teslim olmak", "de": "aufgeben, sich ergeben", "ja": "あきらめる、降参する" }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "A long time ago, in a village in England, there lived a poor boy called Dick Whittington. He no longer had his parents and he couldn’t read. But he knew a story: in London, people said, the streets were covered in gold.",
+        "So one day Dick set off on foot. When he arrived in London, he understood at once: the streets weren’t made of gold, they were full of mud. He didn’t know anybody and he didn’t know where to sleep.",
+        "One evening, tired and hungry, he fell asleep in front of the door of a big house. It was the house of a rich merchant, Mr Fitzwarren.\n– Who are you? – the merchant asked him.\n– My name is Dick. I don’t know anybody here, but I know how to work!",
+        "The merchant was a good man and gave him a job in the kitchen. Dick slept in a small room under the roof, full of mice. With his first penny he bought a cat, and the mice ran away.",
+        "One day the merchant got a ship ready for a faraway country.\n– Everyone can send something to sell, – he said.\nDick had nothing, only his cat. With a sad heart, he gave it to the captain.",
+        "In the faraway country the king had a big problem: his palace was full of mice. The captain knew it and introduced the cat to him. In a few days all the mice ran away! The king was so happy that he paid for the cat with a chest full of gold.",
+        "When the ship came back, Dick became rich. But he didn’t forget the poor: he helped many people and, many years later, he became Mayor of London. Even today all English people know his name. This is the moral of the story: whoever works patiently and has a good heart finds their way in the end."
+      ],
+      "b1": [
+        "Richard Whittington really existed: between the fourteenth and fifteenth centuries he was Mayor of London four times. But the English know him above all for a legend that is still told today in “pantomimes”, theatre shows for families.",
+        "According to the legend, Dick was a country boy who had lost his parents when he was little. He had heard that in London the streets were paved with gold, and one day he had set off on foot, with a shirt and a piece of bread. But when he arrived, he discovered that someone had told him a lie: there was only mud, noise and people who had no time for him.",
+        "After days without eating, he fell asleep on the doorstep of the rich merchant Fitzwarren. The cook wanted to chase him away, but the merchant, who had just come home, took pity on him and gave him a place in the kitchen. At night the mice wouldn’t let him sleep, until he bought a cat with the first penny he had earned.",
+        "When the merchant sent a ship to the coasts of Africa, he invited all the servants to put something on board to sell. Dick, who owned nothing else, entrusted his cat to the captain. But the cook, who had never been able to stand him, had become even nastier, and one morning at dawn Dick decided to run away.",
+        "He had got as far as Highgate Hill when he heard the bells of London ringing. He seemed to hear words in their sound: “Turn again, Whittington, three times Mayor of London!” It was only his imagination, of course, but it gave him courage. He went back to the kitchen, and nobody had noticed that he had gone out.",
+        "Meanwhile the ship had arrived in a faraway kingdom, where the king couldn’t eat in peace because the palace was overrun by mice. The captain introduced the cat to him, and within a few hours it had chased them all away. The king paid ten times more for it than for all the rest of the cargo. So, when the ship came back, the boy who until the day before had been cleaning pots had become one of the richest men in the city.",
+        "The legend says that Dick married Alice, the merchant’s daughter, and that he really did become mayor. The real Richard Whittington, in fact, was not poor and perhaps had no cat at all; but when he died he left his money to build a hospital, a library and houses for old people. Perhaps that is why London preferred to remember him as the poor boy who had not given up."
+      ]
+    },
+    "es": {
+      "a2": [
+        "Hace mucho tiempo, en un pueblo de Inglaterra, vivía un chico pobre que se llamaba Dick Whittington. Ya no tenía padres y no sabía leer. Pero conocía una historia: en Londres, decía la gente, las calles estaban cubiertas de oro.",
+        "Así que un día Dick se fue a pie. Cuando llegó a Londres, lo entendió enseguida: las calles no eran de oro, estaban llenas de barro. No conocía a nadie y no sabía dónde dormir.",
+        "Una tarde, cansado y hambriento, se quedó dormido delante de la puerta de una casa grande. Era la casa de un rico mercader, el señor Fitzwarren.\n–¿Quién eres? –le preguntó el mercader.\n–Me llamo Dick. No conozco a nadie aquí, ¡pero sé trabajar!",
+        "El mercader era un hombre bueno y le dio un trabajo en la cocina. Dick dormía en un cuartito bajo el tejado, lleno de ratones. Con su primer penique compró un gato, y los ratones se escaparon.",
+        "Un día el mercader preparó un barco para un país lejano.\n–Cada uno puede mandar algo para vender –dijo.\nDick no tenía nada, solo su gato. Con el corazón triste, se lo dio al capitán.",
+        "En el país lejano el rey tenía un gran problema: su palacio estaba lleno de ratones. El capitán lo sabía y le presentó el gato. ¡En pocos días se escaparon todos los ratones! El rey estaba tan contento que pagó el gato con un cofre lleno de oro.",
+        "Cuando volvió el barco, Dick se hizo rico. Pero no se olvidó de los pobres: ayudó a muchas personas y, muchos años después, llegó a ser alcalde de Londres. Todavía hoy todos los ingleses conocen su nombre. Esta es la moraleja de la historia: quien trabaja con paciencia y tiene buen corazón, al final encuentra su camino."
+      ],
+      "b1": [
+        "Richard Whittington existió de verdad: entre los siglos XIV y XV fue cuatro veces alcalde de Londres. Pero los ingleses lo conocen sobre todo por una leyenda que todavía hoy se cuenta en las «pantomimas», los espectáculos de teatro para familias.",
+        "Según la leyenda, Dick era un chico de campo que había perdido a sus padres de pequeño. Había oído decir que en Londres las calles estaban empedradas de oro, y un día se había ido a pie, con una camisa y un trozo de pan. Pero cuando llegó, descubrió que alguien le había contado una mentira: solo había barro, ruido y gente que no tenía tiempo para él.",
+        "Después de días sin comer, se quedó dormido en el umbral del rico mercader Fitzwarren. La cocinera quería echarlo, pero el mercader, que acababa de volver a casa, se compadeció de él y le dio un sitio en la cocina. Por la noche los ratones no lo dejaban dormir, hasta que compró un gato con el primer penique que había ganado.",
+        "Cuando el mercader mandó un barco hacia las costas de África, invitó a todos los criados a poner a bordo algo para vender. Dick, que no poseía nada más, le confió su gato al capitán. Pero la cocinera, que nunca lo había soportado, se había vuelto todavía más mala, y una mañana al amanecer Dick decidió escapar.",
+        "Había llegado hasta la colina de Highgate cuando oyó sonar las campanas de Londres. Le parecía oír palabras en su sonido: «¡Vuelve, Whittington, tres veces alcalde de Londres!». Era solo su imaginación, claro, pero le dio valor. Volvió a la cocina, y nadie se había dado cuenta de que había salido.",
+        "Mientras tanto, el barco había llegado a un reino lejano, donde el rey no podía comer en paz porque el palacio estaba invadido por los ratones. El capitán le presentó el gato, que en pocas horas los había hecho huir a todos. El rey lo pagó diez veces más que todo el resto del cargamento. Así, cuando volvió el barco, el chico que hasta el día anterior había fregado las ollas se había convertido en uno de los hombres más ricos de la ciudad.",
+        "La leyenda dice que Dick se casó con Alice, la hija del mercader, y que llegó de verdad a ser alcalde. El verdadero Richard Whittington, en realidad, no era pobre y quizá no tenía ningún gato; pero al morir dejó su dinero para construir un hospital, una biblioteca y casas para ancianos. Quizá por eso Londres prefirió recordarlo como el chico pobre que no se había rendido."
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Há muito tempo, numa aldeia da Inglaterra, vivia um menino pobre que se chamava Dick Whittington. Ele não tinha mais os pais e não sabia ler. Mas conhecia uma história: em Londres, dizia o povo, as ruas eram cobertas de ouro.",
+        "Então um dia Dick partiu a pé. Quando chegou a Londres, entendeu logo: as ruas não eram de ouro, estavam cheias de lama. Não conhecia ninguém e não sabia onde dormir.",
+        "Uma noite, cansado e faminto, adormeceu na frente da porta de uma casa grande. Era a casa de um rico mercador, o senhor Fitzwarren.\n– Quem é você? – perguntou o mercador.\n– Meu nome é Dick. Não conheço ninguém aqui, mas sei trabalhar!",
+        "O mercador era um homem bom e lhe deu um trabalho na cozinha. Dick dormia num quartinho debaixo do telhado, cheio de ratos. Com o seu primeiro centavo comprou um gato, e os ratos fugiram.",
+        "Um dia o mercador preparou um navio para um país distante.\n– Cada um pode mandar alguma coisa para vender – disse.\nDick não tinha nada, só o seu gato. Com o coração triste, entregou o gato ao capitão.",
+        "No país distante o rei tinha um grande problema: o seu palácio estava cheio de ratos. O capitão sabia disso e lhe apresentou o gato. Em poucos dias todos os ratos fugiram! O rei ficou tão contente que pagou o gato com um baú cheio de ouro.",
+        "Quando o navio voltou, Dick ficou rico. Mas não esqueceu os pobres: ajudou muita gente e, muitos anos depois, virou prefeito de Londres. Até hoje todos os ingleses conhecem o seu nome. Esta é a moral da história: quem trabalha com paciência e tem bom coração, no fim encontra o seu caminho."
+      ],
+      "b1": [
+        "Richard Whittington existiu de verdade: entre os séculos XIV e XV foi quatro vezes prefeito de Londres. Mas os ingleses o conhecem sobretudo por uma lenda que ainda hoje é contada nas «pantomimas», os espetáculos de teatro para as famílias.",
+        "Segundo a lenda, Dick era um menino do campo que tinha perdido os pais quando era pequeno. Tinha ouvido dizer que em Londres as ruas eram calçadas de ouro, e um dia tinha partido a pé, com uma camisa e um pedaço de pão. Mas quando chegou, descobriu que alguém tinha lhe contado uma mentira: só havia lama, barulho e gente que não tinha tempo para ele.",
+        "Depois de dias sem comer, adormeceu na soleira do rico mercador Fitzwarren. A cozinheira queria enxotá-lo, mas o mercador, que tinha acabado de voltar para casa, teve pena dele e lhe deu um lugar na cozinha. À noite os ratos não o deixavam dormir, até que ele comprou um gato com o primeiro centavo que tinha ganhado.",
+        "Quando o mercador mandou um navio para as costas da África, convidou todos os criados a pôr a bordo alguma coisa para vender. Dick, que não possuía mais nada, confiou o seu gato ao capitão. Mas a cozinheira, que nunca o tinha suportado, tinha ficado ainda mais malvada, e numa manhã, ao amanhecer, Dick decidiu fugir.",
+        "Tinha chegado até a colina de Highgate quando ouviu tocar os sinos de Londres. Parecia-lhe ouvir palavras no som deles: «Volte, Whittington, três vezes prefeito de Londres!». Era só a sua imaginação, claro, mas lhe deu coragem. Voltou para a cozinha, e ninguém tinha percebido que ele tinha saído.",
+        "Enquanto isso, o navio tinha chegado a um reino distante, onde o rei não conseguia comer em paz porque o palácio estava invadido pelos ratos. O capitão lhe apresentou o gato, que em poucas horas tinha feito todos fugirem. O rei pagou por ele dez vezes mais do que por todo o resto da carga. Assim, quando o navio voltou, o menino que até o dia anterior lavava as panelas tinha se tornado um dos homens mais ricos da cidade.",
+        "A lenda diz que Dick se casou com Alice, a filha do mercador, e que virou prefeito de verdade. O verdadeiro Richard Whittington, na realidade, não era pobre e talvez não tivesse gato nenhum; mas quando morreu deixou o seu dinheiro para construir um hospital, uma biblioteca e casas para idosos. Talvez por isso Londres tenha preferido lembrá-lo como o menino pobre que não tinha desistido."
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Il y a très longtemps, dans un village d’Angleterre, vivait un garçon pauvre qui s’appelait Dick Whittington. Il n’avait plus ses parents et il ne savait pas lire. Mais il connaissait une histoire : à Londres, disaient les gens, les rues étaient couvertes d’or.",
+        "Alors, un jour, Dick est parti à pied. Quand il est arrivé à Londres, il a tout de suite compris : les rues n’étaient pas en or, elles étaient pleines de boue. Il ne connaissait personne et il ne savait pas où dormir.",
+        "Un soir, fatigué et affamé, il s’est endormi devant la porte d’une grande maison. C’était la maison d’un riche marchand, monsieur Fitzwarren.\n– Qui es-tu ? lui a demandé le marchand.\n– Je m’appelle Dick. Je ne connais personne ici, mais je sais travailler !",
+        "Le marchand était un homme bon et il lui a donné un travail à la cuisine. Dick dormait dans une petite chambre sous le toit, pleine de souris. Avec son premier penny, il a acheté un chat, et les souris se sont enfuies.",
+        "Un jour, le marchand a préparé un navire pour un pays lointain.\n– Chacun peut envoyer quelque chose à vendre, a-t-il dit.\nDick n’avait rien, seulement son chat. Le cœur triste, il l’a donné au capitaine.",
+        "Dans le pays lointain, le roi avait un gros problème : son palais était plein de souris. Le capitaine le savait et lui a présenté le chat. En quelques jours, toutes les souris se sont enfuies ! Le roi était si content qu’il a payé le chat avec un coffre plein d’or.",
+        "Quand le navire est revenu, Dick est devenu riche. Mais il n’a pas oublié les pauvres : il a aidé beaucoup de gens et, bien des années plus tard, il est devenu maire de Londres. Aujourd’hui encore, tous les Anglais connaissent son nom. Voici la morale de l’histoire : qui travaille avec patience et a bon cœur finit par trouver son chemin."
+      ],
+      "b1": [
+        "Richard Whittington a vraiment existé : entre le XIVe et le XVe siècle, il a été quatre fois maire de Londres. Mais les Anglais le connaissent surtout grâce à une légende qu’on raconte encore aujourd’hui dans les « pantomimes », les spectacles de théâtre pour les familles.",
+        "Selon la légende, Dick était un garçon de la campagne qui avait perdu ses parents tout petit. Il avait entendu dire qu’à Londres les rues étaient pavées d’or, et un jour il était parti à pied, avec une chemise et un morceau de pain. Mais quand il est arrivé, il a découvert que quelqu’un lui avait raconté un mensonge : il n’y avait que de la boue, du bruit et des gens qui n’avaient pas de temps pour lui.",
+        "Après des jours sans manger, il s’est endormi sur le seuil du riche marchand Fitzwarren. La cuisinière voulait le chasser, mais le marchand, qui venait de rentrer chez lui, a eu pitié de lui et lui a donné une place à la cuisine. La nuit, les souris l’empêchaient de dormir, jusqu’au jour où il a acheté un chat avec le premier penny qu’il avait gagné.",
+        "Quand le marchand a envoyé un navire vers les côtes de l’Afrique, il a invité tous les domestiques à mettre à bord quelque chose à vendre. Dick, qui ne possédait rien d’autre, a confié son chat au capitaine. Mais la cuisinière, qui ne l’avait jamais supporté, était devenue encore plus méchante, et un matin, à l’aube, Dick a décidé de s’enfuir.",
+        "Il était arrivé jusqu’à la colline de Highgate quand il a entendu sonner les cloches de Londres. Il lui semblait entendre des mots dans leur son : « Reviens, Whittington, trois fois maire de Londres ! » Ce n’était que son imagination, bien sûr, mais cela lui a donné du courage. Il est retourné à la cuisine, et personne ne s’était aperçu qu’il était sorti.",
+        "Pendant ce temps, le navire était arrivé dans un royaume lointain, où le roi ne pouvait pas manger en paix parce que le palais était envahi par les souris. Le capitaine lui a présenté le chat, qui en quelques heures les avait toutes fait fuir. Le roi l’a payé dix fois plus que tout le reste de la cargaison. Ainsi, quand le navire est revenu, le garçon qui la veille encore récurait les casseroles était devenu l’un des hommes les plus riches de la ville.",
+        "La légende dit que Dick a épousé Alice, la fille du marchand, et qu’il est vraiment devenu maire. Le vrai Richard Whittington, en réalité, n’était pas pauvre et n’avait peut-être aucun chat ; mais à sa mort, il a laissé son argent pour construire un hôpital, une bibliothèque et des maisons pour les personnes âgées. C’est peut-être pour cela que Londres a préféré se souvenir de lui comme du garçon pauvre qui n’avait pas abandonné."
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Kdysi dávno žil v jedné anglické vesnici chudý chlapec, který se jmenoval Dick Whittington. Už neměl rodiče a neuměl číst. Ale znal jeden příběh: v Londýně, říkali lidé, jsou ulice pokryté zlatem.",
+        "A tak se jednoho dne Dick vydal na cestu pěšky. Když přišel do Londýna, hned pochopil: ulice nebyly ze zlata, byly plné bláta. Nikoho neznal a nevěděl, kde spát.",
+        "Jednoho večera, unavený a hladový, usnul před dveřmi velkého domu. Byl to dům bohatého obchodníka, pana Fitzwarrena.\n„Kdo jsi?“ zeptal se ho obchodník.\n„Jmenuji se Dick. Nikoho tady neznám, ale umím pracovat!“",
+        "Obchodník byl dobrý člověk a dal mu práci v kuchyni. Dick spal v malé místnosti pod střechou, plné myší. Za svůj první penny si koupil kocoura a myši utekly.",
+        "Jednoho dne obchodník připravil loď do daleké země.\n„Každý může poslat něco na prodej,“ řekl.\nDick neměl nic, jen svého kocoura. Se smutným srdcem ho dal kapitánovi.",
+        "V daleké zemi měl král velký problém: jeho palác byl plný myší. Kapitán to věděl a představil mu kocoura. Za pár dní myši všechny utekly! Král byl tak spokojený, že za kocoura zaplatil truhlou plnou zlata.",
+        "Když se loď vrátila, Dick zbohatl. Ale nezapomněl na chudé: pomohl spoustě lidí a o mnoho let později se stal starostou Londýna. Ještě dnes jeho jméno znají všichni Angličané. To je ponaučení z příběhu: kdo pracuje trpělivě a má dobré srdce, nakonec najde svou cestu."
+      ],
+      "b1": [
+        "Richard Whittington opravdu žil: na přelomu 14. a 15. století byl čtyřikrát starostou Londýna. Angličané ho ale znají hlavně z legendy, která se dodnes vypráví v „pantomimách“, divadelních představeních pro rodiny.",
+        "Podle legendy byl Dick chlapec z venkova, který jako malý přišel o rodiče. Slyšel, že v Londýně jsou ulice dlážděné zlatem, a jednoho dne se vydal pěšky na cestu, s jednou košilí a kouskem chleba. Ale když přišel, zjistil, že mu někdo lhal: bylo tam jen bláto, hluk a lidé, kteří na něj neměli čas.",
+        "Po několika dnech bez jídla usnul na prahu bohatého obchodníka Fitzwarrena. Kuchařka ho chtěla vyhnat, ale obchodník, který se právě vrátil domů, se nad ním slitoval a dal mu místo v kuchyni. V noci ho myši nenechaly spát, dokud si za první penny, který si vydělal, nekoupil kocoura.",
+        "Když obchodník posílal loď k africkým břehům, vyzval všechny sluhy, aby na palubu dali něco na prodej. Dick, který nic jiného neměl, svěřil kapitánovi svého kocoura. Ale kuchařka, která ho nikdy nesnášela, byla ještě zlejší, a jednoho rána za úsvitu se Dick rozhodl utéct.",
+        "Došel až na kopec Highgate, když uslyšel zvonit londýnské zvony. Zdálo se mu, že v jejich zvuku slyší slova: „Vrať se, Whittingtone, třikrát starosto Londýna!“ Byla to samozřejmě jen jeho fantazie, ale dodala mu odvahu. Vrátil se do kuchyně a nikdo si nevšiml, že byl pryč.",
+        "Mezitím loď připlula do dalekého království, kde král nemohl v klidu jíst, protože palác zaplavily myši. Kapitán mu představil kocoura, který je během pár hodin všechny vyhnal. Král za něj zaplatil desetkrát víc než za celý zbytek nákladu. A tak když se loď vrátila, z chlapce, který ještě den předtím drhnul hrnce, se stal jeden z nejbohatších mužů ve městě.",
+        "Legenda říká, že si Dick vzal Alici, obchodníkovu dceru, a že se opravdu stal starostou. Skutečný Richard Whittington ve skutečnosti chudý nebyl a možná neměl žádného kocoura; ale po smrti odkázal své peníze na stavbu nemocnice, knihovny a domů pro staré lidi. Možná proto si ho Londýn raději pamatuje jako chudého chlapce, který se nevzdal."
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Dawno, dawno temu w pewnej angielskiej wiosce mieszkał biedny chłopiec, który nazywał się Dick Whittington. Nie miał już rodziców i nie umiał czytać. Ale znał pewną historię: w Londynie, mówili ludzie, ulice są pokryte złotem.",
+        "Pewnego dnia Dick wyruszył więc pieszo. Kiedy dotarł do Londynu, od razu zrozumiał: ulice nie były ze złota, były pełne błota. Nikogo nie znał i nie wiedział, gdzie spać.",
+        "Pewnego wieczoru, zmęczony i głodny, zasnął przed drzwiami dużego domu. Był to dom bogatego kupca, pana Fitzwarrena.\n– Kim jesteś? – zapytał go kupiec.\n– Nazywam się Dick. Nikogo tu nie znam, ale umiem pracować!",
+        "Kupiec był dobrym człowiekiem i dał mu pracę w kuchni. Dick spał w małym pokoiku pod dachem, pełnym myszy. Za pierwszego pensa kupił kota i myszy uciekły.",
+        "Pewnego dnia kupiec przygotował statek do dalekiego kraju.\n– Każdy może wysłać coś na sprzedaż – powiedział.\nDick nie miał nic, tylko swojego kota. Ze smutkiem w sercu oddał go kapitanowi.",
+        "W dalekim kraju król miał wielki problem: jego pałac był pełen myszy. Kapitan o tym wiedział i przedstawił mu kota. W kilka dni wszystkie myszy uciekły! Król był tak zadowolony, że zapłacił za kota skrzynią pełną złota.",
+        "Kiedy statek wrócił, Dick stał się bogaty. Ale nie zapomniał o biednych: pomógł wielu ludziom, a wiele lat później został burmistrzem Londynu. Do dziś wszyscy Anglicy znają jego imię. Oto morał tej historii: kto pracuje cierpliwie i ma dobre serce, w końcu znajduje swoją drogę."
+      ],
+      "b1": [
+        "Richard Whittington naprawdę istniał: na przełomie XIV i XV wieku był czterokrotnie burmistrzem Londynu. Anglicy znają go jednak przede wszystkim z legendy, którą do dziś opowiada się w „pantomimach”, przedstawieniach teatralnych dla rodzin.",
+        "Według legendy Dick był chłopcem ze wsi, który jako dziecko stracił rodziców. Słyszał, że w Londynie ulice są brukowane złotem, i pewnego dnia wyruszył pieszo, z jedną koszulą i kawałkiem chleba. Ale kiedy dotarł na miejsce, odkrył, że ktoś go okłamał: było tam tylko błoto, hałas i ludzie, którzy nie mieli dla niego czasu.",
+        "Po kilku dniach bez jedzenia zasnął na progu bogatego kupca Fitzwarrena. Kucharka chciała go przegonić, ale kupiec, który właśnie wrócił do domu, zlitował się nad nim i dał mu miejsce w kuchni. W nocy myszy nie dawały mu spać, aż kupił kota za pierwszego pensa, którego zarobił.",
+        "Kiedy kupiec wysyłał statek do wybrzeży Afryki, zaprosił wszystkich służących, żeby włożyli na pokład coś na sprzedaż. Dick, który nic innego nie posiadał, powierzył kapitanowi swojego kota. Ale kucharka, która nigdy go nie znosiła, stała się jeszcze bardziej złośliwa, i pewnego ranka o świcie Dick postanowił uciec.",
+        "Doszedł już do wzgórza Highgate, kiedy usłyszał dzwony Londynu. Wydawało mu się, że w ich dźwięku słyszy słowa: „Wróć, Whittingtonie, trzykrotny burmistrzu Londynu!”. To była oczywiście tylko jego wyobraźnia, ale dodała mu odwagi. Wrócił do kuchni i nikt nie zauważył, że wychodził.",
+        "Tymczasem statek dopłynął do dalekiego królestwa, gdzie król nie mógł w spokoju jeść, bo pałac opanowały myszy. Kapitan przedstawił mu kota, który w kilka godzin przegonił je wszystkie. Król zapłacił za niego dziesięć razy więcej niż za całą resztę ładunku. I tak, kiedy statek wrócił, chłopiec, który jeszcze dzień wcześniej szorował garnki, stał się jednym z najbogatszych ludzi w mieście.",
+        "Legenda mówi, że Dick poślubił Alicję, córkę kupca, i że naprawdę został burmistrzem. Prawdziwy Richard Whittington w rzeczywistości nie był biedny i może wcale nie miał kota; ale po śmierci zostawił swoje pieniądze na budowę szpitala, biblioteki i domów dla starszych ludzi. Może dlatego Londyn wolał go zapamiętać jako biednego chłopca, który się nie poddał."
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Çok eskiden, İngiltere’nin bir köyünde Dick Whittington adında yoksul bir çocuk yaşardı. Artık anne babası yoktu ve okuma bilmiyordu. Ama bir hikâye biliyordu: insanların dediğine göre Londra’da sokaklar altınla kaplıydı.",
+        "Böylece bir gün Dick yürüyerek yola çıktı. Londra’ya varınca hemen anladı: sokaklar altından değildi, çamur doluydu. Kimseyi tanımıyordu ve nerede uyuyacağını bilmiyordu.",
+        "Bir akşam, yorgun ve aç, büyük bir evin kapısının önünde uyuyakaldı. Zengin bir tüccarın, Bay Fitzwarren’in eviydi.\n– Sen kimsin? – diye sordu tüccar.\n– Adım Dick. Burada kimseyi tanımıyorum ama çalışmayı bilirim!",
+        "Tüccar iyi bir adamdı ve ona mutfakta bir iş verdi. Dick çatının altında, farelerle dolu küçük bir odada uyuyordu. İlk kuruşuyla bir kedi aldı ve fareler kaçtı.",
+        "Bir gün tüccar uzak bir ülke için bir gemi hazırladı.\n– Herkes satmak için bir şey gönderebilir, – dedi.\nDick’in hiçbir şeyi yoktu, sadece kedisi vardı. Hüzünlü bir kalple kedisini kaptana verdi.",
+        "Uzak ülkede kralın büyük bir sorunu vardı: sarayı farelerle doluydu. Kaptan bunu biliyordu ve kediyi ona tanıttı. Birkaç gün içinde bütün fareler kaçtı! Kral o kadar memnun oldu ki kedi için bir sandık dolusu altın ödedi.",
+        "Gemi döndüğünde Dick zengin oldu. Ama yoksulları unutmadı: birçok insana yardım etti ve yıllar sonra Londra belediye başkanı oldu. Bugün bile bütün İngilizler onun adını bilir. Hikâyenin dersi şu: sabırla çalışan ve iyi kalpli olan, sonunda yolunu bulur."
+      ],
+      "b1": [
+        "Richard Whittington gerçekten yaşamıştır: 14. ve 15. yüzyıllar arasında dört kez Londra belediye başkanı olmuştur. Ama İngilizler onu daha çok, bugün hâlâ “pantomim” denen aile tiyatro gösterilerinde anlatılan bir efsaneden tanır.",
+        "Efsaneye göre Dick, küçükken anne babasını kaybetmiş bir köy çocuğuydu. Londra’da sokakların altınla döşeli olduğunu duymuştu ve bir gün bir gömlek ve bir parça ekmekle yürüyerek yola çıkmıştı. Ama vardığında birinin ona yalan söylemiş olduğunu anladı: orada sadece çamur, gürültü ve ona vakit ayırmayan insanlar vardı.",
+        "Günlerce aç kaldıktan sonra zengin tüccar Fitzwarren’in kapı eşiğinde uyuyakaldı. Aşçı kadın onu kovmak istedi ama eve yeni dönmüş olan tüccar ona acıdı ve mutfakta bir yer verdi. Geceleri fareler onu uyutmuyordu, ta ki kazandığı ilk kuruşla bir kedi alana kadar.",
+        "Tüccar Afrika kıyılarına bir gemi gönderirken bütün hizmetkârları satmak için gemiye bir şey koymaya davet etti. Başka hiçbir şeyi olmayan Dick, kedisini kaptana emanet etti. Ama ona hiç tahammül edemeyen aşçı kadın daha da kötü olmuştu ve bir sabah şafakta Dick kaçmaya karar verdi.",
+        "Highgate tepesine kadar varmıştı ki Londra’nın çanlarının çaldığını duydu. Seslerinde sözler duyar gibi oldu: “Geri dön, Whittington, üç kez Londra belediye başkanı!” Elbette bu sadece onun hayal gücüydü, ama ona cesaret verdi. Mutfağa döndü ve kimse onun dışarı çıkmış olduğunu fark etmemişti.",
+        "Bu arada gemi uzak bir krallığa varmıştı; orada kral huzur içinde yemek yiyemiyordu, çünkü sarayı fareler istila etmişti. Kaptan ona kediyi tanıttı; kedi birkaç saat içinde hepsini kaçırmıştı. Kral onun için yükün geri kalanının tamamından on kat fazla ödedi. Böylece gemi döndüğünde, daha bir gün önce tencere yıkayan çocuk şehrin en zengin adamlarından biri olmuştu.",
+        "Efsaneye göre Dick, tüccarın kızı Alice ile evlendi ve gerçekten belediye başkanı oldu. Gerçek Richard Whittington aslında yoksul değildi ve belki hiç kedisi de yoktu; ama ölünce parasını bir hastane, bir kütüphane ve yaşlılar için evler yapılması için bıraktı. Belki de bu yüzden Londra onu pes etmemiş yoksul çocuk olarak hatırlamayı tercih etti."
+      ]
+    },
+    "de": {
+      "a2": [
+        "Vor langer Zeit lebte in einem Dorf in England ein armer Junge, der Dick Whittington hieß. Er hatte keine Eltern mehr und konnte nicht lesen. Aber er kannte eine Geschichte: In London, sagten die Leute, seien die Straßen mit Gold bedeckt.",
+        "Also machte sich Dick eines Tages zu Fuß auf den Weg. Als er in London ankam, verstand er sofort: Die Straßen waren nicht aus Gold, sie waren voller Schlamm. Er kannte niemanden und wusste nicht, wo er schlafen sollte.",
+        "Eines Abends schlief er müde und hungrig vor der Tür eines großen Hauses ein. Es war das Haus eines reichen Kaufmanns, Herrn Fitzwarren.\n„Wer bist du?“, fragte ihn der Kaufmann.\n„Ich heiße Dick. Ich kenne hier niemanden, aber ich kann arbeiten!“",
+        "Der Kaufmann war ein guter Mann und gab ihm eine Arbeit in der Küche. Dick schlief in einer kleinen Kammer unter dem Dach, voller Mäuse. Mit seinem ersten Penny kaufte er eine Katze, und die Mäuse liefen weg.",
+        "Eines Tages machte der Kaufmann ein Schiff für ein fernes Land bereit.\n„Jeder kann etwas zum Verkaufen mitschicken“, sagte er.\nDick hatte nichts, nur seine Katze. Schweren Herzens gab er sie dem Kapitän.",
+        "In dem fernen Land hatte der König ein großes Problem: Sein Palast war voller Mäuse. Der Kapitän wusste das und stellte ihm die Katze vor. In wenigen Tagen liefen alle Mäuse weg! Der König war so froh, dass er die Katze mit einer Truhe voller Gold bezahlte.",
+        "Als das Schiff zurückkam, wurde Dick reich. Aber er vergaß die Armen nicht: Er half vielen Menschen und wurde viele Jahre später Bürgermeister von London. Noch heute kennen alle Engländer seinen Namen. Das ist die Moral der Geschichte: Wer geduldig arbeitet und ein gutes Herz hat, findet am Ende seinen Weg."
+      ],
+      "b1": [
+        "Richard Whittington hat wirklich gelebt: Zwischen dem 14. und dem 15. Jahrhundert war er viermal Bürgermeister von London. Aber die Engländer kennen ihn vor allem aus einer Legende, die man noch heute in den „Pantomimes“ erzählt, den Theatervorstellungen für Familien.",
+        "Der Legende nach war Dick ein Junge vom Land, der als kleines Kind seine Eltern verloren hatte. Er hatte gehört, dass in London die Straßen mit Gold gepflastert seien, und eines Tages war er zu Fuß aufgebrochen, mit einem Hemd und einem Stück Brot. Aber als er ankam, entdeckte er, dass ihm jemand eine Lüge erzählt hatte: Es gab nur Schlamm, Lärm und Leute, die keine Zeit für ihn hatten.",
+        "Nach Tagen ohne Essen schlief er auf der Türschwelle des reichen Kaufmanns Fitzwarren ein. Die Köchin wollte ihn verjagen, aber der Kaufmann, der gerade nach Hause gekommen war, hatte Mitleid mit ihm und gab ihm einen Platz in der Küche. Nachts ließen ihn die Mäuse nicht schlafen, bis er sich mit dem ersten Penny, den er verdient hatte, eine Katze kaufte.",
+        "Als der Kaufmann ein Schiff zu den Küsten Afrikas schickte, lud er alle Diener ein, etwas zum Verkaufen an Bord zu bringen. Dick, der nichts anderes besaß, vertraute dem Kapitän seine Katze an. Aber die Köchin, die ihn nie hatte ausstehen können, war noch gemeiner geworden, und eines Morgens im Morgengrauen beschloss Dick wegzulaufen.",
+        "Er war bis zum Hügel von Highgate gekommen, als er die Glocken von London läuten hörte. Ihm war, als höre er Worte in ihrem Klang: „Kehr um, Whittington, dreimal Bürgermeister von London!“ Es war natürlich nur seine Fantasie, aber sie gab ihm Mut. Er ging in die Küche zurück, und niemand hatte bemerkt, dass er weg gewesen war.",
+        "Inzwischen war das Schiff in einem fernen Königreich angekommen, wo der König nicht in Ruhe essen konnte, weil der Palast von Mäusen befallen war. Der Kapitän stellte ihm die Katze vor, die sie in wenigen Stunden alle verjagt hatte. Der König bezahlte sie zehnmal teurer als den ganzen Rest der Ladung. So war, als das Schiff zurückkam, der Junge, der bis zum Vortag Töpfe geschrubbt hatte, einer der reichsten Männer der Stadt geworden.",
+        "Die Legende sagt, dass Dick Alice heiratete, die Tochter des Kaufmanns, und dass er wirklich Bürgermeister wurde. Der echte Richard Whittington war in Wirklichkeit nicht arm und hatte vielleicht gar keine Katze; aber nach seinem Tod hinterließ er sein Geld für den Bau eines Krankenhauses, einer Bibliothek und von Häusern für alte Menschen. Vielleicht hat London ihn deshalb lieber als den armen Jungen in Erinnerung behalten, der nicht aufgegeben hatte."
+      ]
+    },
+    "ja": {
+      "a2": [
+        "むかしむかし、イギリスのある村に、ディック・ウィッティントンという貧しい少年が住んでいました。もう両親はいなくて、字も読めませんでした。でも、1つの話を知っていました。人々の話では、ロンドンでは道が金でおおわれているというのです。",
+        "そこである日、ディックは歩いて出発しました。ロンドンに着くと、すぐにわかりました。道は金ではなく、泥だらけでした。知り合いはだれもいなくて、どこで寝ればいいかもわかりませんでした。",
+        "ある晩、疲れて、おなかをすかせたディックは、大きな家の戸口の前で眠りこんでしまいました。それは金持ちの商人、フィッツウォレンさんの家でした。\n「おまえはだれだね？」と商人はたずねました。\n「ディックといいます。ここには知り合いがいません。でも、働くことはできます！」",
+        "商人はやさしい人で、ディックに台所の仕事をくれました。ディックは屋根の下の、ネズミだらけの小さな部屋で寝ていました。初めてかせいだ1ペニーで、ねこを買いました。するとネズミは逃げていきました。",
+        "ある日、商人は遠い国へ行く船の準備をしました。\n「みんな、何か売るものを送っていいぞ」と言いました。\nディックには何もありません。あるのは、ねこだけでした。悲しい気持ちで、ディックはねこを船長にわたしました。",
+        "遠い国では、王さまが大きな問題をかかえていました。宮殿がネズミだらけだったのです。船長はそれを知っていて、王さまにねこを紹介しました。数日で、ネズミはみんな逃げていきました！王さまはとても喜んで、ねこにひと箱の金を払いました。",
+        "船がもどってくると、ディックはお金持ちになりました。でも、貧しい人たちのことを忘れませんでした。たくさんの人を助け、何年もあとにロンドンの市長になりました。今でもイギリスの人はみんな、彼の名前を知っています。このお話の教訓：がまん強く働き、やさしい心を持つ人は、最後には自分の道を見つけるのです。"
+      ],
+      "b1": [
+        "リチャード・ウィッティントンは実在の人物です。14世紀から15世紀にかけて、4回ロンドンの市長をつとめました。でもイギリスの人たちは、彼のことをおもに伝説で知っています。その伝説は、今でも「パントマイム」という家族向けの劇で語られています。",
+        "伝説によると、ディックは小さいころに両親をなくした田舎の少年でした。ロンドンでは道が金でしきつめられているとうわさに聞いていて、ある日、シャツ1枚とパンひとかけを持って、歩いて旅立っていたのです。ところが着いてみると、だれかにうそをつかれていたことがわかりました。そこにあったのは、泥と騒音と、彼にかまう時間などない人々だけでした。",
+        "何日も食べずにいたあと、ディックは金持ちの商人フィッツウォレンの家の戸口で眠りこんでしまいました。料理番の女は彼を追い払おうとしましたが、ちょうど家に帰ってきたばかりの商人がかわいそうに思い、台所に居場所をくれました。夜はネズミのせいで眠れませんでしたが、やがて初めてかせいだ1ペニーでねこを買いました。",
+        "商人がアフリカの海岸へ船を送るとき、召し使いたちみんなに、何か売るものを船に積むようにすすめました。ほかに何も持っていなかったディックは、ねこを船長にあずけました。ところが、もともとディックをきらっていた料理番の女はますます意地悪になり、ある朝、夜明けに、ディックは逃げ出そうと決めました。",
+        "ハイゲートの丘まで来たとき、ロンドンの鐘が鳴るのが聞こえました。その響きの中に、ことばが聞こえるような気がしました。「もどれ、ウィッティントン、3度ロンドンの市長になる者よ！」もちろん、それはただの空想でしたが、彼に勇気をくれました。ディックは台所にもどりました。彼が出かけていたことに、だれも気づいていませんでした。",
+        "そのころ船は遠い王国に着いていました。そこでは宮殿がネズミにあふれていて、王さまは落ち着いて食事もできませんでした。船長が王さまにねこを紹介すると、ねこは数時間でネズミを全部追い払ってしまいました。王さまは、積み荷の残り全部の10倍の値段でねこを買いました。こうして船がもどったとき、前の日までなべを洗っていた少年は、町でいちばんのお金持ちの1人になっていたのです。",
+        "伝説では、ディックは商人の娘アリスと結婚し、本当に市長になったといいます。本物のリチャード・ウィッティントンは、じつは貧しくはなく、ねこも飼っていなかったかもしれません。でも亡くなるとき、病院と図書館とお年寄りのための家を建てるために、お金を残しました。だからこそロンドンは、あきらめなかった貧しい少年として、彼のことを覚えておくほうを選んだのかもしれません。"
+      ]
+    }
+  }
+}

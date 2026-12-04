@@ -1374,6 +1374,16 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Peso del sito**: 918 MB su 1000 (circa 8,5 MB per favola). Restano circa 80 MB, cioè otto o nove favole, prima di dover decidere se alleggerire i PDF o passare a Cloudflare.
 - Proposte ancora aperte: le altre riserve straniere (Dick Whittington, Il trombettiere di Cracovia, Budulínek, Il lupo e i sette capretti) e i temi di vocabolario (Al bar e al ristorante, Mezzi di trasporto e strada, Uffici e documenti, Natura e giardino, Feste e ricorrenze).
 
+## 2026-12-04 — Dick Whittington e il suo gatto, Il trombettiere di Cracovia
+
+- **Martin**: di nuovo «Altre due favole». Fatte altre due riserve straniere: **«Dick Whittington e il suo gatto»** (leggenda inglese: A2 sapere o conoscere, appena pubblicato · B1 trapassato prossimo) e **«Il trombettiere di Cracovia»** (leggenda polacca dell'hejnał: A1 preposizioni semplici · A2 avverbi in -mente). In 10 lingue, con 3 PDF ciascuna, negli indici delle favole, delle letture, dei livelli e nella sitemap; raccolte PDF dei livelli toccati rifatte.
+- **Riquadri per la lingua di chi legge**: sapere/conoscere uguale a saber/conocer, savoir/connaître, wissen/kennen, vědět/znát, wiedzieć/znać, e per il portoghese il falso amico *conosco* («com a gente»); per l'inglese e il turco la regola intera. Il trapassato confrontato con il past perfect, il pluscuamperfecto, il plus-que-parfait, il mais-que-perfeito composto (con *essere* dove il portoghese usa *ter*). Nelle preposizioni il portoghese *da* ≠ italiano *da*; negli avverbi in -mente il portoghese che non ripete *-mente* nelle coppie. Pagina inglese costruita sulla pantomima e il «Turn again, Whittington!», pagina polacca intitolata «Hejnał mariacki».
+- **Scelte di contenuto**: verità storica dichiarata in tutte e due (il vero Whittington era ricco e lasciò i soldi per ospedale e biblioteca; la freccia è scritta solo secoli dopo). Il trombettiere muore, ma senza descrizioni crude; nell'immagine solo la torre di mattoni e i tetti, nessuna croce. Nel B1 di Whittington le campane «parlano» solo nella fantasia di Dick (niente magia).
+- **Glossari e traduzione per paragrafo**: 71 parole per Whittington, 79 per il trombettiere, tre esempi e 9 lingue ciascuna. Controllato nel browser (inglese, polacco): voci trovate e 14 pulsanti di traduzione.
+- **Immagini**: `story-dick-whittington` e `story-trombettiere-cracovia` (prompt n. 35 e 36).
+- **Peso del sito**: 933 MB su 1000 (circa 7,5 MB per favola). Restano circa 65 MB, cioè sette o otto favole.
+- Riserve straniere rimaste: Budulínek (cs) e Il lupo e i sette capretti (de).
+
 ## 2026-12-04 — «Sapere o conoscere?» e la sezione «Dubbi frequenti»
 
 - **Richiesta di Martin**: una sezione per le domande degli studenti, a partire da sapere o conoscere con 30 esercizi; «in ogni lingua la spiegazione deve essere adattata, chissà in spagnolo la puoi saltare».

@@ -269,4 +269,6 @@ export const PAGES = [
   { it: 'favole/il-caprone-e-il-giaguaro.html', pt: 'pt/fabulas/o-bode-e-a-onca-em-italiano.html' },
   { it: 'favole/hai-ragione-anche-tu.html', pt: 'pt/fabulas/voce-tambem-tem-razao-nasreddin-hoca-em-italiano.html' },
   { it: 'favole/la-montagna-degli-anziani.html', pt: 'pt/fabulas/a-montanha-dos-idosos-conto-japones-em-italiano.html' },
+  { it: 'favole/dick-whittington-e-il-suo-gatto.html', pt: 'pt/fabulas/dick-whittington-e-seu-gato-em-italiano.html' },
+  { it: 'favole/il-trombettiere-di-cracovia.html', pt: 'pt/fabulas/o-trompetista-de-cracovia-lenda-polonesa-em-italiano.html' },
 ];

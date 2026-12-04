@@ -287,3 +287,19 @@ Il figlio sale il sentiero fra gli aceri rossi con la madre sulle spalle; lei sp
 ```
 Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated Japanese folk tales book, soft golden autumn light, no black outlines. A steep narrow mountain path in old rural Japan, among bright red and orange autumn maple trees, with misty blue mountains in the distance. A young farmer of the Edo period, in a modest dark blue long-sleeved cotton kimono, trousers and straw sandals, with a sad, tender face, climbs the path carrying his small elderly mother on his back. The kind old woman, with white hair in a simple bun and a modest grey long-sleeved kimono, holds on to his shoulders with one arm and with the other hand calmly breaks off a small twig from a branch beside the path; a few broken twigs lie along the path behind them. Moving, gentle, dignified atmosphere. Clean composition, a single clear scene. No shrines, no torii gates, no temples, no religious symbols, no text, no words, no letters.
 ```
+
+## 35. `story-dick-whittington` — «Dick Whittington e il suo gatto» (Inghilterra) — 2026-12-04
+
+Dick, seduto su una pietra miliare sulla collina, guarda Londra con il suo gatto ai piedi. Campanili solo lontanissimi, senza croci visibili. 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated English folk tales book, soft golden early-morning light, no black outlines. On a grassy hill outside medieval London, a poor teenage boy in a modest patched long-sleeved tunic, wool trousers, boots and a cap, with a small cloth bundle tied to a stick over his shoulder, sits on a milestone and looks back thoughtfully at the city below. Beside his feet sits a sleek black and white cat looking up at him. In the distance, the medieval city of London with timber houses, smoking chimneys, the river Thames with small sailing ships, and the old London Bridge covered with houses, in soft morning mist. Hopeful, gentle atmosphere. Clean composition, a single clear scene. No churches, no crosses, no religious symbols, no text, no words, no letters, no numbers.
+```
+
+## 36. `story-trombettiere-cracovia` — «Il trombettiere di Cracovia» (Polonia) — 2026-12-04
+
+Il trombettiere suona l’allarme dalla finestra della torre di mattoni all’alba; lontano, la polvere dei cavalieri. Niente frecce né armi, niente croci (la torre della basilica è mostrata solo come torre di mattoni). 0,14 $, nessun rifacimento.
+
+```
+Cinematic 16:9 storybook illustration, warm detailed painterly style like a classic illustrated European legends book, soft pink and golden dawn light, no black outlines. Close view of the top of a tall Gothic red-brick tower with a small arched window: a young medieval watchman in a modest long-sleeved red tunic, a dark cloak and a soft cap leans out of the window and plays a long golden trumpet with all his strength, his eyes wide with alarm. Below him, the steep roofs and chimneys of medieval Kraków and a large market square, still sleeping in the morning mist. Far away on the horizon, beyond the fields, a cloud of dust raised by distant horsemen. Tense but not violent atmosphere: no arrows, no weapons, no blood. Clean composition, a single clear scene. No crosses, no religious symbols, no text, no words, no letters, no numbers.
+```
