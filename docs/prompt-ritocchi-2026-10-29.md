@@ -4,3 +4,14 @@ Nessun prompt nuovo: solo ricompressione, per alleggerire le pagine.
 
 - `python scripts/optimize-images.py`: tutte le WebP di `public/assets` ricodificate a qualità 72 (method 6, trasparenza con `alpha_quality` 90). Foto delle parole di `vocabolario/` e `grammatica/pronuncia/` (non testate né tessere) ridotte a 512 px di lato; le altre al massimo a 1280 px di larghezza. Un file è stato sostituito solo se diventava almeno il 10% più leggero. Elenco e impronte in `scripts/data/optimized-images.json`.
 - `martin-portrait-cta.webp` e `licia-portrait-cta.webp`: i ritratti ridotti a 320 px di larghezza, stesso taglio, per i cerchi dei riquadri degli insegnanti.
+
+## 2026-12-07 · «I verbi del mare»: `vocabolario/verbi-mare/abbronzarsi.webp` rifatta
+
+Chiesta da Martin («rifai l'immagine di abbronzarsi»; il costume intero va bene). La vecchia aveva un'espressione
+strana. Hugging Face Z-Image-Turbo (gratis: `openai/gpt-image-1-mini` su OpenRouter dà 404), 1024x1024, seed 448469;
+lettino di legno e non bianco, perché `remove-white-background.py` mangiava le parti bianche del lettino. Poi
+`remove-white-background.py`, `convert-vocabulary-images.mjs --subdir verbi-mare`, `optimize-images.py`.
+
+```
+Realistic photograph: a smiling young woman with deeply sun-tanned golden-brown skin lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, calm happy expression, wearing a modest navy blue one-piece swimsuit, barefoot, hair tied back. Whole lounger and person visible in the centre, isolated on a plain pure white background, wide white margins, bright sunlight, vivid colours, strong contrast. Blank background with nothing written, no words, no letters
+```
