@@ -222,6 +222,8 @@ import { phoneVocabulary, phoneTranslationExercises, phoneExampleWord } from './
 import { phonePages } from './data/phone-pages.mjs';
 import { leisureVocabulary, leisureTranslationExercises, leisureExampleWord } from './data/leisure-vocabulary.mjs';
 import { leisurePages } from './data/leisure-pages.mjs';
+import { barVocabulary, barTranslationExercises, barExampleWord } from './data/bar-vocabulary.mjs';
+import { barPages } from './data/bar-pages.mjs';
 import { mindVerbs, mindVerbTranslationExercises } from './data/mind-verbs.mjs';
 import { mindVerbPages, mindVerbUi } from './data/mind-verbs-pages.mjs';
 import { reflexiveVerbs, reflexiveVerbGroups, reflexiveVerbTranslationExercises } from './data/reflexive-verbs.mjs';
@@ -511,6 +513,16 @@ const lessons = {
     words: leisureVocabulary,
     translations: leisureTranslationExercises,
     exampleWord: leisureExampleWord,
+  },
+  // «Al bar e al ristorante» (2026-12-08): foto realistiche, come il tempo libero.
+  'bar-ristorante': {
+    id: 'bar-ristorante',
+    kind: 'words',
+    pages: barPages,
+    hero: 'bar-ristorante-hero.webp',
+    words: barVocabulary,
+    translations: barTranslationExercises,
+    exampleWord: barExampleWord,
   },
   // «Il telefono e internet» (2026-11-03): foto realistiche, come gli acquisti.
   'telefono-internet': {

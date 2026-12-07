@@ -1405,3 +1405,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Dove**: sezione `about-video` tra la testata e le schede di Martin e Licia, in `src/html/es/sobre-nosotros/index.html`. Stile `.about-video` / `.video-frame` in `public/styles.css` (16:9, riutilizzabile per le altre lingue).
 - **Come**: iframe `youtube-nocookie.com` con `loading="lazy"` e `rel=0` (niente peso sul sito, nessun cookie finché non si preme play). Per le altre lingue copiare la stessa sezione cambiando ID del video, titolo e testi.
 - `scripts/update-teacher-journey.mjs` scrive in `legacy-html` (congelato): non serve aggiornarlo.
+- **2026-12-08**: `scripts/pt/build-pt.mjs` toglie la sezione `about-video` dalla pagina spagnola prima di costruire «Sobre nós», così il video spagnolo non finisce nella pagina portoghese. Il video brasiliano, quando ci sarà, va aggiunto lì.
+
+## 2026-12-08 - Vocabolario: «Al bar e al ristorante»
+
+- **Richiesta di Martin**: fra le schede di vocabolario proposte («numeri, ore e calendario» tolta perché la grammatica A1 ha già numeri, ore e date; «camera e bagno» tolta perché «La casa» li copre), ha scelto «Bar e ristorante».
+- **Cosa**: 28 parole (al bar, al ristorante, il pasto) in 10 lingue, con foto, tre frasi d'esempio, «Riconosci la parola», 8 frasi da tradurre e una nota scritta per ogni lingua (come si ordina, l'ordine del pasto, il coperto e le trappole della lingua dello studente). Nessuna parola ripetuta da città, mestieri, acquisti, cibo, cucina e tempo libero.
+- **Dove**: `vocabolario/bar-ristorante.html` (+ 9 lingue), subito dopo «Il cibo» negli indici; sitemap, audit e titoli SEO aggiornati.
+- **Immagini**: Seedream 5.0 Flash su OpenRouter (0,50 $ per 28 foto; `gpt-image-1-mini` non esiste più), testata gratis con Z-Image-Turbo. Prompt in `docs/prompt-immagini-bar-ristorante.md`.

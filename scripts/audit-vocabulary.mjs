@@ -202,6 +202,19 @@ const routes = {
     de: 'de/wortschatz/italienischer-wortschatz-verben-beziehungen.html',
     ja: 'ja/goi/italian-relationship-verbs-vocabulary.html',
   },
+  // «Al bar e al ristorante» (2026-12-08): come il tempo libero.
+  'bar-ristorante': {
+    count: 28,
+    it: 'vocabolario/bar-ristorante.html',
+    en: 'en/vocabulary/italian-cafe-and-restaurant-vocabulary.html',
+    es: 'es/vocabulario/vocabulario-del-bar-y-el-restaurante-en-italiano.html',
+    fr: 'fr/vocabulaire/vocabulaire-du-cafe-et-du-restaurant-en-italien.html',
+    cs: 'cs/slovni-zasoba/italska-slovni-zasoba-kavarna-a-restaurace.html',
+    pl: 'pl/slownictwo/wloskie-slownictwo-kawiarnia-i-restauracja.html',
+    tr: 'tr/kelime-bilgisi/italyanca-kafe-ve-restoran-kelimeleri.html',
+    de: 'de/wortschatz/italienischer-wortschatz-bar-und-restaurant.html',
+    ja: 'ja/goi/italian-cafe-and-restaurant-vocabulary.html',
+  },
   // «Il tempo libero» (2026-11-05): come il telefono.
   'tempo-libero': {
     count: 29,
@@ -704,6 +717,7 @@ for (const lesson of [
   'verbi-acquisti',
   'telefono-internet',
   'tempo-libero',
+  'bar-ristorante',
   'emozioni',
   'scuola',
   'verbi-scuola',

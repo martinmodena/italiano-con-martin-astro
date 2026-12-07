@@ -320,6 +320,17 @@ const VOCAB = {
     'Verben für den Haushalt auf Italienisch',
     '家で使うイタリア語の動詞',
   ],
+  'bar-ristorante': [
+    'Le parole del bar e del ristorante in italiano',
+    'Café and restaurant vocabulary in Italian',
+    'En el bar y el restaurante en italiano',
+    'Au café et au restaurant en italien',
+    'V kavárně a v restauraci italsky',
+    'W kawiarni i w restauracji po włosku',
+    'İtalyanca kafe ve restoran kelimeleri',
+    'In der Bar und im Restaurant auf Italienisch',
+    'イタリア語のバールとレストランの単語',
+  ],
   'tempo-libero': [
     'Le parole del tempo libero in italiano',
     'Free time vocabulary in Italian',

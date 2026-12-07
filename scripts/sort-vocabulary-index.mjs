@@ -43,6 +43,7 @@ export const ORDER = [
   'cucina',
   'salotto',
   'cibo',
+  'bar-ristorante',
   // la scuola e il lavoro
   'scuola',
   'verbi-scuola',

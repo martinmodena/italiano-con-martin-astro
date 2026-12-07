@@ -387,8 +387,10 @@ for (const g of groups) {
   const esFrag = path.join(ROOT, 'src/html', g.esPage.meta.path);
   const itFrag = path.join(ROOT, 'src/html', g.itPage.meta.path);
   const ptPath = g.pt;
+  // Il video di «Chi siamo» è diverso per ogni lingua (2026-12-07): quello spagnolo non va nella pagina
+  // portoghese. Quando ci sarà il video brasiliano, lo aggiungerà qui la sua sezione.
   const html = convertFragment(
-    readFileSync(esFrag, 'utf8'),
+    readFileSync(esFrag, 'utf8').replace(/<section class="about-video">[\s\S]*?<\/section>\r?\n?/, ''),
     existsSync(itFrag) ? readFileSync(itFrag, 'utf8') : '',
     urlOf(g.esPage.meta.path),
     g.ptUrl,
