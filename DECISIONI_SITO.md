@@ -1398,3 +1398,10 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Livello A2**, dopo «Gli avverbi in -mente» (buono o bene?), perché la regola è la stessa: migliore viene da buono e va con un nome, meglio viene da bene e va con un verbo. Da qui il pulsante porta a «Comparativo e superlativo» (B1).
 - **Adattata per lingua**: regola per intero per inglese, spagnolo, portoghese, tedesco, turco e giapponese (una parola sola per «meglio» e «migliore»); testi corti per francese, ceco e polacco (meilleur/mieux, lepší/lépe, lepszy/lepiej), con le sole differenze vere (è meglio + infinito, il confronto con di, sempre meglio).
 - **Testata**: mano che sceglie la mela migliore al mercato, Hugging Face Z-Image-Turbo, gratis.
+
+## 2026-12-07 - Video nella pagina «Chi siamo» spagnola
+
+- **Richiesta di Martin**: video YouTube per «Quiénes somos» (https://youtu.be/iCADT7cAcvQ). Primo dei video per lingua (uno diverso per ognuna).
+- **Dove**: sezione `about-video` tra la testata e le schede di Martin e Licia, in `src/html/es/sobre-nosotros/index.html`. Stile `.about-video` / `.video-frame` in `public/styles.css` (16:9, riutilizzabile per le altre lingue).
+- **Come**: iframe `youtube-nocookie.com` con `loading="lazy"` e `rel=0` (niente peso sul sito, nessun cookie finché non si preme play). Per le altre lingue copiare la stessa sezione cambiando ID del video, titolo e testi.
+- `scripts/update-teacher-journey.mjs` scrive in `legacy-html` (congelato): non serve aggiornarlo.
