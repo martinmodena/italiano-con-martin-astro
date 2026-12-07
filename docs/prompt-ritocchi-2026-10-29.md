@@ -15,3 +15,9 @@ lettino di legno e non bianco, perché `remove-white-background.py` mangiava le 
 ```
 Realistic photograph: a smiling young woman with deeply sun-tanned golden-brown skin lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, calm happy expression, wearing a modest navy blue one-piece swimsuit, barefoot, hair tied back. Whole lounger and person visible in the centre, isolated on a plain pure white background, wide white margins, bright sunlight, vivid colours, strong contrast. Blank background with nothing written, no words, no letters
 ```
+
+Poi, lo stesso giorno, Martin: «metti un uomo che si abbronza». Stesso modello e seed 448469, foto in pagina:
+
+```
+Realistic photograph: a smiling man with deeply sun-tanned golden-brown skin on his arms, legs and face lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, wearing a buttoned light blue short-sleeved linen shirt and loose knee-length navy swim shorts, barefoot. Whole lounger and person visible in the centre, isolated on a plain pure white background, wide white margins, bright sunlight, vivid colours, strong contrast. Blank background with nothing written, no words, no letters
+```

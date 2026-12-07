@@ -116,7 +116,7 @@ export const seaVerbs = [
       '日焼けする（小麦色に）',
     ],
     ['Mi abbronzo subito.', 'Quest’estate ti sei abbronzato molto!', 'Per abbronzarsi senza scottarsi serve la crema.'],
-    'a smiling young woman with deeply sun-tanned golden-brown skin lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, wearing a modest navy blue one-piece swimsuit',
+    'a smiling man with deeply sun-tanned golden-brown skin lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, wearing a buttoned light blue short-sleeved linen shirt and loose knee-length navy swim shorts',
     ['rilassarsi']
   ),
   sv(
