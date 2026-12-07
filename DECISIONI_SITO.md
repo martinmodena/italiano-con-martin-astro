@@ -1391,3 +1391,10 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Spagnolo**: la spiegazione non è saltata, è corta. La pagina dice subito che sapere e conoscere funzionano come saber e conocer e parla solo di quello che cambia (la «a» personale, «saber a» → sapere di, «sé» → so, «me enteré» → ho saputo). Lo stesso per francese, tedesco, ceco, polacco e portoghese, ognuno con le sue trappole; la regola intera solo per inglese, turco e giapponese.
 - **Testata**: OpenRouter non ha più `openai/gpt-image-1-mini` (404); fatta gratis con Hugging Face Z-Image-Turbo.
 - **Prossimi dubbi possibili**: chiedere o domandare, andare o venire, portare o prendere, ci vuole o ci vogliono, uscire, partire o lasciare.
+
+## 2026-12-07 — «Meglio o migliore?»
+
+- **Richiesta di Martin**: «c'è una domanda importante: meglio o migliore? c'è una sezione con questa risposta?». Non c'era (solo tabella ed esercizi nella lezione B1 sul comparativo): fatta una lezione A2 con 30 esercizi, seconda voce dei «Dubbi frequenti».
+- **Livello A2**, dopo «Gli avverbi in -mente» (buono o bene?), perché la regola è la stessa: migliore viene da buono e va con un nome, meglio viene da bene e va con un verbo. Da qui il pulsante porta a «Comparativo e superlativo» (B1).
+- **Adattata per lingua**: regola per intero per inglese, spagnolo, portoghese, tedesco, turco e giapponese (una parola sola per «meglio» e «migliore»); testi corti per francese, ceco e polacco (meilleur/mieux, lepší/lépe, lepszy/lepiej), con le sole differenze vere (è meglio + infinito, il confronto con di, sempre meglio).
+- **Testata**: mano che sceglie la mela migliore al mercato, Hugging Face Z-Image-Turbo, gratis.

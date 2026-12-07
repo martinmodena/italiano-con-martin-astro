@@ -10,7 +10,7 @@
 export default {
   slug: 'avverbi-in-mente',
   level: 'a2',
-  next: 'comparativo-e-superlativo',
+  next: 'meglio-o-migliore',
   after: 'pronomi-diretti',
   minutes: 20,
   slugs: {

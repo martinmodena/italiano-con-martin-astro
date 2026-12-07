@@ -48,6 +48,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'The Italian futuro anteriore: avrò fatto, sarò andato',
     'interrogativi': 'Italian question words',
     'sapere-o-conoscere': 'Sapere or conoscere? “To know” in Italian',
+    'meglio-o-migliore': 'Meglio or migliore? “Better” in Italian',
   },
   es: {
     'aggettivi-e-pronomi-possessivi': 'Adjetivos y pronombres posesivos en italiano',
@@ -98,6 +99,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'El futuro anteriore en italiano: avrò fatto, sarò andato',
     'interrogativi': 'Los interrogativos en italiano',
     'sapere-o-conoscere': 'Sapere o conoscere en italiano: saber y conocer',
+    'meglio-o-migliore': 'Meglio o migliore en italiano: las dos caras de «mejor»',
   },
   fr: {
     'aggettivi-e-pronomi-possessivi': 'Adjectifs et pronoms possessifs en italien',
@@ -148,6 +150,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'Le futuro anteriore en italien : avrò fatto, sarò andato',
     'interrogativi': 'Les mots interrogatifs en italien',
     'sapere-o-conoscere': 'Sapere ou conoscere en italien : savoir et connaître',
+    'meglio-o-migliore': 'Meglio ou migliore en italien : mieux et meilleur',
   },
   cs: {
     'aggettivi-e-pronomi-possessivi': 'Italská přivlastňovací přídavná jména a zájmena',
@@ -198,6 +201,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'Futuro anteriore v italštině: avrò fatto, sarò andato',
     'interrogativi': 'Tázací slova v italštině',
     'sapere-o-conoscere': 'Sapere nebo conoscere v italštině: vědět, umět a znát',
+    'meglio-o-migliore': 'Meglio nebo migliore v italštině: lepší a lépe',
   },
   pl: {
     'aggettivi-e-pronomi-possessivi': 'Włoskie przymiotniki i zaimki dzierżawcze',
@@ -248,6 +252,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'Futuro anteriore po włosku: avrò fatto, sarò andato',
     'interrogativi': 'Zaimki pytajne po włosku',
     'sapere-o-conoscere': 'Sapere czy conoscere po włosku: wiedzieć, umieć i znać',
+    'meglio-o-migliore': 'Meglio czy migliore po włosku: lepszy i lepiej',
   },
   tr: {
     'aggettivi-e-pronomi-possessivi': 'İtalyanca iyelik sıfatları ve zamirleri',
@@ -298,6 +303,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'İtalyancada futuro anteriore: avrò fatto, sarò andato',
     'interrogativi': 'İtalyanca soru kelimeleri',
     'sapere-o-conoscere': 'İtalyancada sapere ve conoscere: bilmek ve tanımak',
+    'meglio-o-migliore': 'İtalyancada meglio ve migliore: iki tane “daha iyi”',
   },
   de: {
     'aggettivi-e-pronomi-possessivi': 'Italienische Possessivadjektive und Pronomen',
@@ -348,6 +354,7 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'Das futuro anteriore im Italienischen: avrò fatto, sarò andato',
     'interrogativi': 'Fragewörter im Italienischen',
     'sapere-o-conoscere': 'Sapere oder conoscere im Italienischen: wissen und kennen',
+    'meglio-o-migliore': 'Meglio oder migliore? „Besser“ im Italienischen',
   },
   ja: {
     'aggettivi-e-pronomi-possessivi': 'イタリア語の所有形容詞と代名詞',
@@ -398,5 +405,6 @@ export const grammarSeoTitles = {
     'futuro-anteriore': 'イタリア語の未来完了 futuro anteriore：avrò fatto, sarò andato',
     'interrogativi': 'イタリア語の疑問詞',
     'sapere-o-conoscere': 'イタリア語のsapereとconoscere：「知っている」の使い分け',
+    'meglio-o-migliore': 'イタリア語のmeglioとmigliore：2つの「よりよい」',
   },
 };

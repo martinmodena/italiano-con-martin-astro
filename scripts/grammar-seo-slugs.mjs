@@ -50,6 +50,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'the-italian-futuro-anteriore',
     'interrogativi': 'italian-question-words',
     'sapere-o-conoscere': 'sapere-vs-conoscere-in-italian',
+    'meglio-o-migliore': 'meglio-or-migliore-better-in-italian',
   },
   es: {
     'aggettivi-e-pronomi-possessivi': 'adjetivos-y-pronombres-posesivos-en-italiano',
@@ -100,6 +101,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'el-futuro-anteriore-en-italiano',
     'interrogativi': 'interrogativos-en-italiano',
     'sapere-o-conoscere': 'sapere-o-conoscere-en-italiano',
+    'meglio-o-migliore': 'meglio-o-migliore-en-italiano',
   },
   fr: {
     'aggettivi-e-pronomi-possessivi': 'adjectifs-et-pronoms-possessifs-en-italien',
@@ -150,6 +152,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'le-futuro-anteriore-en-italien',
     'interrogativi': 'mots-interrogatifs-en-italien',
     'sapere-o-conoscere': 'sapere-ou-conoscere-en-italien',
+    'meglio-o-migliore': 'meglio-ou-migliore-en-italien',
   },
   cs: {
     'aggettivi-e-pronomi-possessivi': 'italska-privlastnovaci-pridavna-jmena-a-zajmena',
@@ -200,6 +203,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'futuro-anteriore-v-italstine',
     'interrogativi': 'tazaci-slova-v-italstine',
     'sapere-o-conoscere': 'sapere-nebo-conoscere-v-italstine',
+    'meglio-o-migliore': 'meglio-nebo-migliore-v-italstine',
   },
   pl: {
     'aggettivi-e-pronomi-possessivi': 'wloskie-przymiotniki-i-zaimki-dzierzawcze',
@@ -250,6 +254,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'futuro-anteriore-po-wlosku',
     'interrogativi': 'zaimki-pytajne-po-wlosku',
     'sapere-o-conoscere': 'sapere-czy-conoscere-po-wlosku',
+    'meglio-o-migliore': 'meglio-czy-migliore-po-wlosku',
   },
   tr: {
     'aggettivi-e-pronomi-possessivi': 'italyanca-iyelik-sifatlari-ve-zamirleri',
@@ -300,6 +305,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'italyanca-futuro-anteriore',
     'interrogativi': 'italyanca-soru-kelimeleri',
     'sapere-o-conoscere': 'italyanca-sapere-ve-conoscere',
+    'meglio-o-migliore': 'italyanca-meglio-ve-migliore',
   },
   de: {
     'aggettivi-e-pronomi-possessivi': 'italienische-possessivadjektive-und-pronomen',
@@ -350,6 +356,7 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'das-futuro-anteriore-im-italienischen',
     'interrogativi': 'fragewoerter-im-italienischen',
     'sapere-o-conoscere': 'sapere-oder-conoscere-im-italienischen',
+    'meglio-o-migliore': 'meglio-oder-migliore-im-italienischen',
   },
   ja: {
     'aggettivi-e-pronomi-possessivi': 'イタリア語の所有形容詞と代名詞',
@@ -400,5 +407,6 @@ export const grammarSeoSlugs = {
     'futuro-anteriore': 'イタリア語の未来完了',
     'interrogativi': 'イタリア語の疑問詞',
     'sapere-o-conoscere': 'イタリア語のsapereとconoscere',
+    'meglio-o-migliore': 'イタリア語のmeglioとmigliore',
   },
 };

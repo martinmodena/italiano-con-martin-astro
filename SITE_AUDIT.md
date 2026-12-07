@@ -1,14 +1,14 @@
 # Site Audit
 
-Generated: 2026-12-04
+Generated: 2026-12-07
 
 ## Inventory
 
 - Supported languages: 9
-- Educational resources: 137
-- Expected localized resource pages: 1233
-- Expected PDF files: 3270
-- Existing PDF files: 3550
+- Educational resources: 138
+- Expected localized resource pages: 1242
+- Expected PDF files: 3280
+- Existing PDF files: 3560
 - Localized teacher pages: 9
 - Findings: 0
 

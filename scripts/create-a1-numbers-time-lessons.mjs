@@ -140,6 +140,8 @@ import passiva from './data/lezioni-c1/forma-passiva.mjs';
 import passivaI18n from './data/lezioni-c1/forma-passiva-i18n.mjs';
 import sapereConoscere from './data/lezioni-a2/sapere-o-conoscere.mjs';
 import sapereConoscereI18n from './data/lezioni-a2/sapere-o-conoscere-i18n.mjs';
+import meglioMigliore from './data/lezioni-a2/meglio-o-migliore.mjs';
+import meglioMiglioreI18n from './data/lezioni-a2/meglio-o-migliore-i18n.mjs';
 
 const ROOT = process.cwd();
 const SITE = 'https://italianoconmartin.com';
@@ -369,6 +371,7 @@ const lessons = [
   { ...congPresente, strings: { it: congPresente.it, ...congPresenteI18n } },
   { ...passiva, strings: { it: passiva.it, ...passivaI18n } },
   { ...sapereConoscere, strings: { it: sapereConoscere.it, ...sapereConoscereI18n } },
+  { ...meglioMigliore, strings: { it: meglioMigliore.it, ...meglioMiglioreI18n } },
 ];
 const onlyArg = process.argv.indexOf('--only');
 const only = onlyArg >= 0 ? process.argv[onlyArg + 1].split(',') : null;

@@ -118,6 +118,7 @@ export const PAGES = [
 
   // Fase 3 (2026-10-09): grammatica A2–C1
   { it: 'grammatica/a2/avverbi-in-mente.html', pt: 'pt/gramatica/a2/os-adverbios-em-mente-em-italiano.html' },
+  { it: 'grammatica/a2/meglio-o-migliore.html', pt: 'pt/gramatica/a2/meglio-ou-migliore-em-italiano.html' },
   { it: 'grammatica/a2/contrari.html', pt: 'pt/gramatica/a2/contrarios-em-italiano.html' },
   { it: 'grammatica/a2/futuro-semplice.html', pt: 'pt/gramatica/a2/o-futuro-semplice-italiano.html' },
   { it: 'grammatica/a2/gia-ancora-appena.html', pt: 'pt/gramatica/a2/os-adverbios-gia-ancora-appena-em-italiano.html' },
