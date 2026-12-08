@@ -35,6 +35,7 @@
 //   - «Il telefono e internet» (foto realistiche, medium)            -> --set telefono
 //   - «Il tempo libero» (foto realistiche, medium)                   -> --set tempo-libero
 //   - «Al bar e al ristorante» (foto realistiche, seedream)          -> --set bar --model bytedance-seed/seedream-5-0-flash
+//   - «Le onomatopee e i suoni» (foto realistiche, seedream)         -> --set suoni --model bytedance-seed/seedream-5-0-flash
 //   - «I verbi della mente e della parola» (scene, medium)           -> --set verbi-mente
 //   - «I verbi riflessivi di tutti i giorni» (scene, low)            -> --set verbi-riflessivi
 // Lo script salta le immagini che esistono gia' in public/assets/vocabolario/: rilanciarlo genera
@@ -82,6 +83,7 @@ import { shoppingVerbs } from './data/shopping-verbs.mjs';
 import { phoneVocabulary } from './data/phone-vocabulary.mjs';
 import { leisureVocabulary } from './data/leisure-vocabulary.mjs';
 import { barVocabulary } from './data/bar-vocabulary.mjs';
+import { soundVocabulary } from './data/sound-vocabulary.mjs';
 import { mindVerbs } from './data/mind-verbs.mjs';
 import { reflexiveVerbs } from './data/reflexive-verbs.mjs';
 import { weatherVocabulary } from './data/weather-vocabulary.mjs';
@@ -155,6 +157,7 @@ const sets = {
   telefono: phoneVocabulary,
   'tempo-libero': leisureVocabulary,
   bar: barVocabulary,
+  suoni: soundVocabulary,
   'verbi-mente': mindVerbs,
   'verbi-riflessivi': reflexiveVerbs,
   tempo: weatherVocabulary,
@@ -176,7 +179,7 @@ const sets = {
 };
 if (!sets[setName]) {
   console.error(
-    'Serve --set animali|caratteristiche|verbi|corpo|verbi-corpo|mestieri|persone|relazioni|colori|colori-descrivi|luogo|luogo-descrivi|sensazioni|sensazioni-descrivi|salute|viaggi|verbi-viaggio|acquisti|verbi-acquisti|telefono|tempo-libero|bar|verbi-mente|verbi-riflessivi|tempo|casa|verbi-casa|citta|montagna|verbi-citta|emozioni|scuola|ufficio|verbi-scuola|verbi-ufficio|verbi-montagna|sport|verbi-sport|verbi-mare|verbi-influenza.'
+    'Serve --set animali|caratteristiche|verbi|corpo|verbi-corpo|mestieri|persone|relazioni|colori|colori-descrivi|luogo|luogo-descrivi|sensazioni|sensazioni-descrivi|salute|viaggi|verbi-viaggio|acquisti|verbi-acquisti|telefono|tempo-libero|bar|suoni|verbi-mente|verbi-riflessivi|tempo|casa|verbi-casa|citta|montagna|verbi-citta|emozioni|scuola|ufficio|verbi-scuola|verbi-ufficio|verbi-montagna|sport|verbi-sport|verbi-mare|verbi-influenza.'
   );
   process.exit(1);
 }
@@ -283,6 +286,10 @@ const LEISURE_STYLE = workplaceStyle(
 const BAR_STYLE = workplaceStyle(
   'an ordinary Italian café-bar and family restaurant, people dressed modestly, no brand logos, no readable words or numbers, no churches or religious art, no meat and no fish; plates, cups, napkins and tablecloths in clear strong colours, never white on white'
 );
+// «Le onomatopee e i suoni» (2026-12-08): il modello tende a scrivere il suono (WOOF, RING): vietato.
+const SOUND_STYLE = workplaceStyle(
+  'everyday sounds in Italy shown only through the scene that makes them, people of all ages dressed modestly, absolutely no written sound words, no speech bubbles, no comic lettering, no letters at all, no brand logos, no churches, bell towers or religious art, no crosses, no meat'
+);
 const SPORT_STYLE = workplaceStyle('everyday amateur sport in Italy, clothes and equipment without any brand logo');
 // Le parole del luogo: un animale e uno o due oggetti semplici, la posizione chiara a colpo d'occhio.
 const PLACE_STYLE = [
@@ -309,6 +316,7 @@ const STYLE =
     telefono: PHONE_STYLE,
     'tempo-libero': LEISURE_STYLE,
     bar: BAR_STYLE,
+    suoni: SOUND_STYLE,
     'sensazioni-descrivi': SENSATION_STYLE,
     luogo: PLACE_STYLE,
     'luogo-descrivi': PLACE_STYLE,

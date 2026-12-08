@@ -224,6 +224,8 @@ import { leisureVocabulary, leisureTranslationExercises, leisureExampleWord } fr
 import { leisurePages } from './data/leisure-pages.mjs';
 import { barVocabulary, barTranslationExercises, barExampleWord } from './data/bar-vocabulary.mjs';
 import { barPages } from './data/bar-pages.mjs';
+import { soundVocabulary, soundGroups, soundTranslationExercises, soundExampleWord } from './data/sound-vocabulary.mjs';
+import { soundPages, soundGroupUi } from './data/sound-pages.mjs';
 import { mindVerbs, mindVerbTranslationExercises } from './data/mind-verbs.mjs';
 import { mindVerbPages, mindVerbUi } from './data/mind-verbs-pages.mjs';
 import { reflexiveVerbs, reflexiveVerbGroups, reflexiveVerbTranslationExercises } from './data/reflexive-verbs.mjs';
@@ -523,6 +525,18 @@ const lessons = {
     words: barVocabulary,
     translations: barTranslationExercises,
     exampleWord: barExampleWord,
+  },
+  // «Le onomatopee e i suoni» (2026-12-08): come il bar, ma in sei gruppi con un titolo (i contrari a coppie).
+  onomatopee: {
+    id: 'onomatopee',
+    kind: 'words',
+    pages: soundPages,
+    hero: 'onomatopee-hero.webp',
+    words: soundVocabulary,
+    groups: soundGroups,
+    groupUiFor: (lang) => soundGroupUi[lang],
+    translations: soundTranslationExercises,
+    exampleWord: soundExampleWord,
   },
   // «Il telefono e internet» (2026-11-03): foto realistiche, come gli acquisti.
   'telefono-internet': {
@@ -954,7 +968,10 @@ function buildCard(word, template, lang, isMatch) {
   const examples = word.examples.map((s) => `<li><span lang="it">${escapeHtml(s)}</span></li>`).join('');
   const alt = isMatch ? (lang === 'it' ? `Illustrazione: ${word.bare}` : word.gloss[lang]) : word.alt[lang];
   const spoken = word.word.replaceAll(' / ', ', ');
-  const gloss = isMatch ? `\n                <p class="word-translation">${escapeHtml(word.gloss[lang])}</p>` : '';
+  // `showAlt` (le onomatopee, 2026-12-08): sotto la parola si vede come la lingua dello studente scrive lo stesso
+  // suono (bau bau -> woof woof, guau guau...), perche' il confronto e' il cuore della lezione.
+  const glossText = isMatch ? word.gloss[lang] : word.showAlt && lang !== 'it' ? word.alt[lang] : '';
+  const gloss = glossText ? `\n                <p class="word-translation">${escapeHtml(glossText)}</p>` : '';
   return `<article class="word-card">
               <img src="${template.imagePrefix}/${word.image}.webp" alt="${escapeAttribute(alt)}" loading="lazy" decoding="async">
               <div class="word-card-body">
@@ -1431,8 +1448,9 @@ function buildAstro(lesson, lang) {
   // Nel JSON-LD resta il nome localizzato della lezione della cucina: si riscrive il campo.
   out = out.replace(/(\\"name\\":\\")[^"]*?(\\")/, `$1${jsonEscape(page.name)}$2`);
 
-  // Le lezioni con trascinamento caricano anche gli stili e lo script degli esercizi.
-  if (hasMatch(lesson)) {
+  // Le lezioni con trascinamento caricano anche gli stili e lo script degli esercizi; quelle con i gruppi
+  // (anche senza trascinamento, come i suoni e le onomatopee, 2026-12-08) caricano almeno gli stili dei titoli.
+  if (hasMatch(lesson) || lesson.groups) {
     const css = /("<link rel=\\"stylesheet\\" href=\\"([^"\\]*)assets\/vocabulary\.css\?v=[^"\\]*\\">")/.exec(out);
     if (!css) throw new Error(`${lang}: riga del foglio di stile del vocabolario non trovata`);
     const prefix = css[2];
@@ -1440,6 +1458,9 @@ function buildAstro(lesson, lang) {
       css[1],
       `${css[1]},\n    "<link rel=\\"stylesheet\\" href=\\"${prefix}assets/match.css?v=${MATCH_ASSET_VERSION}\\">"`
     );
+  }
+  if (hasMatch(lesson)) {
+    const prefix = /assets\/vocabulary\.css/.test(out) ? /href=\\"([^"\\]*)assets\/vocabulary\.css/.exec(out)[1] : '';
     const js = /("<script src=\\"[^"\\]*assets\/vocabulary\.js\?v=[^"\\]*\\"><\/script>")/.exec(out);
     if (!js) throw new Error(`${lang}: script del vocabolario non trovato`);
     out = out.replace(

@@ -67,6 +67,8 @@ export const ORDER = [
   // lo sport
   'sport',
   'verbi-sport',
+  // i suoni
+  'onomatopee',
   // gli animali
   'animali',
   'caratteristiche-fisiche-animali',

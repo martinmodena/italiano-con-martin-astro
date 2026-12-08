@@ -1413,3 +1413,12 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Cosa**: 28 parole (al bar, al ristorante, il pasto) in 10 lingue, con foto, tre frasi d'esempio, «Riconosci la parola», 8 frasi da tradurre e una nota scritta per ogni lingua (come si ordina, l'ordine del pasto, il coperto e le trappole della lingua dello studente). Nessuna parola ripetuta da città, mestieri, acquisti, cibo, cucina e tempo libero.
 - **Dove**: `vocabolario/bar-ristorante.html` (+ 9 lingue), subito dopo «Il cibo» negli indici; sitemap, audit e titoli SEO aggiornati.
 - **Immagini**: Seedream 5.0 Flash su OpenRouter (0,50 $ per 28 foto; `gpt-image-1-mini` non esiste più), testata gratis con Z-Image-Turbo. Prompt in `docs/prompt-immagini-bar-ristorante.md`.
+
+## 2026-12-08 - Vocabolario: «Le onomatopee e i suoni»
+
+- **Richiesta di Martin**: «aggiungi una sezione per le parole onomatopeiche, puoi nella scheda suddividerle se è il caso per categoria… e ovviamente mettere vicino i contrari come rumore e silenzio (se questi sono onomatopeici)».
+- **Cosa**: 44 parole in sei gruppi con titolo (animali, persone, casa e oggetti, strada, parole nate dai suoni, «piano e forte: i contrari»). I contrari stanno a coppie sulla stessa riga: rumore / silenzio, sussurro / urlo, brusio / frastuono. **Rumore e silenzio non sono onomatopee** (latino *rumor*, *silentium*): restano perché sono le parole di base dei suoni, e la nota lo spiega.
+- **Novità nel generatore**: le lezioni `words` possono avere i gruppi (carica `match.css` per i titoli); con `showAlt` sotto la parola si vede il suono nella lingua di chi legge (bau bau → Woof woof, Guau guau, Au au…).
+- **Dove**: `vocabolario/onomatopee.html` (+ 9 lingue), prima delle lezioni sugli animali; sitemap, audit e titoli SEO aggiornati.
+- **Immagini**: Seedream 5.0 Flash (0,88 $ per 44 foto + 5 rifatte), testata gratis con Z-Image-Turbo. Prompt in `docs/prompt-immagini-onomatopee.md`.
+- **Regola nuova**: le parole possono ripetersi tra le schede (Martin: «non mi importa molto che quei vocaboli siano anche in altre schede»).

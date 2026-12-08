@@ -320,6 +320,17 @@ const VOCAB = {
     'Verben für den Haushalt auf Italienisch',
     '家で使うイタリア語の動詞',
   ],
+  onomatopee: [
+    'Le onomatopee e i versi degli animali in italiano',
+    'Italian onomatopoeia and animal sounds',
+    'Las onomatopeyas en italiano',
+    'Les onomatopées en italien',
+    'Citoslovce a zvuky italsky',
+    'Onomatopeje po włosku',
+    'İtalyanca yansıma sözcükler',
+    'Lautmalerei auf Italienisch',
+    'イタリア語の擬音語',
+  ],
   'bar-ristorante': [
     'Le parole del bar e del ristorante in italiano',
     'Café and restaurant vocabulary in Italian',

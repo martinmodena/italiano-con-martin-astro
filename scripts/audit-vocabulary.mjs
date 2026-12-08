@@ -202,6 +202,19 @@ const routes = {
     de: 'de/wortschatz/italienischer-wortschatz-verben-beziehungen.html',
     ja: 'ja/goi/italian-relationship-verbs-vocabulary.html',
   },
+  // «Le onomatopee e i suoni» (2026-12-08): come il bar, con i gruppi.
+  onomatopee: {
+    count: 44,
+    it: 'vocabolario/onomatopee.html',
+    en: 'en/vocabulary/italian-onomatopoeia-and-sounds.html',
+    es: 'es/vocabulario/onomatopeyas-y-sonidos-en-italiano.html',
+    fr: 'fr/vocabulaire/onomatopees-et-sons-en-italien.html',
+    cs: 'cs/slovni-zasoba/italska-slovni-zasoba-citoslovce-a-zvuky.html',
+    pl: 'pl/slownictwo/wloskie-slownictwo-onomatopeje-i-dzwieki.html',
+    tr: 'tr/kelime-bilgisi/italyanca-yansima-sozcukler-ve-sesler.html',
+    de: 'de/wortschatz/italienischer-wortschatz-lautmalerei-und-gerausche.html',
+    ja: 'ja/goi/italian-onomatopoeia-vocabulary.html',
+  },
   // «Al bar e al ristorante» (2026-12-08): come il tempo libero.
   'bar-ristorante': {
     count: 28,
@@ -718,6 +731,7 @@ for (const lesson of [
   'telefono-internet',
   'tempo-libero',
   'bar-ristorante',
+  'onomatopee',
   'emozioni',
   'scuola',
   'verbi-scuola',
