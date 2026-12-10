@@ -107,6 +107,9 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # 2026-12-10: con il sito a ~950 MB la sincronizzazione di Pages supera i 10 minuti di default.
+          timeout: 1800000
 
   indexnow:
     # Avvisa Bing delle pagine cambiate (scripts/indexnow.mjs). Non blocca mai la pubblicazione.
