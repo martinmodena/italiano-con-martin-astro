@@ -1,0 +1,1642 @@
+{
+ "id": "proteine-dall-aria-batteri-e-funghi",
+ "nota": "Glossario e traduzione della lettura (A2 e B1 tradotti): formato descritto in AGENTS.md.",
+ "voci": [
+  {
+   "parola": "la proteina",
+   "forme": [
+    "proteine",
+    "proteina"
+   ],
+   "esempi": [
+    "Le lenticchie hanno molte proteine.",
+    "Dopo la palestra mangio una barretta di proteine.",
+    "Questa polvere è quasi tutta proteina."
+   ],
+   "traduzioni": {
+    "en": "protein",
+    "es": "proteína",
+    "pt": "proteína",
+    "fr": "protéine",
+    "cs": "bílkovina, protein",
+    "pl": "białko",
+    "tr": "protein",
+    "de": "Protein, Eiweiß",
+    "ja": "たんぱく質"
+   }
+  },
+  {
+   "parola": "la polvere",
+   "forme": [
+    "polvere"
+   ],
+   "esempi": [
+    "Il cacao in polvere è nella credenza.",
+    "Metti due cucchiai di polvere nel latte di soia.",
+    "Questa polvere gialla ha un sapore neutro."
+   ],
+   "traduzioni": {
+    "en": "powder",
+    "es": "polvo",
+    "pt": "pó",
+    "fr": "poudre",
+    "cs": "prášek",
+    "pl": "proszek",
+    "tr": "toz",
+    "de": "Pulver",
+    "ja": "粉"
+   }
+  },
+  {
+   "parola": "il batterio",
+   "forme": [
+    "batteri",
+    "batterio"
+   ],
+   "esempi": [
+    "Lo yogurt contiene batteri buoni.",
+    "Un batterio è piccolissimo.",
+    "Lavati le mani: sono piene di batteri!"
+   ],
+   "traduzioni": {
+    "en": "bacterium (pl. bacteria)",
+    "es": "bacteria",
+    "pt": "bactéria",
+    "fr": "bactérie",
+    "cs": "bakterie",
+    "pl": "bakteria",
+    "tr": "bakteri",
+    "de": "Bakterium, Bakterie",
+    "ja": "細菌、バクテリア"
+   }
+  },
+  {
+   "parola": "il fungo",
+   "forme": [
+    "fungo",
+    "funghi"
+   ],
+   "esempi": [
+    "Domenica andiamo a cercare funghi nel bosco.",
+    "Il lievito è un fungo piccolissimo.",
+    "Mi piace la pizza con i funghi."
+   ],
+   "traduzioni": {
+    "en": "fungus, mushroom",
+    "es": "hongo, seta",
+    "pt": "fungo, cogumelo",
+    "fr": "champignon",
+    "cs": "houba",
+    "pl": "grzyb",
+    "tr": "mantar",
+    "de": "Pilz",
+    "ja": "キノコ、菌"
+   }
+  },
+  {
+   "parola": "la fabbrica",
+   "forme": [
+    "fabbrica",
+    "fabbriche"
+   ],
+   "esempi": [
+    "Mio zio lavora in una fabbrica di biciclette.",
+    "La fabbrica è vicino alla stazione.",
+    "In questa città ci sono molte fabbriche."
+   ],
+   "traduzioni": {
+    "en": "factory",
+    "es": "fábrica",
+    "pt": "fábrica",
+    "fr": "usine",
+    "cs": "továrna",
+    "pl": "fabryka",
+    "tr": "fabrika",
+    "de": "Fabrik",
+    "ja": "工場"
+   }
+  },
+  {
+   "parola": "la vasca",
+   "forme": [
+    "vasca",
+    "vasche"
+   ],
+   "esempi": [
+    "La sera faccio il bagno nella vasca.",
+    "Nel giardino c'è una vasca con i pesci rossi.",
+    "Il vino riposa in grandi vasche."
+   ],
+   "traduzioni": {
+    "en": "tank, vat",
+    "es": "tanque, cuba",
+    "pt": "tanque, cuba",
+    "fr": "cuve, bassin",
+    "cs": "nádrž, kád",
+    "pl": "zbiornik, kadź",
+    "tr": "tank, havuz",
+    "de": "Tank, Becken",
+    "ja": "タンク、槽"
+   }
+  },
+  {
+   "parola": "invisibile",
+   "forme": [
+    "invisibili",
+    "invisibile"
+   ],
+   "esempi": [
+    "L'aria è invisibile.",
+    "Senza occhiali, queste lettere per me sono invisibili.",
+    "I batteri sono invisibili a occhio nudo."
+   ],
+   "traduzioni": {
+    "en": "invisible",
+    "es": "invisible",
+    "pt": "invisível",
+    "fr": "invisible",
+    "cs": "neviditelný",
+    "pl": "niewidoczny",
+    "tr": "görünmez",
+    "de": "unsichtbar",
+    "ja": "目に見えない"
+   }
+  },
+  {
+   "parola": "l'anidride carbonica",
+   "forme": [
+    "anidride"
+   ],
+   "esempi": [
+    "Le piante assorbono anidride carbonica.",
+    "Le auto producono molta anidride carbonica.",
+    "Nell'acqua frizzante c'è anidride carbonica."
+   ],
+   "traduzioni": {
+    "en": "carbon dioxide (CO₂)",
+    "es": "dióxido de carbono",
+    "pt": "dióxido de carbono, gás carbônico",
+    "fr": "dioxyde de carbone, gaz carbonique",
+    "cs": "oxid uhličitý",
+    "pl": "dwutlenek węgla",
+    "tr": "karbondioksit",
+    "de": "Kohlendioxid",
+    "ja": "二酸化炭素"
+   }
+  },
+  {
+   "parola": "l'idrogeno",
+   "forme": [
+    "idrogeno"
+   ],
+   "esempi": [
+    "L'acqua è fatta di idrogeno e ossigeno.",
+    "Alcuni autobus vanno a idrogeno.",
+    "L'idrogeno è un gas molto leggero."
+   ],
+   "traduzioni": {
+    "en": "hydrogen",
+    "es": "hidrógeno",
+    "pt": "hidrogênio",
+    "fr": "hydrogène",
+    "cs": "vodík",
+    "pl": "wodór",
+    "tr": "hidrojen",
+    "de": "Wasserstoff",
+    "ja": "水素"
+   }
+  },
+  {
+   "parola": "respirare",
+   "forme": [
+    "respiriamo"
+   ],
+   "formeEsempi": [
+    "respira",
+    "respirare"
+   ],
+   "esempi": [
+    "Respira piano e chiudi gli occhi.",
+    "In montagna respiriamo aria pulita.",
+    "Quando corro non riesco a respirare bene."
+   ],
+   "traduzioni": {
+    "en": "to breathe",
+    "es": "respirar",
+    "pt": "respirar",
+    "fr": "respirer",
+    "cs": "dýchat",
+    "pl": "oddychać",
+    "tr": "nefes almak",
+    "de": "atmen",
+    "ja": "呼吸する"
+   }
+  },
+  {
+   "parola": "la corrente (elettrica)",
+   "forme": [
+    "corrente"
+   ],
+   "esempi": [
+    "Stasera è andata via la corrente.",
+    "Il frigorifero consuma poca corrente.",
+    "Non toccare i fili: c'è la corrente!"
+   ],
+   "traduzioni": {
+    "en": "(electric) power, electricity",
+    "es": "corriente, electricidad, luz",
+    "pt": "energia elétrica, luz",
+    "fr": "courant, électricité",
+    "cs": "proud, elektřina",
+    "pl": "prąd",
+    "tr": "elektrik",
+    "de": "Strom",
+    "ja": "電気、電流"
+   }
+  },
+  {
+   "parola": "curioso",
+   "forme": [
+    "curioso"
+   ],
+   "formeEsempi": [
+    "curiosa"
+   ],
+   "esempi": [
+    "Mio figlio è curioso e fa sempre domande.",
+    "Sono curioso di sapere com'è finita.",
+    "Il gatto è curioso: apre tutte le scatole."
+   ],
+   "traduzioni": {
+    "en": "curious",
+    "es": "curioso",
+    "pt": "curioso",
+    "fr": "curieux",
+    "cs": "zvědavý",
+    "pl": "ciekawy (świata)",
+    "tr": "meraklı",
+    "de": "neugierig",
+    "ja": "好奇心が強い"
+   }
+  },
+  {
+   "parola": "il supermercato",
+   "forme": [
+    "supermercati",
+    "supermercato"
+   ],
+   "esempi": [
+    "Vado al supermercato a comprare il pane.",
+    "Il supermercato chiude alle otto.",
+    "Nei supermercati italiani c'è molta pasta."
+   ],
+   "traduzioni": {
+    "en": "supermarket",
+    "es": "supermercado",
+    "pt": "supermercado",
+    "fr": "supermarché",
+    "cs": "supermarket",
+    "pl": "supermarket",
+    "tr": "süpermarket",
+    "de": "Supermarkt",
+    "ja": "スーパー"
+   }
+  },
+  {
+   "parola": "convinto",
+   "forme": [
+    "convinta",
+    "convinto"
+   ],
+   "esempi": [
+    "Non sono convinto: ci penso ancora.",
+    "Marta è convinta di avere ragione.",
+    "Sei convinto di questa scelta?"
+   ],
+   "traduzioni": {
+    "en": "convinced, sure",
+    "es": "convencido",
+    "pt": "convencido",
+    "fr": "convaincu",
+    "cs": "přesvědčený",
+    "pl": "przekonany",
+    "tr": "ikna olmuş, emin",
+    "de": "überzeugt",
+    "ja": "納得した"
+   }
+  },
+  {
+   "parola": "il lievito",
+   "forme": [
+    "lievito",
+    "lieviti"
+   ],
+   "esempi": [
+    "Per la pizza servono farina, acqua e lievito.",
+    "Il lievito fa crescere il pane.",
+    "Ho dimenticato di comprare il lievito."
+   ],
+   "traduzioni": {
+    "en": "yeast",
+    "es": "levadura",
+    "pt": "fermento, levedura",
+    "fr": "levure",
+    "cs": "droždí, kvasinky",
+    "pl": "drożdże",
+    "tr": "maya",
+    "de": "Hefe",
+    "ja": "酵母、イースト"
+   }
+  },
+  {
+   "parola": "la terra",
+   "forme": [
+    "terra"
+   ],
+   "esempi": [
+    "Il bambino gioca con la terra del giardino.",
+    "Questa terra è buona per i pomodori.",
+    "Le piante hanno bisogno di terra e di acqua."
+   ],
+   "traduzioni": {
+    "en": "soil, earth, land",
+    "es": "tierra",
+    "pt": "terra",
+    "fr": "terre, sol",
+    "cs": "hlína, půda",
+    "pl": "ziemia, gleba",
+    "tr": "toprak",
+    "de": "Erde, Boden",
+    "ja": "土、土地"
+   }
+  },
+  {
+   "parola": "il campo",
+   "forme": [
+    "campi",
+    "campo"
+   ],
+   "esempi": [
+    "Dietro la casa c'è un campo di grano.",
+    "In estate i campi sono gialli.",
+    "Il contadino lavora nel campo tutto il giorno."
+   ],
+   "traduzioni": {
+    "en": "field",
+    "es": "campo",
+    "pt": "campo, lavoura",
+    "fr": "champ",
+    "cs": "pole",
+    "pl": "pole",
+    "tr": "tarla",
+    "de": "Feld, Acker",
+    "ja": "畑"
+   }
+  },
+  {
+   "parola": "la mucca",
+   "forme": [
+    "mucche",
+    "mucca"
+   ],
+   "esempi": [
+    "La mucca mangia l'erba.",
+    "In montagna ho visto tante mucche.",
+    "Questa mucca si chiama Bella."
+   ],
+   "traduzioni": {
+    "en": "cow",
+    "es": "vaca",
+    "pt": "vaca",
+    "fr": "vache",
+    "cs": "kráva",
+    "pl": "krowa",
+    "tr": "inek",
+    "de": "Kuh",
+    "ja": "牛（雌牛）"
+   }
+  },
+  {
+   "parola": "fidarsi",
+   "forme": [
+    "fidarsi",
+    "fidi"
+   ],
+   "formeEsempi": [
+    "fido",
+    "fidarti"
+   ],
+   "esempi": [
+    "Mi fido di te: sei il mio migliore amico.",
+    "Non è facile fidarsi di uno sconosciuto.",
+    "Puoi fidarti di questo medico."
+   ],
+   "traduzioni": {
+    "en": "to trust",
+    "es": "fiarse, confiar",
+    "pt": "confiar",
+    "fr": "faire confiance, se fier",
+    "cs": "věřit, důvěřovat",
+    "pl": "ufać",
+    "tr": "güvenmek",
+    "de": "vertrauen",
+    "ja": "信用する"
+   }
+  },
+  {
+   "parola": "assaggiare",
+   "forme": [
+    "assaggerò"
+   ],
+   "formeEsempi": [
+    "assaggia",
+    "assaggiare",
+    "assaggiato"
+   ],
+   "esempi": [
+    "Assaggia questa torta: è buonissima!",
+    "Vuoi assaggiare il sugo?",
+    "Non ho mai assaggiato il tofu."
+   ],
+   "traduzioni": {
+    "en": "to taste, to try (food)",
+    "es": "probar",
+    "pt": "provar",
+    "fr": "goûter",
+    "cs": "ochutnat",
+    "pl": "spróbować",
+    "tr": "tadına bakmak",
+    "de": "probieren, kosten",
+    "ja": "味見する"
+   }
+  },
+  {
+   "parola": "un pochino",
+   "forme": [
+    "pochino"
+   ],
+   "esempi": [
+    "Ne vuoi ancora? Sì, un pochino.",
+    "Sono un pochino stanco.",
+    "Aspetta un pochino, arrivo."
+   ],
+   "traduzioni": {
+    "en": "a tiny bit",
+    "es": "un poquito",
+    "pt": "um pouquinho",
+    "fr": "un tout petit peu",
+    "cs": "trošku",
+    "pl": "troszeczkę",
+    "tr": "azıcık",
+    "de": "ein kleines bisschen",
+    "ja": "ほんの少し"
+   }
+  },
+  {
+   "parola": "il confronto",
+   "forme": [
+    "confronto"
+   ],
+   "esempi": [
+    "Facciamo un confronto tra i due telefoni.",
+    "Nel confronto con l'anno scorso, spendo meno.",
+    "Il confronto tra i prezzi è utile."
+   ],
+   "traduzioni": {
+    "en": "comparison",
+    "es": "comparación",
+    "pt": "comparação",
+    "fr": "comparaison",
+    "cs": "srovnání",
+    "pl": "porównanie",
+    "tr": "karşılaştırma",
+    "de": "Vergleich",
+    "ja": "比較"
+   }
+  },
+  {
+   "parola": "il manzo",
+   "forme": [
+    "manzo"
+   ],
+   "esempi": [
+    "Il medico mi ha detto di mangiare meno carne di manzo.",
+    "Il manzo è la carne della mucca e del bue.",
+    "In questo ristorante non c'è manzo: è vegano."
+   ],
+   "traduzioni": {
+    "en": "beef",
+    "es": "ternera, carne de vacuno",
+    "pt": "carne bovina, carne de vaca",
+    "fr": "bœuf",
+    "cs": "hovězí",
+    "pl": "wołowina",
+    "tr": "sığır eti",
+    "de": "Rindfleisch",
+    "ja": "牛肉"
+   }
+  },
+  {
+   "parola": "i gas serra",
+   "forme": [
+    "serra"
+   ],
+   "esempi": [
+    "I gas serra scaldano il pianeta.",
+    "Le auto producono gas serra.",
+    "Dobbiamo ridurre i gas serra."
+   ],
+   "traduzioni": {
+    "en": "greenhouse gases",
+    "es": "gases de efecto invernadero",
+    "pt": "gases de efeito estufa",
+    "fr": "gaz à effet de serre",
+    "cs": "skleníkové plyny",
+    "pl": "gazy cieplarniane",
+    "tr": "sera gazları",
+    "de": "Treibhausgase",
+    "ja": "温室効果ガス"
+   }
+  },
+  {
+   "parola": "l'allevamento",
+   "forme": [
+    "allevamento"
+   ],
+   "formeEsempi": [
+    "allevamenti"
+   ],
+   "esempi": [
+    "Vicino al paese c'è un allevamento di mucche.",
+    "Gli allevamenti usano molta acqua.",
+    "Questo pesce viene da un allevamento."
+   ],
+   "traduzioni": {
+    "en": "livestock farming, (animal) farm",
+    "es": "ganadería, granja, piscifactoría",
+    "pt": "criação, pecuária",
+    "fr": "élevage",
+    "cs": "chov",
+    "pl": "hodowla",
+    "tr": "hayvancılık, çiftlik",
+    "de": "Tierhaltung, Zucht",
+    "ja": "畜産、養殖"
+   }
+  },
+  {
+   "parola": "il terreno",
+   "forme": [
+    "terreni"
+   ],
+   "formeEsempi": [
+    "terreno"
+   ],
+   "esempi": [
+    "Mio nonno ha un terreno in campagna.",
+    "Su questo terreno crescono gli ulivi.",
+    "I terreni vicino al fiume sono fertili."
+   ],
+   "traduzioni": {
+    "en": "land, plot of land",
+    "es": "terreno",
+    "pt": "terreno, terra",
+    "fr": "terrain, terre",
+    "cs": "pozemek, půda",
+    "pl": "grunt, teren",
+    "tr": "arazi",
+    "de": "Boden, Grundstück",
+    "ja": "土地"
+   }
+  },
+  {
+   "parola": "la soia",
+   "forme": [
+    "soia"
+   ],
+   "esempi": [
+    "Bevo il latte di soia a colazione.",
+    "Il tofu è fatto con la soia.",
+    "La salsa di soia è molto salata."
+   ],
+   "traduzioni": {
+    "en": "soy, soybean",
+    "es": "soja",
+    "pt": "soja",
+    "fr": "soja",
+    "cs": "sója",
+    "pl": "soja",
+    "tr": "soya",
+    "de": "Soja",
+    "ja": "大豆"
+   }
+  },
+  {
+   "parola": "efficiente",
+   "forme": [
+    "efficiente"
+   ],
+   "esempi": [
+    "Questa lavatrice è molto efficiente.",
+    "Il treno è più efficiente dell'aereo per viaggi brevi.",
+    "Lavora in modo efficiente e finisce presto."
+   ],
+   "traduzioni": {
+    "en": "efficient",
+    "es": "eficiente",
+    "pt": "eficiente",
+    "fr": "efficace, efficient",
+    "cs": "účinný, efektivní",
+    "pl": "wydajny",
+    "tr": "verimli",
+    "de": "effizient",
+    "ja": "効率がいい"
+   }
+  },
+  {
+   "parola": "il pascolo",
+   "forme": [
+    "pascolo"
+   ],
+   "formeEsempi": [
+    "pascoli"
+   ],
+   "esempi": [
+    "Le mucche sono al pascolo.",
+    "In estate le pecore vanno ai pascoli in montagna.",
+    "Questo pascolo è molto verde."
+   ],
+   "traduzioni": {
+    "en": "pasture",
+    "es": "pasto, dehesa",
+    "pt": "pasto",
+    "fr": "pâturage",
+    "cs": "pastvina",
+    "pl": "pastwisko",
+    "tr": "mera, otlak",
+    "de": "Weide",
+    "ja": "牧草地"
+   }
+  },
+  {
+   "parola": "l'acciaio",
+   "forme": [
+    "acciaio"
+   ],
+   "esempi": [
+    "Il coltello è di acciaio.",
+    "Questo ponte è fatto di acciaio.",
+    "Ho una bottiglia d'acciaio per l'acqua."
+   ],
+   "traduzioni": {
+    "en": "steel",
+    "es": "acero",
+    "pt": "aço",
+    "fr": "acier",
+    "cs": "ocel",
+    "pl": "stal",
+    "tr": "çelik",
+    "de": "Stahl",
+    "ja": "鋼鉄、ステンレス"
+   }
+  },
+  {
+   "parola": "nutrirsi",
+   "forme": [
+    "nutre"
+   ],
+   "formeEsempi": [
+    "nutrirsi",
+    "nutrono"
+   ],
+   "esempi": [
+    "Il panda si nutre di bambù.",
+    "Per stare bene bisogna nutrirsi bene.",
+    "Molti uccelli si nutrono di insetti."
+   ],
+   "traduzioni": {
+    "en": "to feed on",
+    "es": "alimentarse, nutrirse",
+    "pt": "alimentar-se, nutrir-se",
+    "fr": "se nourrir",
+    "cs": "živit se",
+    "pl": "żywić się",
+    "tr": "beslenmek",
+    "de": "sich ernähren",
+    "ja": "（〜を）食べて生きる"
+   }
+  },
+  {
+   "parola": "il campione",
+   "forme": [
+    "campione"
+   ],
+   "esempi": [
+    "Il medico prende un campione di sangue.",
+    "In negozio mi hanno dato un campione di profumo.",
+    "Il laboratorio analizza un campione d'acqua."
+   ],
+   "traduzioni": {
+    "en": "sample",
+    "es": "muestra",
+    "pt": "amostra",
+    "fr": "échantillon",
+    "cs": "vzorek",
+    "pl": "próbka",
+    "tr": "örnek, numune",
+    "de": "Probe",
+    "ja": "サンプル、試料"
+   }
+  },
+  {
+   "parola": "l'albume",
+   "forme": [
+    "albume"
+   ],
+   "esempi": [
+    "L'albume è la parte bianca dell'uovo.",
+    "Questa ricetta usa solo l'albume.",
+    "Sono vegano: non mangio l'albume."
+   ],
+   "traduzioni": {
+    "en": "egg white",
+    "es": "clara de huevo",
+    "pt": "clara de ovo",
+    "fr": "blanc d'œuf",
+    "cs": "bílek",
+    "pl": "białko jajka",
+    "tr": "yumurta akı",
+    "de": "Eiweiß, Eiklar",
+    "ja": "卵白"
+   }
+  },
+  {
+   "parola": "le lenticchie",
+   "forme": [
+    "lenticchie"
+   ],
+   "esempi": [
+    "A Capodanno in Italia si mangiano le lenticchie.",
+    "Le lenticchie sono ricche di ferro.",
+    "Stasera faccio una zuppa di lenticchie."
+   ],
+   "traduzioni": {
+    "en": "lentils",
+    "es": "lentejas",
+    "pt": "lentilhas",
+    "fr": "lentilles",
+    "cs": "čočka",
+    "pl": "soczewica",
+    "tr": "mercimek",
+    "de": "Linsen",
+    "ja": "レンズ豆"
+   }
+  },
+  {
+   "parola": "il ferro",
+   "forme": [
+    "ferro"
+   ],
+   "esempi": [
+    "Gli spinaci contengono ferro.",
+    "Il medico dice che ho poco ferro nel sangue.",
+    "Questa porta è di ferro."
+   ],
+   "traduzioni": {
+    "en": "iron",
+    "es": "hierro",
+    "pt": "ferro",
+    "fr": "fer",
+    "cs": "železo",
+    "pl": "żelazo",
+    "tr": "demir",
+    "de": "Eisen",
+    "ja": "鉄、鉄分"
+   }
+  },
+  {
+   "parola": "la superficie",
+   "forme": [
+    "superficie"
+   ],
+   "esempi": [
+    "La superficie del tavolo è liscia.",
+    "La casa ha una superficie di cento metri quadri.",
+    "Sulla superficie del lago ci sono le foglie."
+   ],
+   "traduzioni": {
+    "en": "surface, area",
+    "es": "superficie",
+    "pt": "superfície, área",
+    "fr": "surface",
+    "cs": "plocha, povrch",
+    "pl": "powierzchnia",
+    "tr": "yüzey, alan",
+    "de": "Fläche, Oberfläche",
+    "ja": "面積、表面"
+   }
+  },
+  {
+   "parola": "il pannello solare",
+   "forme": [
+    "pannelli"
+   ],
+   "formeEsempi": [
+    "pannello"
+   ],
+   "esempi": [
+    "Sul tetto abbiamo messo i pannelli solari.",
+    "Il pannello solare produce corrente.",
+    "Con i pannelli solari la bolletta è più bassa."
+   ],
+   "traduzioni": {
+    "en": "solar panel",
+    "es": "panel solar, placa solar",
+    "pt": "painel solar",
+    "fr": "panneau solaire",
+    "cs": "solární panel",
+    "pl": "panel słoneczny",
+    "tr": "güneş paneli",
+    "de": "Solarmodul, Solarzelle",
+    "ja": "ソーラーパネル"
+   }
+  },
+  {
+   "parola": "il deserto",
+   "forme": [
+    "deserto"
+   ],
+   "esempi": [
+    "Nel deserto fa caldo di giorno e freddo di notte.",
+    "Il Sahara è un deserto enorme.",
+    "Nel deserto c'è pochissima acqua."
+   ],
+   "traduzioni": {
+    "en": "desert",
+    "es": "desierto",
+    "pt": "deserto",
+    "fr": "désert",
+    "cs": "poušť",
+    "pl": "pustynia",
+    "tr": "çöl",
+    "de": "Wüste",
+    "ja": "砂漠"
+   }
+  },
+  {
+   "parola": "il carbone",
+   "forme": [
+    "carbone"
+   ],
+   "esempi": [
+    "Una volta i treni andavano a carbone.",
+    "Il carbone inquina molto.",
+    "Molte centrali elettriche usano ancora il carbone."
+   ],
+   "traduzioni": {
+    "en": "coal",
+    "es": "carbón",
+    "pt": "carvão",
+    "fr": "charbon",
+    "cs": "uhlí",
+    "pl": "węgiel",
+    "tr": "kömür",
+    "de": "Kohle",
+    "ja": "石炭"
+   }
+  },
+  {
+   "parola": "economico",
+   "forme": [
+    "economico"
+   ],
+   "formeEsempi": [
+    "economica"
+   ],
+   "esempi": [
+    "Questo ristorante è buono ed economico.",
+    "Cerco un albergo economico.",
+    "Il treno regionale è più economico."
+   ],
+   "traduzioni": {
+    "en": "cheap, affordable (NOT “economic”)",
+    "es": "barato, asequible",
+    "pt": "barato, em conta",
+    "fr": "bon marché, économique",
+    "cs": "levný",
+    "pl": "tani",
+    "tr": "ucuz, hesaplı",
+    "de": "günstig, preiswert",
+    "ja": "安い、手ごろな"
+   }
+  },
+  {
+   "parola": "la gara",
+   "forme": [
+    "gara"
+   ],
+   "esempi": [
+    "Domenica c'è una gara di corsa.",
+    "Ha vinto la gara di nuoto.",
+    "La gara comincia alle dieci."
+   ],
+   "traduzioni": {
+    "en": "race, competition",
+    "es": "carrera, competición",
+    "pt": "corrida, competição",
+    "fr": "course, compétition",
+    "cs": "závod, soutěž",
+    "pl": "wyścig, zawody",
+    "tr": "yarış",
+    "de": "Wettbewerb, Rennen",
+    "ja": "競争、レース"
+   }
+  },
+  {
+   "parola": "il parere",
+   "forme": [
+    "parere"
+   ],
+   "esempi": [
+    "Qual è il tuo parere su questo libro?",
+    "Ho chiesto il parere del medico.",
+    "Secondo il mio parere, hai ragione."
+   ],
+   "traduzioni": {
+    "en": "opinion",
+    "es": "opinión, dictamen",
+    "pt": "opinião, parecer",
+    "fr": "avis",
+    "cs": "názor, stanovisko",
+    "pl": "opinia",
+    "tr": "görüş",
+    "de": "Meinung, Gutachten",
+    "ja": "意見"
+   }
+  },
+  {
+   "parola": "sicuro",
+   "forme": [
+    "sicura",
+    "sicuro",
+    "sicuri"
+   ],
+   "esempi": [
+    "Questa strada è sicura anche di notte.",
+    "Il ponte è sicuro: puoi passare.",
+    "Questi giocattoli sono sicuri per i bambini."
+   ],
+   "traduzioni": {
+    "en": "safe",
+    "es": "seguro",
+    "pt": "seguro",
+    "fr": "sûr, sans danger",
+    "cs": "bezpečný",
+    "pl": "bezpieczny",
+    "tr": "güvenli",
+    "de": "sicher",
+    "ja": "安全な"
+   }
+  },
+  {
+   "parola": "approvare",
+   "forme": [
+    "approvino"
+   ],
+   "formeEsempi": [
+    "approvato",
+    "approvare"
+   ],
+   "esempi": [
+    "Il capo ha approvato il mio progetto.",
+    "Il governo deve approvare la legge.",
+    "Spero che i miei genitori approvino la mia scelta."
+   ],
+   "traduzioni": {
+    "en": "to approve",
+    "es": "aprobar",
+    "pt": "aprovar",
+    "fr": "approuver",
+    "cs": "schválit",
+    "pl": "zatwierdzić",
+    "tr": "onaylamak",
+    "de": "genehmigen, zulassen",
+    "ja": "承認する"
+   }
+  },
+  {
+   "parola": "il via libera",
+   "forme": [
+    "libera"
+   ],
+   "esempi": [
+    "Il sindaco ha dato il via libera ai lavori.",
+    "Aspettiamo il via libera del medico.",
+    "Con il via libera possiamo partire."
+   ],
+   "traduzioni": {
+    "en": "green light, go-ahead",
+    "es": "luz verde",
+    "pt": "sinal verde, aval",
+    "fr": "feu vert",
+    "cs": "zelená, souhlas",
+    "pl": "zielone światło",
+    "tr": "yeşil ışık, onay",
+    "de": "grünes Licht",
+    "ja": "許可、ゴーサイン"
+   }
+  },
+  {
+   "parola": "mite",
+   "forme": [
+    "mite"
+   ],
+   "esempi": [
+    "In Sicilia l'inverno è mite.",
+    "Oggi il tempo è mite: non serve il cappotto.",
+    "Il clima del lago è mite."
+   ],
+   "traduzioni": {
+    "en": "mild",
+    "es": "templado, suave",
+    "pt": "ameno",
+    "fr": "doux",
+    "cs": "mírný",
+    "pl": "łagodny",
+    "tr": "ılıman",
+    "de": "mild",
+    "ja": "温暖な"
+   }
+  },
+  {
+   "parola": "ricavare",
+   "forme": [
+    "ricava"
+   ],
+   "formeEsempi": [
+    "ricavare",
+    "ricaviamo"
+   ],
+   "esempi": [
+    "Dalle olive si ricava l'olio.",
+    "Da questa frutta ricaviamo una marmellata.",
+    "È difficile ricavare acqua dall'aria."
+   ],
+   "traduzioni": {
+    "en": "to obtain, to extract",
+    "es": "obtener, sacar",
+    "pt": "obter, extrair",
+    "fr": "tirer, obtenir",
+    "cs": "získat",
+    "pl": "uzyskać, pozyskać",
+    "tr": "elde etmek",
+    "de": "gewinnen",
+    "ja": "取り出す、得る"
+   }
+  },
+  {
+   "parola": "dimezzarsi",
+   "forme": [
+    "dimezzarsi"
+   ],
+   "formeEsempi": [
+    "dimezzato"
+   ],
+   "esempi": [
+    "In un anno il prezzo si è dimezzato.",
+    "Con il treno il tempo del viaggio si è dimezzato.",
+    "I clienti potrebbero dimezzarsi."
+   ],
+   "traduzioni": {
+    "en": "to halve, to be cut in half",
+    "es": "reducirse a la mitad",
+    "pt": "cair pela metade",
+    "fr": "diminuer de moitié",
+    "cs": "klesnout na polovinu",
+    "pl": "zmniejszyć się o połowę",
+    "tr": "yarıya inmek",
+    "de": "sich halbieren",
+    "ja": "半分になる"
+   }
+  },
+  {
+   "parola": "la deforestazione",
+   "forme": [
+    "deforestazione"
+   ],
+   "esempi": [
+    "La deforestazione distrugge le foreste.",
+    "In Amazzonia la deforestazione è un grave problema.",
+    "Gli allevamenti causano molta deforestazione."
+   ],
+   "traduzioni": {
+    "en": "deforestation",
+    "es": "deforestación",
+    "pt": "desmatamento",
+    "fr": "déforestation",
+    "cs": "odlesňování",
+    "pl": "wylesianie",
+    "tr": "ormansızlaşma",
+    "de": "Abholzung",
+    "ja": "森林破壊"
+   }
+  },
+  {
+   "parola": "sostituire",
+   "forme": [
+    "sostituito",
+    "sostituiranno"
+   ],
+   "formeEsempi": [
+    "sostituire",
+    "sostituisco"
+   ],
+   "esempi": [
+    "Sostituisco il latte con il latte di avena.",
+    "Devo sostituire la batteria del telefono.",
+    "Il vecchio ponte è stato sostituito."
+   ],
+   "traduzioni": {
+    "en": "to replace",
+    "es": "sustituir",
+    "pt": "substituir",
+    "fr": "remplacer",
+    "cs": "nahradit",
+    "pl": "zastąpić",
+    "tr": "yerine koymak, değiştirmek",
+    "de": "ersetzen",
+    "ja": "置き換える"
+   }
+  },
+  {
+   "parola": "il microrganismo",
+   "forme": [
+    "microrganismi"
+   ],
+   "formeEsempi": [
+    "microrganismo"
+   ],
+   "esempi": [
+    "Un microrganismo si vede solo al microscopio.",
+    "Nel terreno vivono miliardi di microrganismi.",
+    "Alcuni microrganismi ci fanno bene."
+   ],
+   "traduzioni": {
+    "en": "microorganism",
+    "es": "microorganismo",
+    "pt": "microrganismo",
+    "fr": "micro-organisme",
+    "cs": "mikroorganismus",
+    "pl": "mikroorganizm",
+    "tr": "mikroorganizma",
+    "de": "Mikroorganismus",
+    "ja": "微生物"
+   }
+  },
+  {
+   "parola": "la fermentazione",
+   "forme": [
+    "fermentazione"
+   ],
+   "esempi": [
+    "Il vino nasce dalla fermentazione dell'uva.",
+    "La fermentazione fa diventare acido lo yogurt.",
+    "La birra ha bisogno di una lunga fermentazione."
+   ],
+   "traduzioni": {
+    "en": "fermentation",
+    "es": "fermentación",
+    "pt": "fermentação",
+    "fr": "fermentation",
+    "cs": "kvašení, fermentace",
+    "pl": "fermentacja",
+    "tr": "fermantasyon, mayalanma",
+    "de": "Fermentation, Gärung",
+    "ja": "発酵"
+   }
+  },
+  {
+   "parola": "somigliare",
+   "forme": [
+    "somigliare"
+   ],
+   "formeEsempi": [
+    "somiglia",
+    "somigliano"
+   ],
+   "esempi": [
+    "Luca somiglia molto a suo padre.",
+    "Questo formaggio vegano vuole somigliare alla mozzarella.",
+    "Le due sorelle si somigliano."
+   ],
+   "traduzioni": {
+    "en": "to resemble, to look like",
+    "es": "parecerse",
+    "pt": "parecer-se com",
+    "fr": "ressembler",
+    "cs": "podobat se",
+    "pl": "przypominać, być podobnym",
+    "tr": "benzemek",
+    "de": "ähneln",
+    "ja": "似ている"
+   }
+  },
+  {
+   "parola": "l'impianto",
+   "forme": [
+    "impianti"
+   ],
+   "formeEsempi": [
+    "impianto"
+   ],
+   "esempi": [
+    "Vicino al fiume c'è un impianto per l'acqua.",
+    "L'azienda costruirà un nuovo impianto.",
+    "Gli impianti grandi producono di più."
+   ],
+   "traduzioni": {
+    "en": "plant, facility",
+    "es": "planta, instalación",
+    "pt": "usina, instalação",
+    "fr": "usine, installation",
+    "cs": "závod, zařízení",
+    "pl": "zakład, instalacja",
+    "tr": "tesis",
+    "de": "Anlage",
+    "ja": "工場、施設"
+   }
+  },
+  {
+   "parola": "storcere il naso",
+   "forme": [
+    "storcano"
+   ],
+   "formeEsempi": [
+    "storce",
+    "storcono"
+   ],
+   "esempi": [
+    "Mio figlio storce il naso davanti alle verdure.",
+    "Quando sente la parola «insetti», storce il naso.",
+    "Molti storcono il naso, ma poi assaggiano."
+   ],
+   "traduzioni": {
+    "en": "to turn up one's nose",
+    "es": "arrugar la nariz, hacer ascos",
+    "pt": "torcer o nariz",
+    "fr": "faire la grimace, faire la fine bouche",
+    "cs": "ohrnovat nos",
+    "pl": "kręcić nosem",
+    "tr": "burun kıvırmak",
+    "de": "die Nase rümpfen",
+    "ja": "顔をしかめる、嫌がる"
+   }
+  },
+  {
+   "parola": "l'etichetta",
+   "forme": [
+    "etichetta"
+   ],
+   "esempi": [
+    "Leggo sempre l'etichetta prima di comprare.",
+    "Sull'etichetta c'è scritto «senza glutine».",
+    "Ho tolto l'etichetta dalla maglietta."
+   ],
+   "traduzioni": {
+    "en": "label",
+    "es": "etiqueta",
+    "pt": "rótulo, etiqueta",
+    "fr": "étiquette",
+    "cs": "etiketa, štítek",
+    "pl": "etykieta",
+    "tr": "etiket",
+    "de": "Etikett",
+    "ja": "ラベル、表示"
+   }
+  },
+  {
+   "parola": "accorgersi",
+   "forme": [
+    "accorgercene"
+   ],
+   "formeEsempi": [
+    "accorto",
+    "accorgersi",
+    "accorta",
+    "accorgesse"
+   ],
+   "esempi": [
+    "Non mi sono accorta che pioveva.",
+    "Il ladro è entrato senza che nessuno se ne accorgesse.",
+    "Ti sei accorto dell'errore?"
+   ],
+   "traduzioni": {
+    "en": "to notice, to realise",
+    "es": "darse cuenta",
+    "pt": "perceber",
+    "fr": "s'apercevoir, se rendre compte",
+    "cs": "všimnout si",
+    "pl": "zauważyć",
+    "tr": "fark etmek",
+    "de": "(be)merken",
+    "ja": "気づく"
+   }
+  },
+  {
+   "parola": "tenere d'occhio",
+   "forme": [
+    "occhio"
+   ],
+   "esempi": [
+    "Tieni d'occhio la pasta, mentre rispondo al telefono.",
+    "Il medico tiene d'occhio la mia pressione.",
+    "Tieni d'occhio i bambini al parco."
+   ],
+   "traduzioni": {
+    "en": "to keep an eye on",
+    "es": "vigilar, no perder de vista",
+    "pt": "ficar de olho em",
+    "fr": "surveiller, garder à l'œil",
+    "cs": "hlídat, sledovat",
+    "pl": "mieć na oku",
+    "tr": "göz kulak olmak, takip etmek",
+    "de": "im Auge behalten",
+    "ja": "気をつけて見る"
+   }
+  },
+  {
+   "parola": "una goccia nel mare",
+   "forme": [
+    "goccia"
+   ],
+   "esempi": [
+    "Cento euro per questa casa? Una goccia nel mare.",
+    "Il mio aiuto è una goccia nel mare, ma lo do volentieri.",
+    "Dieci alberi sono una goccia nel mare."
+   ],
+   "traduzioni": {
+    "en": "a drop in the ocean",
+    "es": "una gota en el mar",
+    "pt": "uma gota no oceano",
+    "fr": "une goutte d'eau dans la mer",
+    "cs": "kapka v moři",
+    "pl": "kropla w morzu",
+    "tr": "devede kulak",
+    "de": "ein Tropfen auf den heißen Stein",
+    "ja": "焼け石に水"
+   }
+  },
+  {
+   "parola": "cantare vittoria",
+   "forme": [
+    "vittoria"
+   ],
+   "esempi": [
+    "Aspetta la fine prima di cantare vittoria.",
+    "Hanno cantato vittoria troppo presto.",
+    "È presto per cantare vittoria."
+   ],
+   "traduzioni": {
+    "en": "to claim victory, to celebrate too soon",
+    "es": "cantar victoria",
+    "pt": "cantar vitória",
+    "fr": "crier victoire",
+    "cs": "slavit vítězství",
+    "pl": "ogłaszać zwycięstwo",
+    "tr": "zafer ilan etmek",
+    "de": "den Sieg feiern",
+    "ja": "勝利を宣言する"
+   }
+  },
+  {
+   "parola": "benché",
+   "forme": [
+    "benché"
+   ],
+   "esempi": [
+    "Benché sia stanco, vengo alla festa.",
+    "Benché piova, esco a correre.",
+    "Benché costi poco, questo vino è buono."
+   ],
+   "traduzioni": {
+    "en": "although",
+    "es": "aunque",
+    "pt": "embora",
+    "fr": "bien que",
+    "cs": "přestože",
+    "pl": "chociaż",
+    "tr": "-e rağmen",
+    "de": "obwohl",
+    "ja": "〜にもかかわらず"
+   }
+  }
+ ],
+ "testo": {
+  "en": {
+   "a2": [
+    "Luca is twenty-five, lives in Turin and has been vegan for three years. One evening he reads a strange piece of news: in Finland there is a factory that makes protein… out of air.",
+    "How does it work? In a big tank live some bacteria, tiny and invisible. The bacteria eat carbon dioxide, the gas that comes out of our mouths when we breathe, and hydrogen. The energy comes from electricity. In the end a yellow powder is left: it is called Solein and it is eighty percent protein.",
+    "Luca is curious and thinks about the future: “In a few years this powder will reach the supermarkets. Companies will use it for bread, pasta, ice cream. I’ll try it straight away!”",
+    "His grandma Rosa isn’t convinced: “Bacteria? On my plate? I will never eat them!”",
+    "Luca laughs: “Grandma, you already eat bacteria: yogurt is full of good bacteria! And bread? It is made thanks to yeast, which is a tiny fungus.”",
+    "And there is another surprise. In England, in 1967, some scientists found a special fungus in a bit of soil. Today that fungus grows in big tanks and becomes a food rich in protein: it is called Quorn and it has been sold in supermarkets since 1985.",
+    "Why does it matter? Cows need lots of fields and lots of water. Bacteria and fungi don’t: they grow in a tank, in a factory, even where the land is poor.",
+    "“So one day we won’t need cows any more?” asks Grandma.\n“Maybe we’ll have fewer cows,” Luca answers. “But first the powder will have to be cheap. And people will have to trust it.”",
+    "Grandma thinks about it for a moment. “All right. Next time you come for dinner, you’ll make the pasta. And I’ll taste it. But just a tiny bit!”"
+   ],
+   "b1": [
+    "Which food gives the most protein with the least land? Let’s make a rather strange comparison: a cow, a field of soybeans, a fungus and a tank full of bacteria.",
+    "Let’s start with the cow. Beef is one of the most expensive foods for the planet: for one kilo of protein you need more land, more water and more greenhouse gases than for almost any other food. According to a large study from 2018, meat, milk, eggs and farmed fish take up more than eighty percent of the world’s farmland, but give us less than twenty percent of the calories we eat.",
+    "Soy is much more efficient than meat: a field of soybeans gives far more protein than a pasture of the same size. That’s why soy is one of the plants vegans love most.",
+    "The Quorn fungus is even more interesting, because it doesn’t need a field: it grows in big steel tanks, where it feeds on sugar. It was found in 1967 in a sample of English soil and today it is sold in many countries. Careful, though: not all the products are vegan, because some contain egg white.",
+    "And then comes the real surprise: the Solein bacteria. They don’t eat sugar but carbon dioxide and hydrogen, and the energy comes from electricity. Their powder is eighty percent protein: more than meat, more than lentils, more than dried soybeans. It also contains iron and vitamin B12, the hardest vitamin to find in a vegan diet.",
+    "A study published in 2021 calculated that bacteria powered by energy from solar panels give, on the same area, much more protein than soy. And the factory can be built even where nothing grows, even in a desert.",
+    "So are bacteria the best food in the world? Not yet. Today their powder costs more than soy, the factories are still small and the electricity has to be clean: if it comes from coal, the benefit for the climate becomes much smaller.",
+    "For now, a plate of pasta and beans or of lentils remains the simplest and cheapest way to eat protein without meat. But the race has only just begun."
+   ]
+  },
+  "es": {
+   "a2": [
+    "Luca tiene veinticinco años, vive en Turín y es vegano desde hace tres años. Una noche lee una noticia extraña: en Finlandia hay una fábrica que hace proteínas… con el aire.",
+    "¿Cómo funciona? En un gran tanque viven unas bacterias, pequeñísimas e invisibles. Las bacterias comen dióxido de carbono, el gas que sale de nuestra boca cuando respiramos, e hidrógeno. La energía llega de la corriente eléctrica. Al final queda un polvo amarillo: se llama Solein y es en un ochenta por ciento proteína.",
+    "Luca es curioso y piensa en el futuro: «Dentro de unos años este polvo llegará a los supermercados. Las empresas lo usarán para el pan, la pasta, los helados. ¡Yo lo probaré enseguida!»",
+    "Su abuela Rosa no está convencida: «¿Bacterias? ¿En el plato? ¡Yo no las comeré nunca!»",
+    "Luca se ríe: «Abuela, tú ya comes bacterias: ¡el yogur está lleno de bacterias buenas! ¿Y el pan? Nace gracias a la levadura, que es un hongo pequeñísimo.»",
+    "Y hay otra sorpresa. En Inglaterra, en 1967, unos científicos encontraron un hongo especial en un poco de tierra. Hoy ese hongo crece en grandes tanques y se convierte en un alimento rico en proteínas: se llama Quorn y se vende en los supermercados desde 1985.",
+    "¿Por qué es importante? Las vacas necesitan muchos campos y mucha agua. Las bacterias y los hongos no: crecen en un tanque, en una fábrica, incluso donde la tierra no es buena.",
+    "«Entonces, ¿un día ya no necesitaremos las vacas?», pregunta la abuela.\n«Quizá tendremos menos vacas», contesta Luca. «Pero antes el polvo tendrá que costar poco. Y la gente tendrá que fiarse.»",
+    "La abuela se lo piensa un poco. «Vale. La próxima vez que vengas a cenar, harás tú la pasta. Y yo la probaré. ¡Pero solo un poquito!»"
+   ],
+   "b1": [
+    "¿Qué alimento da más proteínas con menos tierra? Hagamos una comparación un poco rara: una vaca, un campo de soja, un hongo y un tanque lleno de bacterias.",
+    "Empecemos por la vaca. La carne de vacuno es uno de los alimentos más caros para el planeta: para un kilo de proteínas hacen falta más tierra, más agua y más gases de efecto invernadero que para casi todos los demás alimentos. Según un gran estudio de 2018, la carne, la leche, los huevos y el pescado de piscifactoría ocupan más del ochenta por ciento de las tierras agrícolas del mundo, pero nos dan menos del veinte por ciento de las calorías que comemos.",
+    "La soja es mucho más eficiente que la carne: un campo de soja da muchas más proteínas que un pasto del mismo tamaño. Por eso la soja es una de las plantas más queridas por quien es vegano.",
+    "El hongo del Quorn es todavía más interesante, porque no necesita un campo: crece en grandes tanques de acero, donde se alimenta de azúcar. Se encontró en 1967 en una muestra de tierra inglesa y hoy se vende en muchos países. Pero cuidado: no todos los productos son veganos, porque algunos llevan clara de huevo.",
+    "Y luego llega la verdadera sorpresa: las bacterias de Solein. No comen azúcar, sino dióxido de carbono e hidrógeno, y la energía viene de la electricidad. Su polvo tiene un ochenta por ciento de proteínas: más que la carne, más que las lentejas, más que la soja seca. Contiene también hierro y vitamina B12, la vitamina más difícil de encontrar en una dieta vegana.",
+    "Un estudio publicado en 2021 calculó que las bacterias alimentadas con la energía de los paneles solares dan, en la misma superficie, muchas más proteínas que la soja. Y la fábrica puede estar incluso donde no crece nada, hasta en un desierto.",
+    "Entonces, ¿las bacterias son el mejor alimento del mundo? Todavía no. Hoy su polvo cuesta más que la soja, las fábricas todavía son pequeñas y la electricidad tiene que ser limpia: si viene del carbón, la ventaja para el clima se vuelve mucho menor.",
+    "Por ahora, un plato de pasta con alubias o de lentejas sigue siendo la forma más sencilla y más barata de comer proteínas sin carne. Pero la carrera acaba de empezar."
+   ]
+  },
+  "pt": {
+   "a2": [
+    "Luca tem vinte e cinco anos, mora em Turim e é vegano há três anos. Uma noite ele lê uma notícia estranha: na Finlândia existe uma fábrica que faz proteínas… com o ar.",
+    "Como funciona? Num grande tanque vivem umas bactérias, pequeníssimas e invisíveis. As bactérias comem dióxido de carbono, o gás que sai da nossa boca quando respiramos, e hidrogênio. A energia vem da eletricidade. No fim sobra um pó amarelo: ele se chama Solein e é oitenta por cento proteína.",
+    "Luca é curioso e pensa no futuro: «Daqui a alguns anos esse pó vai chegar aos supermercados. As empresas vão usá-lo no pão, na massa, nos sorvetes. Eu vou provar na hora!»",
+    "A avó dele, Rosa, não está convencida: «Bactérias? No prato? Eu nunca vou comer isso!»",
+    "Luca ri: «Vó, você já come bactérias: o iogurte está cheio de bactérias boas! E o pão? Ele nasce graças ao fermento, que é um fungo pequeníssimo.»",
+    "E tem outra surpresa. Na Inglaterra, em 1967, alguns cientistas encontraram um fungo especial num pouco de terra. Hoje esse fungo cresce em grandes tanques e vira um alimento rico em proteínas: ele se chama Quorn e é vendido nos supermercados desde 1985.",
+    "Por que isso é importante? As vacas precisam de muitos pastos e de muita água. As bactérias e os fungos não: crescem num tanque, numa fábrica, até onde a terra não é boa.",
+    "«Então um dia a gente não vai mais precisar das vacas?», pergunta a avó.\n«Talvez a gente tenha menos vacas», responde Luca. «Mas antes o pó vai ter que custar pouco. E as pessoas vão ter que confiar.»",
+    "A avó pensa um pouco. «Tá bom. Da próxima vez que você vier jantar, você faz a massa. E eu vou provar. Mas só um pouquinho!»"
+   ],
+   "b1": [
+    "Qual alimento dá mais proteínas com menos terra? Vamos fazer uma comparação meio estranha: uma vaca, um campo de soja, um fungo e um tanque cheio de bactérias.",
+    "Vamos começar pela vaca. A carne bovina é um dos alimentos mais caros para o planeta: para um quilo de proteínas são necessários mais terra, mais água e mais gases de efeito estufa do que para quase todos os outros alimentos. Segundo um grande estudo de 2018, carne, leite, ovos e peixe de criação ocupam mais de oitenta por cento das terras agrícolas do mundo, mas nos dão menos de vinte por cento das calorias que comemos.",
+    "A soja é muito mais eficiente do que a carne: um campo de soja dá muito mais proteínas do que um pasto do mesmo tamanho. Por isso a soja é uma das plantas mais queridas por quem é vegano.",
+    "O fungo do Quorn é ainda mais interessante, porque não precisa de um campo: ele cresce em grandes tanques de aço, onde se alimenta de açúcar. Foi encontrado em 1967 numa amostra de terra inglesa e hoje é vendido em muitos países. Mas atenção: nem todos os produtos são veganos, porque alguns têm clara de ovo.",
+    "E aí vem a verdadeira surpresa: as bactérias do Solein. Elas não comem açúcar, mas dióxido de carbono e hidrogênio, e a energia vem da eletricidade. O pó delas tem oitenta por cento de proteínas: mais do que a carne, mais do que as lentilhas, mais do que a soja seca. Contém também ferro e vitamina B12, a vitamina mais difícil de encontrar numa dieta vegana.",
+    "Um estudo publicado em 2021 calculou que as bactérias alimentadas com a energia de painéis solares dão, na mesma área, muito mais proteínas do que a soja. E a fábrica pode ficar até onde nada cresce, até num deserto.",
+    "Então as bactérias são o melhor alimento do mundo? Ainda não. Hoje o pó delas custa mais do que a soja, as fábricas ainda são pequenas e a eletricidade precisa ser limpa: se vem do carvão, a vantagem para o clima fica muito menor.",
+    "Por enquanto, um prato de massa com feijão ou de lentilhas continua sendo o jeito mais simples e mais barato de comer proteínas sem carne. Mas a corrida acabou de começar."
+   ]
+  },
+  "fr": {
+   "a2": [
+    "Luca a vingt-cinq ans, il habite à Turin et il est végan depuis trois ans. Un soir, il lit une nouvelle étrange : en Finlande, il y a une usine qui fabrique des protéines… avec de l’air.",
+    "Comment ça marche ? Dans une grande cuve vivent des bactéries, minuscules et invisibles. Les bactéries mangent du dioxyde de carbone, le gaz qui sort de notre bouche quand nous respirons, et de l’hydrogène. L’énergie vient du courant électrique. À la fin, il reste une poudre jaune : elle s’appelle Solein et elle est faite à quatre-vingts pour cent de protéines.",
+    "Luca est curieux et il pense à l’avenir : « Dans quelques années, cette poudre arrivera dans les supermarchés. Les entreprises l’utiliseront pour le pain, les pâtes, les glaces. Moi, je la goûterai tout de suite ! »",
+    "Sa grand-mère Rosa n’est pas convaincue : « Des bactéries ? Dans l’assiette ? Je n’en mangerai jamais ! »",
+    "Luca rit : « Mamie, tu manges déjà des bactéries : le yaourt est plein de bonnes bactéries ! Et le pain ? Il existe grâce à la levure, qui est un champignon minuscule. »",
+    "Et il y a une autre surprise. En Angleterre, en 1967, des scientifiques ont trouvé un champignon spécial dans un peu de terre. Aujourd’hui, ce champignon pousse dans de grandes cuves et devient un aliment riche en protéines : il s’appelle Quorn et on le vend dans les supermarchés depuis 1985.",
+    "Pourquoi est-ce important ? Les vaches ont besoin de beaucoup de champs et de beaucoup d’eau. Les bactéries et les champignons, non : ils poussent dans une cuve, dans une usine, même là où la terre n’est pas bonne.",
+    "« Alors, un jour, on n’aura plus besoin des vaches ? » demande la grand-mère.\n« Peut-être qu’on aura moins de vaches, répond Luca. Mais d’abord, la poudre devra coûter peu cher. Et les gens devront lui faire confiance. »",
+    "La grand-mère réfléchit un peu. « D’accord. La prochaine fois que tu viendras dîner, c’est toi qui feras les pâtes. Et moi, je goûterai. Mais juste un tout petit peu ! »"
+   ],
+   "b1": [
+    "Quel aliment donne le plus de protéines avec le moins de terre ? Faisons une comparaison un peu bizarre : une vache, un champ de soja, un champignon et une cuve pleine de bactéries.",
+    "Commençons par la vache. La viande de bœuf est l’un des aliments les plus coûteux pour la planète : pour un kilo de protéines, il faut plus de terre, plus d’eau et plus de gaz à effet de serre que pour presque tous les autres aliments. Selon une grande étude de 2018, la viande, le lait, les œufs et les poissons d’élevage occupent plus de quatre-vingts pour cent des terres agricoles du monde, mais nous donnent moins de vingt pour cent des calories que nous mangeons.",
+    "Le soja est beaucoup plus efficace que la viande : un champ de soja donne beaucoup plus de protéines qu’un pâturage de la même taille. C’est pour cela que le soja est l’une des plantes les plus appréciées des végans.",
+    "Le champignon du Quorn est encore plus intéressant, parce qu’il n’a pas besoin de champ : il pousse dans de grandes cuves en acier, où il se nourrit de sucre. Il a été trouvé en 1967 dans un échantillon de terre anglaise et aujourd’hui on le vend dans de nombreux pays. Attention, cependant : tous les produits ne sont pas végans, car certains contiennent du blanc d’œuf.",
+    "Et puis voici la vraie surprise : les bactéries de Solein. Elles ne mangent pas de sucre, mais du dioxyde de carbone et de l’hydrogène, et l’énergie vient de l’électricité. Leur poudre contient quatre-vingts pour cent de protéines : plus que la viande, plus que les lentilles, plus que le soja sec. Elle contient aussi du fer et de la vitamine B12, la vitamine la plus difficile à trouver dans une alimentation végane.",
+    "Une étude publiée en 2021 a calculé que des bactéries alimentées par l’énergie de panneaux solaires donnent, sur la même surface, beaucoup plus de protéines que le soja. Et l’usine peut se trouver là où rien ne pousse, même dans un désert.",
+    "Alors, les bactéries sont-elles le meilleur aliment du monde ? Pas encore. Aujourd’hui, leur poudre coûte plus cher que le soja, les usines sont encore petites et l’électricité doit être propre : si elle vient du charbon, l’avantage pour le climat devient beaucoup plus faible.",
+    "Pour l’instant, une assiette de pâtes aux haricots ou de lentilles reste la façon la plus simple et la plus économique de manger des protéines sans viande. Mais la course vient à peine de commencer."
+   ]
+  },
+  "cs": {
+   "a2": [
+    "Lucovi je dvacet pět let, bydlí v Turíně a tři roky je vegan. Jednoho večera si přečte zvláštní zprávu: ve Finsku je továrna, která vyrábí bílkoviny… ze vzduchu.",
+    "Jak to funguje? Ve velké nádrži žijí bakterie, maličké a neviditelné. Bakterie jedí oxid uhličitý, plyn, který nám vychází z úst, když dýcháme, a vodík. Energie přichází z elektrického proudu. Nakonec zůstane žlutý prášek: jmenuje se Solein a z osmdesáti procent je to bílkovina.",
+    "Luca je zvědavý a myslí na budoucnost: „Za pár let se tenhle prášek dostane do supermarketů. Firmy ho budou používat do chleba, do těstovin, do zmrzliny. Já ho hned vyzkouším!“",
+    "Jeho babička Rosa není přesvědčená: „Bakterie? Na talíři? To nikdy jíst nebudu!“",
+    "Luca se směje: „Babi, ty už bakterie jíš: jogurt je plný dobrých bakterií! A chleba? Ten vzniká díky droždí, a droždí je maličká houba.“",
+    "A je tu další překvapení. V Anglii v roce 1967 našli vědci v trošce hlíny zvláštní houbu. Dnes ta houba roste ve velkých nádržích a stává se z ní jídlo bohaté na bílkoviny: jmenuje se Quorn a v supermarketech se prodává od roku 1985.",
+    "Proč je to důležité? Krávy potřebují hodně polí a hodně vody. Bakterie a houby ne: rostou v nádrži, v továrně, i tam, kde půda není dobrá.",
+    "„Takže jednou už krávy nebudeme potřebovat?“ ptá se babička.\n„Možná budeme mít méně krav,“ odpovídá Luca. „Ale nejdřív bude muset být ten prášek levný. A lidi mu budou muset věřit.“",
+    "Babička chvíli přemýšlí. „Dobře. Až k nám příště přijdeš na večeři, uděláš těstoviny ty. A já je ochutnám. Ale jen trošičku!“"
+   ],
+   "b1": [
+    "Které jídlo dá nejvíc bílkovin z nejmenšího kusu země? Udělejme trochu zvláštní srovnání: kráva, sójové pole, houba a nádrž plná bakterií.",
+    "Začněme krávou. Hovězí maso je jedno z nejdražších jídel pro planetu: na kilo bílkovin je potřeba víc půdy, víc vody a víc skleníkových plynů než u skoro všech ostatních potravin. Podle velké studie z roku 2018 zabírají maso, mléko, vejce a ryby z chovu přes osmdesát procent zemědělské půdy na světě, ale dávají nám méně než dvacet procent kalorií, které sníme.",
+    "Sója je mnohem účinnější než maso: sójové pole dá mnohem víc bílkovin než stejně velká pastvina. Proto je sója jednou z rostlin, které mají vegani nejraději.",
+    "Houba Quorn je ještě zajímavější, protože nepotřebuje pole: roste ve velkých ocelových nádržích, kde se živí cukrem. Našli ji v roce 1967 ve vzorku anglické hlíny a dnes se prodává v mnoha zemích. Ale pozor: ne všechny výrobky jsou veganské, protože některé obsahují vaječný bílek.",
+    "A pak přichází skutečné překvapení: bakterie Solein. Nejedí cukr, ale oxid uhličitý a vodík, a energii jim dává elektřina. Jejich prášek obsahuje osmdesát procent bílkovin: víc než maso, víc než čočka, víc než sušená sója. Obsahuje také železo a vitamin B12, vitamin, který se ve veganské stravě shání nejhůř.",
+    "Studie z roku 2021 spočítala, že bakterie poháněné energií ze solárních panelů dají na stejné ploše mnohem víc bílkovin než sója. A továrna může stát i tam, kde nic neroste, třeba v poušti.",
+    "Jsou tedy bakterie nejlepší jídlo na světě? Zatím ne. Jejich prášek je dnes dražší než sója, továrny jsou zatím malé a elektřina musí být čistá: když pochází z uhlí, výhoda pro klima je mnohem menší.",
+    "Zatím zůstává talíř těstovin s fazolemi nebo čočky nejjednodušším a nejlevnějším způsobem, jak jíst bílkoviny bez masa. Ale závod teprve začal."
+   ]
+  },
+  "pl": {
+   "a2": [
+    "Luca ma dwadzieścia pięć lat, mieszka w Turynie i od trzech lat jest weganinem. Pewnego wieczoru czyta dziwną wiadomość: w Finlandii jest fabryka, która robi białko… z powietrza.",
+    "Jak to działa? W dużym zbiorniku żyją bakterie, malutkie i niewidoczne. Bakterie jedzą dwutlenek węgla, gaz, który wychodzi z naszych ust, kiedy oddychamy, i wodór. Energia pochodzi z prądu. Na końcu zostaje żółty proszek: nazywa się Solein i w osiemdziesięciu procentach składa się z białka.",
+    "Luca jest ciekawy i myśli o przyszłości: „Za kilka lat ten proszek trafi do supermarketów. Firmy będą go dodawać do chleba, makaronu, lodów. Ja od razu spróbuję!”",
+    "Jego babcia Rosa nie jest przekonana: „Bakterie? Na talerzu? Ja tego nigdy nie zjem!”",
+    "Luca się śmieje: „Babciu, przecież już jesz bakterie: jogurt jest pełen dobrych bakterii! A chleb? Powstaje dzięki drożdżom, a drożdże to malutki grzyb.”",
+    "I jest jeszcze jedna niespodzianka. W Anglii w 1967 roku naukowcy znaleźli w odrobinie ziemi wyjątkowy grzyb. Dziś ten grzyb rośnie w dużych zbiornikach i staje się jedzeniem bogatym w białko: nazywa się Quorn i jest sprzedawany w supermarketach od 1985 roku.",
+    "Dlaczego to ważne? Krowy potrzebują dużo pól i dużo wody. Bakterie i grzyby nie: rosną w zbiorniku, w fabryce, nawet tam, gdzie ziemia nie jest dobra.",
+    "„To znaczy, że kiedyś nie będziemy już potrzebować krów?” – pyta babcia.\n„Może będziemy mieć mniej krów – odpowiada Luca. – Ale najpierw proszek będzie musiał być tani. A ludzie będą musieli mu zaufać.”",
+    "Babcia chwilę się zastanawia. „Dobrze. Następnym razem, kiedy przyjdziesz na kolację, ty zrobisz makaron. A ja spróbuję. Ale tylko troszeczkę!”"
+   ],
+   "b1": [
+    "Które jedzenie daje najwięcej białka z najmniejszego kawałka ziemi? Zróbmy trochę dziwne porównanie: krowa, pole soi, grzyb i zbiornik pełen bakterii.",
+    "Zacznijmy od krowy. Wołowina to jedno z najdroższych jedzeń dla planety: na kilogram białka potrzeba więcej ziemi, więcej wody i więcej gazów cieplarnianych niż w przypadku prawie wszystkich innych produktów. Według dużego badania z 2018 roku mięso, mleko, jajka i ryby z hodowli zajmują ponad osiemdziesiąt procent ziemi rolnej na świecie, ale dają nam mniej niż dwadzieścia procent kalorii, które jemy.",
+    "Soja jest dużo wydajniejsza od mięsa: pole soi daje dużo więcej białka niż pastwisko tej samej wielkości. Dlatego soja jest jedną z roślin najbardziej lubianych przez wegan.",
+    "Grzyb Quorn jest jeszcze ciekawszy, bo nie potrzebuje pola: rośnie w dużych stalowych zbiornikach, gdzie żywi się cukrem. Znaleziono go w 1967 roku w próbce angielskiej ziemi i dziś sprzedaje się go w wielu krajach. Uwaga jednak: nie wszystkie produkty są wegańskie, bo niektóre zawierają białko jajka.",
+    "A potem przychodzi prawdziwa niespodzianka: bakterie Solein. Nie jedzą cukru, tylko dwutlenek węgla i wodór, a energia pochodzi z prądu. Ich proszek ma osiemdziesiąt procent białka: więcej niż mięso, więcej niż soczewica, więcej niż suszona soja. Zawiera też żelazo i witaminę B12, witaminę, którą najtrudniej znaleźć w diecie wegańskiej.",
+    "Badanie opublikowane w 2021 roku wyliczyło, że bakterie zasilane energią z paneli słonecznych dają na tej samej powierzchni dużo więcej białka niż soja. A fabryka może stać nawet tam, gdzie nic nie rośnie, nawet na pustyni.",
+    "Czy w takim razie bakterie to najlepsze jedzenie na świecie? Jeszcze nie. Dziś ich proszek kosztuje więcej niż soja, fabryki są jeszcze małe, a prąd musi być czysty: jeśli pochodzi z węgla, korzyść dla klimatu staje się dużo mniejsza.",
+    "Na razie talerz makaronu z fasolą albo soczewicy pozostaje najprostszym i najtańszym sposobem, żeby jeść białko bez mięsa. Ale wyścig dopiero się zaczął."
+   ]
+  },
+  "tr": {
+   "a2": [
+    "Luca yirmi beş yaşında, Torino’da yaşıyor ve üç yıldır vegan. Bir akşam garip bir haber okuyor: Finlandiya’da havadan… protein yapan bir fabrika var.",
+    "Nasıl çalışıyor? Büyük bir tankta çok küçük ve görünmez bakteriler yaşıyor. Bakteriler karbondioksit, yani nefes alıp verirken ağzımızdan çıkan gazı, ve hidrojen yiyor. Enerji elektrikten geliyor. Sonunda geriye sarı bir toz kalıyor: adı Solein ve yüzde sekseni protein.",
+    "Luca meraklı ve geleceği düşünüyor: “Birkaç yıl sonra bu toz süpermarketlere gelecek. Şirketler onu ekmekte, makarnada, dondurmada kullanacak. Ben hemen deneyeceğim!”",
+    "Büyükannesi Rosa ikna olmuş değil: “Bakteri mi? Tabakta mı? Ben onları asla yemem!”",
+    "Luca gülüyor: “Babaanne, sen zaten bakteri yiyorsun: yoğurt iyi bakterilerle dolu! Ya ekmek? O da çok küçük bir mantar olan maya sayesinde oluyor.”",
+    "Bir sürpriz daha var. 1967’de İngiltere’de bazı bilim insanları biraz toprağın içinde özel bir mantar buldu. Bugün o mantar büyük tanklarda büyüyor ve proteini bol bir yiyeceğe dönüşüyor: adı Quorn ve 1985’ten beri süpermarketlerde satılıyor.",
+    "Bu neden önemli? İneklerin çok tarlaya ve çok suya ihtiyacı var. Bakterilerin ve mantarların yok: bir tankta, bir fabrikada, hatta toprağın iyi olmadığı yerlerde bile büyüyorlar.",
+    "“Yani bir gün ineklere hiç ihtiyacımız kalmayacak mı?” diye soruyor büyükanne.\n“Belki daha az ineğimiz olacak,” diye cevap veriyor Luca. “Ama önce tozun ucuz olması gerekecek. İnsanların da ona güvenmesi gerekecek.”",
+    "Büyükanne biraz düşünüyor. “Peki. Bir dahaki sefere yemeğe geldiğinde makarnayı sen yapacaksın. Ben de tadına bakacağım. Ama sadece azıcık!”"
+   ],
+   "b1": [
+    "En az toprakla en çok proteini hangi yiyecek verir? Biraz garip bir karşılaştırma yapalım: bir inek, bir soya tarlası, bir mantar ve bakterilerle dolu bir tank.",
+    "İnekten başlayalım. Sığır eti, gezegen için en pahalı yiyeceklerden biri: bir kilo protein için neredeyse bütün diğer gıdalardan daha fazla toprak, daha fazla su ve daha fazla sera gazı gerekiyor. 2018’de yapılan büyük bir araştırmaya göre et, süt, yumurta ve çiftlik balığı dünyadaki tarım arazilerinin yüzde sekseninden fazlasını kaplıyor, ama yediğimiz kalorilerin yüzde yirmisinden azını veriyor.",
+    "Soya etten çok daha verimli: bir soya tarlası aynı büyüklükteki bir meradan çok daha fazla protein veriyor. Bu yüzden soya, veganların en sevdiği bitkilerden biri.",
+    "Quorn mantarı daha da ilginç, çünkü tarlaya ihtiyacı yok: büyük çelik tanklarda büyüyor ve şekerle besleniyor. 1967’de bir İngiliz toprağı örneğinde bulundu ve bugün birçok ülkede satılıyor. Ama dikkat: bütün ürünler vegan değil, çünkü bazılarında yumurta akı var.",
+    "Ve sonra asıl sürpriz geliyor: Solein bakterileri. Şeker değil, karbondioksit ve hidrojen yiyorlar; enerji de elektrikten geliyor. Ürettikleri toz yüzde seksen protein: etten, mercimekten, kuru soyadan daha fazla. Ayrıca demir ve B12 vitamini içeriyor; B12, vegan beslenmede bulunması en zor vitamin.",
+    "2021’de yayımlanan bir araştırma, güneş panellerinin enerjisiyle beslenen bakterilerin aynı alanda soyadan çok daha fazla protein verdiğini hesapladı. Üstelik fabrika hiçbir şeyin yetişmediği yerlerde, hatta bir çölde bile kurulabilir.",
+    "O hâlde bakteriler dünyanın en iyi yiyeceği mi? Henüz değil. Bugün bu toz soyadan daha pahalı, fabrikalar hâlâ küçük ve elektriğin temiz olması gerekiyor: kömürden geliyorsa iklim için avantaj çok daha küçük oluyor.",
+    "Şimdilik bir tabak fasulyeli makarna ya da mercimek, etsiz protein yemenin en basit ve en ucuz yolu olmaya devam ediyor. Ama yarış daha yeni başladı."
+   ]
+  },
+  "de": {
+   "a2": [
+    "Luca ist fünfundzwanzig, wohnt in Turin und ist seit drei Jahren Veganer. Eines Abends liest er eine seltsame Nachricht: In Finnland gibt es eine Fabrik, die Proteine macht … aus Luft.",
+    "Wie funktioniert das? In einem großen Tank leben Bakterien, winzig klein und unsichtbar. Die Bakterien fressen Kohlendioxid, das Gas, das beim Atmen aus unserem Mund kommt, und Wasserstoff. Die Energie kommt aus dem Strom. Am Ende bleibt ein gelbes Pulver übrig: Es heißt Solein und besteht zu achtzig Prozent aus Protein.",
+    "Luca ist neugierig und denkt an die Zukunft: „In ein paar Jahren wird dieses Pulver in die Supermärkte kommen. Die Firmen werden es für Brot, Nudeln und Eis benutzen. Ich werde es sofort probieren!“",
+    "Seine Oma Rosa ist nicht überzeugt: „Bakterien? Auf dem Teller? Die werde ich nie essen!“",
+    "Luca lacht: „Oma, du isst doch schon Bakterien: Joghurt ist voller guter Bakterien! Und das Brot? Das gibt es dank der Hefe, und Hefe ist ein winziger Pilz.“",
+    "Und es gibt noch eine Überraschung. In England haben Wissenschaftler 1967 in ein bisschen Erde einen besonderen Pilz gefunden. Heute wächst dieser Pilz in großen Tanks und wird zu einem Lebensmittel mit viel Protein: Er heißt Quorn und wird seit 1985 in Supermärkten verkauft.",
+    "Warum ist das wichtig? Kühe brauchen viele Felder und viel Wasser. Bakterien und Pilze nicht: Sie wachsen in einem Tank, in einer Fabrik, sogar dort, wo der Boden schlecht ist.",
+    "„Dann werden wir eines Tages keine Kühe mehr brauchen?“, fragt die Oma.\n„Vielleicht werden wir weniger Kühe haben“, antwortet Luca. „Aber zuerst muss das Pulver billig werden. Und die Leute müssen ihm vertrauen.“",
+    "Die Oma denkt ein bisschen nach. „Na gut. Wenn du das nächste Mal zum Abendessen kommst, machst du die Nudeln. Und ich probiere sie. Aber nur ein kleines bisschen!“"
+   ],
+   "b1": [
+    "Welches Lebensmittel liefert am meisten Protein mit am wenigsten Land? Machen wir einen etwas seltsamen Vergleich: eine Kuh, ein Sojafeld, ein Pilz und ein Tank voller Bakterien.",
+    "Fangen wir mit der Kuh an. Rindfleisch ist eines der teuersten Lebensmittel für den Planeten: Für ein Kilo Protein braucht man mehr Land, mehr Wasser und mehr Treibhausgase als für fast alle anderen Lebensmittel. Laut einer großen Studie von 2018 belegen Fleisch, Milch, Eier und Fisch aus Zucht mehr als achtzig Prozent der landwirtschaftlichen Fläche der Welt, liefern uns aber weniger als zwanzig Prozent der Kalorien, die wir essen.",
+    "Soja ist viel effizienter als Fleisch: Ein Sojafeld liefert viel mehr Protein als eine gleich große Weide. Deshalb ist Soja eine der beliebtesten Pflanzen bei Veganern.",
+    "Der Quorn-Pilz ist noch interessanter, weil er kein Feld braucht: Er wächst in großen Stahltanks, wo er sich von Zucker ernährt. Er wurde 1967 in einer englischen Bodenprobe gefunden und wird heute in vielen Ländern verkauft. Aber Achtung: Nicht alle Produkte sind vegan, denn manche enthalten Eiklar.",
+    "Und dann kommt die echte Überraschung: die Bakterien von Solein. Sie fressen keinen Zucker, sondern Kohlendioxid und Wasserstoff, und die Energie kommt aus Strom. Ihr Pulver besteht zu achtzig Prozent aus Protein: mehr als Fleisch, mehr als Linsen, mehr als getrocknete Sojabohnen. Es enthält auch Eisen und Vitamin B12, das Vitamin, das man in einer veganen Ernährung am schwersten findet.",
+    "Eine Studie von 2021 hat berechnet, dass Bakterien, die mit Energie aus Solarmodulen betrieben werden, auf derselben Fläche viel mehr Protein liefern als Soja. Und die Fabrik kann sogar dort stehen, wo nichts wächst, sogar in einer Wüste.",
+    "Sind Bakterien also das beste Lebensmittel der Welt? Noch nicht. Heute kostet ihr Pulver mehr als Soja, die Fabriken sind noch klein und der Strom muss sauber sein: Wenn er aus Kohle kommt, wird der Vorteil fürs Klima viel kleiner.",
+    "Im Moment bleibt ein Teller Nudeln mit Bohnen oder Linsen der einfachste und günstigste Weg, Protein ohne Fleisch zu essen. Aber das Rennen hat gerade erst begonnen."
+   ]
+  },
+  "ja": {
+   "a2": [
+    "ルカは25歳。トリノに住んでいて、3年前からヴィーガンです。ある晩、ルカは不思議なニュースを読みます。フィンランドに、空気から……たんぱく質を作る工場があるというのです。",
+    "どうやって作るのでしょうか。大きなタンクの中に、とても小さくて目に見えない細菌がすんでいます。細菌が食べるのは、二酸化炭素（私たちが息をするときに口から出るガス）と水素です。エネルギーは電気から来ます。最後に黄色い粉が残ります。名前はSoleinで、その80パーセントがたんぱく質です。",
+    "ルカは好奇心いっぱいで、未来のことを考えます。「何年かしたら、この粉はスーパーに並ぶだろう。会社はパンやパスタやアイスクリームに使うだろう。ぼくはすぐに食べてみるよ！」",
+    "おばあさんのローザは納得していません。「細菌？ お皿の上に？ 私は絶対に食べないよ！」",
+    "ルカは笑います。「おばあちゃん、もう細菌を食べているよ。ヨーグルトはいい細菌でいっぱいだもの！ パンは？ パンができるのは酵母のおかげで、酵母はとても小さな菌なんだよ。」",
+    "そして、もうひとつ驚くことがあります。1967年、イギリスで何人かの科学者が、少しの土の中から特別な菌を見つけました。今、その菌は大きなタンクで育ち、たんぱく質たっぷりの食べ物になります。名前はQuornといい、1985年からスーパーで売られています。",
+    "なぜ大切なのでしょうか。牛にはたくさんの畑とたくさんの水が必要です。細菌や菌は違います。タンクの中、工場の中で育ちます。土がよくない場所でも大丈夫です。",
+    "「じゃあ、いつか牛はいらなくなるの？」とおばあさんがたずねます。\n「牛は少なくなるかもしれないね」とルカは答えます。「でも、まず粉が安くならないといけない。それに、みんなが信用しないといけないんだ。」",
+    "おばあさんは少し考えます。「いいわよ。今度晩ごはんに来たら、パスタはあなたが作ってね。私は味見をするから。でも、ほんの少しだけよ！」"
+   ],
+   "b1": [
+    "いちばん少ない土地で、いちばん多くのたんぱく質をくれる食べ物はどれでしょう。少し変わった比較をしてみましょう。牛、大豆畑、菌、そして細菌でいっぱいのタンクです。",
+    "まずは牛から。牛肉は地球にとって最も「高くつく」食べ物のひとつです。たんぱく質1キロを作るのに、ほとんどほかのどの食べ物よりも多くの土地、多くの水、多くの温室効果ガスが必要です。2018年の大規模な研究によると、肉、牛乳、卵、養殖の魚は世界の農地の80パーセント以上を使っているのに、私たちが食べるカロリーの20パーセント未満しか生み出していません。",
+    "大豆は肉よりずっと効率がいいです。大豆畑は、同じ広さの牧草地よりずっと多くのたんぱく質を生みます。だから大豆は、ヴィーガンの人に最も愛されている植物のひとつです。",
+    "Quornの菌はもっと興味深いです。畑が必要ないからです。大きな鋼鉄のタンクの中で、砂糖を食べて育ちます。1967年にイギリスの土のサンプルから見つかり、今では多くの国で売られています。ただし注意が必要です。卵白が入っている製品もあるので、すべてがヴィーガンではありません。",
+    "そして本当の驚きは、Soleinの細菌です。砂糖ではなく、二酸化炭素と水素を食べ、エネルギーは電気から来ます。できる粉の80パーセントはたんぱく質。肉よりも、レンズ豆よりも、乾燥大豆よりも多いのです。鉄分とビタミンB12も含んでいます。B12は、ヴィーガンの食事で最もとりにくいビタミンです。",
+    "2021年に発表された研究では、ソーラーパネルのエネルギーで育てた細菌は、同じ面積で大豆よりずっと多くのたんぱく質を生むと計算されました。しかも工場は、何も育たない場所、たとえば砂漠にも建てられます。",
+    "では、細菌は世界で最高の食べ物なのでしょうか。まだそうとは言えません。今のところ、この粉は大豆より高く、工場もまだ小さいです。それに電気はクリーンでなければなりません。石炭から作った電気なら、気候にとってのメリットはずっと小さくなります。",
+    "今のところ、たんぱく質を肉なしでとるいちばん簡単で安い方法は、豆入りのパスタやレンズ豆の一皿です。でも、競争は始まったばかりです。"
+   ]
+  }
+ }
+}

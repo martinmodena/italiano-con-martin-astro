@@ -1422,3 +1422,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Dove**: `vocabolario/onomatopee.html` (+ 9 lingue), prima delle lezioni sugli animali; sitemap, audit e titoli SEO aggiornati.
 - **Immagini**: Seedream 5.0 Flash (0,88 $ per 44 foto + 5 rifatte), testata gratis con Z-Image-Turbo. Prompt in `docs/prompt-immagini-onomatopee.md`.
 - **Regola nuova**: le parole possono ripetersi tra le schede (Martin: «non mi importa molto che quei vocaboli siano anche in altre schede»).
+
+## 2026-12-10 - Lettura «Proteine dall’aria: batteri e funghi nel piatto»
+
+- **Richiesta di Martin**: dopo il caso Solein, un articolo sulle proteine fatte con batteri e funghi, per chi è vegano e per chi ha a cuore il pianeta e l’economia; «vai direttamente, crea anche versione A2».
+- **Cosa**: lettura di scienza a tre livelli. A2 futuro semplice (Luca, vegano, e la nonna Rosa: «Io non li mangerò mai!»), B1 comparativo e superlativo (mucca, soia, fungo del Quorn e batteri a confronto), B2 congiuntivo presente (il parere dell’EFSA, i tre problemi: prezzo, energia, fiducia; la fermentazione di precisione; l’etichetta per i vegani).
+- **Dove**: `letture/proteine-dall-aria-batteri-e-funghi.html` (+ 9 lingue), categoria «Corpo e salute» accanto a «Quante proteine ci servono», indici A2, B1, B2; dati in `scripts/data/scienza-it-proteine.mjs` e `scienza-i18n-proteine.mjs`, riga in `pt/paginas.mjs`. Glossario di 61 parole con la traduzione per paragrafo di A2 e B1 in 9 lingue; PDF delle 10 lingue e raccolte per livello rifatte.
+- **Fatti**: verificati il 2026-12-10. Solein: 80 % di proteine, ferro e B12, fabbrica di Vantaa dal 2024 (fino a 160 t/anno), parere positivo dell’EFSA di novembre 2026, via libera europeo atteso nel 2027, Singapore dal 2022. Il Quorn ha nelle fonti 1967 (scoperta) e 1985 (vendita). L’idea che la NASA studiasse questi batteri negli anni Sessanta è stata lasciata fuori: non verificata. Sette fonti con link (DOI controllati su Crossref).
+- **Testata**: Z-Image-Turbo, gratis; il modello aveva messo un pezzo di formaggio, tolto con un ritaglio. Prompt in `docs/prompt-immagini-proteine-aria-2026-12-10.md`.

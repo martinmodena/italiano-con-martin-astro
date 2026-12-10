@@ -229,6 +229,11 @@ export const PAGES = [
     it: 'letture/la-concentrazione-perduta.html',
     pt: 'pt/leituras/a-concentracao-perdida-e-como-recupera-la.html',
   },
+  // Proteine dall’aria (2026-12-10)
+  {
+    it: 'letture/proteine-dall-aria-batteri-e-funghi.html',
+    pt: 'pt/leituras/proteinas-do-ar-bacterias-e-fungos-no-prato.html',
+  },
   // Categorie e livelli delle letture (2026-10-29): le scrive create-reading-categories.mjs.
   { it: 'letture/emma-in-italia/index.html', pt: 'pt/leituras/emma-na-italia/index.html', own: true },
   { it: 'letture/animali-e-natura/index.html', pt: 'pt/leituras/animais-e-natureza/index.html', own: true },

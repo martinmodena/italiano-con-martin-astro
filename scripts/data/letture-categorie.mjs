@@ -22,6 +22,7 @@ export const CATEGORY_OF = {
     ].map((file) => [`letture/${file}`, 'natura'])
   ),
   'letture/proteine-quante-ne-servono': 'salute',
+  'letture/proteine-dall-aria-batteri-e-funghi': 'salute',
   'letture/integratori-per-la-palestra': 'salute',
   'letture/latte-materno': 'salute',
   'letture/la-meraviglia-del-dna': 'salute',

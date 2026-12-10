@@ -7,6 +7,7 @@
 // Generatore: scripts/create-science-stories.mjs (poi create-level-readings.mjs).
 
 import { CONCENTRAZIONE } from './scienza-it-concentrazione.mjs';
+import { PROTEINE_ARIA } from './scienza-it-proteine.mjs';
 
 // Link delle fonti (dal 2026-10-17): DOI quando c'è, altrimenti la pagina ufficiale.
 const a = (href, text) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
@@ -1874,4 +1875,5 @@ export const SCIENZA = [
     ],
   },
   CONCENTRAZIONE,
+  PROTEINE_ARIA,
 ];
