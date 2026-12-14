@@ -1406,6 +1406,7 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Come**: iframe `youtube-nocookie.com` con `loading="lazy"` e `rel=0` (niente peso sul sito, nessun cookie finché non si preme play). Per le altre lingue copiare la stessa sezione cambiando ID del video, titolo e testi.
 - `scripts/update-teacher-journey.mjs` scrive in `legacy-html` (congelato): non serve aggiornarlo.
 - **2026-12-08**: `scripts/pt/build-pt.mjs` toglie la sezione `about-video` dalla pagina spagnola prima di costruire «Sobre nós», così il video spagnolo non finisce nella pagina portoghese. Il video brasiliano, quando ci sarà, va aggiunto lì.
+- **2026-12-14**: Martin vuole rifare il video spagnolo, quindi la sezione `about-video` è stata tolta da «Quiénes somos». Stile in `public/styles.css` e filtro in `build-pt.mjs` restano: per il video nuovo basta rimettere la sezione (vedi sopra) con il nuovo ID.
 
 ## 2026-12-08 - Vocabolario: «Al bar e al ristorante»
 
