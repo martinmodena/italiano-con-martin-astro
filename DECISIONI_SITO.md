@@ -1283,7 +1283,7 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Guardia**: `scripts/audit-size.mjs` nel deploy avvisa da 900 MB o se un PDF supera 1,6 MB; non blocca.
 - **Cloudflare** resta copia di riserva, aggiornata dal workflow. GitHub Pages non ammette siti rivolti soprattutto alle vendite: il sito è didattico e gratuito ma promuove lezioni, zona grigia.
 - **Copia fuori da Google** (Martin: «Sì, metti noindex»): `X-Robots-Tag: noindex` in `public/_headers` solo per l'host `italianoconmartin.astro-pages-site.workers.dev`, così non segue il dominio se un giorno passasse a Cloudflare; GitHub Pages ignora quel file. `"preview_urls": false` in `wrangler.jsonc` chiude le anteprime delle singole versioni (`<versione>-italianoconmartin…`), che erano altri doppioni senza noindex. Il sito vero e i suoi PDF restano indicizzabili.
-- **Cache sulla copia Cloudflare (2026-12-18, test chiesto da Martin)**: in `public/_headers`, solo per l'host workers.dev, `Cache-Control: public, max-age=604800` (7 giorni) su `/assets/*` e `/pdf/*`; le pagine HTML restano a `max-age=0` (il browser ricontrolla con l'ETag). Sicuro perché CSS e JS hanno `?v=<impronta>`. Su GitHub Pages la cache resta 10 minuti e non si può cambiare.
+- **Cache sulla copia Cloudflare (2026-12-18, test chiesto da Martin)**: in `public/_headers`, solo per l'host workers.dev, `Cache-Control: public, max-age=2592000` (30 giorni, prima 7: Martin «fai un mese») su `/assets/*` e `/pdf/*`; le pagine HTML restano a `max-age=0` (il browser ricontrolla con l'ETag). Sicuro perché CSS e JS hanno `?v=<impronta>`. Su GitHub Pages la cache resta 10 minuti e non si può cambiare.
 
 ## 2026-11-22 — Pagine più leggere
 
