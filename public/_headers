@@ -13,3 +13,19 @@ https://italianoconmartin.astro-pages-site.workers.dev/assets/*
 
 https://italianoconmartin.astro-pages-site.workers.dev/pdf/*
   Cache-Control: public, max-age=2592000
+
+# File in radice della home (CSS e JS hanno ?v=<impronta>, quindi la cache lunga è sicura).
+https://italianoconmartin.astro-pages-site.workers.dev/styles.css
+  Cache-Control: public, max-age=2592000
+
+https://italianoconmartin.astro-pages-site.workers.dev/script.js
+  Cache-Control: public, max-age=2592000
+
+https://italianoconmartin.astro-pages-site.workers.dev/favicon.png
+  Cache-Control: public, max-age=2592000
+
+https://italianoconmartin.astro-pages-site.workers.dev/favicon.ico
+  Cache-Control: public, max-age=2592000
+
+https://italianoconmartin.astro-pages-site.workers.dev/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
