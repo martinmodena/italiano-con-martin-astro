@@ -5,27 +5,27 @@
 https://italianoconmartin.astro-pages-site.workers.dev/*
   X-Robots-Tag: noindex
 
-# Cache nel browser per la copia su workers.dev (test del 2026-12-18): 30 giorni per immagini,
-# audio, js/css di /assets e PDF; dopo, il browser ricontrolla con l'ETag (risposta 304).
-# Le pagine HTML restano a max-age=0 (sempre aggiornate). GitHub Pages ignora questo file.
-https://italianoconmartin.astro-pages-site.workers.dev/assets/*
+# Cache nel browser (Cloudflare; GitHub Pages ignora questo file): 30 giorni per immagini, audio,
+# js/css di /assets, PDF e file in radice (CSS e JS hanno ?v=<impronta>, quindi è sicuro).
+# Dopo, il browser ricontrolla con l'ETag (risposta 304). Le pagine HTML restano a max-age=0.
+# Senza host: valgono sia per la copia workers.dev sia per italianoconmartin.com (trasloco 2026-12-19).
+/assets/*
   Cache-Control: public, max-age=2592000
 
-https://italianoconmartin.astro-pages-site.workers.dev/pdf/*
+/pdf/*
   Cache-Control: public, max-age=2592000
 
-# File in radice della home (CSS e JS hanno ?v=<impronta>, quindi la cache lunga è sicura).
-https://italianoconmartin.astro-pages-site.workers.dev/styles.css
+/styles.css
   Cache-Control: public, max-age=2592000
 
-https://italianoconmartin.astro-pages-site.workers.dev/script.js
+/script.js
   Cache-Control: public, max-age=2592000
 
-https://italianoconmartin.astro-pages-site.workers.dev/favicon.png
+/favicon.png
   Cache-Control: public, max-age=2592000
 
-https://italianoconmartin.astro-pages-site.workers.dev/favicon.ico
+/favicon.ico
   Cache-Control: public, max-age=2592000
 
-https://italianoconmartin.astro-pages-site.workers.dev/apple-touch-icon.png
+/apple-touch-icon.png
   Cache-Control: public, max-age=2592000
