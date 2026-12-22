@@ -5,8 +5,8 @@
 // .story-text e le rende cliccabili. Così lo stesso brano vale per tutte e 9
 // le lingue e i PDF restano puliti.
 //
-// Al clic si apre un riquadro con: la parola, la pronuncia (speechSynthesis,
-// come nelle schede di vocabolario), la traduzione nella lingua della pagina
+// Al clic si apre un riquadro con: la parola, la pronuncia (voce di Isabella,
+// audio-isabella.js, come nelle schede di vocabolario), la traduzione nella lingua della pagina
 // e una frase d'esempio in italiano.
 (function () {
   const script = document.currentScript;
@@ -231,11 +231,9 @@
     riquadro.addEventListener('click', (evento) => evento.stopPropagation());
 
     const parla = riquadro.querySelector('.gloss-speak');
-    if ('speechSynthesis' in window) {
-      parla.hidden = false;
-      parla.textContent = '🔊 ' + testo.ascolta;
-      parla.addEventListener('click', () => pronuncia(parla.dataset.word || '', 0.85));
-    }
+    parla.hidden = false;
+    parla.textContent = '🔊 ' + testo.ascolta;
+    parla.addEventListener('click', () => window.voceItaliana.parla(parla.dataset.word, 0.85));
     return riquadro;
   }
 
@@ -280,7 +278,7 @@
   }
 
   // Una frase d'esempio: la parola in grassetto (in qualunque delle sue forme)
-  // e, se il browser sa parlare, un pulsantino per ascoltarla.
+  // e un pulsantino per ascoltarla.
   function rigaEsempio(frase, voce) {
     const riga = document.createElement('li');
     const forme = new Set([voce.parola, ...(voce.forme || []), ...(voce.formeEsempi || [])].map(normalizza));
@@ -296,24 +294,14 @@
       ultimo = corrispondenza.index + corrispondenza[0].length;
     }
     riga.append(frase.slice(ultimo));
-    if ('speechSynthesis' in window) {
-      const ascolta = document.createElement('button');
-      ascolta.type = 'button';
-      ascolta.className = 'gloss-say';
-      ascolta.textContent = '🔊';
-      ascolta.setAttribute('aria-label', testo.ascolta);
-      ascolta.addEventListener('click', () => pronuncia(frase, 0.9));
-      riga.append(' ', ascolta);
-    }
+    const ascolta = document.createElement('button');
+    ascolta.type = 'button';
+    ascolta.className = 'gloss-say';
+    ascolta.textContent = '🔊';
+    ascolta.setAttribute('aria-label', testo.ascolta);
+    ascolta.addEventListener('click', () => window.voceItaliana.parla(frase, 0.9));
+    riga.append(' ', ascolta);
     return riga;
-  }
-
-  function pronuncia(testoDaDire, velocita) {
-    speechSynthesis.cancel();
-    const voce = new SpeechSynthesisUtterance(testoDaDire);
-    voce.lang = 'it-IT';
-    voce.rate = velocita;
-    speechSynthesis.speak(voce);
   }
 
   function posiziona(bottone) {
@@ -340,7 +328,7 @@
   function chiudi() {
     if (!riquadro || riquadro.hidden) return;
     riquadro.hidden = true;
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    window.voceItaliana.ferma();
     if (attivo) {
       attivo.setAttribute('aria-expanded', 'false');
       attivo.focus({ preventScroll: true });

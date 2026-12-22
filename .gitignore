@@ -27,3 +27,6 @@ pnpm-lock.yaml
 .astro
 # migration diagnostics
 work/migration/
+
+# audio di Isabella: stanno su R2 (scripts/generate-isabella-audio.py)
+work/audio-isabella/

@@ -60,14 +60,8 @@
   };
 
   document.querySelectorAll('.speak-word').forEach((button) =>
-    button.addEventListener('click', () => {
-      if (!('speechSynthesis' in window)) return;
-      speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(button.dataset.word || '');
-      utterance.lang = 'it-IT';
-      utterance.rate = 0.85;
-      speechSynthesis.speak(utterance);
-    })
+    // Voce di Isabella (audio-isabella.js, caricato da SiteLayout.astro).
+    button.addEventListener('click', () => window.voceItaliana.parla(button.dataset.word, 0.85))
   );
 
   const normalize = (value) =>
