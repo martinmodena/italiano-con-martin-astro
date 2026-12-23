@@ -1457,3 +1457,9 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Dove stanno**: bucket R2 `italianoconmartin-audio`, dominio pubblico `audio.italianoconmartin.com` (TLS minimo 1.2), cache di un anno. Il sito non cresce di peso né di numero di file.
 - **Come funziona**: `public/assets/audio-isabella.js` ricava il nome del file dal testo; se l'mp3 manca parla la voce del browser, come prima. Le parentesi delle schede non si leggono («credere (a)» → «credere»), i plurali sì («il dito, le dita»).
 - **Caricamento**: Cloudflare accetta 1.200 richieste ogni 5 minuti e un errore solo ferma tutto il `bulk put` di wrangler; `scripts/upload-isabella-audio.py` va a lotti di 75 e riprova da solo.
+
+## 2026-12-23 — Cloudflare diventa la pubblicazione principale
+
+- **Il difetto**: il workflow trattava ancora Cloudflare come copia (`continue-on-error`): se la pubblicazione lì falliva, risultava tutto verde e i visitatori vedevano la versione vecchia. Ora un errore su Cloudflare fa fallire il workflow, dopo tre tentativi; anche il segreto mancante è un errore. IndexNow parte dopo Cloudflare, senza aspettare GitHub Pages.
+- **GitHub Pages si abbandona a inizio gennaio 2027** (idea di Martin, dopo due o tre settimane di prova di Cloudflare). Il sito pesa 948 MB su 1.000; Cloudflare non ha limite di peso totale ma di 20.000 file (oggi circa 12.700 in `dist/`).
+- **Ordine da rispettare**: 1) togliere dal DNS i 4 record A di GitHub e il CNAME www, mettendo al loro posto record segnaposto Proxied, così la Worker Route continua a rispondere senza interruzioni; 2) controllare tutte le pagine e i redirect; 3) solo dopo togliere il job `deploy` e spegnere Pages. Mai il contrario: il dominio punterebbe a un servizio spento che altri potrebbero rivendicare. Il repository e le GitHub Actions restano.

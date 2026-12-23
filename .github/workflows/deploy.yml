@@ -1,4 +1,4 @@
-name: Build Astro site and publish to GitHub Pages
+name: Build Astro site and publish to Cloudflare
 
 on:
   push:
@@ -19,7 +19,6 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     env:
-      # Vuoto finché il segreto non esiste: allora i passi Cloudflare vengono saltati.
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - name: Checkout
@@ -83,20 +82,25 @@ jobs:
         with:
           path: ./dist
 
-      # Copia di riserva su Cloudflare (vedi DECISIONI_SITO.md, 2026-11-22): il sito vero
-      # è GitHub Pages; un errore qui non blocca la pubblicazione su GitHub.
+      # Il sito vero è su Cloudflare dal 2026-12-19 (DECISIONI_SITO.md, 2026-12-23): se qui
+      # qualcosa fallisce, tutta la pubblicazione risulta fallita. Mai continue-on-error.
       - name: Prepare dist for Cloudflare (301 redirects)
-        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
-        continue-on-error: true
         run: node scripts/cloudflare-redirects.mjs
 
       - name: Deploy to Cloudflare
-        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
-        continue-on-error: true
         env:
           CLOUDFLARE_ACCOUNT_ID: dfadfc59a5742cb8154b187ad7035d4f
-        run: npx -y wrangler@4.164.0 deploy
+        # Tre tentativi: un errore momentaneo di Cloudflare non deve lasciare online la versione vecchia.
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Manca il segreto CLOUDFLARE_API_TOKEN: il sito non è stato pubblicato."; exit 1; fi
+          for i in 1 2 3; do
+            npx -y wrangler@4.164.0 deploy && exit 0
+            if [ "$i" -lt 3 ]; then sleep 60; fi
+          done
+          echo "::error::Pubblicazione su Cloudflare fallita: online c'è ancora la versione precedente."
+          exit 1
 
+  # Copia di riserva su GitHub Pages (da togliere a gennaio 2027).
   deploy:
     environment:
       name: github-pages
@@ -114,7 +118,7 @@ jobs:
   indexnow:
     # Avvisa Bing delle pagine cambiate (scripts/indexnow.mjs). Non blocca mai la pubblicazione.
     runs-on: ubuntu-latest
-    needs: deploy
+    needs: publish
     continue-on-error: true
     steps:
       - name: Checkout
