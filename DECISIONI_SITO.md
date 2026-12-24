@@ -1469,3 +1469,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Martin**: «proviamo con il glossario». Nove letture erano ancora senza parole cliccabili e traduzione per paragrafo. Fatta **«La biblioteca nell'androne»**: 63 parole con tre esempi, testo A2 e B1 tradotto in 9 lingue, 204 mp3 nuovi di Isabella su R2. In giapponese i piani hanno anche il numero italiano (il terzo piano è il 4階), perché lì si conta dal piano terra.
 - **Restano 8**: castoro, rondone, ornitorinco, medusa, tardigrado, «La concentrazione perduta», integratori per la palestra, «Proteine: quante ne servono».
 - **Dominio**: Martin valuta di trasferire italianoconmartin.com da register.it a Cloudflare Registrar (11,17 $ l'anno prima delle tasse). Il registro .com dà il dominio «active», senza blocchi, con scadenza 2027-07-13; DNSSEC ancora spento: riattivarlo a trasferimento finito.
+
+## 2026-12-24 — Errori 404 di Search Console: vecchi PDF rimandati alla loro pagina
+
+- **Martin**: «Sistema i 404». Dei 23 indirizzi segnalati, 20 erano PDF dei livelli tolti il 2026-09-29. Tutti i 513 PDF tolti quel giorno, non solo i 20 già visti da Google, ora vanno con un 301 alla pagina della loro storia o lettura, nella stessa lingua.
+- **Dove**: `scripts/data/redirect-extra.json` (vecchio indirizzo → pagina), letto da `scripts/cloudflare-redirects.mjs`. Se un PDF torna, il file vince e il redirect si salta da solo; se una pagina di arrivo sparisce, la pubblicazione si ferma. C'è anche un indirizzo turco storpiato (`karšnca` → `karınca`).
+- **Restano 404 di proposito**: `/favole/il-lupo-e-lagnello.html` (favola mai esistita sul sito) e `/pdf/ja/` seguito da caratteri illeggibili.
+- **Limite da tenere d'occhio**: le regole sono 1.513 su 2.000 permesse da Cloudflare; lo script si ferma se si supera il limite.
+- **Dati dello stesso giorno**: 3.000 pagine indicizzate e 446 escluse (565 e 569 il 4 ottobre); 1.790 clic da Google in 28 giorni; circa 14.600 visite in 30 giorni su Cloudflare.

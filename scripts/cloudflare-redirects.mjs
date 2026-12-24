@@ -44,6 +44,18 @@ for (const file of walk(DIST)) {
   files.push(file);
 }
 
+// Indirizzi tolti che non hanno una pagina HTML di redirect: PDF dei livelli eliminati il 2026-09-29
+// e indirizzi storpiati visti in Search Console (DECISIONI_SITO.md, 2026-12-24).
+const extra = JSON.parse(readFileSync(new URL('./data/redirect-extra.json', import.meta.url), 'utf8'));
+let extraCount = 0;
+for (const [from, target] of Object.entries(extra)) {
+  // Se il file è tornato (livello rifatto), vince il file: su Cloudflare un redirect lo nasconderebbe.
+  if (existsSync(join(DIST, from))) continue;
+  if (!existsSync(join(DIST, target))) throw new Error(`Destinazione inesistente: ${from} -> ${target}`);
+  rules.push(`${encodeURI(from)} ${encodeURI(target)} 301`);
+  extraCount++;
+}
+
 // Le destinazioni non devono essere a loro volta pagine di redirect (catene).
 const sources = new Set(rules.map((r) => r.split(' ')[0]));
 for (const r of rules) {
@@ -69,4 +81,6 @@ if (!dryRun) {
   // File che servono solo a GitHub Pages o al repository: Cloudflare non li pubblica.
   writeFileSync(join(DIST, '.assetsignore'), 'CNAME\nREADME.md\n.assetsignore\n');
 }
-console.log(`${dryRun ? '[prova] ' : ''}${rules.length} regole in _redirects, ${files.length} pagine HTML ${dryRun ? 'da togliere' : 'tolte'} da dist/.`);
+console.log(
+  `${dryRun ? '[prova] ' : ''}${rules.length} regole in _redirects, ${extraCount} da redirect-extra.json, ${files.length} pagine HTML ${dryRun ? 'da togliere' : 'tolte'} da dist/.`
+);

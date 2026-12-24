@@ -309,7 +309,7 @@ Aggiungere una pagina nuova significa creare il frammento in `src/html/` e la pa
 
 - **Mescolanza delle lingue: vale `REGOLE_LINGUE.md`, sempre.** In sintesi: l'italiano è ciò che si impara (brani, esempi, coniugazioni, forme citate, domande di comprensione) e non si traduce mai, marcato `lang="it"`; la lingua del visitatore è ciò che spiega (menu, titoli, spiegazioni, istruzioni, etichette, attributi `alt`/`aria-label`/`data-hint`, SEO) e va tradotta al 100%. Il marchio «Italiano con Martin» e i nomi Martin e Licia non si traducono in nessuna lingua. Prima di tradurre in automatico vanno protetti i blocchi della lingua-oggetto: la lista in `scripts/generate-localized-resources.mjs` è incompleta e ha già rotto centinaia di pagine.
 
-- Gli URL pubblici non si cambiano: sono indicizzati. I vecchi percorsi restano come redirect `noindex` in `public/`.
+- Gli URL pubblici non si cambiano: sono indicizzati. I vecchi percorsi restano come redirect `noindex` in `public/`. Un PDF tolto dal sito va aggiunto a `scripts/data/redirect-extra.json` (vecchio indirizzo → pagina), che diventa un 301 su Cloudflare (limite: 2.000 regole in tutto, 1.513 il 2026-12-24).
 
 - **Si pubblica senza chiedere** (Martin, 2026-10-07: «non serve il mio permesso, mi fido di te»): quando il lavoro è finito e gli audit qui sopra passano, commit e push su `main` direttamente.
 
