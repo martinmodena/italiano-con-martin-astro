@@ -1,0 +1,1762 @@
+{
+  "id": "la-biblioteca-nell-androne",
+  "nota": "Glossario e traduzione della lettura: formato descritto in AGENTS.md (vedi anche il-lago-di-yogurt.json).",
+  "voci": [
+    {
+      "parola": "il condominio",
+      "forme": [
+        "condominio"
+      ],
+      "formeEsempi": [
+        "condomini"
+      ],
+      "esempi": [
+        "Abito in un condominio di sei piani.",
+        "Nel mio condominio ci sono dodici famiglie.",
+        "È un condominio tranquillo."
+      ],
+      "traduzioni": {
+        "en": "apartment building",
+        "es": "edificio de pisos, bloque de vecinos",
+        "pt": "prédio, condomínio",
+        "fr": "immeuble (en copropriété)",
+        "cs": "bytový dům",
+        "pl": "blok mieszkalny",
+        "tr": "apartman",
+        "de": "Mehrfamilienhaus",
+        "ja": "集合住宅、マンション"
+      }
+    },
+    {
+      "parola": "l’androne",
+      "forme": [
+        "androne"
+      ],
+      "esempi": [
+        "La bicicletta è nell’androne.",
+        "L’androne del palazzo è buio.",
+        "Ti aspetto nell’androne, fuori piove."
+      ],
+      "traduzioni": {
+        "en": "entrance hall (of a building)",
+        "es": "portal, entrada del edificio",
+        "pt": "hall de entrada do prédio",
+        "fr": "hall d’entrée (d’un immeuble)",
+        "cs": "vchodová chodba domu",
+        "pl": "hol wejściowy w budynku",
+        "tr": "apartman girişi",
+        "de": "Hausflur, Eingangsbereich",
+        "ja": "(建物の)玄関ホール"
+      }
+    },
+    {
+      "parola": "la cassetta della posta",
+      "forme": [
+        "cassette"
+      ],
+      "formeEsempi": [
+        "cassetta"
+      ],
+      "esempi": [
+        "C’è una lettera nella cassetta della posta.",
+        "Le cassette della posta sono vicino alla porta.",
+        "Apro la cassetta ogni mattina."
+      ],
+      "traduzioni": {
+        "en": "letterbox, mailbox",
+        "es": "buzón",
+        "pt": "caixa de correio",
+        "fr": "boîte aux lettres",
+        "cs": "poštovní schránka",
+        "pl": "skrzynka na listy",
+        "tr": "posta kutusu",
+        "de": "Briefkasten",
+        "ja": "郵便受け"
+      }
+    },
+    {
+      "parola": "lo scaffale",
+      "forme": [
+        "scaffale"
+      ],
+      "formeEsempi": [
+        "scaffali"
+      ],
+      "esempi": [
+        "I libri sono sullo scaffale.",
+        "Lo scaffale in alto è pieno.",
+        "Al supermercato gli scaffali sono lunghi."
+      ],
+      "traduzioni": {
+        "en": "shelf, set of shelves",
+        "es": "estantería",
+        "pt": "estante, prateleira",
+        "fr": "étagère",
+        "cs": "regál, police",
+        "pl": "regał, półka",
+        "tr": "raf",
+        "de": "Regal",
+        "ja": "棚"
+      }
+    },
+    {
+      "parola": "vuoto",
+      "forme": [
+        "vuoto"
+      ],
+      "formeEsempi": [
+        "vuota",
+        "vuoti"
+      ],
+      "esempi": [
+        "Il frigorifero è vuoto.",
+        "La bottiglia è vuota.",
+        "Dopo la festa i piatti erano vuoti."
+      ],
+      "traduzioni": {
+        "en": "empty",
+        "es": "vacío",
+        "pt": "vazio",
+        "fr": "vide",
+        "cs": "prázdný",
+        "pl": "pusty",
+        "tr": "boş",
+        "de": "leer",
+        "ja": "空の"
+      }
+    },
+    {
+      "parola": "trasformare",
+      "forme": [
+        "trasformarlo"
+      ],
+      "formeEsempi": [
+        "trasformare",
+        "trasformato",
+        "trasforma"
+      ],
+      "esempi": [
+        "Voglio trasformare il garage in uno studio.",
+        "Hanno trasformato la vecchia scuola in un museo.",
+        "La neve trasforma la città."
+      ],
+      "traduzioni": {
+        "en": "to turn into, to transform",
+        "es": "transformar, convertir",
+        "pt": "transformar",
+        "fr": "transformer",
+        "cs": "přeměnit",
+        "pl": "przekształcić, zamienić",
+        "tr": "dönüştürmek",
+        "de": "umwandeln, verwandeln",
+        "ja": "~を…に変える"
+      }
+    },
+    {
+      "parola": "il vicino, la vicina (di casa)",
+      "forme": [
+        "vicini",
+        "vicina"
+      ],
+      "esempi": [
+        "I miei vicini sono molto gentili.",
+        "La vicina ha due gatti.",
+        "I vicini del primo piano suonano il pianoforte."
+      ],
+      "traduzioni": {
+        "en": "neighbour",
+        "es": "vecino, vecina",
+        "pt": "vizinho, vizinha",
+        "fr": "voisin, voisine",
+        "cs": "soused, sousedka",
+        "pl": "sąsiad, sąsiadka",
+        "tr": "komşu",
+        "de": "Nachbar, Nachbarin",
+        "ja": "近所の人、隣人"
+      }
+    },
+    {
+      "parola": "incoraggiare",
+      "forme": [
+        "incoraggiata"
+      ],
+      "formeEsempi": [
+        "incoraggia",
+        "incoraggiato",
+        "incoraggiare"
+      ],
+      "esempi": [
+        "La maestra incoraggia i bambini.",
+        "I miei genitori mi hanno incoraggiato a studiare.",
+        "Bisogna incoraggiare chi è timido."
+      ],
+      "traduzioni": {
+        "en": "to encourage",
+        "es": "animar",
+        "pt": "encorajar, incentivar",
+        "fr": "encourager",
+        "cs": "povzbudit",
+        "pl": "zachęcić, dodać odwagi",
+        "tr": "cesaretlendirmek",
+        "de": "ermutigen",
+        "ja": "励ます"
+      }
+    },
+    {
+      "parola": "l’amministratore",
+      "forme": [
+        "amministratore"
+      ],
+      "esempi": [
+        "L’amministratore del condominio organizza la riunione.",
+        "Ho telefonato all’amministratore per l’ascensore rotto.",
+        "L’amministratore ha mandato una lettera a tutti."
+      ],
+      "traduzioni": {
+        "en": "building manager",
+        "es": "administrador de la finca",
+        "pt": "síndico",
+        "fr": "syndic (de l’immeuble)",
+        "cs": "správce domu",
+        "pl": "administrator budynku",
+        "tr": "apartman yöneticisi",
+        "de": "Hausverwalter",
+        "ja": "(建物の)管理人、管理責任者"
+      }
+    },
+    {
+      "parola": "il regolamento",
+      "forme": [
+        "regolamento"
+      ],
+      "esempi": [
+        "Il regolamento della piscina è sulla porta.",
+        "Leggi il regolamento prima di giocare.",
+        "Secondo il regolamento, qui non si può fumare."
+      ],
+      "traduzioni": {
+        "en": "rules, regulations",
+        "es": "reglamento",
+        "pt": "regulamento",
+        "fr": "règlement",
+        "cs": "řád, pravidla",
+        "pl": "regulamin",
+        "tr": "yönetmelik, kurallar",
+        "de": "Hausordnung, Regeln",
+        "ja": "規則"
+      }
+    },
+    {
+      "parola": "vietare",
+      "forme": [
+        "vieta"
+      ],
+      "formeEsempi": [
+        "vietato",
+        "vietano"
+      ],
+      "esempi": [
+        "La legge vieta di fumare nei ristoranti.",
+        "È vietato entrare.",
+        "Le regole vietano di correre in piscina."
+      ],
+      "traduzioni": {
+        "en": "to forbid",
+        "es": "prohibir",
+        "pt": "proibir",
+        "fr": "interdire",
+        "cs": "zakazovat",
+        "pl": "zabraniać",
+        "tr": "yasaklamak",
+        "de": "verbieten",
+        "ja": "禁止する"
+      }
+    },
+    {
+      "parola": "la polvere",
+      "forme": [
+        "polvere"
+      ],
+      "esempi": [
+        "Sotto il letto c’è molta polvere.",
+        "Sono allergica alla polvere.",
+        "Il sabato tolgo la polvere dai mobili."
+      ],
+      "traduzioni": {
+        "en": "dust",
+        "es": "polvo",
+        "pt": "poeira, pó",
+        "fr": "poussière",
+        "cs": "prach",
+        "pl": "kurz",
+        "tr": "toz",
+        "de": "Staub",
+        "ja": "ほこり"
+      }
+    },
+    {
+      "parola": "la confusione",
+      "forme": [
+        "confusione"
+      ],
+      "esempi": [
+        "Alla festa c’era troppa confusione.",
+        "Non fate confusione, il bambino dorme!",
+        "Nella mia stanza c’è sempre confusione."
+      ],
+      "traduzioni": {
+        "en": "mess, noise",
+        "es": "jaleo, lío",
+        "pt": "bagunça, barulho",
+        "fr": "pagaille, bruit",
+        "cs": "nepořádek, zmatek",
+        "pl": "zamieszanie, bałagan",
+        "tr": "karışıklık, gürültü",
+        "de": "Durcheinander, Lärm",
+        "ja": "騒ぎ、混乱"
+      }
+    },
+    {
+      "parola": "arrendersi",
+      "forme": [
+        "arresa"
+      ],
+      "formeEsempi": [
+        "arrendo",
+        "arrenderti",
+        "arreso"
+      ],
+      "esempi": [
+        "Non mi arrendo mai.",
+        "Il test è difficile, ma non arrenderti!",
+        "Dopo tre tentativi Luca si è arreso."
+      ],
+      "traduzioni": {
+        "en": "to give up",
+        "es": "rendirse",
+        "pt": "desistir, render-se",
+        "fr": "abandonner, baisser les bras",
+        "cs": "vzdát se",
+        "pl": "poddać się",
+        "tr": "pes etmek",
+        "de": "aufgeben",
+        "ja": "あきらめる"
+      }
+    },
+    {
+      "parola": "l’ordine del giorno",
+      "forme": [
+        "ordine"
+      ],
+      "esempi": [
+        "Il primo punto all’ordine del giorno è il tetto.",
+        "Hai letto l’ordine del giorno?",
+        "Mettiamo questo problema all’ordine del giorno."
+      ],
+      "traduzioni": {
+        "en": "agenda (of a meeting)",
+        "es": "orden del día",
+        "pt": "pauta (da reunião)",
+        "fr": "ordre du jour",
+        "cs": "program schůze",
+        "pl": "porządek obrad",
+        "tr": "gündem",
+        "de": "Tagesordnung",
+        "ja": "(会議の)議題"
+      }
+    },
+    {
+      "parola": "l’assemblea",
+      "forme": [
+        "assemblea"
+      ],
+      "formeEsempi": [
+        "assemblee"
+      ],
+      "esempi": [
+        "L’assemblea comincia alle otto.",
+        "All’assemblea di condominio parlano tutti insieme.",
+        "Gli studenti hanno organizzato un’assemblea."
+      ],
+      "traduzioni": {
+        "en": "(residents’) meeting",
+        "es": "junta, asamblea",
+        "pt": "assembleia",
+        "fr": "assemblée",
+        "cs": "schůze",
+        "pl": "zebranie",
+        "tr": "toplantı",
+        "de": "Versammlung",
+        "ja": "集会、総会"
+      }
+    },
+    {
+      "parola": "convincere",
+      "forme": [
+        "convinto",
+        "convincere"
+      ],
+      "formeEsempi": [
+        "convinta",
+        "convinci"
+      ],
+      "esempi": [
+        "Ho convinto Paolo a venire al mare.",
+        "Come posso convincere i miei genitori?",
+        "Va bene, mi hai convinta!"
+      ],
+      "traduzioni": {
+        "en": "to persuade, to convince",
+        "es": "convencer",
+        "pt": "convencer",
+        "fr": "convaincre",
+        "cs": "přesvědčit",
+        "pl": "przekonać",
+        "tr": "ikna etmek",
+        "de": "überzeugen, überreden",
+        "ja": "説得する"
+      }
+    },
+    {
+      "parola": "disegnare",
+      "forme": [
+        "disegnare"
+      ],
+      "formeEsempi": [
+        "disegna",
+        "disegnato"
+      ],
+      "esempi": [
+        "Mi piace disegnare gli alberi.",
+        "La bambina disegna una casa.",
+        "Chi ha disegnato questo gatto?"
+      ],
+      "traduzioni": {
+        "en": "to draw",
+        "es": "dibujar",
+        "pt": "desenhar",
+        "fr": "dessiner",
+        "cs": "kreslit",
+        "pl": "rysować",
+        "tr": "(resim) çizmek",
+        "de": "zeichnen",
+        "ja": "(絵を)描く"
+      }
+    },
+    {
+      "parola": "il cartello",
+      "forme": [
+        "cartello"
+      ],
+      "formeEsempi": [
+        "cartelli"
+      ],
+      "esempi": [
+        "Sul cartello c’è scritto «chiuso».",
+        "Segui i cartelli per la stazione.",
+        "Abbiamo messo un cartello sulla porta."
+      ],
+      "traduzioni": {
+        "en": "sign, poster",
+        "es": "cartel",
+        "pt": "cartaz, placa",
+        "fr": "panneau, affiche",
+        "cs": "cedule, plakát",
+        "pl": "tabliczka, plakat",
+        "tr": "tabela, afiş",
+        "de": "Schild, Plakat",
+        "ja": "張り紙、看板"
+      }
+    },
+    {
+      "parola": "la riunione",
+      "forme": [
+        "riunione"
+      ],
+      "formeEsempi": [
+        "riunioni"
+      ],
+      "esempi": [
+        "Domani ho una riunione alle nove.",
+        "La riunione è durata due ore.",
+        "Al lavoro abbiamo troppe riunioni."
+      ],
+      "traduzioni": {
+        "en": "meeting",
+        "es": "reunión",
+        "pt": "reunião",
+        "fr": "réunion",
+        "cs": "schůzka, porada",
+        "pl": "zebranie, spotkanie",
+        "tr": "toplantı",
+        "de": "Besprechung, Treffen",
+        "ja": "会合、会議"
+      }
+    },
+    {
+      "parola": "il pianterreno",
+      "forme": [
+        "pianterreno"
+      ],
+      "esempi": [
+        "Il negozio è al pianterreno.",
+        "Abito al pianterreno e ho un giardino.",
+        "L’ascensore è fermo al pianterreno."
+      ],
+      "traduzioni": {
+        "en": "ground floor (US: first floor)",
+        "es": "planta baja",
+        "pt": "térreo",
+        "fr": "rez-de-chaussée",
+        "cs": "přízemí",
+        "pl": "parter",
+        "tr": "zemin kat",
+        "de": "Erdgeschoss",
+        "ja": "1階(地上階)"
+      }
+    },
+    {
+      "parola": "sporcare",
+      "forme": [
+        "sporcano"
+      ],
+      "formeEsempi": [
+        "sporcare",
+        "sporcato",
+        "sporca"
+      ],
+      "esempi": [
+        "Attento a non sporcare il pavimento!",
+        "Ho sporcato la camicia di caffè.",
+        "Il cane sporca il tappeto."
+      ],
+      "traduzioni": {
+        "en": "to make dirty",
+        "es": "ensuciar",
+        "pt": "sujar",
+        "fr": "salir",
+        "cs": "špinit",
+        "pl": "brudzić",
+        "tr": "kirletmek",
+        "de": "schmutzig machen",
+        "ja": "汚す"
+      }
+    },
+    {
+      "parola": "attirare",
+      "forme": [
+        "attirano"
+      ],
+      "formeEsempi": [
+        "attira",
+        "attirato"
+      ],
+      "esempi": [
+        "Il miele attira le formiche.",
+        "I saldi attirano molti clienti.",
+        "La musica ha attirato i bambini."
+      ],
+      "traduzioni": {
+        "en": "to attract",
+        "es": "atraer",
+        "pt": "atrair",
+        "fr": "attirer",
+        "cs": "přitahovat, lákat",
+        "pl": "przyciągać",
+        "tr": "çekmek",
+        "de": "anlocken, anziehen",
+        "ja": "引き寄せる"
+      }
+    },
+    {
+      "parola": "la gente",
+      "forme": [
+        "gente"
+      ],
+      "esempi": [
+        "In piazza c’è molta gente.",
+        "La gente qui è simpatica.",
+        "Che cosa dice la gente?"
+      ],
+      "traduzioni": {
+        "en": "people (singular in Italian: la gente è…)",
+        "es": "gente",
+        "pt": "gente, pessoas",
+        "fr": "les gens (au singulier en italien)",
+        "cs": "lidé (v italštině jednotné číslo)",
+        "pl": "ludzie (po włosku liczba pojedyncza)",
+        "tr": "insanlar (İtalyancada tekil)",
+        "de": "die Leute (im Italienischen Singular)",
+        "ja": "人々(イタリア語では単数扱い)"
+      }
+    },
+    {
+      "parola": "stare per (fare qualcosa)",
+      "forme": [
+        "stava"
+      ],
+      "formeEsempi": [
+        "sto",
+        "sta"
+      ],
+      "esempi": [
+        "Sto per uscire.",
+        "Corri, il treno sta per partire!",
+        "Il film stava per finire."
+      ],
+      "traduzioni": {
+        "en": "to be about to",
+        "es": "estar a punto de",
+        "pt": "estar prestes a",
+        "fr": "être sur le point de",
+        "cs": "chystat se, už už (něco udělat)",
+        "pl": "mieć właśnie (coś zrobić)",
+        "tr": "-mek üzere olmak",
+        "de": "im Begriff sein, gleich etwas tun",
+        "ja": "(今にも)~しそうだ、~するところだ"
+      }
+    },
+    {
+      "parola": "alzarsi",
+      "forme": [
+        "alzato"
+      ],
+      "formeEsempi": [
+        "alzo",
+        "alza"
+      ],
+      "livelli": [
+        "a2"
+      ],
+      "contesto": "Bruno",
+      "esempi": [
+        "La mattina mi alzo alle sette.",
+        "Il nonno si alza dalla sedia.",
+        "Marco si è alzato e ha parlato."
+      ],
+      "traduzioni": {
+        "en": "to stand up, to get up",
+        "es": "levantarse",
+        "pt": "levantar-se",
+        "fr": "se lever",
+        "cs": "vstát",
+        "pl": "wstać",
+        "tr": "ayağa kalkmak",
+        "de": "aufstehen",
+        "ja": "立ち上がる"
+      }
+    },
+    {
+      "parola": "scorbutico",
+      "forme": [
+        "scorbutico"
+      ],
+      "formeEsempi": [
+        "scorbutica"
+      ],
+      "esempi": [
+        "Il mio vicino è un po’ scorbutico.",
+        "Non essere scorbutico, saluta!",
+        "Sembra scorbutica, ma è gentile."
+      ],
+      "traduzioni": {
+        "en": "grumpy, unfriendly",
+        "es": "huraño, arisco",
+        "pt": "ranzinza, antipático",
+        "fr": "grincheux, bourru",
+        "cs": "nevrlý, nerudný",
+        "pl": "opryskliwy, zrzędliwy",
+        "tr": "aksi, huysuz",
+        "de": "mürrisch, unfreundlich",
+        "ja": "無愛想な、気難しい"
+      }
+    },
+    {
+      "parola": "soltanto",
+      "forme": [
+        "soltanto"
+      ],
+      "esempi": [
+        "Ho soltanto cinque euro.",
+        "Resto soltanto un giorno.",
+        "Volevo soltanto aiutare."
+      ],
+      "traduzioni": {
+        "en": "only, just",
+        "es": "solo, solamente",
+        "pt": "só, somente",
+        "fr": "seulement",
+        "cs": "jen, pouze",
+        "pl": "tylko",
+        "tr": "sadece",
+        "de": "nur",
+        "ja": "ただ~だけ"
+      }
+    },
+    {
+      "parola": "girarsi",
+      "forme": [
+        "girato"
+      ],
+      "formeEsempi": [
+        "giro",
+        "gira",
+        "girata"
+      ],
+      "esempi": [
+        "Mi giro e vedo Anna.",
+        "Il gatto si gira e mi guarda.",
+        "Lei si è girata verso la finestra."
+      ],
+      "traduzioni": {
+        "en": "to turn (towards someone)",
+        "es": "girarse, volverse",
+        "pt": "virar-se",
+        "fr": "se tourner",
+        "cs": "otočit se",
+        "pl": "odwrócić się",
+        "tr": "dönmek",
+        "de": "sich umdrehen, sich zuwenden",
+        "ja": "振り向く、~の方を向く"
+      }
+    },
+    {
+      "parola": "il silenzio",
+      "forme": [
+        "silenzio"
+      ],
+      "esempi": [
+        "In biblioteca c’è silenzio.",
+        "Mi piace il silenzio della montagna.",
+        "Siamo rimasti in silenzio."
+      ],
+      "traduzioni": {
+        "en": "silence",
+        "es": "silencio",
+        "pt": "silêncio",
+        "fr": "silence",
+        "cs": "ticho",
+        "pl": "cisza",
+        "tr": "sessizlik",
+        "de": "Stille, Schweigen",
+        "ja": "沈黙、静けさ"
+      }
+    },
+    {
+      "parola": "incredibilmente",
+      "forme": [
+        "incredibilmente"
+      ],
+      "esempi": [
+        "Incredibilmente, siamo arrivati in tempo.",
+        "Il treno, incredibilmente, era puntuale.",
+        "Incredibilmente mio fratello ha cucinato."
+      ],
+      "traduzioni": {
+        "en": "incredibly, amazingly",
+        "es": "increíblemente",
+        "pt": "incrivelmente",
+        "fr": "incroyablement, contre toute attente",
+        "cs": "kupodivu, neuvěřitelně",
+        "pl": "o dziwo, niewiarygodnie",
+        "tr": "inanılmaz bir şekilde",
+        "de": "unglaublicherweise",
+        "ja": "信じられないことに"
+      }
+    },
+    {
+      "parola": "togliere",
+      "forme": [
+        "tolgo"
+      ],
+      "formeEsempi": [
+        "togli",
+        "tolto"
+      ],
+      "esempi": [
+        "Tolgo i piatti dalla tavola.",
+        "Togli le scarpe dal divano!",
+        "Ho tolto la polvere dai libri."
+      ],
+      "traduzioni": {
+        "en": "to remove, to take away (dust: to wipe off)",
+        "es": "quitar",
+        "pt": "tirar",
+        "fr": "enlever",
+        "cs": "odstranit, utřít (prach)",
+        "pl": "usunąć, zetrzeć (kurz)",
+        "tr": "kaldırmak, (toz) almak",
+        "de": "entfernen, wegmachen",
+        "ja": "取り除く、(ほこりを)払う"
+      }
+    },
+    {
+      "parola": "il romanzo",
+      "forme": [
+        "romanzi"
+      ],
+      "formeEsempi": [
+        "romanzo"
+      ],
+      "esempi": [
+        "Leggo un romanzo d’amore.",
+        "Questo romanzo ha trecento pagine.",
+        "In vacanza leggo sempre romanzi gialli."
+      ],
+      "traduzioni": {
+        "en": "novel",
+        "es": "novela",
+        "pt": "romance (livro)",
+        "fr": "roman",
+        "cs": "román",
+        "pl": "powieść",
+        "tr": "roman",
+        "de": "Roman",
+        "ja": "(長編)小説"
+      }
+    },
+    {
+      "parola": "la matita",
+      "forme": [
+        "matita"
+      ],
+      "formeEsempi": [
+        "matite"
+      ],
+      "esempi": [
+        "Scrivo con la matita.",
+        "Hai una matita rossa?",
+        "Le matite sono nell’astuccio."
+      ],
+      "traduzioni": {
+        "en": "pencil",
+        "es": "lápiz",
+        "pt": "lápis",
+        "fr": "crayon à papier",
+        "cs": "tužka",
+        "pl": "ołówek",
+        "tr": "kurşun kalem",
+        "de": "Bleistift",
+        "ja": "鉛筆"
+      }
+    },
+    {
+      "parola": "spiegare",
+      "forme": [
+        "spiegarle"
+      ],
+      "formeEsempi": [
+        "spiega",
+        "spiegare",
+        "spiegato"
+      ],
+      "esempi": [
+        "Il professore spiega la lezione.",
+        "Puoi spiegare di nuovo?",
+        "Mi ha spiegato la strada."
+      ],
+      "traduzioni": {
+        "en": "to explain",
+        "es": "explicar",
+        "pt": "explicar",
+        "fr": "expliquer",
+        "cs": "vysvětlit",
+        "pl": "wyjaśnić",
+        "tr": "açıklamak",
+        "de": "erklären",
+        "ja": "説明する"
+      }
+    },
+    {
+      "parola": "il maestro (elementare)",
+      "forme": [
+        "maestro"
+      ],
+      "formeEsempi": [
+        "maestra"
+      ],
+      "esempi": [
+        "Il maestro insegna a leggere ai bambini.",
+        "Il mio maestro si chiamava Aldo.",
+        "La maestra ha letto una storia."
+      ],
+      "traduzioni": {
+        "en": "(primary school) teacher",
+        "es": "maestro (de primaria)",
+        "pt": "professor (do ensino fundamental)",
+        "fr": "maître d’école, instituteur",
+        "cs": "učitel (na základní škole)",
+        "pl": "nauczyciel (w szkole podstawowej)",
+        "tr": "(ilkokul) öğretmeni",
+        "de": "(Grundschul-)Lehrer",
+        "ja": "(小学校の)先生"
+      }
+    },
+    {
+      "parola": "il quartiere",
+      "forme": [
+        "quartiere"
+      ],
+      "formeEsempi": [
+        "quartieri"
+      ],
+      "esempi": [
+        "Nel mio quartiere c’è un bel parco.",
+        "Vivo in un quartiere tranquillo.",
+        "Quali quartieri di Roma conosci?"
+      ],
+      "traduzioni": {
+        "en": "neighbourhood",
+        "es": "barrio",
+        "pt": "bairro",
+        "fr": "quartier",
+        "cs": "čtvrť",
+        "pl": "dzielnica, osiedle",
+        "tr": "mahalle, semt",
+        "de": "(Stadt-)Viertel",
+        "ja": "地区、界隈"
+      }
+    },
+    {
+      "parola": "insegnare",
+      "forme": [
+        "insegnato"
+      ],
+      "formeEsempi": [
+        "insegna",
+        "insegnare"
+      ],
+      "esempi": [
+        "Maria insegna matematica.",
+        "Mio padre mi ha insegnato a nuotare.",
+        "Mi piace insegnare ai bambini."
+      ],
+      "traduzioni": {
+        "en": "to teach",
+        "es": "enseñar",
+        "pt": "ensinar",
+        "fr": "enseigner, apprendre (à quelqu’un)",
+        "cs": "učit (někoho)",
+        "pl": "uczyć (kogoś)",
+        "tr": "öğretmek",
+        "de": "unterrichten, beibringen",
+        "ja": "教える"
+      }
+    },
+    {
+      "parola": "ammettere",
+      "forme": [
+        "ammetto"
+      ],
+      "formeEsempi": [
+        "ammesso",
+        "ammettere"
+      ],
+      "esempi": [
+        "Lo ammetto: ho sbagliato.",
+        "Paolo non vuole ammettere l’errore.",
+        "Ha ammesso di avere paura."
+      ],
+      "traduzioni": {
+        "en": "to admit",
+        "es": "admitir, reconocer",
+        "pt": "admitir",
+        "fr": "admettre, reconnaître",
+        "cs": "přiznat",
+        "pl": "przyznać",
+        "tr": "itiraf etmek, kabul etmek",
+        "de": "zugeben",
+        "ja": "認める"
+      }
+    },
+    {
+      "parola": "il brontolone",
+      "forme": [
+        "brontolone"
+      ],
+      "formeEsempi": [
+        "brontolona"
+      ],
+      "esempi": [
+        "Mio nonno è un brontolone simpatico.",
+        "Non fare il brontolone!",
+        "Mia zia è una brontolona, ma ci vuole bene."
+      ],
+      "traduzioni": {
+        "en": "grumbler, moaner",
+        "es": "gruñón, refunfuñón",
+        "pt": "resmungão",
+        "fr": "râleur, ronchon",
+        "cs": "bručoun",
+        "pl": "zrzęda, maruda",
+        "tr": "söylenip duran kimse, homurdanan",
+        "de": "Brummbär, Nörgler",
+        "ja": "文句ばかり言う人"
+      }
+    },
+    {
+      "parola": "avere ragione",
+      "forme": [
+        "ragione"
+      ],
+      "esempi": [
+        "Hai ragione tu, è tardi.",
+        "Il cliente ha sempre ragione.",
+        "Avevi ragione: il film era bello."
+      ],
+      "traduzioni": {
+        "en": "to be right (have + reason)",
+        "es": "tener razón",
+        "pt": "ter razão",
+        "fr": "avoir raison",
+        "cs": "mít pravdu",
+        "pl": "mieć rację",
+        "tr": "haklı olmak",
+        "de": "recht haben",
+        "ja": "正しい、もっともだ"
+      }
+    },
+    {
+      "parola": "sorridere",
+      "forme": [
+        "sorridere"
+      ],
+      "formeEsempi": [
+        "sorride",
+        "sorriso"
+      ],
+      "esempi": [
+        "Questa foto mi fa sorridere.",
+        "La bambina sorride alla mamma.",
+        "Anna mi ha sorriso."
+      ],
+      "traduzioni": {
+        "en": "to smile",
+        "es": "sonreír",
+        "pt": "sorrir",
+        "fr": "sourire",
+        "cs": "usmívat se",
+        "pl": "uśmiechać się",
+        "tr": "gülümsemek",
+        "de": "lächeln",
+        "ja": "ほほえむ"
+      }
+    },
+    {
+      "parola": "sopravvivere",
+      "forme": [
+        "sopravvissuta"
+      ],
+      "formeEsempi": [
+        "sopravvive",
+        "sopravvissuto",
+        "sopravvivere"
+      ],
+      "esempi": [
+        "Questa pianta sopravvive con poca acqua.",
+        "Il gatto è sopravvissuto alla caduta.",
+        "È difficile sopravvivere nel deserto."
+      ],
+      "traduzioni": {
+        "en": "to survive",
+        "es": "sobrevivir",
+        "pt": "sobreviver",
+        "fr": "survivre",
+        "cs": "přežít",
+        "pl": "przetrwać, przeżyć",
+        "tr": "hayatta kalmak",
+        "de": "überleben",
+        "ja": "生き残る"
+      }
+    },
+    {
+      "parola": "il banco (di scuola)",
+      "forme": [
+        "banco"
+      ],
+      "formeEsempi": [
+        "banchi"
+      ],
+      "esempi": [
+        "Il mio banco è vicino alla finestra.",
+        "I banchi della classe sono verdi.",
+        "Luca siede al primo banco."
+      ],
+      "traduzioni": {
+        "en": "school desk",
+        "es": "pupitre",
+        "pt": "carteira (escolar)",
+        "fr": "pupitre, table d’écolier",
+        "cs": "školní lavice",
+        "pl": "ławka szkolna",
+        "tr": "okul sırası",
+        "de": "Schulbank",
+        "ja": "(学校の)机"
+      }
+    },
+    {
+      "parola": "alzare (la mano)",
+      "forme": [
+        "alzava"
+      ],
+      "formeEsempi": [
+        "alza",
+        "alzate",
+        "alzato"
+      ],
+      "esempi": [
+        "Lo studente alza la mano.",
+        "Alzate la mano se avete una domanda.",
+        "Nessuno ha alzato la mano."
+      ],
+      "traduzioni": {
+        "en": "to raise (one’s hand)",
+        "es": "levantar (la mano)",
+        "pt": "levantar (a mão)",
+        "fr": "lever (la main)",
+        "cs": "zvednout (ruku), hlásit se",
+        "pl": "podnosić (rękę)",
+        "tr": "(el) kaldırmak",
+        "de": "(die Hand) heben, sich melden",
+        "ja": "(手を)挙げる"
+      }
+    },
+    {
+      "parola": "il gradino",
+      "forme": [
+        "gradino"
+      ],
+      "formeEsempi": [
+        "gradini"
+      ],
+      "esempi": [
+        "Attenzione al gradino!",
+        "La scala ha venti gradini.",
+        "Il gatto dorme sul primo gradino."
+      ],
+      "traduzioni": {
+        "en": "step, stair",
+        "es": "escalón, peldaño",
+        "pt": "degrau",
+        "fr": "marche (d’escalier)",
+        "cs": "schod",
+        "pl": "stopień, schodek",
+        "tr": "basamak",
+        "de": "Stufe",
+        "ja": "(階段の)段"
+      }
+    },
+    {
+      "parola": "il ginocchio, le ginocchia",
+      "forme": [
+        "ginocchia"
+      ],
+      "formeEsempi": [
+        "ginocchio"
+      ],
+      "esempi": [
+        "Mi fa male il ginocchio.",
+        "Il bambino è caduto sulle ginocchia.",
+        "Ho male alle ginocchia quando corro."
+      ],
+      "traduzioni": {
+        "en": "knee",
+        "es": "rodilla",
+        "pt": "joelho",
+        "fr": "genou",
+        "cs": "koleno",
+        "pl": "kolano",
+        "tr": "diz",
+        "de": "Knie",
+        "ja": "ひざ"
+      }
+    },
+    {
+      "parola": "conservare",
+      "forme": [
+        "conservo"
+      ],
+      "formeEsempi": [
+        "conserva",
+        "conservato"
+      ],
+      "esempi": [
+        "Conservo tutte le lettere di mia nonna.",
+        "Lei conserva i biglietti dei concerti.",
+        "Ho conservato i miei quaderni di scuola."
+      ],
+      "traduzioni": {
+        "en": "to keep (for years)",
+        "es": "guardar, conservar",
+        "pt": "guardar, conservar",
+        "fr": "garder, conserver",
+        "cs": "uchovávat",
+        "pl": "przechowywać",
+        "tr": "saklamak",
+        "de": "aufbewahren",
+        "ja": "取っておく、保管する"
+      }
+    },
+    {
+      "parola": "il tema (a scuola)",
+      "forme": [
+        "tema"
+      ],
+      "formeEsempi": [
+        "temi"
+      ],
+      "esempi": [
+        "Oggi ho scritto un tema sulla mia famiglia.",
+        "Il tuo tema è molto bello.",
+        "La maestra legge i temi dei bambini."
+      ],
+      "traduzioni": {
+        "en": "school essay, composition",
+        "es": "redacción",
+        "pt": "redação",
+        "fr": "rédaction",
+        "cs": "slohová práce",
+        "pl": "wypracowanie",
+        "tr": "kompozisyon",
+        "de": "Aufsatz",
+        "ja": "作文"
+      }
+    },
+    {
+      "parola": "la calligrafia",
+      "forme": [
+        "calligrafia"
+      ],
+      "esempi": [
+        "Hai una bella calligrafia.",
+        "Non capisco la calligrafia del medico.",
+        "La sua calligrafia è molto piccola."
+      ],
+      "traduzioni": {
+        "en": "handwriting",
+        "es": "letra, caligrafía",
+        "pt": "letra, caligrafia",
+        "fr": "écriture (à la main)",
+        "cs": "rukopis, písmo",
+        "pl": "charakter pisma",
+        "tr": "el yazısı",
+        "de": "Handschrift",
+        "ja": "筆跡、手書きの字"
+      }
+    },
+    {
+      "parola": "storto",
+      "forme": [
+        "storta"
+      ],
+      "formeEsempi": [
+        "storto",
+        "storti"
+      ],
+      "esempi": [
+        "Il quadro è storto.",
+        "Questa sedia ha una gamba storta.",
+        "Il bambino ha i denti storti."
+      ],
+      "traduzioni": {
+        "en": "crooked",
+        "es": "torcido",
+        "pt": "torto",
+        "fr": "de travers, tordu",
+        "cs": "křivý",
+        "pl": "krzywy",
+        "tr": "eğri, yamuk",
+        "de": "schief, krumm",
+        "ja": "曲がった、ゆがんだ"
+      }
+    },
+    {
+      "parola": "fare il bravo, la brava",
+      "forme": [
+        "brava"
+      ],
+      "formeEsempi": [
+        "bravo",
+        "bravi"
+      ],
+      "esempi": [
+        "Fai il bravo, mangia la verdura!",
+        "Se fai la brava andiamo al parco.",
+        "Bambini, fate i bravi!"
+      ],
+      "traduzioni": {
+        "en": "to behave, to be good",
+        "es": "portarse bien",
+        "pt": "comportar-se bem",
+        "fr": "être sage",
+        "cs": "být hodný",
+        "pl": "być grzecznym",
+        "tr": "uslu durmak",
+        "de": "brav sein",
+        "ja": "いい子にする"
+      }
+    },
+    {
+      "parola": "cedere",
+      "forme": [
+        "cede"
+      ],
+      "formeEsempi": [
+        "cedo",
+        "ceduto"
+      ],
+      "esempi": [
+        "Lui discute sempre e non cede mai.",
+        "Va bene, cedo: andiamo al cinema.",
+        "Alla fine il direttore ha ceduto."
+      ],
+      "traduzioni": {
+        "en": "to give in",
+        "es": "ceder",
+        "pt": "ceder",
+        "fr": "céder",
+        "cs": "ustoupit",
+        "pl": "ustąpić",
+        "tr": "boyun eğmek, taviz vermek",
+        "de": "nachgeben",
+        "ja": "譲る、折れる"
+      }
+    },
+    {
+      "parola": "regalare",
+      "forme": [
+        "regalo"
+      ],
+      "formeEsempi": [
+        "regala",
+        "regalato"
+      ],
+      "esempi": [
+        "Regalo i miei vecchi giochi ai bambini.",
+        "Marco regala un libro a Sara.",
+        "Mi hanno regalato una bicicletta."
+      ],
+      "traduzioni": {
+        "en": "to give away, to give as a present",
+        "es": "regalar",
+        "pt": "dar de presente, doar",
+        "fr": "offrir, donner",
+        "cs": "darovat",
+        "pl": "podarować",
+        "tr": "hediye etmek",
+        "de": "verschenken, schenken",
+        "ja": "(贈り物として)あげる"
+      }
+    },
+    {
+      "parola": "l’esame (dal medico)",
+      "forme": [
+        "esami"
+      ],
+      "formeEsempi": [
+        "esame"
+      ],
+      "esempi": [
+        "Il medico mi ha dato la lista degli esami.",
+        "Domani faccio l’esame del sangue.",
+        "Gli esami vanno bene, sei sano."
+      ],
+      "traduzioni": {
+        "en": "(medical) test",
+        "es": "prueba, análisis (médico)",
+        "pt": "exame (médico)",
+        "fr": "examen (médical)",
+        "cs": "(lékařské) vyšetření",
+        "pl": "badanie (lekarskie)",
+        "tr": "(tıbbi) tetkik, tahlil",
+        "de": "(medizinische) Untersuchung",
+        "ja": "(医学的な)検査"
+      }
+    },
+    {
+      "parola": "la vista",
+      "forme": [
+        "vista"
+      ],
+      "esempi": [
+        "Il nonno ha problemi di vista.",
+        "Porto gli occhiali perché ho la vista debole.",
+        "Le aquile hanno una vista ottima."
+      ],
+      "traduzioni": {
+        "en": "eyesight",
+        "es": "vista",
+        "pt": "visão",
+        "fr": "vue",
+        "cs": "zrak",
+        "pl": "wzrok",
+        "tr": "görme yetisi",
+        "de": "Sehkraft, Augenlicht",
+        "ja": "視力"
+      }
+    },
+    {
+      "parola": "la libreria (di casa)",
+      "forme": [
+        "libreria"
+      ],
+      "esempi": [
+        "Nel salotto c’è una grande libreria.",
+        "Metti il libro nella libreria.",
+        "Ho comprato una libreria di legno bianco."
+      ],
+      "traduzioni": {
+        "en": "bookcase (it can also mean “bookshop”)",
+        "es": "librería, estantería para libros",
+        "pt": "estante de livros (NÃO “livraria” aqui)",
+        "fr": "bibliothèque (le meuble)",
+        "cs": "knihovna (nábytek)",
+        "pl": "regał na książki, biblioteczka",
+        "tr": "kitaplık",
+        "de": "Bücherregal, Bücherschrank",
+        "ja": "本棚"
+      }
+    },
+    {
+      "parola": "scendere",
+      "forme": [
+        "scendono"
+      ],
+      "formeEsempi": [
+        "scendo",
+        "scendi",
+        "sceso"
+      ],
+      "esempi": [
+        "Scendo le scale a piedi.",
+        "Scendi, la cena è pronta!",
+        "Marco è sceso dal treno."
+      ],
+      "traduzioni": {
+        "en": "to go down, to come down",
+        "es": "bajar",
+        "pt": "descer",
+        "fr": "descendre",
+        "cs": "sejít dolů",
+        "pl": "schodzić",
+        "tr": "inmek",
+        "de": "hinuntergehen, herunterkommen",
+        "ja": "降りる"
+      }
+    },
+    {
+      "parola": "ad alta voce",
+      "forme": [
+        "voce"
+      ],
+      "esempi": [
+        "Leggo il testo ad alta voce.",
+        "Non parlare ad alta voce in treno.",
+        "La nonna legge ad alta voce ai nipoti."
+      ],
+      "traduzioni": {
+        "en": "out loud",
+        "es": "en voz alta",
+        "pt": "em voz alta",
+        "fr": "à voix haute",
+        "cs": "nahlas",
+        "pl": "na głos",
+        "tr": "yüksek sesle",
+        "de": "laut (vorlesen, sprechen)",
+        "ja": "声に出して"
+      }
+    },
+    {
+      "parola": "fermarsi",
+      "forme": [
+        "fermano"
+      ],
+      "formeEsempi": [
+        "fermo",
+        "ferma",
+        "fermata"
+      ],
+      "esempi": [
+        "Mi fermo a guardare il mare.",
+        "L’autobus si ferma davanti alla scuola.",
+        "Anna si è fermata a parlare con noi."
+      ],
+      "traduzioni": {
+        "en": "to stop, to stay a while",
+        "es": "pararse, quedarse",
+        "pt": "parar, ficar um pouco",
+        "fr": "s’arrêter",
+        "cs": "zastavit se",
+        "pl": "zatrzymać się",
+        "tr": "durmak, biraz kalmak",
+        "de": "stehen bleiben, anhalten",
+        "ja": "立ち止まる"
+      }
+    },
+    {
+      "parola": "il cuscino",
+      "forme": [
+        "cuscino"
+      ],
+      "formeEsempi": [
+        "cuscini"
+      ],
+      "esempi": [
+        "Dormo con due cuscini.",
+        "Il gatto è sul cuscino.",
+        "Questo cuscino è troppo duro."
+      ],
+      "traduzioni": {
+        "en": "cushion, pillow",
+        "es": "cojín, almohada",
+        "pt": "almofada, travesseiro",
+        "fr": "coussin, oreiller",
+        "cs": "polštář",
+        "pl": "poduszka",
+        "tr": "minder, yastık",
+        "de": "Kissen",
+        "ja": "クッション、枕"
+      }
+    },
+    {
+      "parola": "fare finta di",
+      "forme": [
+        "finta"
+      ],
+      "esempi": [
+        "Il bambino fa finta di dormire.",
+        "Non fare finta di niente!",
+        "Ho fatto finta di capire."
+      ],
+      "traduzioni": {
+        "en": "to pretend to",
+        "es": "fingir, hacer como que",
+        "pt": "fingir, fazer de conta",
+        "fr": "faire semblant de",
+        "cs": "předstírat, dělat, že",
+        "pl": "udawać, że",
+        "tr": "-mış gibi yapmak",
+        "de": "so tun, als ob",
+        "ja": "~するふりをする"
+      }
+    },
+    {
+      "parola": "commuoversi",
+      "forme": [
+        "commuoversi"
+      ],
+      "formeEsempi": [
+        "commuovo",
+        "commuove",
+        "commossa"
+      ],
+      "esempi": [
+        "Mi commuovo sempre ai matrimoni.",
+        "Il nonno si commuove quando guarda le foto.",
+        "Alla fine del film Sara si è commossa."
+      ],
+      "traduzioni": {
+        "en": "to be moved (to tears)",
+        "es": "emocionarse, conmoverse",
+        "pt": "emocionar-se, comover-se",
+        "fr": "être ému",
+        "cs": "dojmout se",
+        "pl": "wzruszyć się",
+        "tr": "duygulanmak",
+        "de": "gerührt sein",
+        "ja": "感動してほろりとする"
+      }
+    }
+  ],
+  "testo": {
+    "en": {
+      "a2": [
+        "Chiara is thirty-four and since March she has been living in an old apartment building in Bologna. In the entrance hall, near the letterboxes, there is an empty wooden bookshelf. One day Chiara had an idea: to turn it into a little library. Anyone who wants to leaves a book and takes another.",
+        "She wrote a message in the building’s group chat. Two neighbours encouraged her to try. But the building manager answered at once: “The rules forbid leaving objects in the shared areas.” And Mrs Ferri, from the third floor, added: “Books bring dust. Please don’t make a mess.”",
+        "Chiara didn’t give up. She asked the manager to put the proposal on the agenda for the residents’ meeting. Then she persuaded Marco and Sara, the kids from the second floor, to draw a sign. She also invited everyone to bring a book to the meeting.",
+        "On the evening of the meeting, in the room on the ground floor, there were fifteen people. Mrs Ferri spoke for ten minutes: books make things dirty, they attract people who don’t live in the building, and then who cleans them? She tried to persuade everyone to vote no. Some neighbours were nodding. Chiara realised that her idea was about to die.",
+        "At that moment Mr Bruno, from the ground floor, stood up. He is eighty-six, lives alone and hardly ever talks to anyone. Everyone in the building thinks he is a bit grumpy. He said only: “Tomorrow I’ll bring the first books. I have four hundred.” Then he turned to Mrs Ferri and looked at her in silence.",
+        "And Mrs Ferri, incredibly, raised her hand: “All right. But I’ll do the dusting.”",
+        "The next day in the entrance hall there were novels, poems, history books and an old atlas. On the first page of every book was written in pencil: “Maestro Bruno Galli”.",
+        "Chiara asked a neighbour to explain. “Didn’t you know? Mr Bruno was the primary school teacher of half the neighbourhood. Mrs Ferri’s too, in 1965.”"
+      ],
+      "b1": [
+        "My name is Bruno Galli and for forty years I was a primary school teacher. In this neighbourhood I taught three generations of children to read. Now I’m eighty-six and, I admit it, the people in the building think I’m an old grumbler. I let them talk: they’re partly right.",
+        "When I read that girl Chiara’s message in the building’s group chat, it made me smile. A library in the entrance hall! Then I read Mrs Ferri’s reply and understood that the idea wouldn’t survive the meeting. I’ve known Luisa Ferri for sixty years: at seven she sat in the front row, always had her hand up and didn’t let anyone else speak. She hasn’t changed.",
+        "The day before the meeting I met her on the stairs. I had her sit down on the step, because her knees hurt, and showed her a sheet of paper that I’ve kept since then along with many others: an essay she wrote in second grade. On the last line, in very crooked handwriting, it said: “When I grow up I want a house full of books.”",
+        "I didn’t ask her for anything: I just had her read it. She stayed silent, then said: “Maestro, you always make me feel like a little girl.” And I said: “Then be good tomorrow. Let the girl speak.”",
+        "At the meeting, naturally, Luisa spoke against the library for ten minutes. That’s the way she is: she has to show everyone that she doesn’t give in right away. So I stood up and said that I would bring the first books. I looked at her. She raised her hand.",
+        "Why am I giving away four hundred books? I’ll tell you: for two years my eyes haven’t let me read any more. The doctor had me do all the tests, but my sight is going and there’s nothing to be done. The books in my bookcase had become nothing but dust, and about that, I admit, Luisa was right.",
+        "Now every Thursday afternoon Marco and Sara, the kids from the second floor, come down to the entrance hall, take a book from the shelf and read it aloud to me. Sometimes other neighbours stop to listen too. Last week Luisa was there as well, with her cushion for her knees. We read “The Ugly Duckling”. She pretended not to be moved."
+      ]
+    },
+    "es": {
+      "a2": [
+        "Chiara tiene treinta y cuatro años y desde marzo vive en un viejo edificio de Bolonia. En el portal, cerca de los buzones, hay una estantería de madera vacía. Un día Chiara tuvo una idea: convertirla en una pequeña biblioteca. Quien quiere deja un libro y se lleva otro.",
+        "Escribió un mensaje en el grupo del edificio. Dos vecinos la animaron a intentarlo. Pero el administrador respondió enseguida: «El reglamento prohíbe dejar objetos en las zonas comunes». Y la señora Ferri, del tercer piso, añadió: «Los libros traen polvo. Les pido que no armen jaleo».",
+        "Chiara no se rindió. Le pidió al administrador que pusiera la propuesta en el orden del día de la junta. Luego convenció a Marco y Sara, los chicos del segundo piso, para que dibujaran un cartel. También invitó a todos a llevar un libro a la reunión.",
+        "La noche de la junta, en la sala de la planta baja, había quince personas. La señora Ferri habló durante diez minutos: los libros ensucian, atraen a gente que no vive en el edificio, y además, ¿quién los limpia? Intentó convencer a todos de que votaran que no. Algunos vecinos decían que sí con la cabeza. Chiara comprendió que su idea estaba a punto de morir.",
+        "En ese momento se levantó el señor Bruno, de la planta baja. Tiene ochenta y seis años, vive solo y casi nunca habla con nadie. En el edificio todos lo consideran un poco huraño. Solo dijo: «Mañana traigo yo los primeros libros. Tengo cuatrocientos». Luego se giró hacia la señora Ferri y la miró en silencio.",
+        "Y la señora Ferri, increíblemente, levantó la mano: «Está bien. Pero el polvo lo quito yo».",
+        "Al día siguiente en el portal había novelas, poesías, libros de historia y un viejo atlas. En la primera página de cada libro estaba escrito a lápiz: «Maestro Bruno Galli».",
+        "Chiara le pidió a una vecina que se lo explicara. «¿No lo sabías? El señor Bruno fue el maestro de primaria de medio barrio. También de la señora Ferri, en 1965»."
+      ],
+      "b1": [
+        "Me llamo Bruno Galli y durante cuarenta años fui maestro de primaria. En este barrio enseñé a leer a tres generaciones de niños. Ahora tengo ochenta y seis años y, lo admito, la gente del edificio me considera un viejo gruñón. Los dejo hablar: en parte tienen razón.",
+        "Cuando leí el mensaje de esa chica, Chiara, en el grupo del edificio, me hizo sonreír. ¡Una biblioteca en el portal! Luego leí la respuesta de la señora Ferri y comprendí que la idea no sobreviviría a la junta. Conozco a Luisa Ferri desde hace sesenta años: a los siete se sentaba en el primer pupitre, levantaba siempre la mano y no dejaba hablar a nadie. No ha cambiado.",
+        "El día antes de la junta me la encontré en la escalera. La hice sentarse en el escalón, porque le duelen las rodillas, y le enseñé una hoja que guardo desde entonces junto a muchas otras: una redacción suya de segundo de primaria. En la última línea, con una letra toda torcida, ponía: «De mayor quiero una casa llena de libros».",
+        "No le pedí nada: solo se la hice leer. Ella se quedó en silencio y luego dijo: «Maestro, usted siempre me hace sentir como una niña». Y yo: «Entonces mañana pórtate bien. Deja hablar a la chica».",
+        "En la junta, naturalmente, Luisa habló diez minutos contra la biblioteca. Ella es así: tiene que demostrar a todos que no cede enseguida. Entonces me levanté y dije que los primeros libros los llevaría yo. La miré. Levantó la mano.",
+        "¿Por qué regalo cuatrocientos libros? Os lo digo: desde hace dos años mis ojos ya no me dejan leer. El médico me mandó hacer todas las pruebas, pero la vista se va y no hay nada que hacer. Los libros de mi estantería se habían convertido solo en polvo, y en eso, lo admito, Luisa tenía razón.",
+        "Ahora todos los jueves por la tarde Marco y Sara, los chicos del segundo piso, bajan al portal, cogen un libro de la estantería y me lo leen en voz alta. A veces se paran a escuchar también otros vecinos. La semana pasada estaba también Luisa, con su cojín para las rodillas. Leímos «El patito feo». Fingió que no se emocionaba."
+      ]
+    },
+    "pt": {
+      "a2": [
+        "Chiara tem trinta e quatro anos e desde março mora em um prédio antigo de Bolonha. No hall de entrada, perto das caixas de correio, há uma estante de madeira vazia. Um dia Chiara teve uma ideia: transformá-la em uma pequena biblioteca. Quem quiser deixa um livro e pega outro.",
+        "Ela escreveu uma mensagem no grupo do prédio. Dois vizinhos a incentivaram a tentar. Mas o síndico respondeu na hora: “O regulamento proíbe deixar objetos nas áreas comuns”. E a dona Ferri, do terceiro andar, acrescentou: “Livros trazem poeira. Peço que não façam bagunça”.",
+        "Chiara não desistiu. Pediu ao síndico que colocasse a proposta na pauta da assembleia. Depois convenceu Marco e Sara, os garotos do segundo andar, a desenhar um cartaz. Também convidou todos a levar um livro para a reunião.",
+        "Na noite da assembleia, na sala do térreo, havia quinze pessoas. A dona Ferri falou por dez minutos: os livros sujam, atraem gente que não mora no prédio e, depois, quem é que limpa? Tentou convencer todos a votar não. Alguns vizinhos faziam que sim com a cabeça. Chiara entendeu que sua ideia estava prestes a morrer.",
+        "Naquele momento se levantou o seu Bruno, do térreo. Ele tem oitenta e seis anos, mora sozinho e quase nunca fala com ninguém. No prédio todos o acham um pouco ranzinza. Disse apenas: “Amanhã eu trago os primeiros livros. Tenho quatrocentos”. Depois se virou para a dona Ferri e olhou para ela em silêncio.",
+        "E a dona Ferri, incrivelmente, levantou a mão: “Está bem. Mas o pó quem tira sou eu”.",
+        "No dia seguinte, no hall de entrada, havia romances, poesias, livros de história e um velho atlas. Na primeira página de cada livro estava escrito a lápis: “Maestro Bruno Galli”.",
+        "Chiara pediu a uma vizinha que lhe explicasse. “Você não sabia? O seu Bruno foi o professor primário de meio bairro. Da dona Ferri também, em 1965”."
+      ],
+      "b1": [
+        "Eu me chamo Bruno Galli e por quarenta anos fui professor primário. Neste bairro ensinei três gerações de crianças a ler. Agora tenho oitenta e seis anos e, admito, o pessoal do prédio me considera um velho resmungão. Deixo que falem: em parte têm razão.",
+        "Quando li a mensagem daquela moça, Chiara, no grupo do prédio, ela me fez sorrir. Uma biblioteca no hall de entrada! Depois li a resposta da dona Ferri e entendi que a ideia não sobreviveria à assembleia. Conheço Luisa Ferri há sessenta anos: aos sete, ela se sentava na primeira carteira, levantava sempre a mão e não deixava ninguém falar. Não mudou.",
+        "Na véspera da assembleia eu a encontrei na escada. Fiz com que se sentasse no degrau, porque ela tem dor nos joelhos, e lhe mostrei uma folha que guardo desde aquela época, junto com muitas outras: uma redação dela da segunda série. Na última linha, com uma letra toda torta, estava escrito: “Quando eu crescer, quero uma casa cheia de livros”.",
+        "Não lhe pedi nada: só fiz com que lesse. Ela ficou em silêncio, depois disse: “Maestro, o senhor sempre me faz sentir uma menina”. E eu: “Então amanhã se comporte. Deixe a moça falar”.",
+        "Na assembleia, naturalmente, Luisa falou por dez minutos contra a biblioteca. Ela é assim: precisa mostrar a todos que não cede logo. Então me levantei e disse que eu levaria os primeiros livros. Olhei para ela. Ela levantou a mão.",
+        "Por que estou doando quatrocentos livros? Eu conto: há dois anos meus olhos não me deixam mais ler. O médico me mandou fazer todos os exames, mas a visão está indo embora e não há nada a fazer. Os livros da minha estante tinham virado só pó, e nisso, admito, Luisa tinha razão.",
+        "Agora, toda quinta-feira à tarde, Marco e Sara, os garotos do segundo andar, descem até o hall, pegam um livro da estante e o leem para mim em voz alta. Às vezes outros vizinhos também param para ouvir. Na semana passada Luisa também estava lá, com sua almofada para os joelhos. Lemos “O Patinho Feio”. Ela fingiu que não estava emocionada."
+      ]
+    },
+    "fr": {
+      "a2": [
+        "Chiara a trente-quatre ans et, depuis mars, elle habite dans un vieil immeuble de Bologne. Dans le hall, près des boîtes aux lettres, il y a une étagère en bois vide. Un jour, Chiara a eu une idée : la transformer en petite bibliothèque. Celui qui veut laisse un livre et en prend un autre.",
+        "Elle a écrit un message dans le groupe de l’immeuble. Deux voisins l’ont encouragée à essayer. Mais le syndic a tout de suite répondu : « Le règlement interdit de laisser des objets dans les parties communes. » Et madame Ferri, du troisième étage, a ajouté : « Les livres amènent de la poussière. Je vous demande de ne pas mettre la pagaille. »",
+        "Chiara n’a pas baissé les bras. Elle a demandé au syndic de mettre la proposition à l’ordre du jour de l’assemblée. Puis elle a convaincu Marco et Sara, les jeunes du deuxième étage, de dessiner une affiche. Elle a aussi invité tout le monde à apporter un livre à la réunion.",
+        "Le soir de l’assemblée, dans la salle du rez-de-chaussée, il y avait quinze personnes. Madame Ferri a parlé pendant dix minutes : les livres salissent, ils attirent des gens qui n’habitent pas l’immeuble, et puis qui va les nettoyer ? Elle a essayé de convaincre tout le monde de voter non. Quelques voisins faisaient oui de la tête. Chiara a compris que son idée était sur le point de mourir.",
+        "À ce moment-là, monsieur Bruno, du rez-de-chaussée, s’est levé. Il a quatre-vingt-six ans, il vit seul et ne parle presque jamais à personne. Dans l’immeuble, tout le monde le trouve un peu bourru. Il a seulement dit : « Demain, c’est moi qui apporte les premiers livres. J’en ai quatre cents. » Puis il s’est tourné vers madame Ferri et l’a regardée en silence.",
+        "Et madame Ferri, contre toute attente, a levé la main : « D’accord. Mais la poussière, c’est moi qui l’enlève. »",
+        "Le lendemain, dans le hall, il y avait des romans, des poèmes, des livres d’histoire et un vieil atlas. Sur la première page de chaque livre, il était écrit au crayon : « Maestro Bruno Galli ».",
+        "Chiara a demandé à une voisine de lui expliquer. « Tu ne le savais pas ? Monsieur Bruno a été l’instituteur de la moitié du quartier. De madame Ferri aussi, en 1965. »"
+      ],
+      "b1": [
+        "Je m’appelle Bruno Galli et j’ai été instituteur pendant quarante ans. Dans ce quartier, j’ai appris à lire à trois générations d’enfants. Maintenant, j’ai quatre-vingt-six ans et, je l’admets, les gens de l’immeuble me prennent pour un vieux râleur. Je les laisse dire : ils ont en partie raison.",
+        "Quand j’ai lu le message de cette jeune femme, Chiara, dans le groupe de l’immeuble, il m’a fait sourire. Une bibliothèque dans le hall ! Puis j’ai lu la réponse de madame Ferri et j’ai compris que l’idée ne survivrait pas à l’assemblée. Je connais Luisa Ferri depuis soixante ans : à sept ans, elle était assise au premier rang, levait toujours la main et ne laissait parler personne. Elle n’a pas changé.",
+        "La veille de l’assemblée, je l’ai croisée dans l’escalier. Je l’ai fait asseoir sur la marche, parce qu’elle a mal aux genoux, et je lui ai montré une feuille que je garde depuis cette époque avec beaucoup d’autres : une de ses rédactions de CE1. À la dernière ligne, d’une écriture toute de travers, il y avait écrit : « Quand je serai grande, je veux une maison pleine de livres. »",
+        "Je ne lui ai rien demandé : je la lui ai seulement fait lire. Elle est restée silencieuse, puis elle a dit : « Maestro, avec vous, j’ai toujours l’impression d’être une petite fille. » Et moi : « Alors demain, sois sage. Laisse parler la jeune femme. »",
+        "À l’assemblée, naturellement, Luisa a parlé dix minutes contre la bibliothèque. Elle est comme ça : elle doit montrer à tout le monde qu’elle ne cède pas tout de suite. Alors je me suis levé et j’ai dit que j’apporterais les premiers livres. Je l’ai regardée. Elle a levé la main.",
+        "Pourquoi est-ce que je donne quatre cents livres ? Je vous le dis : depuis deux ans, mes yeux ne me laissent plus lire. Le médecin m’a fait faire tous les examens, mais ma vue s’en va et il n’y a rien à faire. Les livres de ma bibliothèque n’étaient plus que de la poussière, et là-dessus, je l’admets, Luisa avait raison.",
+        "Maintenant, chaque jeudi après-midi, Marco et Sara, les jeunes du deuxième étage, descendent dans le hall, prennent un livre sur l’étagère et me le lisent à voix haute. Parfois, d’autres voisins s’arrêtent aussi pour écouter. La semaine dernière, Luisa était là aussi, avec son coussin pour les genoux. Nous avons lu « Le Vilain Petit Canard ». Elle a fait semblant de ne pas être émue."
+      ]
+    },
+    "cs": {
+      "a2": [
+        "Chiaře je třicet čtyři let a od března bydlí ve starém bytovém domě v Boloni. Ve vchodové chodbě, vedle poštovních schránek, stojí prázdný dřevěný regál. Jednoho dne dostala Chiara nápad: udělat z něj malou knihovnu. Kdo chce, nechá tam knihu a vezme si jinou.",
+        "Napsala zprávu do skupiny domu. Dva sousedé ji povzbudili, ať to zkusí. Ale správce hned odpověděl: „Domovní řád zakazuje nechávat věci ve společných prostorách.“ A paní Ferriová ze třetího patra dodala: „Z knih je prach. Prosím vás, nedělejte nepořádek.“",
+        "Chiara se nevzdala. Požádala správce, aby návrh zařadil na program schůze. Potom přemluvila Marca a Saru, děti z druhého patra, aby nakreslily plakát. A všechny pozvala, aby na schůzi přinesli knihu.",
+        "Večer se v místnosti v přízemí sešlo patnáct lidí. Paní Ferriová mluvila deset minut: knihy dělají špínu, lákají lidi, kteří v domě nebydlí, a kdo je pak bude čistit? Snažila se všechny přesvědčit, aby hlasovali proti. Někteří sousedé přikyvovali. Chiara pochopila, že její nápad co nevidět zemře.",
+        "V tu chvíli vstal pan Bruno z přízemí. Je mu osmdesát šest let, žije sám a skoro nikdy s nikým nemluví. V domě ho všichni považují za trochu nerudného. Řekl jen: „Zítra přinesu první knihy já. Mám jich čtyři sta.“ Pak se otočil k paní Ferriové a mlčky se na ni podíval.",
+        "A paní Ferriová kupodivu zvedla ruku: „Tak dobře. Ale prach budu utírat já.“",
+        "Druhý den byly v chodbě romány, básně, knihy o historii a starý atlas. Na první stránce každé knihy bylo tužkou napsáno: „Maestro Bruno Galli“.",
+        "Chiara požádala jednu sousedku, aby jí to vysvětlila. „Tys to nevěděla? Pan Bruno učil na základní škole půlku čtvrti. I paní Ferriovou, v roce 1965.“"
+      ],
+      "b1": [
+        "Jmenuji se Bruno Galli a čtyřicet let jsem učil na základní škole. V téhle čtvrti jsem naučil číst tři generace dětí. Teď je mi osmdesát šest a přiznávám, že mě lidé z domu mají za starého bručouna. Nechávám je mluvit: zčásti mají pravdu.",
+        "Když jsem ve skupině domu četl zprávu té mladé ženy, Chiary, musel jsem se usmát. Knihovna ve vchodu! Pak jsem si přečetl odpověď paní Ferriové a pochopil jsem, že ten nápad schůzi nepřežije. Luisu Ferriovou znám šedesát let: v sedmi seděla v první lavici, pořád se hlásila a nikoho nenechala mluvit. Nezměnila se.",
+        "Den před schůzí jsem ji potkal na schodech. Posadil jsem ji na schod, protože ji bolí kolena, a ukázal jsem jí list, který si od té doby schovávám spolu s mnoha jinými: její slohovou práci z druhé třídy. Na posledním řádku tam stálo úplně křivým písmem: „Až budu velká, chci dům plný knih.“",
+        "O nic jsem ji nežádal, jen jsem jí to dal přečíst. Chvíli mlčela a pak řekla: „Pane učiteli, vedle vás si vždycky připadám jako malá holka.“ A já na to: „Tak buď zítra hodná. Nech tu mladou ženu mluvit.“",
+        "Na schůzi Luisa samozřejmě mluvila deset minut proti knihovně. Taková už je: musí všem ukázat, že neustoupí hned. Tak jsem vstal a řekl, že první knihy přinesu já. Podíval jsem se na ni. Zvedla ruku.",
+        "Proč rozdávám čtyři sta knih? Povím vám to: už dva roky mi oči nedovolí číst. Lékař mě poslal na všechna vyšetření, ale zrak slábne a nedá se nic dělat. Z knih v mé knihovně se stal jen prach, a v tom, přiznávám, měla Luisa pravdu.",
+        "Teď každý čtvrtek odpoledne Marco a Sara, děti z druhého patra, sejdou do chodby, vezmou z regálu knihu a čtou mi ji nahlas. Občas se zastaví a poslouchají i jiní sousedé. Minulý týden tam byla i Luisa se svým polštářem na kolena. Četli jsme „Ošklivé káčátko“. Dělala, že ji to nedojalo."
+      ]
+    },
+    "pl": {
+      "a2": [
+        "Chiara ma trzydzieści cztery lata i od marca mieszka w starym bloku w Bolonii. W holu, obok skrzynek na listy, stoi pusty drewniany regał. Pewnego dnia Chiara wpadła na pomysł: zamienić go w małą bibliotekę. Kto chce, zostawia książkę i bierze inną.",
+        "Napisała wiadomość na grupie budynku. Dwoje sąsiadów zachęciło ją, żeby spróbowała. Ale administrator od razu odpowiedział: „Regulamin zabrania zostawiania przedmiotów w częściach wspólnych”. A pani Ferri z trzeciego piętra dodała: „Od książek jest kurz. Proszę nie robić bałaganu”.",
+        "Chiara się nie poddała. Poprosiła administratora, żeby wpisał propozycję do porządku obrad zebrania. Potem przekonała Marca i Sarę, dzieci z drugiego piętra, żeby narysowali plakat. Zaprosiła też wszystkich, żeby przynieśli na zebranie książkę.",
+        "Wieczorem na zebraniu, w sali na parterze, było piętnaście osób. Pani Ferri mówiła przez dziesięć minut: książki brudzą, przyciągają ludzi, którzy nie mieszkają w budynku, a poza tym kto je będzie czyścił? Próbowała przekonać wszystkich, żeby głosowali na „nie”. Niektórzy sąsiedzi kiwali głowami. Chiara zrozumiała, że jej pomysł zaraz umrze.",
+        "W tym momencie wstał pan Bruno z parteru. Ma osiemdziesiąt sześć lat, mieszka sam i prawie nigdy z nikim nie rozmawia. W budynku wszyscy uważają go za trochę opryskliwego. Powiedział tylko: „Jutro ja przyniosę pierwsze książki. Mam ich czterysta”. Potem odwrócił się do pani Ferri i spojrzał na nią w milczeniu.",
+        "A pani Ferri, o dziwo, podniosła rękę: „No dobrze. Ale kurz ścieram ja”.",
+        "Następnego dnia w holu były powieści, wiersze, książki historyczne i stary atlas. Na pierwszej stronie każdej książki było napisane ołówkiem: „Maestro Bruno Galli”.",
+        "Chiara poprosiła sąsiadkę o wyjaśnienie. „Nie wiedziałaś? Pan Bruno uczył w podstawówce pół dzielnicy. Panią Ferri też, w 1965 roku”."
+      ],
+      "b1": [
+        "Nazywam się Bruno Galli i przez czterdzieści lat byłem nauczycielem w szkole podstawowej. W tej dzielnicy nauczyłem czytać trzy pokolenia dzieci. Teraz mam osiemdziesiąt sześć lat i, przyznaję, ludzie z budynku uważają mnie za starego zrzędę. Niech mówią: po części mają rację.",
+        "Kiedy przeczytałem na grupie wiadomość tej młodej kobiety, Chiary, uśmiechnąłem się. Biblioteka w holu! Potem przeczytałem odpowiedź pani Ferri i zrozumiałem, że ten pomysł nie przetrwa zebrania. Znam Luisę Ferri od sześćdziesięciu lat: w wieku siedmiu lat siedziała w pierwszej ławce, ciągle podnosiła rękę i nikomu nie dawała dojść do słowa. Nie zmieniła się.",
+        "Dzień przed zebraniem spotkałem ją na schodach. Posadziłem ją na stopniu, bo bolą ją kolana, i pokazałem jej kartkę, którą od tamtej pory przechowuję razem z wieloma innymi: jej wypracowanie z drugiej klasy. W ostatniej linijce, bardzo krzywym pismem, było napisane: „Jak dorosnę, chcę mieć dom pełen książek”.",
+        "O nic jej nie prosiłem, tylko dałem jej to przeczytać. Milczała, a potem powiedziała: „Panie nauczycielu, przy panu zawsze czuję się jak mała dziewczynka”. A ja na to: „To bądź jutro grzeczna. Daj tej dziewczynie mówić”.",
+        "Na zebraniu Luisa oczywiście mówiła przez dziesięć minut przeciwko bibliotece. Taka już jest: musi wszystkim pokazać, że nie ustępuje od razu. Wtedy wstałem i powiedziałem, że to ja przyniosę pierwsze książki. Spojrzałem na nią. Podniosła rękę.",
+        "Dlaczego oddaję czterysta książek? Powiem wam: od dwóch lat oczy nie pozwalają mi już czytać. Lekarz zlecił mi wszystkie badania, ale wzrok słabnie i nic się nie da zrobić. Książki w moim regale stały się już tylko kurzem i co do tego, przyznaję, Luisa miała rację.",
+        "Teraz w każdy czwartek po południu Marco i Sara, dzieci z drugiego piętra, schodzą do holu, biorą książkę z regału i czytają mi ją na głos. Czasem zatrzymują się, żeby posłuchać, także inni sąsiedzi. W zeszłym tygodniu była też Luisa ze swoją poduszką pod kolana. Czytaliśmy „Brzydkie kaczątko”. Udawała, że się nie wzruszyła."
+      ]
+    },
+    "tr": {
+      "a2": [
+        "Chiara otuz dört yaşında ve marttan beri Bologna’da eski bir apartmanda oturuyor. Girişte, posta kutularının yanında boş bir ahşap raf var. Bir gün Chiara’nın aklına bir fikir geldi: Onu küçük bir kütüphaneye dönüştürmek. İsteyen bir kitap bırakır, başka bir kitap alır.",
+        "Apartman grubuna bir mesaj yazdı. İki komşu onu denemesi için cesaretlendirdi. Ama yönetici hemen cevap verdi: “Yönetmelik, ortak alanlara eşya bırakmayı yasaklıyor.” Üçüncü kattaki Bayan Ferri de ekledi: “Kitaplar toz yapar. Ortalığı karıştırmamanızı rica ediyorum.”",
+        "Chiara pes etmedi. Yöneticiden, öneriyi toplantının gündemine koymasını istedi. Sonra ikinci kattaki çocukları, Marco ile Sara’yı bir afiş çizmeye ikna etti. Ayrıca herkesi toplantıya bir kitap getirmeye davet etti.",
+        "Toplantı akşamı zemin kattaki salonda on beş kişi vardı. Bayan Ferri on dakika konuştu: Kitaplar ortalığı kirletir, apartmanda oturmayan insanları çeker, hem sonra onları kim temizleyecek? Herkesi hayır oyu vermeye ikna etmeye çalıştı. Bazı komşular başlarını sallayıp onaylıyordu. Chiara, fikrinin ölmek üzere olduğunu anladı.",
+        "O anda zemin kattaki Bay Bruno ayağa kalktı. Seksen altı yaşında, yalnız yaşıyor ve neredeyse hiç kimseyle konuşmuyor. Apartmanda herkes onun biraz aksi olduğunu düşünüyor. Sadece şunu söyledi: “İlk kitapları yarın ben getiriyorum. Dört yüz tane var.” Sonra Bayan Ferri’ye döndü ve sessizce ona baktı.",
+        "Ve Bayan Ferri, inanılmaz ama, elini kaldırdı: “Tamam. Ama tozu ben alırım.”",
+        "Ertesi gün girişte romanlar, şiirler, tarih kitapları ve eski bir atlas vardı. Her kitabın ilk sayfasında kurşun kalemle şöyle yazıyordu: “Maestro Bruno Galli”.",
+        "Chiara bir komşusundan bunu açıklamasını istedi. “Bilmiyor muydun? Bay Bruno mahallenin yarısının ilkokul öğretmeniydi. 1965’te Bayan Ferri’nin de.”"
+      ],
+      "b1": [
+        "Adım Bruno Galli ve kırk yıl ilkokul öğretmenliği yaptım. Bu mahallede üç kuşak çocuğa okumayı öğrettim. Şimdi seksen altı yaşındayım ve itiraf edeyim, apartmandakiler beni söylenip duran bir ihtiyar sanıyor. Bırakıyorum, desinler: Kısmen haklılar.",
+        "O genç kadının, Chiara’nın apartman grubundaki mesajını okuyunca gülümsedim. Girişte bir kütüphane! Sonra Bayan Ferri’nin cevabını okudum ve bu fikrin toplantıdan sağ çıkmayacağını anladım. Luisa Ferri’yi altmış yıldır tanırım: Yedi yaşındayken en ön sırada oturur, hep parmak kaldırır ve kimseyi konuşturmazdı. Hiç değişmedi.",
+        "Toplantıdan bir gün önce ona merdivende rastladım. Dizleri ağrıdığı için onu basamağa oturttum ve o zamandan beri başka birçoklarıyla birlikte sakladığım bir kâğıdı gösterdim: ikinci sınıfta yazdığı bir kompozisyon. Son satırda, yamuk yumuk bir el yazısıyla şöyle yazıyordu: “Büyüyünce kitap dolu bir ev istiyorum.”",
+        "Ondan hiçbir şey istemedim, sadece okuttum. Bir süre sustu, sonra dedi ki: “Öğretmenim, siz bana kendimi hep küçük bir kız gibi hissettiriyorsunuz.” Ben de: “O zaman yarın uslu dur. Bırak kız konuşsun.”",
+        "Toplantıda Luisa elbette on dakika kütüphaneye karşı konuştu. O böyledir: Hemen boyun eğmediğini herkese göstermek zorundadır. Ben de ayağa kalktım ve ilk kitapları benim getireceğimi söyledim. Ona baktım. Elini kaldırdı.",
+        "Neden dört yüz kitap hediye ediyorum? Söyleyeyim: İki yıldır gözlerim artık okumama izin vermiyor. Doktor bana bütün tetkikleri yaptırdı ama gözlerim gidiyor ve yapacak bir şey yok. Kitaplığımdaki kitaplar yalnızca toz olmuştu ve itiraf edeyim, bu konuda Luisa haklıydı.",
+        "Şimdi her perşembe öğleden sonra ikinci kattaki çocuklar, Marco ile Sara, girişe iniyor, raftan bir kitap alıyor ve bana yüksek sesle okuyorlar. Bazen başka komşular da durup dinliyor. Geçen hafta Luisa da oradaydı, dizleri için minderiyle birlikte. “Çirkin Ördek Yavrusu”nu okuduk. Duygulanmamış gibi yaptı."
+      ]
+    },
+    "de": {
+      "a2": [
+        "Chiara ist vierunddreißig und wohnt seit März in einem alten Mehrfamilienhaus in Bologna. Im Hausflur, neben den Briefkästen, steht ein leeres Holzregal. Eines Tages hatte Chiara eine Idee: daraus eine kleine Bibliothek zu machen. Wer möchte, lässt ein Buch da und nimmt ein anderes mit.",
+        "Sie schrieb eine Nachricht in die Hausgruppe. Zwei Nachbarn ermutigten sie, es zu versuchen. Aber der Hausverwalter antwortete sofort: „Die Hausordnung verbietet es, Gegenstände in den Gemeinschaftsräumen abzustellen.“ Und Frau Ferri aus dem dritten Stock fügte hinzu: „Bücher bringen Staub. Ich bitte Sie, kein Durcheinander zu machen.“",
+        "Chiara gab nicht auf. Sie bat den Hausverwalter, den Vorschlag auf die Tagesordnung der Versammlung zu setzen. Dann überredete sie Marco und Sara, die Kinder aus dem zweiten Stock, ein Plakat zu zeichnen. Außerdem lud sie alle ein, ein Buch zum Treffen mitzubringen.",
+        "Am Abend der Versammlung waren im Raum im Erdgeschoss fünfzehn Personen. Frau Ferri redete zehn Minuten lang: Bücher machen Schmutz, sie locken Leute an, die nicht im Haus wohnen, und wer macht sie dann sauber? Sie versuchte, alle zu überreden, mit Nein zu stimmen. Einige Nachbarn nickten. Chiara begriff, dass ihre Idee kurz vor dem Aus stand.",
+        "In diesem Moment stand Herr Bruno aus dem Erdgeschoss auf. Er ist sechsundachtzig, lebt allein und spricht fast nie mit jemandem. Im Haus halten ihn alle für ein bisschen mürrisch. Er sagte nur: „Morgen bringe ich die ersten Bücher. Ich habe vierhundert.“ Dann drehte er sich zu Frau Ferri um und sah sie schweigend an.",
+        "Und Frau Ferri hob, kaum zu glauben, die Hand: „Na gut. Aber den Staub wische ich.“",
+        "Am nächsten Tag standen im Hausflur Romane, Gedichte, Geschichtsbücher und ein alter Atlas. Auf der ersten Seite jedes Buches stand mit Bleistift: „Maestro Bruno Galli“.",
+        "Chiara bat eine Nachbarin, es ihr zu erklären. „Wusstest du das nicht? Herr Bruno war der Grundschullehrer des halben Viertels. Auch der von Frau Ferri, 1965.“"
+      ],
+      "b1": [
+        "Ich heiße Bruno Galli und war vierzig Jahre lang Grundschullehrer. In diesem Viertel habe ich drei Generationen von Kindern das Lesen beigebracht. Jetzt bin ich sechsundachtzig und, ich gebe es zu, die Leute im Haus halten mich für einen alten Brummbären. Ich lasse sie reden: Zum Teil haben sie recht.",
+        "Als ich in der Hausgruppe die Nachricht dieser jungen Frau, Chiara, las, musste ich lächeln. Eine Bibliothek im Hausflur! Dann las ich die Antwort von Frau Ferri und begriff, dass die Idee die Versammlung nicht überleben würde. Ich kenne Luisa Ferri seit sechzig Jahren: Mit sieben saß sie in der ersten Bank, meldete sich ständig und ließ niemanden zu Wort kommen. Sie hat sich nicht verändert.",
+        "Am Tag vor der Versammlung traf ich sie auf der Treppe. Ich ließ sie sich auf die Stufe setzen, weil ihr die Knie wehtun, und zeigte ihr ein Blatt, das ich seit damals zusammen mit vielen anderen aufbewahre: einen Aufsatz von ihr aus der zweiten Klasse. In der letzten Zeile stand in ganz krummer Schrift: „Wenn ich groß bin, will ich ein Haus voller Bücher.“",
+        "Ich habe sie um nichts gebeten: Ich habe es sie nur lesen lassen. Sie schwieg eine Weile, dann sagte sie: „Maestro, bei Ihnen fühle ich mich immer wie ein kleines Mädchen.“ Und ich: „Dann sei morgen brav. Lass die junge Frau reden.“",
+        "Auf der Versammlung redete Luisa natürlich zehn Minuten lang gegen die Bibliothek. So ist sie eben: Sie muss allen zeigen, dass sie nicht sofort nachgibt. Da stand ich auf und sagte, dass ich die ersten Bücher bringen würde. Ich sah sie an. Sie hob die Hand.",
+        "Warum ich vierhundert Bücher verschenke? Ich sage es Ihnen: Seit zwei Jahren lassen mich meine Augen nicht mehr lesen. Der Arzt hat mich alle Untersuchungen machen lassen, aber das Augenlicht schwindet, und da ist nichts zu machen. Die Bücher in meinem Regal waren nur noch Staub, und in diesem Punkt, ich gebe es zu, hatte Luisa recht.",
+        "Jetzt kommen jeden Donnerstagnachmittag Marco und Sara, die Kinder aus dem zweiten Stock, in den Hausflur herunter, nehmen ein Buch aus dem Regal und lesen es mir laut vor. Manchmal bleiben auch andere Nachbarn stehen und hören zu. Letzte Woche war auch Luisa da, mit ihrem Kissen für die Knie. Wir haben „Das hässliche Entlein“ gelesen. Sie hat so getan, als wäre sie nicht gerührt."
+      ]
+    },
+    "ja": {
+      "a2": [
+        "キアラは34歳で、3月からボローニャの古い集合住宅に住んでいます。玄関ホールの郵便受けのそばに、空っぽの木の棚があります。ある日、キアラはいいことを思いつきました。この棚を小さな図書館にするのです。だれでも本を1冊置いて、別の本を1冊持っていけます。",
+        "キアラは建物のグループにメッセージを書きました。2人の住人が「やってみて」と励ましてくれました。でも管理人はすぐに返事をしました。「規則で、共用部分に物を置くことは禁止されています」。そして4階(イタリア式では3階)のフェッリさんはこう付け加えました。「本はほこりのもとです。騒ぎを起こさないでください」。",
+        "キアラはあきらめませんでした。管理人に、この提案を集会の議題に入れてくれるように頼みました。それから、3階(イタリア式では2階)の子どもたち、マルコとサラを説得して、張り紙の絵を描いてもらいました。そして全員に、集会に本を1冊持ってきてくださいと呼びかけました。",
+        "集会の夜、1階の部屋には15人が集まりました。フェッリさんは10分間話しました。本は汚れるし、この建物に住んでいない人まで引き寄せる、それにだれが掃除するのか、と。そして反対に投票するよう、みんなを説得しようとしました。うなずいている住人もいました。キアラは、自分のアイデアがもうだめになりそうだと思いました。",
+        "そのとき、1階のブルーノさんが立ち上がりました。86歳で、一人暮らしで、ほとんどだれとも話しません。建物の人はみんな、少し気難しい人だと思っています。ブルーノさんはただこう言いました。「明日、最初の本は私が持ってきます。400冊あります」。それからフェッリさんの方を向いて、黙って見つめました。",
+        "すると、信じられないことに、フェッリさんが手を挙げました。「いいでしょう。でも、ほこりは私が払います」。",
+        "次の日、玄関ホールには小説、詩集、歴史の本、そして古い地図帳が並んでいました。どの本の最初のページにも、鉛筆で「Maestro Bruno Galli(ブルーノ・ガッリ先生)」と書いてありました。",
+        "キアラは近所の女性に、どういうことか教えてほしいと頼みました。「知らなかったの? ブルーノさんは、この地区の半分の人の小学校の先生だったのよ。フェッリさんの先生でもあったの、1965年にね」。"
+      ],
+      "b1": [
+        "私の名前はブルーノ・ガッリ。40年間、小学校の教師をしていた。この地区で、三世代の子どもたちに読み方を教えた。今は86歳で、正直に言うと、建物の人たちには文句ばかりの年寄りだと思われている。言わせておくさ。半分は当たっているのだから。",
+        "建物のグループであの若い女性、キアラのメッセージを読んだとき、思わずほほえんでしまった。玄関ホールに図書館とは! それからフェッリさんの返事を読んで、このアイデアは集会を生き延びられないだろうとわかった。ルイーザ・フェッリのことは60年前から知っている。7歳のとき、一番前の席に座り、いつも手を挙げて、だれにも話をさせなかった。今も変わっていない。",
+        "集会の前の日、階段で彼女に会った。ひざが痛いというので段に座らせて、あのころから他のたくさんの紙と一緒に取ってある1枚を見せた。彼女が小学2年生のときに書いた作文だ。最後の行に、すっかりゆがんだ字でこう書いてあった。「大きくなったら、本でいっぱいの家がほしい」。",
+        "何も頼まなかった。ただ読ませただけだ。彼女はしばらく黙っていて、それから言った。「先生の前だと、いつも小さな女の子に戻った気がします」。私は言った。「それなら明日はいい子にしなさい。あの子に話をさせてあげなさい」。",
+        "集会では、もちろん、ルイーザは10分間図書館に反対する話をした。そういう人なのだ。すぐには折れないところを、みんなに見せなければならない。そこで私は立ち上がり、最初の本は私が持ってくると言った。彼女を見た。彼女は手を挙げた。",
+        "なぜ400冊もの本をあげるのか。お話ししよう。2年前から、この目ではもう本が読めないのだ。医者にはすべての検査を受けさせられたが、視力は失われていき、どうすることもできない。私の本棚の本はただのほこりになっていた。その点では、認めよう、ルイーザが正しかった。",
+        "今では毎週木曜日の午後、3階(イタリア式では2階)の子どもたち、マルコとサラが玄関ホールに降りてきて、棚から本を1冊取り、私に声に出して読んでくれる。ときどき、ほかの住人も立ち止まって聞いていく。先週はルイーザもいた。ひざ用のクッションを持って。『みにくいアヒルの子』を読んだ。彼女は、感動していないふりをしていた。"
+      ]
+    }
+  }
+}
