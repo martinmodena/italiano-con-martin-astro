@@ -1477,3 +1477,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Restano 404 di proposito**: `/favole/il-lupo-e-lagnello.html` (favola mai esistita sul sito) e `/pdf/ja/` seguito da caratteri illeggibili.
 - **Limite da tenere d'occhio**: le regole sono 1.513 su 2.000 permesse da Cloudflare; lo script si ferma se si supera il limite.
 - **Dati dello stesso giorno**: 3.000 pagine indicizzate e 446 escluse (565 e 569 il 4 ottobre); 1.790 clic da Google in 28 giorni; circa 14.600 visite in 30 giorni su Cloudflare.
+
+## 2026-12-24 — Letture escluse da Google: prova con «Storia della mafia»
+
+- **Il problema**: Google scansiona ma non indicizza 25 delle 30 pagine di integratori (9 su 10), proteine (8) e mafia (8). Nessun errore tecnico trovato. Le versioni straniere sono quasi identiche a quella italiana: 93, 92 e 88 % di sequenze di cinque parole uguali.
+- **L'indizio**: in tutte le letture, con almeno l'85 % di testo uguale sono escluse 38 pagine su 70; fra 70 e 84 %, 34 su 220; sotto il 70 %, 6 su 130. Non è una prova: «Insetto con gli ingranaggi» e «Latte materno» sono all'85 % e non risultano escluse. Le traduzioni del glossario arrivano dal JSON dopo l'apertura: la mafia in inglese, riletta da Google il 21 dicembre con il glossario già attivo, era ancora esclusa.
+- **Martin**: «Prova con la mafia». Nelle 9 versioni straniere ora ci sono nell'HTML 32 traduzioni per pagina (B1, quattro approfondimenti, due LAB), chiuse sotto ogni paragrafo, e un'introduzione diversa per lingua: Petrosino (en), «armar camorra» (es), Buscetta a San Paolo (pt), i «repentis» (fr), la «Maffie» della resistenza (cs), lo «świadek koronny» (pl), «haraç» e «baba» (tr), Duisburg (de), «mikajime-ryō» e legge del 1992 (ja). Il testo uguale all'italiano scende dall'88 al 59 % in media. B2 e C1 restano senza traduzione, come deciso.
+- **PDF e pagina italiana invariati**. I PDF della mafia hanno impressioni su Google (226 in tre mesi) e non vanno messi in noindex. La pagina italiana è esclusa anche lei: questa prova non la riguarda.
+- **Esito da controllare a fine gennaio 2027** in Search Console, «Pagina scansionata, ma attualmente non indicizzata». Proteine e integratori aspettano il risultato.

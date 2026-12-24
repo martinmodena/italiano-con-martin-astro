@@ -173,9 +173,18 @@
   font-weight: 700;
   cursor: pointer;
 }
+/* Versione scritta nell'HTML (<details>): senza il triangolino del browser. */
+summary.gloss-tr-toggle {
+  display: inline-block;
+  list-style: none;
+}
+summary.gloss-tr-toggle::-webkit-details-marker {
+  display: none;
+}
 .gloss-tr-toggle::before {
   content: '🌐 ';
 }
+details[open] > .gloss-tr-toggle,
 .gloss-tr-toggle:hover,
 .gloss-tr-toggle[aria-expanded='true'] {
   background: var(--cream);
@@ -193,6 +202,25 @@
 }
 .gloss-tr-text[hidden] {
   display: none;
+}
+
+/* Introduzione scritta per chi parla quella lingua. */
+.reading-intro {
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+.reading-intro h2 {
+  margin-bottom: 12px;
+}
+.reading-intro p {
+  line-height: 1.65;
+}
+.reading-intro [lang="it"] {
+  font-style: italic;
+}
+.reading-intro-source {
+  color: var(--muted);
+  font-size: 0.88rem;
 }
 .gloss-example[hidden] {
   display: none;

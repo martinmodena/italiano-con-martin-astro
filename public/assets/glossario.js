@@ -77,7 +77,10 @@
       const livello = (blocco.closest('.story-card') || {}).id || '';
       const nodi = [];
       const walker = document.createTreeWalker(blocco, NodeFilter.SHOW_TEXT);
-      while (walker.nextNode()) nodi.push(walker.currentNode);
+      // Le traduzioni già scritte nella pagina (src/data/letture-tradotte/) non sono brano da studiare.
+      while (walker.nextNode()) {
+        if (!walker.currentNode.parentElement.closest('.gloss-tr')) nodi.push(walker.currentNode);
+      }
 
       nodi.forEach((nodo) => {
         const testoNodo = nodo.nodeValue;
@@ -135,6 +138,11 @@
     const linguaPagina = document.documentElement.lang || lingua;
     let aggiunte = 0;
     blocchi.forEach((blocco) => {
+      const giaScritte = blocco.querySelectorAll('.gloss-tr').length;
+      if (giaScritte) {
+        aggiunte += giaScritte;
+        return;
+      }
       const livello = (blocco.closest('.story-card') || {}).id || '';
       const traduzioni = perLingua[livello];
       if (!traduzioni) return;

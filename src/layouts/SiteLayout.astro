@@ -4,6 +4,7 @@
 // Il contenuto arriva come frammento HTML già pronto (prop `main`,
 // tipicamente `<main>…</main>` più eventuali sezioni finali).
 import i18n from '~/data/i18n.json';
+import { inserisciTraduzioni } from '~/utils/letture-tradotte.mjs';
 
 export interface PageMeta {
   path: string;
@@ -31,7 +32,9 @@ export interface PageMeta {
 // sola copia in cache e non possono mostrare due versioni diverse dell'header.
 const CSS_VERSION = '20261105a';
 
-const { meta, main } = Astro.props as { meta: PageMeta; main: string };
+const { meta, main: mainOriginale } = Astro.props as { meta: PageMeta; main: string };
+// Letture con traduzioni e introduzione per lingua già nell'HTML (src/data/letture-tradotte/).
+const main = inserisciTraduzioni(mainOriginale, meta.lang, meta.bodyScripts);
 
 const ui = meta.ui ?? i18n.ui[meta.lang];
 // Il portoghese è quello del Brasile: la chiave interna è «pt», la lingua dichiarata «pt-BR».
