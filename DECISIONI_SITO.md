@@ -1486,3 +1486,13 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **PDF e pagina italiana invariati**. I PDF della mafia hanno impressioni su Google (226 in tre mesi) e non vanno messi in noindex. La pagina italiana è esclusa anche lei: questa prova non la riguarda.
 - **Riletture chieste a Google il 2026-12-25** da Search Console (Controllo URL → Richiesta di indicizzazione) per le 9 pagine straniere. Prima della richiesta francese e giapponese erano già indicizzate, le altre sette no.
 - **Esito da controllare a fine gennaio 2027** in Search Console, «Pagina scansionata, ma attualmente non indicizzata». Proteine e integratori aspettano il risultato.
+
+## 2026-12-29 — Test di livello in 10 lingue
+
+- **Martin**: «ci potrebbe essere il test del livello di italiano», prima in italiano per provarlo, poi «mi sembra ottimo! continua!!!! e anche il risultato via whatsapp». Pagine: `/test-di-livello/`, `/en/italian-level-test/`, `/es/test-de-nivel-de-italiano/`, `/pt/teste-de-nivel-de-italiano/`, `/fr/test-de-niveau-italien/`, `/cs/test-urovne-italstiny/`, `/pl/test-poziomujacy-wloski/`, `/tr/italyanca-seviye-testi/`, `/de/italienisch-einstufungstest/`, `/ja/itariago-level-test/`.
+- **Come funziona**: 5 livelli, 8 prove ciascuno (grammatica, situazioni, una lettura, un ascolto) in due versioni, 80 domande per lingua. Con 6 risposte giuste su 8 si sale; se si parte troppo in alto il test scende. Di solito bastano 16–24 domande. Nessuna registrazione: le risposte restano nel browser.
+- **Risultato**: livello, cose da ripassare con i link nella lingua del visitatore, due letture, risposte spiegate e bottone WhatsApp con il messaggio già scritto (in italiano come nel resto del sito, in portoghese tradotto).
+- **Diverso per lingua**: ogni lingua ha da 5 a 8 domande scritte sui propri errori tipici (`test-livello-trappole.mjs`): «sono stanco» per spagnolo e portoghese, «di cui» per il francese, «la firma» per ceco, polacco e turco, il «No» alle domande negative per il giapponese. Anche le altre spiegazioni parlano della lingua di chi legge.
+- **Precisione**: con studenti simulati il livello esce esatto circa 8 volte su 10 e quasi sempre sbaglia al massimo di uno. È una stima su studenti inventati: da rivedere con quelli veri. Il test non misura il parlato, e la pagina lo dice.
+- **Dove si trova**: riquadro in home e in cima agli indici di grammatica e letture, in ogni lingua, e sitemap.
+- **Lezioni che mancano sul sito** e che il test segnala come «da vedere a lezione»: pronomi relativi, passato remoto, gerundio e participio al posto di una frase, registro, modi di dire, falsi amici. Quando se ne scrive una, mettere l'indirizzo in `TEMI`.

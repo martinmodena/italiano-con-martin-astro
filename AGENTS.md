@@ -318,6 +318,14 @@ Aggiungere una pagina nuova significa creare il frammento in `src/html/` e la pa
 
 - Il deploy parte da solo al push su `main` (`.github/workflows/deploy.yml`): build → audit → pubblicazione → **IndexNow** (dal 2026-10-29: il job `indexnow` lancia `node scripts/indexnow.mjs --since <commit prima del push>`, che avvisa Bing, Yandex, Seznam… delle pagine di `src/html` e `src/pages` cambiate e presenti nella sitemap; la chiave è `public/56ed333318307916e33e31522f2f4313.txt` e non va cancellata; un errore non blocca la pubblicazione). **Bing conta più di Google per questo sito** (Cloudflare, ottobre 2026: Bing 750 visite, più Yahoo, DuckDuckGo ed Ecosia che usano Bing; Google 330). `--all` manda tutta la sitemap, `--dry-run` mostra l'elenco senza inviarlo.
 
+### Test di livello (dal 2026-12-29)
+
+- **Dati**: `scripts/data/test-livello.mjs` (domande, testi italiani, `TEMI` con il link alla lezione, letture consigliate), `scripts/data/test-livello-trappole.mjs` (domande per chi parla una certa lingua, al posto della versione «a» con lo stesso id), `scripts/data/test-livello-i18n/<lingua>.mjs` (testi e spiegazioni; le forme italiane fra asterischi). La prima opzione è sempre quella giusta: la pagina le mescola.
+- **Generatore**: `node scripts/create-level-test.mjs` scrive le 10 pagine, il riquadro `level-test-box` in home e negli indici di grammatica e letture, e la sitemap. **Rilanciarlo dopo ogni script che riscrive quegli indici** (build-pt compreso). Con `--check` non scrive e fallisce se manca qualcosa: lo usa il deploy.
+- **Controllo**: `node scripts/audit-level-test.mjs` (testi mancanti, link nella lingua giusta, mp3, sitemap, studenti simulati), anche nel deploy.
+- **Audio**: `python scripts/generate-level-test-audio.py`, 10 mp3 di Isabella uguali per tutte le lingue in `public/assets/test-livello/`. Se cambia il testo di un ascolto: `--rifai <id>`.
+- **Domanda nuova o corretta**: una sola risposta possibile, quattro opzioni diverse, e la spiegazione va riscritta in tutte le lingue. Una lezione nuova su un tema senza link (`url: null` in `TEMI`) va collegata lì.
+
 ## Da non fare
 
 - **Non eseguire `scripts/migrate/extract.mjs`**: rigenererebbe `src/pages/` e `src/html/` da `legacy-html/`, cancellando tutte le correzioni successive alla migrazione. È protetto dal flag `--force-regenerate`.

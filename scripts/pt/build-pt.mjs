@@ -196,6 +196,8 @@ function convertFragment(esHtml, itHtml, esPageUrl, ptPageUrl, where) {
   esHtml = esHtml.replace(/<article class="lesson-box lang-note" id="confronto">[^]*?<\/article><!-- \/lang-note -->\s*/, '').replace(/<a href="#confronto">[^<]*<\/a>/, '');
   // Il riquadro «Dubbi frequenti» dell'indice di grammatica lo rimette in portoghese create-grammar-doubts.mjs.
   esHtml = esHtml.replace(/\s*<div class="path-note doubts-box">[^]*?<\/div><!-- \/doubts-box -->/, '');
+  // L'invito al test di livello lo rimette in portoghese create-level-test.mjs.
+  esHtml = esHtml.replace(/\s*<div class="level-test-box">[^]*?<\/div><!-- \/level-test-box -->/, '');
   // Anche gli errori tipici sono di chi parla spagnolo: add-language-notes.mjs mette quelli portoghesi.
   esHtml = esHtml.replace(/<article class="lesson-box" id="errori">\s*<h2>[^<]*<\/h2>\s*<div class="mistake-grid" data-auto>[^]*?<\/article>/, '<article class="lesson-box" id="errori"><h2></h2><div class="mistake-grid" data-auto></div></article>');
   const $ = cheerio.load(esHtml, null, false);
