@@ -31,7 +31,7 @@ PDF_OUT = Path(os.environ.get("PDF_OUT", ROOT / "public" / "pdf"))
 # in tutte le lingue e per tutti i livelli. Ripetibile.
 # --help / -h: stampa le opzioni ed esce (prima un --help faceva partire il giro completo).
 if "--help" in sys.argv or "-h" in sys.argv:
-    print("Uso: python scripts/generate-pdfs.py [--only <file-italiano>] [--lang <codice>] [--book] [--readers] [--vocabulary]")
+    print("Uso: python scripts/generate-pdfs.py [--only <file-italiano>] [--lang <codice>] [--book] [--readers] [--vocabulary] [--vocabulary-book]")
     print("Senza opzioni rigenera TUTTI i PDF (lungo).")
     raise SystemExit(0)
 ONLY =[sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)]
@@ -1217,22 +1217,22 @@ VOCABULARY_STRINGS = {
 
 
 @lru_cache(maxsize=4000)
-def word_image_bytes(image_path):
+def word_image_bytes(image_path, pixels=240, quality=62):
     # 240 px bastano per 27 mm su carta; fondo bianco al posto della trasparenza.
     source = PILImage.open(image_path).convert("RGBA")
     flat = PILImage.new("RGB", source.size, "white")
     flat.paste(source, mask=source.getchannel("A"))
-    flat.thumbnail((240, 240), PILImage.Resampling.LANCZOS)
+    flat.thumbnail((pixels, pixels), PILImage.Resampling.LANCZOS)
     output = BytesIO()
-    flat.save(output, format="JPEG", quality=62, optimize=True, progressive=True)
+    flat.save(output, format="JPEG", quality=quality, optimize=True, progressive=True)
     return output.getvalue(), flat.size
 
 
-def word_image(node, page, side):
+def word_image(node, page, side, **compression):
     parsed = urlparse(node.get("src"))
     path = unquote(parsed.path)
     file = SITE / path.lstrip("/") if path.startswith("/") else (page.parent / path).resolve()
-    data, (width, height) = word_image_bytes(str(file))
+    data, (width, height) = word_image_bytes(str(file), **compression)
     scale = side / max(width, height)
     return Image(BytesIO(data), width=width * scale, height=height * scale)
 
@@ -1266,12 +1266,13 @@ def tight(rows, widths, extra=()):
 
 
 def word_card(card, page, style, width):
-    side = 27 * mm
+    # Nel libro (tutte le parole insieme) le foto sono più piccole e leggere.
+    side, compression = (21 * mm, {"pixels": 176, "quality": 52}) if style.get("v_book") else (27 * mm, {})
     text = [Paragraph(inline(card.xpath(".//h2")[0]), style["v_word"])]
     for note in card.xpath('.//p[contains(@class, "word-translation") or contains(@class, "false-friend-warning")]'):
         text.append(Paragraph(inline(note), style["v_meaning"]))
     text.extend(Paragraph("– " + inline(item), style["v_example"]) for item in card.xpath('.//*[contains(@class, "word-examples")]//li'))
-    inner = tight([[word_image(card.xpath(".//img")[0], page, side), text]], [side + 3 * mm, width - side - 3 * mm - 10])
+    inner = tight([[word_image(card.xpath(".//img")[0], page, side, **compression), text]], [side + 3 * mm, width - side - 3 * mm - 10])
     box = Table([[inner]], colWidths=[width])
     box.setStyle(TableStyle([
         ("BOX", (0, 0), (-1, -1), 0.5, LINE), ("ROUNDEDCORNERS", [6, 6, 6, 6]),
@@ -1317,7 +1318,7 @@ def render_vocabulary(document, page, language, style):
     flow = [band, Spacer(1, 2 * mm)]
     if canonical:
         flow.extend([Paragraph(f'<link href="{canonical}" color="#b53f27">{safe_markup(unquote(canonical))}</link>', style["small"]), Spacer(1, 2 * mm)])
-    hero = vocabulary_hero(document, page)
+    hero = None if style.get("v_book") else vocabulary_hero(document, page)
     if hero:
         flow.extend([hero, Spacer(1, 4 * mm)])
 
@@ -1361,6 +1362,9 @@ def render_vocabulary(document, page, language, style):
         body = [Paragraph(f"<b>{inline(note.xpath('./strong')[0])}</b>", style["g_note"])]
         body.extend(Paragraph(inline(p), style["g_note"]) for p in note.xpath("./p"))
         flow.extend([Spacer(1, 2 * mm), KeepTogether(boxed(body, style["g_note"], background=CREAM, border=None, accent=RED))])
+
+    if style.get("v_book"):
+        return title, flow  # gli esercizi restano nei PDF delle singole schede
 
     solutions = []
 
@@ -1431,6 +1435,97 @@ def render_vocabulary(document, page, language, style):
     return title, flow
 
 
+def vocabulary_styles(language):
+    style = grammar_styles(language)
+    body = style["body"]
+    style.update({
+        "v_word": ParagraphStyle("VWord", parent=body, fontName=style["g_h2"].fontName, fontSize=11, leading=13.5, textColor=RED, spaceAfter=2),
+        "v_meaning": ParagraphStyle("VMeaning", parent=body, fontSize=8, leading=10.4, textColor=GREEN, spaceAfter=2.5),
+        "v_example": ParagraphStyle("VExample", parent=body, fontSize=8, leading=10.6, spaceAfter=1.2, leftIndent=7, firstLineIndent=-7),
+        "v_howto": ParagraphStyle("VHowto", parent=style["small"], fontSize=8.6, leading=12, spaceAfter=7),
+    })
+    return style
+
+
+# Il libro del vocabolario (2026-12-29): tutte le schede dell'indice in un PDF, senza esercizi.
+# python scripts/generate-pdfs.py --vocabulary-book [--lang xx]
+VOCABULARY_BOOK = {
+    "it": {"title": "Vocabolario italiano illustrato", "subtitle": "Oltre {w} parole e verbi in {n} temi, ognuno con una foto e frasi d’esempio", "file": "vocabolario-italiano-illustrato.pdf"},
+    "en": {"title": "Italian Vocabulary with Pictures", "subtitle": "Over {w} words and verbs in {n} topics, each with a picture and example sentences", "file": "italian-vocabulary-with-pictures.pdf"},
+    "es": {"title": "Vocabulario italiano con imágenes", "subtitle": "Más de {w} palabras y verbos en {n} temas, cada uno con una imagen y frases de ejemplo", "file": "vocabulario-italiano-con-imagenes.pdf"},
+    "pt": {"title": "Vocabulário italiano com imagens", "subtitle": "Mais de {w} palavras e verbos em {n} temas, cada um com uma imagem e frases de exemplo", "file": "vocabulario-italiano-com-imagens.pdf"},
+    "fr": {"title": "Vocabulaire italien en images", "subtitle": "Plus de {w} mots et verbes en {n} thèmes, chacun avec une image et des phrases d’exemple", "file": "vocabulaire-italien-en-images.pdf"},
+    "cs": {"title": "Italská slovní zásoba s obrázky", "subtitle": "Přes {w} slov a sloves, každé s obrázkem a příkladovými větami. Počet témat: {n}", "file": "italska-slovni-zasoba-s-obrazky.pdf"},
+    "pl": {"title": "Włoskie słownictwo z obrazkami", "subtitle": "Ponad {w} słów i czasowników, każde ze zdjęciem i przykładowymi zdaniami. Liczba tematów: {n}", "file": "wloskie-slownictwo-z-obrazkami.pdf"},
+    "tr": {"title": "Resimli İtalyanca Kelimeler", "subtitle": "{n} konuda {w} üzerinde kelime ve fiil; her biri resim ve örnek cümlelerle", "file": "resimli-italyanca-kelimeler.pdf"},
+    "de": {"title": "Italienischer Wortschatz mit Bildern", "subtitle": "Über {w} Wörter und Verben in {n} Themen, jeweils mit Bild und Beispielsätzen", "file": "italienischer-wortschatz-mit-bildern.pdf"},
+    "ja": {"title": "絵で学ぶイタリア語の語彙", "subtitle": "{n}のテーマ、{w}以上の単語と動詞を写真と例文つきで収録", "file": "italian-vocabulary-with-pictures.pdf"},
+}
+
+
+def build_vocabulary_book(language):
+    folder = SITE / VOCABULARY_DIRS[language]
+    index = html.fromstring((folder / "index.html").read_text(encoding="utf-8"))
+    pages = []
+    for href in index.xpath('//main//a[contains(@class, "vocabulary-category")]/@href'):
+        path = unquote(urlparse(urljoin("/" + VOCABULARY_DIRS[language] + "/", href)).path)
+        file = SITE / path.lstrip("/")
+        if file not in pages:
+            pages.append(file)
+    style = vocabulary_styles(language)
+    style["v_book"] = True
+    b, g = VOCABULARY_BOOK[language], gstrings(language)
+    lessons, count = [], 0
+    for number, page in enumerate(pages):
+        document = html.fromstring(page.read_text(encoding="utf-8"))
+        cards = len(document.xpath('//main//article[contains(concat(" ", @class, " "), " word-card ")]'))
+        if not cards:
+            raise SystemExit(f"--vocabulary-book: {page} è nell'indice ma non ha parole")
+        count += cards
+        title, flow = render_vocabulary(document, page, language, style)
+        lessons.append((title, flow))
+    thousands = {"en": ",", "ja": ",", "fr": "\u202f", "cs": "\u00a0", "pl": "\u00a0"}.get(language, ".")
+    words = f"{count // 100 * 100:,}".replace(",", thousands)
+    subtitle = b["subtitle"].format(w=words.replace("\u202f", "\u00a0"), n=len(lessons))
+    sub = ParagraphStyle("VCoverS", parent=style["g_lead"], fontSize=13, leading=19)
+    story = [
+        Spacer(1, 38 * mm), Paragraph("ITALIANO CON MARTIN", ParagraphStyle("VCoverE", parent=style["g_eyebrow"], fontSize=10, leading=14)), Spacer(1, 5 * mm),
+        Paragraph(safe_markup(b["title"]), ParagraphStyle("VCoverW", parent=style["g_title"], fontSize=36, leading=43)), Spacer(1, 8 * mm),
+        Paragraph(safe_markup(subtitle), sub), Spacer(1, 45 * mm),
+    ]
+    photos = Table([[
+        Image(BytesIO(circular_photo("martin-portrait.webp")), width=26 * mm, height=26 * mm, mask="auto"),
+        Image(BytesIO(circular_photo("licia-portrait.webp")), width=26 * mm, height=26 * mm, mask="auto"),
+        Paragraph('<b>Martin &amp; Licia</b><br/><link href="https://italianoconmartin.com/" color="#f2c9a8">italianoconmartin.com</link>', sub),
+    ]], colWidths=[30 * mm, 30 * mm, 100 * mm], hAlign="LEFT")
+    photos.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
+    toc = TableOfContents()
+    toc.levelStyles = [ParagraphStyle("VToc0", parent=style["body"], fontSize=9.6, leading=12.6, spaceAfter=1)]
+    toc.dotsMinLevel = 0
+    story.extend([photos, PageBreak(), Paragraph(safe_markup(g["toc"]), style["g_h2"]), HRFlowable(width="100%", thickness=1.2, color=RED, spaceAfter=4), toc, PageBreak()])
+    for number, (title, flow) in enumerate(lessons):
+        story.extend([Marker(title, 0, f"topic-{number}"), *flow, PageBreak()])
+    story.pop()
+    story.append(closing_block(style, language))
+    output = PDF_OUT / language / folder.name / b["file"]
+    output.parent.mkdir(parents=True, exist_ok=True)
+    pdf = BookTemplate(
+        str(output), pagesize=A4, rightMargin=18 * mm, leftMargin=18 * mm, topMargin=17 * mm, bottomMargin=17 * mm,
+        title=f'{b["title"]} (PDF) - Italiano con Martin', author="Italiano con Martin", subject=subtitle,
+    )
+    pdf.multiBuild(story, onFirstPage=cover_background, onLaterPages=footer)
+    compress_photos(output)
+    print(f"Libro del vocabolario {language}: {count} parole, {len(lessons)} temi, {pdf.page} pagine, {output.stat().st_size / 1e6:.1f} MB", flush=True)
+
+
+def build_vocabulary_books():
+    from reportlab import rl_config
+    rl_config.useA85 = 0
+    for language in VOCABULARY_DIRS:
+        if not LANG_ONLY or language in LANG_ONLY:
+            build_vocabulary_book(language)
+
+
 def build_vocabulary():
     from reportlab import rl_config
     rl_config.useA85 = 0
@@ -1438,14 +1533,7 @@ def build_vocabulary():
     for language, folder in VOCABULARY_DIRS.items():
         if LANG_ONLY and language not in LANG_ONLY:
             continue
-        style = grammar_styles(language)
-        body = style["body"]
-        style.update({
-            "v_word": ParagraphStyle("VWord", parent=body, fontName=style["g_h2"].fontName, fontSize=11, leading=13.5, textColor=RED, spaceAfter=2),
-            "v_meaning": ParagraphStyle("VMeaning", parent=body, fontSize=8, leading=10.4, textColor=GREEN, spaceAfter=2.5),
-            "v_example": ParagraphStyle("VExample", parent=body, fontSize=8, leading=10.6, spaceAfter=1.2, leftIndent=7, firstLineIndent=-7),
-            "v_howto": ParagraphStyle("VHowto", parent=style["small"], fontSize=8.6, leading=12, spaceAfter=7),
-        })
+        style = vocabulary_styles(language)
         for page in sorted((SITE / folder).glob("*.html")):
             text = page.read_text(encoding="utf-8")
             if "word-grid" not in text or 'http-equiv="refresh"' in text[:3000]:
@@ -1471,6 +1559,10 @@ def build_vocabulary():
     if not done:
         raise SystemExit("--vocabulary: nessuna scheda trovata")
 
+
+if "--vocabulary-book" in sys.argv:
+    build_vocabulary_books()
+    raise SystemExit(0)
 
 if "--vocabulary" in sys.argv:
     build_vocabulary()
@@ -1505,3 +1597,4 @@ if not ONLY:
     build_books()
     build_readers()
     build_vocabulary()
+    build_vocabulary_books()

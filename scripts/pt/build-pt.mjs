@@ -198,7 +198,8 @@ function convertFragment(esHtml, itHtml, esPageUrl, ptPageUrl, where) {
   esHtml = esHtml.replace(/\s*<div class="path-note doubts-box">[^]*?<\/div><!-- \/doubts-box -->/, '');
   // L'invito al test di livello lo rimette in portoghese create-level-test.mjs.
   esHtml = esHtml.replace(/\s*<div class="level-test-box">[^]*?<\/div><!-- \/level-test-box -->/, '');
-  // Il pulsante del PDF nelle schede di vocabolario lo rimette in portoghese add-vocabulary-pdfs.mjs.
+  // Il pulsante del PDF nelle schede di vocabolario e il riquadro del libro li rimette in portoghese add-vocabulary-pdfs.mjs.
+  esHtml = esHtml.replace(/\s*<div class="path-note vocabulary-book">[^]*?<\/div><!-- \/vocabulary-book -->/, '');
   esHtml = esHtml.replace(/\s*<div class="pdf-downloads vocabulary-pdf"[^>]*>[^]*?<\/div><!-- \/vocabulary-pdf -->/g, '');
   // Anche gli errori tipici sono di chi parla spagnolo: add-language-notes.mjs mette quelli portoghesi.
   esHtml = esHtml.replace(/<article class="lesson-box" id="errori">\s*<h2>[^<]*<\/h2>\s*<div class="mistake-grid" data-auto>[^]*?<\/article>/, '<article class="lesson-box" id="errori"><h2></h2><div class="mistake-grid" data-auto></div></article>');

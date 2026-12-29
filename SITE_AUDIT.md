@@ -8,7 +8,7 @@ Generated: 2026-12-29
 - Educational resources: 139
 - Expected localized resource pages: 1251
 - Expected PDF files: 3320
-- Existing PDF files: 4055
+- Existing PDF files: 4065
 - Localized teacher pages: 9
 - Findings: 0
 
