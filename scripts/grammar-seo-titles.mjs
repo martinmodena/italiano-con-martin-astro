@@ -49,6 +49,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Italian question words',
     'sapere-o-conoscere': 'Sapere or conoscere? “To know” in Italian',
     'meglio-o-migliore': 'Meglio or migliore? “Better” in Italian',
+    'pronomi-relativi': 'Italian relative pronouns: che, cui, chi, il quale',
   },
   es: {
     'aggettivi-e-pronomi-possessivi': 'Adjetivos y pronombres posesivos en italiano',
@@ -100,6 +101,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Los interrogativos en italiano',
     'sapere-o-conoscere': 'Sapere o conoscere en italiano: saber y conocer',
     'meglio-o-migliore': 'Meglio o migliore en italiano: las dos caras de «mejor»',
+    'pronomi-relativi': 'Los pronombres relativos en italiano: che, cui, chi, il quale',
   },
   fr: {
     'aggettivi-e-pronomi-possessivi': 'Adjectifs et pronoms possessifs en italien',
@@ -151,6 +153,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Les mots interrogatifs en italien',
     'sapere-o-conoscere': 'Sapere ou conoscere en italien : savoir et connaître',
     'meglio-o-migliore': 'Meglio ou migliore en italien : mieux et meilleur',
+    'pronomi-relativi': 'Les pronoms relatifs en italien : che, cui, chi, il quale',
   },
   cs: {
     'aggettivi-e-pronomi-possessivi': 'Italská přivlastňovací přídavná jména a zájmena',
@@ -202,6 +205,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Tázací slova v italštině',
     'sapere-o-conoscere': 'Sapere nebo conoscere v italštině: vědět, umět a znát',
     'meglio-o-migliore': 'Meglio nebo migliore v italštině: lepší a lépe',
+    'pronomi-relativi': 'Italská vztažná zájmena: che, cui, chi, il quale',
   },
   pl: {
     'aggettivi-e-pronomi-possessivi': 'Włoskie przymiotniki i zaimki dzierżawcze',
@@ -253,6 +257,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Zaimki pytajne po włosku',
     'sapere-o-conoscere': 'Sapere czy conoscere po włosku: wiedzieć, umieć i znać',
     'meglio-o-migliore': 'Meglio czy migliore po włosku: lepszy i lepiej',
+    'pronomi-relativi': 'Włoskie zaimki względne: che, cui, chi, il quale',
   },
   tr: {
     'aggettivi-e-pronomi-possessivi': 'İtalyanca iyelik sıfatları ve zamirleri',
@@ -304,6 +309,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'İtalyanca soru kelimeleri',
     'sapere-o-conoscere': 'İtalyancada sapere ve conoscere: bilmek ve tanımak',
     'meglio-o-migliore': 'İtalyancada meglio ve migliore: iki tane “daha iyi”',
+    'pronomi-relativi': 'İtalyanca ilgi zamirleri: che, cui, chi, il quale',
   },
   de: {
     'aggettivi-e-pronomi-possessivi': 'Italienische Possessivadjektive und Pronomen',
@@ -355,6 +361,7 @@ export const grammarSeoTitles = {
     'interrogativi': 'Fragewörter im Italienischen',
     'sapere-o-conoscere': 'Sapere oder conoscere im Italienischen: wissen und kennen',
     'meglio-o-migliore': 'Meglio oder migliore? „Besser“ im Italienischen',
+    'pronomi-relativi': 'Italienische Relativpronomen: che, cui, chi, il quale',
   },
   ja: {
     'aggettivi-e-pronomi-possessivi': 'イタリア語の所有形容詞と代名詞',
@@ -406,5 +413,6 @@ export const grammarSeoTitles = {
     'interrogativi': 'イタリア語の疑問詞',
     'sapere-o-conoscere': 'イタリア語のsapereとconoscere：「知っている」の使い分け',
     'meglio-o-migliore': 'イタリア語のmeglioとmigliore：2つの「よりよい」',
+    'pronomi-relativi': 'イタリア語の関係代名詞：che, cui, chi, il quale',
   },
 };

@@ -30,6 +30,7 @@
 // Il 2026-11-27 «Gli interrogativi» (A1, lezione nuova, dopo i possessivi).
 // Il 2026-11-27 «Il congiuntivo presente» (B2, rifatta agli stessi URL: prima era scritta a mano, 10 esercizi).
 // Il 2026-11-28 «La forma passiva» (C1, rifatta agli stessi URL: prima era scritta a mano, 10 esercizi).
+// Il 2026-12-29 «I pronomi relativi» (B1, lezione nuova, dopo i pronomi combinati).
 // Ogni lezione può dichiarare `level` (default 'a1'), `exerciseCount` (default 30), `hero`
 // (immagine in public/assets/, con `heroAlt` nei testi) e `after` (lo slug italiano della
 // tessera dopo cui va la sua tessera nell'indice; default: dopo l'ultima lezione A1).
@@ -132,6 +133,8 @@ import possessivi from './data/lezioni-a1/aggettivi-e-pronomi-possessivi.mjs';
 import possessiviI18n from './data/lezioni-a1/aggettivi-e-pronomi-possessivi-i18n.mjs';
 import combinati from './data/lezioni-b1/pronomi-combinati.mjs';
 import combinatiI18n from './data/lezioni-b1/pronomi-combinati-i18n.mjs';
+import relativi from './data/lezioni-b1/pronomi-relativi.mjs';
+import relativiI18n from './data/lezioni-b1/pronomi-relativi-i18n.mjs';
 import interrogativi from './data/lezioni-a1/interrogativi.mjs';
 import interrogativiI18n from './data/lezioni-a1/interrogativi-i18n.mjs';
 import congPresente from './data/lezioni-b2/congiuntivo-presente.mjs';
@@ -367,6 +370,7 @@ const lessons = [
   { ...aggettivi, strings: { it: aggettivi.it, ...aggettiviI18n } },
   { ...possessivi, strings: { it: possessivi.it, ...possessiviI18n } },
   { ...combinati, strings: { it: combinati.it, ...combinatiI18n } },
+  { ...relativi, strings: { it: relativi.it, ...relativiI18n } },
   { ...interrogativi, strings: { it: interrogativi.it, ...interrogativiI18n } },
   { ...congPresente, strings: { it: congPresente.it, ...congPresenteI18n } },
   { ...passiva, strings: { it: passiva.it, ...passivaI18n } },

@@ -121,7 +121,7 @@ export default {
     tPrima: `Preposición + ${it('cui')}, sin artículo`,
     tChi: `Después de un nombre: ${it('che')}, nunca ${it('chi')}`,
     tVerbo: 'El verbo sigue a la persona: soy yo quien ha llamado',
-    trapNote: `<strong>${it('Che')} o ${it('chi')}?</strong> Se pronuncian distinto: ${it('che')} suena «ke» y ${it('chi')} suena «ki». Si antes hay un nombre (${em('la persona, l’amico')}), usa ${it('che')}; si no lo hay, ${it('chi')}. <strong>${it('Che')} o ${it('cui')}?</strong> Con preposición ${it('cui')}, sin preposición ${it('che')}: «con que» no existe en italiano.`,
+    trapNote: `<strong>¿${it('Che')} o ${it('chi')}?</strong> Se pronuncian distinto: ${it('che')} suena «ke» y ${it('chi')} suena «ki». Si antes hay un nombre (${em('la persona, l’amico')}), usa ${it('che')}; si no lo hay, ${it('chi')}. <strong>¿${it('Che')} o ${it('cui')}?</strong> Con preposición ${it('cui')}, sin preposición ${it('che')}: «con que» no existe en italiano.`,
     exIntro: '30 frases en tres partes. Escribe solo lo que falta: la corrección llega mientras escribes.',
     part1H3: `Parte 1 · ¿${it('Che')} o ${it('cui')}?`,
     part1P: `Escribe ${it('che')} o ${it('cui')}.`,

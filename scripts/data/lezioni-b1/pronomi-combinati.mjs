@@ -12,7 +12,7 @@
 export default {
   slug: 'pronomi-combinati',
   level: 'b1',
-  next: 'imperativo',
+  next: 'pronomi-relativi',
   minutes: 20,
   hero: { src: 'grammatica/pronomi-combinati-hero.webp', width: 1280, height: 720 },
   // Gli slug stranieri esistono dal 2026-08 e non cambiano.

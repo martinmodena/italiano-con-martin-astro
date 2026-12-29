@@ -130,3 +130,6 @@ a.preply-signup{display:inline-flex;align-items:center;gap:14px}.preply-tag{posi
 .about-video{padding:56px 0 0;text-align:center}.about-video h2{font-family:Georgia,serif;font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.05;margin:0 0 24px}.video-frame{max-width:860px;margin:0 auto;aspect-ratio:16/9;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#000}.video-frame iframe{display:block;width:100%;height:100%;border:0}
 /* Invito al test di livello (scripts/create-level-test.mjs) */
 .level-test-box{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;margin:24px 0 0;padding:22px 26px;border-radius:24px;background:var(--dark);color:#fff}.level-test-box strong{font-family:Georgia,serif;font-size:1.45rem;line-height:1.2}.level-test-box p{margin:.3em 0 0;color:#d6e0dc}.level-test-box .button{flex:0 0 auto}.start-section .level-test-box{margin:0 0 26px}@media(max-width:640px){.level-test-box{flex-direction:column;align-items:stretch}}
+
+/* Titoli con parole lunghe (tedesco: «Relativpronomen»): sul telefono i titoli tedeschi sono un po' più piccoli e, se non basta, la parola va a capo. */
+@media(max-width:640px){h1{overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:14 5 5}html:lang(de) .page-intro h1{font-size:2.2rem}}

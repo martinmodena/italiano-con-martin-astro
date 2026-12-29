@@ -26,6 +26,7 @@ import { NOTES_INDIRETTI } from './confronti-pronomi-indiretti.mjs';
 import { NOTES_PIACERE_TRAPASSATO } from './confronti-piacere-trapassato.mjs';
 import { NOTES_CONDIZIONALE_CONGIUNTIVO } from './confronti-condizionale-congiuntivo.mjs';
 import { NOTES_FUTURO_ANTERIORE } from './confronti-futuro-anteriore.mjs';
+import { NOTES_PRONOMI_RELATIVI } from './confronti-pronomi-relativi.mjs';
 import { NOTES_PERIODO_IPOTETICO } from './confronti-periodo-ipotetico.mjs';
 import { NOTES_GENERE_NUMERO } from './confronti-genere-numero.mjs';
 import { NOTES_PRESENTE_REGOLARE } from './confronti-presente-regolare.mjs';
@@ -3185,3 +3186,5 @@ Object.assign(NOTES, NOTES_MEGLIO_MIGLIORE);
 Object.assign(NOTES, NOTES_CONG_PRESENTE);
 // 2026-11-28: «La forma passiva» (C1) rifatta, con il confronto per la prima volta.
 Object.assign(NOTES, NOTES_PASSIVA);
+// 2026-12-29: lezione nuova «I pronomi relativi» (B1).
+Object.assign(NOTES, NOTES_PRONOMI_RELATIVI);

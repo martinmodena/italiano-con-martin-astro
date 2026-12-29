@@ -35,6 +35,7 @@ import { ERRORS_INDIRETTI } from './confronti-pronomi-indiretti.mjs';
 import { ERRORS_PIACERE_TRAPASSATO } from './confronti-piacere-trapassato.mjs';
 import { ERRORS_CONDIZIONALE_CONGIUNTIVO } from './confronti-condizionale-congiuntivo.mjs';
 import { ERRORS_FUTURO_ANTERIORE } from './confronti-futuro-anteriore.mjs';
+import { ERRORS_PRONOMI_RELATIVI } from './confronti-pronomi-relativi.mjs';
 import { ERRORS_PERIODO_IPOTETICO } from './confronti-periodo-ipotetico.mjs';
 import { ERRORS_CONDIZIONALE_PRESENTE } from './confronti-condizionale-presente.mjs';
 import { ERRORS_IMPERATIVO } from './confronti-imperativo.mjs';
@@ -1073,3 +1074,5 @@ Object.assign(ERRORS, ERRORS_MEGLIO_MIGLIORE);
 Object.assign(ERRORS, ERRORS_CONG_PRESENTE);
 // 2026-11-28: «La forma passiva» (C1), per la prima volta con gli errori per lingua.
 Object.assign(ERRORS, ERRORS_PASSIVA);
+// 2026-12-29: lezione nuova «I pronomi relativi» (B1).
+Object.assign(ERRORS, ERRORS_PRONOMI_RELATIVI);

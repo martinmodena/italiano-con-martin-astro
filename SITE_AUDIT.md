@@ -5,10 +5,10 @@ Generated: 2026-12-29
 ## Inventory
 
 - Supported languages: 9
-- Educational resources: 139
-- Expected localized resource pages: 1251
-- Expected PDF files: 3320
-- Existing PDF files: 4065
+- Educational resources: 140
+- Expected localized resource pages: 1260
+- Expected PDF files: 3330
+- Existing PDF files: 4075
 - Localized teacher pages: 9
 - Findings: 0
 

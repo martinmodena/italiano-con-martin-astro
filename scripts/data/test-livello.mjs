@@ -232,7 +232,7 @@ export const TEMI = {
   imperativo: { nome: 'L’imperativo', url: 'grammatica/b1/imperativo.html' },
   combinati: { nome: 'I pronomi combinati', url: 'grammatica/b1/pronomi-combinati.html' },
   cine: { nome: 'Le particelle ci e ne', url: 'grammatica/b1/pronomi-combinati.html#ne' },
-  relativi: { nome: 'I pronomi relativi (che, cui, il cui)', url: null },
+  relativi: { nome: 'I pronomi relativi (che, cui, il cui)', url: 'grammatica/b1/pronomi-relativi.html' },
   trapassato: { nome: 'Il trapassato prossimo', url: 'grammatica/b1/trapassato-prossimo.html' },
   futuroanteriore: { nome: 'Il futuro anteriore', url: 'grammatica/b1/futuro-anteriore.html' },
   comparativi: { nome: 'Comparativo e superlativo', url: 'grammatica/b1/comparativo-e-superlativo.html' },

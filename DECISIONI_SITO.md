@@ -1495,7 +1495,7 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Diverso per lingua**: ogni lingua ha da 5 a 8 domande scritte sui propri errori tipici (`test-livello-trappole.mjs`): «sono stanco» per spagnolo e portoghese, «di cui» per il francese, «la firma» per ceco, polacco e turco, il «No» alle domande negative per il giapponese. Anche le altre spiegazioni parlano della lingua di chi legge.
 - **Precisione**: con studenti simulati il livello esce esatto circa 8 volte su 10 e quasi sempre sbaglia al massimo di uno. È una stima su studenti inventati: da rivedere con quelli veri. Il test non misura il parlato, e la pagina lo dice.
 - **Dove si trova**: riquadro in home e in cima agli indici di grammatica e letture, in ogni lingua, e sitemap.
-- **Lezioni che mancano sul sito** e che il test segnala come «da vedere a lezione»: pronomi relativi, passato remoto, gerundio e participio al posto di una frase, registro, modi di dire, falsi amici. Quando se ne scrive una, mettere l'indirizzo in `TEMI`.
+- **Lezioni che mancano sul sito** e che il test segnala come «da vedere a lezione»: passato remoto, gerundio e participio al posto di una frase, registro, modi di dire, falsi amici. Quando se ne scrive una, mettere l'indirizzo in `TEMI`.
 
 ## 2026-12-29 — PDF per tutte le schede di vocabolario
 
@@ -1504,3 +1504,11 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Pulsante** «Scarica il PDF» sotto l'introduzione di ogni scheda, messo da `scripts/add-vocabulary-pdfs.mjs` (controllo nel deploy).
 - **Peso**: circa 175 MB in più. GitHub Pages, la copia di riserva, ammette 1 GB: il workflow toglie questi PDF dalla copia e li pubblica solo su Cloudflare. Se il Fail open mandasse i visitatori su GitHub, solo questi PDF non si aprirebbero. I due passi del workflow si tolgono insieme al job `deploy`, a gennaio 2027.
 - **Libro del vocabolario** (stesso giorno, Martin: «Sì, preparalo»): un PDF per lingua con tutte le schede dell'indice, copertina, indice cliccabile e segnalibri, circa 185 pagine e 7 MB. Senza esercizi, che restano nei PDF delle singole schede. Riquadro in cima agli indici del vocabolario. Anche questi file stanno solo su Cloudflare.
+
+## 2026-12-29 — Lezione nuova: i pronomi relativi (B1)
+
+- **Scelta con Martin** dopo il test di livello («pronomi relativi, vai avanti»): il test li chiede al B1 e al C1, ma il sito non aveva una lezione.
+- **Una regola sola in primo piano**: _che_ senza preposizione, preposizione + _cui_. _Il quale_ e _il cui_ ci sono, ma presentati come forme scritte da riconoscere.
+- **Ogni lingua ha il suo confronto**: il pronome che in inglese sparisce, «con la que» spagnolo, la preposizione che cade nel parlato brasiliano, «qui» e «dont» francesi, la virgola e i casi di ceco, polacco e tedesco, l'ordine inverso di turco e giapponese.
+- Il risultato del test ora manda a questa lezione. Il libro della grammatica passa a 50 lezioni.
+- **Titoli su telefono**: in tedesco gli h1 delle pagine sono a 2,2rem invece di 2,8, perché «Relativpronomen» usciva dallo schermo; in tutte le lingue una parola troppo lunga ora va a capo (regola in fondo a `styles.css`). `CSS_VERSION` portata a `20261229a`: non era stata alzata per le modifiche agli stili dello stesso giorno.

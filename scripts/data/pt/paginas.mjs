@@ -148,6 +148,7 @@ export const PAGES = [
   // (dal 2026-11-17 al 2026-11-23 era «own», scritto da scripts/expand-imperativo.mjs).
   { it: 'grammatica/b1/imperativo.html', pt: 'pt/gramatica/b1/o-imperativo-italiano.html' },
   { it: 'grammatica/b1/pronomi-combinati.html', pt: 'pt/gramatica/b1/pronomes-combinados-em-italiano.html' },
+  { it: 'grammatica/b1/pronomi-relativi.html', pt: 'pt/gramatica/b1/pronomes-relativos-em-italiano.html' },
   { it: 'grammatica/b2/congiuntivo-presente.html', pt: 'pt/gramatica/b2/o-congiuntivo-presente-italiano.html' },
   { it: 'grammatica/b2/condizionale-passato.html', pt: 'pt/gramatica/b2/o-condizionale-passato-em-italiano.html' },
   { it: 'grammatica/b2/periodo-ipotetico.html', pt: 'pt/gramatica/b2/o-periodo-ipotetico-em-italiano.html' },
