@@ -1496,3 +1496,10 @@ Analisi completa delle 24 letture (richiesta di Martin: «affinché una lettura 
 - **Precisione**: con studenti simulati il livello esce esatto circa 8 volte su 10 e quasi sempre sbaglia al massimo di uno. È una stima su studenti inventati: da rivedere con quelli veri. Il test non misura il parlato, e la pagina lo dice.
 - **Dove si trova**: riquadro in home e in cima agli indici di grammatica e letture, in ogni lingua, e sitemap.
 - **Lezioni che mancano sul sito** e che il test segnala come «da vedere a lezione»: pronomi relativi, passato remoto, gerundio e participio al posto di una frase, registro, modi di dire, falsi amici. Quando se ne scrive una, mettere l'indirizzo in `TEMI`.
+
+## 2026-12-29 — PDF per tutte le schede di vocabolario
+
+- **Richiesta di Martin**: aveva notato che in certe pagine del vocabolario mancava il link al PDF. Mancava in tutte: il generatore copriva solo letture, favole e grammatica (lo diceva anche questo registro). Martin: «riprendi dalla scheda della cucina poi fai tutto il resto».
+- **Fatto**: 455 PDF, cioè 45 schede in 10 lingue più i 5 falsi amici. Contenuto preso dalle pagine: foto, parola, spiegazione dove c'è, tre frasi, nota, tutti gli esercizi adattati alla carta (foto con la riga per scrivere, abbinamenti con le parole in un riquadro, frasi da tradurre), soluzioni e chiusura con Martin e Licia. Foto a 240 px in JPEG.
+- **Pulsante** «Scarica il PDF» sotto l'introduzione di ogni scheda, messo da `scripts/add-vocabulary-pdfs.mjs` (controllo nel deploy).
+- **Peso**: circa 175 MB in più. GitHub Pages, la copia di riserva, ammette 1 GB: il workflow toglie questi PDF dalla copia e li pubblica solo su Cloudflare. Se il Fail open mandasse i visitatori su GitHub, solo questi PDF non si aprirebbero. I due passi del workflow si tolgono insieme al job `deploy`, a gennaio 2027.

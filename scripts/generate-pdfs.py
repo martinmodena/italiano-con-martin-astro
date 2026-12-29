@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 from pathlib import Path
@@ -30,7 +31,7 @@ PDF_OUT = Path(os.environ.get("PDF_OUT", ROOT / "public" / "pdf"))
 # in tutte le lingue e per tutti i livelli. Ripetibile.
 # --help / -h: stampa le opzioni ed esce (prima un --help faceva partire il giro completo).
 if "--help" in sys.argv or "-h" in sys.argv:
-    print("Uso: python scripts/generate-pdfs.py [--only <file-italiano>] [--lang <codice>] [--book] [--readers]")
+    print("Uso: python scripts/generate-pdfs.py [--only <file-italiano>] [--lang <codice>] [--book] [--readers] [--vocabulary]")
     print("Senza opzioni rigenera TUTTI i PDF (lungo).")
     raise SystemExit(0)
 ONLY =[sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)]
@@ -1191,6 +1192,290 @@ def localized_pages():
                 yield page, language, level
 
 
+# --- Schede di vocabolario (2026-12-29) ---------------------------------------
+# Martin: «per certe pagine del vocabolario non c'è il link al PDF»: non l'aveva nessuna.
+# python scripts/generate-pdfs.py --vocabulary [--only cucina] [--lang xx]
+# File in public/pdf/<lingua>/<cartella del vocabolario>/<scheda>.pdf: la sottocartella serve
+# al deploy, che li toglie dalla copia di riserva su GitHub Pages (limite di 1 GB).
+# I pulsanti nelle pagine li mette scripts/add-vocabulary-pdfs.mjs.
+VOCABULARY_DIRS = {
+    "it": "vocabolario", "en": "en/vocabulary", "es": "es/vocabulario", "pt": "pt/vocabulario", "fr": "fr/vocabulaire",
+    "cs": "cs/slovni-zasoba", "pl": "pl/slownictwo", "tr": "tr/kelime-bilgisi", "de": "de/wortschatz", "ja": "ja/goi",
+}
+VOCABULARY_STRINGS = {
+    "it": {"kind": "Vocabolario italiano con immagini", "words": "{n} parole", "write": "Scrivi la parola italiana sotto ogni immagine.", "match": "Scegli dal riquadro la parola giusta e scrivila sulla riga. A volte ne va bene più di una.", "translate": "Traduci in italiano.", "end": "Le soluzioni sono in fondo."},
+    "en": {"kind": "Italian vocabulary with pictures", "words": "{n} words", "write": "Write the Italian word under each picture.", "match": "Choose the right word from the box and write it on the line. Sometimes more than one is correct.", "translate": "Translate into Italian.", "end": "The answers are at the end."},
+    "es": {"kind": "Vocabulario italiano con imágenes", "words": "{n} palabras", "write": "Escribe la palabra italiana debajo de cada imagen.", "match": "Elige en el recuadro la palabra correcta y escríbela en la línea. A veces hay más de una posible.", "translate": "Traduce al italiano.", "end": "Las soluciones están al final."},
+    "pt": {"kind": "Vocabulário italiano com imagens", "words": "{n} palavras", "write": "Escreva a palavra italiana embaixo de cada imagem.", "match": "Escolha no quadro a palavra certa e escreva-a na linha. Às vezes há mais de uma possível.", "translate": "Traduza para o italiano.", "end": "As respostas estão no final."},
+    "fr": {"kind": "Vocabulaire italien en images", "words": "{n} mots", "write": "Écrivez le mot italien sous chaque image.", "match": "Choisissez le bon mot dans l’encadré et écrivez-le sur la ligne. Parfois, plusieurs réponses sont possibles.", "translate": "Traduisez en italien.", "end": "Les solutions sont à la fin."},
+    "cs": {"kind": "Italská slovní zásoba s obrázky", "words": "Počet slov: {n}", "write": "Pod každý obrázek napište italské slovo.", "match": "Vyberte z rámečku správné slovo a napište ho na řádek. Někdy je správných odpovědí víc.", "translate": "Přeložte do italštiny.", "end": "Řešení najdete na konci."},
+    "pl": {"kind": "Włoskie słownictwo z obrazkami", "words": "Liczba słów: {n}", "write": "Pod każdym obrazkiem napisz włoskie słowo.", "match": "Wybierz z ramki właściwe słowo i wpisz je na linii. Czasem pasuje więcej niż jedno.", "translate": "Przetłumacz na włoski.", "end": "Odpowiedzi są na końcu."},
+    "tr": {"kind": "Resimli İtalyanca kelimeler", "words": "{n} kelime", "write": "Her resmin altına İtalyanca kelimeyi yazın.", "match": "Kutudan doğru kelimeyi seçip satıra yazın. Bazen birden fazla doğru cevap olabilir.", "translate": "İtalyancaya çevirin.", "end": "Cevaplar sondadır."},
+    "de": {"kind": "Italienischer Wortschatz mit Bildern", "words": "{n} Wörter", "write": "Schreib das italienische Wort unter jedes Bild.", "match": "Wähle das richtige Wort aus dem Kasten und schreib es auf die Linie. Manchmal passen mehrere.", "translate": "Übersetze ins Italienische.", "end": "Die Lösungen stehen am Ende."},
+    "ja": {"kind": "絵で学ぶイタリア語の語彙", "words": "{n}語", "write": "それぞれの絵の下にイタリア語の単語を書きましょう。", "match": "枠の中から合う単語を選んで線の上に書きましょう。答えが複数あることもあります。", "translate": "イタリア語に訳しましょう。", "end": "解答は最後にあります。"},
+}
+
+
+@lru_cache(maxsize=4000)
+def word_image_bytes(image_path):
+    # 240 px bastano per 27 mm su carta; fondo bianco al posto della trasparenza.
+    source = PILImage.open(image_path).convert("RGBA")
+    flat = PILImage.new("RGB", source.size, "white")
+    flat.paste(source, mask=source.getchannel("A"))
+    flat.thumbnail((240, 240), PILImage.Resampling.LANCZOS)
+    output = BytesIO()
+    flat.save(output, format="JPEG", quality=62, optimize=True, progressive=True)
+    return output.getvalue(), flat.size
+
+
+def word_image(node, page, side):
+    parsed = urlparse(node.get("src"))
+    path = unquote(parsed.path)
+    file = SITE / path.lstrip("/") if path.startswith("/") else (page.parent / path).resolve()
+    data, (width, height) = word_image_bytes(str(file))
+    scale = side / max(width, height)
+    return Image(BytesIO(data), width=width * scale, height=height * scale)
+
+
+def vocabulary_hero(document, page):
+    found = document.xpath('//img[contains(@class, "vocabulary-hero")]')
+    if not found:
+        return None
+    path = unquote(urlparse(found[0].get("src")).path)
+    file = SITE / path.lstrip("/") if path.startswith("/") else (page.parent / path).resolve()
+    source = ImageOps.fit(PILImage.open(file).convert("RGB"), (900, 380), method=PILImage.Resampling.LANCZOS)
+    output = BytesIO()
+    source.save(output, format="JPEG", quality=62, optimize=True, progressive=True)
+    return Image(BytesIO(output.getvalue()), width=CONTENT_W, height=CONTENT_W * 380 / 900, hAlign="LEFT")
+
+
+def write_line(width):
+    line = Table([[""]], colWidths=[width], rowHeights=[8 * mm], hAlign="LEFT")
+    line.setStyle(TableStyle([("LINEBELOW", (0, 0), (-1, -1), 0.7, colors.HexColor("#b9a591"))]))
+    return line
+
+
+def tight(rows, widths, extra=()):
+    table = Table(rows, colWidths=widths, hAlign="LEFT")
+    table.setStyle(TableStyle([
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+        ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 0), *extra,
+    ]))
+    return table
+
+
+def word_card(card, page, style, width):
+    side = 27 * mm
+    text = [Paragraph(inline(card.xpath(".//h2")[0]), style["v_word"])]
+    for note in card.xpath('.//p[contains(@class, "word-translation") or contains(@class, "false-friend-warning")]'):
+        text.append(Paragraph(inline(note), style["v_meaning"]))
+    text.extend(Paragraph("– " + inline(item), style["v_example"]) for item in card.xpath('.//*[contains(@class, "word-examples")]//li'))
+    inner = tight([[word_image(card.xpath(".//img")[0], page, side), text]], [side + 3 * mm, width - side - 3 * mm - 10])
+    box = Table([[inner]], colWidths=[width])
+    box.setStyle(TableStyle([
+        ("BOX", (0, 0), (-1, -1), 0.5, LINE), ("ROUNDEDCORNERS", [6, 6, 6, 6]),
+        ("LEFTPADDING", (0, 0), (-1, -1), 5), ("RIGHTPADDING", (0, 0), (-1, -1), 5),
+        ("TOPPADDING", (0, 0), (-1, -1), 5), ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+    ]))
+    return box
+
+
+def section_title(text, style, note=None):
+    flow = [Paragraph(text, style["g_h2"]), HRFlowable(width="100%", thickness=1.2, color=RED, spaceAfter=4)]
+    if note:
+        flow.append(Paragraph(safe_markup(note), style["v_howto"]))
+    return flow
+
+
+def photo_exercises(items, page, columns=4):
+    """Griglia foto + riga per scrivere: [(numero, nodo img)]."""
+    gap = 3 * mm
+    col = (CONTENT_W - gap * (columns - 1)) / columns
+    cells = []
+    for number, image, style in items:
+        cells.append(tight([[Paragraph(f"<b>{number}</b>", style["g_cell"]), word_image(image, page, 27 * mm)], ["", write_line(col - 8 * mm)]], [6 * mm, col - 6 * mm]))
+    return card_grid(cells, columns)[0]
+
+
+def render_vocabulary(document, page, language, style):
+    """Restituisce (titolo, flowable) di una scheda di vocabolario, senza chiusura."""
+    v = VOCABULARY_STRINGS[language]
+    canonical = next(iter(document.xpath('//link[@rel="canonical"]/@href')), "")
+    main = document.xpath("//main")[0]
+    intro = main.xpath('.//section[contains(@class, "page-intro")]')[0]
+    title = clean("".join(intro.xpath(".//h1//text()")))
+    cards = main.xpath('.//article[contains(concat(" ", @class, " "), " word-card ")]')
+    level = re.search(r"[ABC][12](?:\s*[–～-]\s*[ABC][12])?", clean("".join(intro.xpath('.//p[contains(@class, "eyebrow")]//text()'))))
+    eyebrow = " · ".join(filter(None, [v["kind"], level and level.group(0), v["words"].format(n=len(cards)), "Italiano con Martin"]))
+    band = Table([[Paragraph(safe_markup(eyebrow), style["g_eyebrow"])], [Paragraph(safe_markup(title), style["g_title"])]], colWidths=[CONTENT_W], hAlign="LEFT")
+    band.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), GREEN), ("ROUNDEDCORNERS", [10, 10, 10, 10]),
+        ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14),
+        ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, -1), (-1, -1), 13),
+    ]))
+    flow = [band, Spacer(1, 2 * mm)]
+    if canonical:
+        flow.extend([Paragraph(f'<link href="{canonical}" color="#b53f27">{safe_markup(unquote(canonical))}</link>', style["small"]), Spacer(1, 2 * mm)])
+    hero = vocabulary_hero(document, page)
+    if hero:
+        flow.extend([hero, Spacer(1, 4 * mm)])
+
+    # Le parole, due per riga, con i titoli dei gruppi dove ci sono.
+    columns, gap = 2, 3 * mm
+    width = (CONTENT_W - gap) / columns
+    pending, heading = [], []
+
+    def flush():
+        nonlocal heading
+        grid_rows = [pending[i:i + columns] for i in range(0, len(pending), columns)]
+        for row in grid_rows:
+            grid = card_grid([word_card(card, page, style, width) for card in row], columns)[0]
+            flow.append(KeepTogether([*heading, grid]) if heading else grid)
+            heading = []
+        flow.extend(heading)
+        heading = []
+        pending.clear()
+
+    for grid in main.xpath('.//*[contains(concat(" ", @class, " "), " word-grid ")]'):
+        for child in grid:
+            if not isinstance(child.tag, str):
+                continue
+            classes = child.get("class") or ""
+            if "word-card" in classes:
+                pending.append(child)
+            elif "word-group-intro" in classes:
+                flush()
+                flow.append(Paragraph(inline(child), style["g_body"]))
+            elif "word-group-title" in classes:
+                flush()
+                kicker = clean("".join(child.xpath('.//*[contains(@class, "word-group-kicker")]//text()')))
+                name = clean(child.text_content())[len(kicker):].strip()
+                if kicker:
+                    name = f"{kicker}. {name}" if kicker.isdigit() else f"{kicker} · {name}"
+                heading = [Paragraph(safe_markup(name), style["g_h3"])]
+            else:
+                raise SystemExit(f"--vocabulary: {page} ha un blocco sconosciuto in .word-grid: {child.tag}.{classes}")
+        flush()
+    for note in main.xpath('.//*[contains(@class, "vocabulary-note")]'):
+        body = [Paragraph(f"<b>{inline(note.xpath('./strong')[0])}</b>", style["g_note"])]
+        body.extend(Paragraph(inline(p), style["g_note"]) for p in note.xpath("./p"))
+        flow.extend([Spacer(1, 2 * mm), KeepTogether(boxed(body, style["g_note"], background=CREAM, border=None, accent=RED))])
+
+    solutions = []
+
+    def heading_of(section):
+        return inline(section.xpath('.//*[contains(@class, "practice-heading")]//h2')[0])
+
+    for section in main.xpath("./section"):
+        classes = section.get("class") or ""
+        if "word-practice-section" in classes:
+            tests = section.xpath('.//article[contains(@class, "word-test")]')
+            falsi = bool(main.xpath('.//article[contains(@class, "false-friend-card")]'))
+            prompts = [inline(test.xpath(".//label")[0]) for test in tests] if falsi else []
+            head = section_title(heading_of(section), style, ("" if falsi else v["write"] + " ") + v["end"])
+            if falsi:
+                rows = [KeepTogether([Paragraph(f"<b>{n}.</b> {prompt}", style["g_ex"]), write_line(90 * mm), Spacer(1, 2 * mm)]) for n, prompt in enumerate(prompts, 1)]
+                flow.extend([KeepTogether([*head, rows[0]]), *rows[1:]])
+            else:
+                items = [(n, test.xpath(".//img")[0], style) for n, test in enumerate(tests, 1)]
+                flow.append(KeepTogether([*head, photo_exercises(items[:4], page)]))
+                if items[4:]:
+                    flow.append(photo_exercises(items[4:], page))
+            solutions.append((heading_of(section), [(n, json.loads(test.get("data-answer"))[0]) for n, test in enumerate(tests, 1)]))
+        elif "match-section" in classes:
+            answers, number = [], 0
+            head = section_title(heading_of(section), style, f'{v["match"]} {v["end"]}')
+            for group in section.xpath('.//*[contains(concat(" ", @class, " "), " match-set ")]'):
+                labels = {}
+                for chip in group.xpath('.//button[contains(@class, "match-chip")]'):
+                    labels[chip.get("data-animal")] = clean("".join(chip.xpath("./span//text()")))
+                photos, lines = [], []
+                for row in group.xpath('.//li[contains(@class, "match-row")]'):
+                    number += 1
+                    good = [labels[key] for key in json.loads(row.get("data-ok")) if key in labels]
+                    if not good:
+                        raise SystemExit(f"--vocabulary: {page}, abbinamento {number} senza risposta nel riquadro")
+                    answers.append((number, ", ".join(good)))
+                    image = row.xpath('.//img[contains(@class, "match-photo")]')
+                    if image:
+                        photos.append((number, image[0], style))
+                    else:
+                        lines.append(tight([[Paragraph(f"<b>{number}.</b> {inline(row.xpath('.//*[contains(@class, \"match-trait\")]')[0])}", style["g_ex"])], [write_line((CONTENT_W - gap) / 2 - 4 * mm)]], [(CONTENT_W - gap) / 2]))
+                bank = boxed(" &nbsp;·&nbsp; ".join(safe_markup(label) for label in labels.values()), style["g_card"])
+                first = photo_exercises(photos[:4], page) if photos else card_grid(lines[:2], 2)[0]
+                rest = photo_exercises(photos[4:], page) if photos[4:] else card_grid(lines[2:], 2)[0] if lines[2:] else None
+                flow.append(KeepTogether([*head, bank, Spacer(1, 3 * mm), first]))
+                if rest:
+                    flow.append(rest)
+                head = []
+                flow.append(Spacer(1, 2 * mm))
+            solutions.append((heading_of(section), answers))
+        elif "translation-free-section" in classes:
+            head = section_title(heading_of(section), style, f'{v["translate"]} {v["end"]}')
+            answers = []
+            for number, item in enumerate(section.xpath('.//article[contains(@class, "translation-exercise")]'), 1):
+                prompt = inline(item.xpath('.//p[contains(@class, "translation-prompt")]/strong')[0])
+                answers.append((number, clean("".join(item.xpath('.//p[contains(@class, "proposed-solution")]/strong//text()')))))
+                flow.append(KeepTogether([*head, Paragraph(f"<b>{number}.</b> {prompt}", style["g_ex"]), write_line(CONTENT_W), Spacer(1, 2.5 * mm)]))
+                head = []
+            solutions.append((heading_of(section), answers))
+        elif "page-intro" not in classes and "compact-top" not in classes and "conversion" not in classes:
+            raise SystemExit(f"--vocabulary: {page} ha una sezione sconosciuta: {classes}")
+    head = section_title(safe_markup(gstrings(language)["solutions"]), style)
+    for name, answers in solutions:
+        text = " · ".join(f"<b>{n}.</b> {safe_markup(answer)}" for n, answer in answers)
+        flow.append(KeepTogether([*head, Paragraph(name, style["g_h3"])]))
+        flow.append(Paragraph(text, style["g_sol"]))
+        head = []
+    return title, flow
+
+
+def build_vocabulary():
+    from reportlab import rl_config
+    rl_config.useA85 = 0
+    done = 0
+    for language, folder in VOCABULARY_DIRS.items():
+        if LANG_ONLY and language not in LANG_ONLY:
+            continue
+        style = grammar_styles(language)
+        body = style["body"]
+        style.update({
+            "v_word": ParagraphStyle("VWord", parent=body, fontName=style["g_h2"].fontName, fontSize=11, leading=13.5, textColor=RED, spaceAfter=2),
+            "v_meaning": ParagraphStyle("VMeaning", parent=body, fontSize=8, leading=10.4, textColor=GREEN, spaceAfter=2.5),
+            "v_example": ParagraphStyle("VExample", parent=body, fontSize=8, leading=10.6, spaceAfter=1.2, leftIndent=7, firstLineIndent=-7),
+            "v_howto": ParagraphStyle("VHowto", parent=style["small"], fontSize=8.6, leading=12, spaceAfter=7),
+        })
+        for page in sorted((SITE / folder).glob("*.html")):
+            text = page.read_text(encoding="utf-8")
+            if "word-grid" not in text or 'http-equiv="refresh"' in text[:3000]:
+                continue
+            document = html.fromstring(text)
+            if ONLY:
+                source = document.xpath('//link[@rel="alternate" and @hreflang="it"]/@href')
+                italian = Path(unquote(urlparse(source[0]).path)).stem if source else page.stem
+                if italian not in ONLY and page.stem not in ONLY:
+                    continue
+            title, flow = render_vocabulary(document, page, language, style)
+            flow.append(closing_block(style, language))
+            output = PDF_OUT / language / Path(folder).name / f"{page.stem}.pdf"
+            output.parent.mkdir(parents=True, exist_ok=True)
+            pdf = SimpleDocTemplate(
+                str(output), pagesize=A4, rightMargin=18 * mm, leftMargin=18 * mm, topMargin=17 * mm, bottomMargin=17 * mm,
+                title=f'{title} - {VOCABULARY_STRINGS[language]["kind"]} (PDF)', author="Italiano con Martin", subject=VOCABULARY_STRINGS[language]["kind"],
+            )
+            pdf.build(flow, onFirstPage=footer, onLaterPages=footer)
+            compress_photos(output)
+            done += 1
+        print(f"Vocabolario {language}: {done} PDF finora", flush=True)
+    if not done:
+        raise SystemExit("--vocabulary: nessuna scheda trovata")
+
+
+if "--vocabulary" in sys.argv:
+    build_vocabulary()
+    raise SystemExit(0)
+
 BOOK_ONLY = "--book" in sys.argv
 if BOOK_ONLY or not ONLY:
     # Il libro di grammatica: con --book solo lui, senza --only anche alla fine del giro completo.
@@ -1219,3 +1504,4 @@ print(f"Generated {len(jobs)} PDFs")
 if not ONLY:
     build_books()
     build_readers()
+    build_vocabulary()

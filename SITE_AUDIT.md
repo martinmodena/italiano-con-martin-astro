@@ -1,6 +1,6 @@
 # Site Audit
 
-Generated: 2026-12-24
+Generated: 2026-12-29
 
 ## Inventory
 
@@ -8,7 +8,7 @@ Generated: 2026-12-24
 - Educational resources: 139
 - Expected localized resource pages: 1251
 - Expected PDF files: 3320
-- Existing PDF files: 3600
+- Existing PDF files: 4055
 - Localized teacher pages: 9
 - Findings: 0
 

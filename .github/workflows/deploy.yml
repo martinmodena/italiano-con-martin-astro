@@ -59,6 +59,9 @@ jobs:
       - name: Audit reading collection boxes (source)
         run: node scripts/add-reading-books.mjs --check
 
+      - name: Audit vocabulary PDFs (source)
+        run: node scripts/add-vocabulary-pdfs.mjs --check
+
       - name: Audit level test (source)
         run: node scripts/create-level-test.mjs --check && node scripts/audit-level-test.mjs
 
@@ -80,10 +83,21 @@ jobs:
       - name: Audit site size (dist, warning only)
         run: node scripts/audit-size.mjs
 
+      # GitHub Pages ammette 1 GB: i PDF del vocabolario (dist/pdf/<lingua>/<cartella>/) vanno solo su Cloudflare.
+      # Si tolgono dalla copia di riserva e si rimettono subito dopo. Via insieme al job deploy, a gennaio 2027.
+      - name: Set vocabulary PDFs aside (GitHub Pages limit)
+        run: |
+          (cd dist/pdf && find . -mindepth 3 -name '*.pdf' -print0 | tar --null --remove-files -cf "$RUNNER_TEMP/vocabulary-pdf.tar" -T -)
+
       - name: Upload static site files
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
+
+      - name: Put vocabulary PDFs back
+        run: |
+          tar -xf "$RUNNER_TEMP/vocabulary-pdf.tar" -C dist/pdf
+          test "$(find dist/pdf -mindepth 3 -name '*.pdf' | wc -l)" -eq "$(find public/pdf -mindepth 3 -name '*.pdf' | wc -l)"
 
       # Il sito vero è su Cloudflare dal 2026-12-19 (DECISIONI_SITO.md, 2026-12-23): se qui
       # qualcosa fallisce, tutta la pubblicazione risulta fallita. Mai continue-on-error.
