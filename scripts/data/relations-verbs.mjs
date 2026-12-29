@@ -255,7 +255,7 @@ export const relationVerbs = [
     'Dire che faremo sicuramente una cosa.',
     ['to promise', 'prometer', 'promettre', 'slíbit', 'obiecać', 'söz vermek', 'versprechen', '約束する'],
     ['Ti prometto che torno presto.', 'Mi hai promesso di aiutarmi!', 'Il papà promette un gelato ai bambini.'],
-    'close-up of two children’s hands making a pinky promise, little fingers hooked together, the two smiling children visible',
+    'a father in a green sweater making a solemn promise to his little daughter in a red dress, one hand pressed flat on his heart, the other raised with open palm, she looks up at him happily',
     ['fare-amicizia']
   ),
 

@@ -21,3 +21,14 @@ Poi, lo stesso giorno, Martin: «metti un uomo che si abbronza». Stesso modello
 ```
 Realistic photograph: a smiling man with deeply sun-tanned golden-brown skin on his arms, legs and face lying relaxed on a dark brown wooden sun lounger with a striped blue cushion, face turned up to the sun with eyes closed and dark sunglasses, wearing a buttoned light blue short-sleeved linen shirt and loose knee-length navy swim shorts, barefoot. Whole lounger and person visible in the centre, isolated on a plain pure white background, wide white margins, bright sunlight, vivid colours, strong contrast. Blank background with nothing written, no words, no letters
 ```
+
+## 2026-12-29 · «I verbi delle relazioni»: `vocabolario/relazioni/promettere.webp` rifatta
+
+La vecchia (due bambini che si stringono i mignoli) aveva i colori bruciati e i visi quasi bianchi. Hugging Face
+Z-Image-Turbo, 1024x1024, seed 77. Il modello non sa fare i mignoli intrecciati (due prove scartate: indici puntati),
+quindi il gesto è cambiato: mano sul cuore e palmo alzato. Poi `remove-white-background.py`,
+`convert-vocabulary-images.mjs --subdir relazioni`, `optimize-images.py`, e rifatti i PDF che la contengono.
+
+```
+Realistic photograph: a dark-haired father in a green long-sleeved sweater making a solemn promise to his little daughter in a red dress with long sleeves: he looks at her with a sincere smile, one hand pressed flat on his heart, the other hand raised with open palm next to his shoulder; she stands in front of him and looks up at him happily. Seen from the knees up, natural warm skin tones, true-to-life hands with five fingers. Both completely visible in the centre, isolated on a plain pure white background, wide white margins, soft even light, vivid colours, strong contrast. No text, no logo.
+```
