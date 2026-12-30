@@ -32,3 +32,13 @@ quindi il gesto è cambiato: mano sul cuore e palmo alzato. Poi `remove-white-ba
 ```
 Realistic photograph: a dark-haired father in a green long-sleeved sweater making a solemn promise to his little daughter in a red dress with long sleeves: he looks at her with a sincere smile, one hand pressed flat on his heart, the other hand raised with open palm next to his shoulder; she stands in front of him and looks up at him happily. Seen from the knees up, natural warm skin tones, true-to-life hands with five fingers. Both completely visible in the centre, isolated on a plain pure white background, wide white margins, soft even light, vivid colours, strong contrast. No text, no logo.
 ```
+
+## 2026-12-30 · «I verbi delle relazioni»: `vocabolario/relazioni/divorziare.webp` rifatta
+
+La vecchia era troppo chiara, con i colori finti e il foglio che spariva sul tavolo. Hugging Face Z-Image-Turbo,
+1024x1024, seed 2912. Il modello aveva messo tre fedi: una tolta a mano copiando il legno accanto (riquadro 705,792-735,816).
+Poi gli stessi passaggi di `promettere` (sfondo, conversione, `optimize-images.py`, PDF).
+
+```
+Realistic photograph: a serious sad man in a dark blue long-sleeved shirt and a serious sad woman in a burgundy long-sleeved sweater, both about forty, sitting on opposite sides of a small dark brown wooden table, turned slightly away from each other, not touching. On the table between them a signed document and two gold wedding rings lying apart on it. Natural warm skin tones, true-to-life hands. The whole table and both people visible in the centre, isolated on a plain pure white background, wide white margins, soft even light, vivid colours, strong contrast. No readable text, no logo.
+```

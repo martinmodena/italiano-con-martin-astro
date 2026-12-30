@@ -183,7 +183,7 @@ export const relationVerbs = [
       'Hanno deciso di divorziare.',
       'In Italia si può divorziare dal 1970.',
     ],
-    'a serious man and woman sitting at opposite ends of a table with legal papers in front of them, a wedding ring lying on the papers, not looking at each other',
+    'a sad man in a dark blue sweater and a sad woman in a burgundy sweater sitting apart at a dark wooden table, looking down, a signed document between them and two gold wedding rings lying apart on the table',
     ['lasciarsi']
   ),
   rv(
